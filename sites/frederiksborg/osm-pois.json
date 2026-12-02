@@ -1,0 +1,6948 @@
+{
+ "attribution": "© OpenStreetMap contributors",
+ "licence": "Open Database Licence (ODbL) 1.0, https://www.openstreetmap.org/copyright",
+ "fetched": "2026-12-02",
+ "pois": [
+  {
+   "osm": "node/297063078",
+   "pos": [
+    55.931528,
+    12.300238
+   ],
+   "tags": {
+    "amenity": "toilets"
+   }
+  },
+  {
+   "osm": "node/529964647",
+   "pos": [
+    55.934086,
+    12.299919
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/530197639",
+   "pos": [
+    55.928755,
+    12.299286
+   ],
+   "tags": {
+    "amenity": "arts_centre",
+    "name": "Støberihallen"
+   }
+  },
+  {
+   "osm": "node/611353762",
+   "pos": [
+    55.933399,
+    12.312002
+   ],
+   "tags": {
+    "amenity": "fuel",
+    "name": "Circle K",
+    "opening_hours": "24/7",
+    "operator": "Circle K",
+    "wheelchair": "limited"
+   }
+  },
+  {
+   "osm": "node/805879338",
+   "pos": [
+    55.932208,
+    12.313877
+   ],
+   "tags": {
+    "access": "permissive",
+    "amenity": "parking",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/842672716",
+   "pos": [
+    55.929188,
+    12.303298
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "description": "Sushirestaurant",
+    "name": "Samurai Sushi",
+    "opening_hours": "Su-Th 12:00-21:30; Fr,Sa 12:00-22:00",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/857591507",
+   "pos": [
+    55.93262,
+    12.313379
+   ],
+   "tags": {
+    "access": "permissive",
+    "amenity": "parking",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/1360528962",
+   "pos": [
+    55.932936,
+    12.313309
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/1483797691",
+   "pos": [
+    55.9404,
+    12.306136
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "fee": "no",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/1534549779",
+   "pos": [
+    55.933881,
+    12.312004
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "node/1534549791",
+   "pos": [
+    55.934096,
+    12.312347
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "node/1570184011",
+   "pos": [
+    55.942517,
+    12.310793
+   ],
+   "tags": {
+    "amenity": "fuel",
+    "name": "Q8"
+   }
+  },
+  {
+   "osm": "node/1584914062",
+   "pos": [
+    55.9331,
+    12.313871
+   ],
+   "tags": {
+    "amenity": "bank",
+    "name": "Spar Nord"
+   }
+  },
+  {
+   "osm": "node/1584914112",
+   "pos": [
+    55.933105,
+    12.313821
+   ],
+   "tags": {
+    "amenity": "atm",
+    "operator": "Spar Nord"
+   }
+  },
+  {
+   "osm": "node/1603721516",
+   "pos": [
+    55.941219,
+    12.301115
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1604789207",
+   "pos": [
+    55.928808,
+    12.296087
+   ],
+   "tags": {
+    "amenity": "parking_entrance",
+    "name": "Slotsarkaderne P Hus"
+   }
+  },
+  {
+   "osm": "node/1609289794",
+   "pos": [
+    55.93435,
+    12.310473
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1609290039",
+   "pos": [
+    55.934333,
+    12.310468
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1609290241",
+   "pos": [
+    55.934275,
+    12.310478
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1609456042",
+   "pos": [
+    55.934287,
+    12.310462
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1609501233",
+   "pos": [
+    55.934308,
+    12.310465
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Indenrigsminister Sigurd Berg"
+   }
+  },
+  {
+   "osm": "node/1620785220",
+   "pos": [
+    55.927949,
+    12.304741
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1620785226",
+   "pos": [
+    55.927951,
+    12.304795
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1625908558",
+   "pos": [
+    55.929095,
+    12.314418
+   ],
+   "tags": {
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/1625958083",
+   "pos": [
+    55.929327,
+    12.304458
+   ],
+   "tags": {
+    "amenity": "prison",
+    "name": "Kriminalforsorgen Hillerød"
+   }
+  },
+  {
+   "osm": "node/1625958092",
+   "pos": [
+    55.93166,
+    12.311662
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1625958101",
+   "pos": [
+    55.929341,
+    12.305487
+   ],
+   "tags": {
+    "amenity": "police",
+    "name": "Station Midt",
+    "operator": "Nordsjællands Politi"
+   }
+  },
+  {
+   "osm": "node/1628873204",
+   "pos": [
+    55.927442,
+    12.312585
+   ],
+   "tags": {
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/1642140393",
+   "pos": [
+    55.94054,
+    12.30355
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1642140396",
+   "pos": [
+    55.937734,
+    12.302955
+   ],
+   "tags": {
+    "amenity": "bicycle_parking",
+    "capacity": "15"
+   }
+  },
+  {
+   "osm": "node/1642140399",
+   "pos": [
+    55.938267,
+    12.303314
+   ],
+   "tags": {
+    "description": "Kongens kilde",
+    "historic": "memorial",
+    "memorial": "stele"
+   }
+  },
+  {
+   "osm": "node/1642140400",
+   "pos": [
+    55.940564,
+    12.30351
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1642140408",
+   "pos": [
+    55.941783,
+    12.300012
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1642147874",
+   "pos": [
+    55.941945,
+    12.315918
+   ],
+   "tags": {
+    "amenity": "grit_bin"
+   }
+  },
+  {
+   "osm": "node/1643488716",
+   "pos": [
+    55.934404,
+    12.309377
+   ],
+   "tags": {
+    "tourism": "picnic_site"
+   }
+  },
+  {
+   "osm": "node/1643492301",
+   "pos": [
+    55.935645,
+    12.307486
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1644801744",
+   "pos": [
+    55.938916,
+    12.301168
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1644822950",
+   "pos": [
+    55.9385,
+    12.305436
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1644822952",
+   "pos": [
+    55.938685,
+    12.304909
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1644822956",
+   "pos": [
+    55.938718,
+    12.305035
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1644822960",
+   "pos": [
+    55.938586,
+    12.305433
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1644822966",
+   "pos": [
+    55.937987,
+    12.308781
+   ],
+   "tags": {
+    "amenity": "grit_bin"
+   }
+  },
+  {
+   "osm": "node/1644855491",
+   "pos": [
+    55.939969,
+    12.315674
+   ],
+   "tags": {
+    "amenity": "grit_bin"
+   }
+  },
+  {
+   "osm": "node/1644889302",
+   "pos": [
+    55.935615,
+    12.307502
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1666371545",
+   "pos": [
+    55.93987,
+    12.306585
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/1666371571",
+   "pos": [
+    55.94048,
+    12.303665
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1666371574",
+   "pos": [
+    55.941409,
+    12.30235
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1666371577",
+   "pos": [
+    55.939553,
+    12.307229
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/1710485811",
+   "pos": [
+    55.934243,
+    12.312093
+   ],
+   "tags": {
+    "leisure": "sports_centre",
+    "name": "SlotsBowl"
+   }
+  },
+  {
+   "osm": "node/1710534020",
+   "pos": [
+    55.930214,
+    12.295446
+   ],
+   "tags": {
+    "amenity": "bank",
+    "name": "Danske Bank",
+    "operator": "Danske Bank"
+   }
+  },
+  {
+   "osm": "node/1710544384",
+   "pos": [
+    55.933249,
+    12.296423
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Slotskroen"
+   }
+  },
+  {
+   "osm": "node/1710544408",
+   "pos": [
+    55.934761,
+    12.298536
+   ],
+   "tags": {
+    "historic": "memorial"
+   }
+  },
+  {
+   "osm": "node/1713280808",
+   "pos": [
+    55.928884,
+    12.300083
+   ],
+   "tags": {
+    "amenity": "bank",
+    "name": "Arbejdernes Landsbank"
+   }
+  },
+  {
+   "osm": "node/1726856817",
+   "pos": [
+    55.930083,
+    12.30779
+   ],
+   "tags": {
+    "amenity": "cinema",
+    "name": "Bio City",
+    "operator": "Nordisk Film Biografer A/S"
+   }
+  },
+  {
+   "osm": "node/1788995881",
+   "pos": [
+    55.938755,
+    12.296291
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1788995889",
+   "pos": [
+    55.938878,
+    12.298334
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1788995896",
+   "pos": [
+    55.938899,
+    12.298372
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1788995904",
+   "pos": [
+    55.938547,
+    12.300786
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1788995912",
+   "pos": [
+    55.938511,
+    12.300781
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/1788998863",
+   "pos": [
+    55.937088,
+    12.29687
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "Christian IV's Sten",
+    "natural": "stone",
+    "wikidata": "Q30146963"
+   }
+  },
+  {
+   "osm": "node/1791587796",
+   "pos": [
+    55.935174,
+    12.301515
+   ],
+   "tags": {
+    "fee": "yes",
+    "heritage": "1",
+    "name": "Det Nationalhistoriske Museum",
+    "name:af": "Nasionaal-Historiese Museum",
+    "name:ca": "Museu Nacional d'Història",
+    "name:de": "Nationalhistorisches Museum",
+    "name:en": "The Museum of National History",
+    "name:fr": "Musée national d'histoire",
+    "name:nl": "Nationaal-Historisch Museum",
+    "name:no": "Det Nationalhistoriske Museum",
+    "name:ru": "Национальный исторический музей",
+    "name:sv": "Det Nationalhistoriske Museum",
+    "name:zh": "国家历史博物馆",
+    "opening_hours": "Mo-Su 10:00-17:00",
+    "start_date": "1882-02-01",
+    "tourism": "museum",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/1791587797",
+   "pos": [
+    55.934342,
+    12.308073
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1823103978",
+   "pos": [
+    55.930791,
+    12.307974
+   ],
+   "tags": {
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "osm": "node/1833006299",
+   "pos": [
+    55.934482,
+    12.310626
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1833006575",
+   "pos": [
+    55.9345,
+    12.310728
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1833015442",
+   "pos": [
+    55.939994,
+    12.306739
+   ],
+   "tags": {
+    "historic": "memorial",
+    "name": "Reventlow-monumentet"
+   }
+  },
+  {
+   "osm": "node/1870187608",
+   "pos": [
+    55.938548,
+    12.302047
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1870187610",
+   "pos": [
+    55.938392,
+    12.302466
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1870187624",
+   "pos": [
+    55.938703,
+    12.301558
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1920814946",
+   "pos": [
+    55.9298,
+    12.303656
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Vivaldi Hillerød",
+    "opening_hours": "Mo-Fr 11:00-21:30; Sa,Su 10:00-21:30"
+   }
+  },
+  {
+   "osm": "node/1920814954",
+   "pos": [
+    55.929912,
+    12.303004
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Cafe København"
+   }
+  },
+  {
+   "osm": "node/1920814960",
+   "pos": [
+    55.929571,
+    12.302812
+   ],
+   "tags": {
+    "amenity": "marketplace",
+    "name": "Torvet"
+   }
+  },
+  {
+   "osm": "node/1920821297",
+   "pos": [
+    55.931879,
+    12.2991
+   ],
+   "tags": {
+    "amenity": "bank",
+    "name": "Nordea",
+    "opening_hours": "Mo-We,Fr 10:00-16:00; Th 10:00-16:00"
+   }
+  },
+  {
+   "osm": "node/1920840926",
+   "pos": [
+    55.93137,
+    12.298754
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Valentin Kitchen Bar",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/1920840957",
+   "pos": [
+    55.931086,
+    12.299315
+   ],
+   "tags": {
+    "amenity": "bank",
+    "name": "Sparekassen Kronjylland",
+    "opening_hours": "Mo-Fr 10:00-16:00",
+    "operator": "Sparekassen Kronjylland"
+   }
+  },
+  {
+   "osm": "node/1920853666",
+   "pos": [
+    55.929926,
+    12.300033
+   ],
+   "tags": {
+    "amenity": "bank",
+    "name": "Jyske Bank",
+    "opening_hours": "Mo-Fr 10:00-16:00"
+   }
+  },
+  {
+   "osm": "node/1934780259",
+   "pos": [
+    55.928083,
+    12.297204
+   ],
+   "tags": {
+    "amenity": "parking_entrance",
+    "name": "Slotsarkaderne P Hus"
+   }
+  },
+  {
+   "osm": "node/1934780266",
+   "pos": [
+    55.928722,
+    12.295597
+   ],
+   "tags": {
+    "amenity": "parking_entrance",
+    "name": "Slotsarkaderne P Hus"
+   }
+  },
+  {
+   "osm": "node/1955386837",
+   "pos": [
+    55.932352,
+    12.301204
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1992790601",
+   "pos": [
+    55.937584,
+    12.304418
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1992790605",
+   "pos": [
+    55.937775,
+    12.303949
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1992790608",
+   "pos": [
+    55.937616,
+    12.3044
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/1992790610",
+   "pos": [
+    55.937766,
+    12.303885
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/2136085658",
+   "pos": [
+    55.935246,
+    12.294538
+   ],
+   "tags": {
+    "amenity": "atm",
+    "operator": "Lån & Spar Bank"
+   }
+  },
+  {
+   "osm": "node/2401621429",
+   "pos": [
+    55.93012,
+    12.304422
+   ],
+   "tags": {
+    "amenity": "pharmacy",
+    "name": "Krone Apotek",
+    "opening_hours": "Mo-Th 09:00-17:30; Fr 09:00-18:00; Sa 09:00-14:00"
+   }
+  },
+  {
+   "osm": "node/2503277487",
+   "pos": [
+    55.935936,
+    12.302193
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/2503277488",
+   "pos": [
+    55.934374,
+    12.297646
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Ørn og hjort",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/2503280157",
+   "pos": [
+    55.924516,
+    12.310907
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "stone",
+    "name": "Fallen Airmen"
+   }
+  },
+  {
+   "osm": "node/2504112590",
+   "pos": [
+    55.938437,
+    12.304999
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/2504112591",
+   "pos": [
+    55.93823,
+    12.304768
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/2504112592",
+   "pos": [
+    55.937826,
+    12.304323
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/2504112593",
+   "pos": [
+    55.937691,
+    12.304171
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/2504112594",
+   "pos": [
+    55.93786,
+    12.304835
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/2863856064",
+   "pos": [
+    55.939063,
+    12.301074
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/2869064111",
+   "pos": [
+    55.93291,
+    12.298917
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/2869064117",
+   "pos": [
+    55.932962,
+    12.298912
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/2869064122",
+   "pos": [
+    55.932998,
+    12.298898
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/2869064123",
+   "pos": [
+    55.933015,
+    12.298896
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/3095109364",
+   "pos": [
+    55.935089,
+    12.30079
+   ],
+   "tags": {
+    "amenity": "place_of_worship",
+    "name": "Frederiksborg Slotskirke",
+    "name:de": "Schlosskirche Frederiksborg",
+    "name:etymology:wikidata": "Q226103",
+    "name:no": "Frederiksborg slottskirke",
+    "wikidata": "Q11970040",
+    "wikipedia": "da:Frederiksborg Slotskirke"
+   }
+  },
+  {
+   "osm": "node/3404320521",
+   "pos": [
+    55.94048,
+    12.30624
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Café Havehuset",
+    "opening_hours": "Tu-Su 12:00-17:00"
+   }
+  },
+  {
+   "osm": "node/3407752897",
+   "pos": [
+    55.934179,
+    12.311962
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Slotsbowl Møntporten",
+    "opening_hours": "Tu-We 12:00-22:00, Th 12:00-23:00, Fr 12:00-02:00, Sa 12:00-02:00, Su 11:00-20:00; Jul Tu-Th 13:00-22:00,Fr-Sa 13:00-24:00,Su 12:00-20:00"
+   }
+  },
+  {
+   "osm": "node/3578720240",
+   "pos": [
+    55.931773,
+    12.300605
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "name": "Frigjort",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/3578724314",
+   "pos": [
+    55.929933,
+    12.302571
+   ],
+   "tags": {
+    "historic": "memorial",
+    "memorial": "statue",
+    "name": "Frederik den Syvende",
+    "wheelchair": "yes",
+    "wikidata": "Q55163026"
+   }
+  },
+  {
+   "osm": "node/3583477771",
+   "pos": [
+    55.941454,
+    12.304715
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "REJST AF KVINDER 5. JUNI 1915 - MAND OG KVINDE - BEGGE LIGE - GIVER LOV I DANMARKS RIGE",
+    "name": "Grundloven",
+    "start_date": "1915-06-05"
+   }
+  },
+  {
+   "osm": "node/3636267944",
+   "pos": [
+    55.929394,
+    12.307108
+   ],
+   "tags": {
+    "amenity": "drinking_water",
+    "man_made": "water_tap"
+   }
+  },
+  {
+   "osm": "node/3770625662",
+   "pos": [
+    55.932594,
+    12.298829
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Rib House",
+    "opening_hours": "Su-Th 11:00-22:00; Fr-Sa 11:00-23:00",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/3797625662",
+   "pos": [
+    55.929138,
+    12.302474
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Café Vivaldi Hillerød",
+    "opening_hours": "10:00-17:00"
+   }
+  },
+  {
+   "osm": "node/3797625686",
+   "pos": [
+    55.929178,
+    12.303028
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Torvet Pizza & Kebab"
+   }
+  },
+  {
+   "osm": "node/3797642581",
+   "pos": [
+    55.930428,
+    12.306347
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Thai 4 You Restaurant",
+    "opening_hours": "15:30-22:00"
+   }
+  },
+  {
+   "osm": "node/3799845620",
+   "pos": [
+    55.931195,
+    12.306557
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Patat Kebab"
+   }
+  },
+  {
+   "osm": "node/3824746590",
+   "pos": [
+    55.933492,
+    12.298922
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/3881713582",
+   "pos": [
+    55.935095,
+    12.300167
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/3919482059",
+   "pos": [
+    55.929214,
+    12.300543
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Baba's Pizza",
+    "opening_hours": "Mo-Fr 11:00-22:00; Sa 10:00-22:00; Su,PH 12:00-22:00"
+   }
+  },
+  {
+   "osm": "node/3927335206",
+   "pos": [
+    55.933813,
+    12.314836
+   ],
+   "tags": {
+    "amenity": "social_facility",
+    "name": "Cafe Orion"
+   }
+  },
+  {
+   "osm": "node/3927335207",
+   "pos": [
+    55.935117,
+    12.312356
+   ],
+   "tags": {
+    "amenity": "social_facility",
+    "name": "Kirsebærbakken",
+    "name:etymology:wikidata": "Q190545"
+   }
+  },
+  {
+   "osm": "node/3927878377",
+   "pos": [
+    55.932444,
+    12.297886
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Slots Pizza"
+   }
+  },
+  {
+   "osm": "node/3929760983",
+   "pos": [
+    55.930308,
+    12.299082
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Gonzales Cantina",
+    "opening_hours": "Mo-Th 11:00-21:00; Fr-Sa 11:00-22:00; Su 12:00-21:00"
+   }
+  },
+  {
+   "osm": "node/3929777440",
+   "pos": [
+    55.928911,
+    12.294143
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "9-Ni-Running Sushi",
+    "opening_hours": "12:00-22:00"
+   }
+  },
+  {
+   "osm": "node/4018790591",
+   "pos": [
+    55.930565,
+    12.304997
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Montalbano",
+    "opening_hours": "May-Sep: Tu-Su 16:00-21:00; Oct-Apr: Tu-Sa 16:00-21:00"
+   }
+  },
+  {
+   "osm": "node/4111995801",
+   "pos": [
+    55.930876,
+    12.306032
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Piccola Italia Pizzeria",
+    "opening_hours": "12:00-21:00"
+   }
+  },
+  {
+   "osm": "node/4261837129",
+   "pos": [
+    55.927007,
+    12.310032
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "You Sushi Hillerød Aps"
+   }
+  },
+  {
+   "osm": "node/4271077698",
+   "pos": [
+    55.930151,
+    12.302533
+   ],
+   "tags": {
+    "amenity": "ferry_terminal",
+    "name": "Den lille færge",
+    "operator": "Pavillonforeningen"
+   }
+  },
+  {
+   "osm": "node/4393253890",
+   "pos": [
+    55.934872,
+    12.301367
+   ],
+   "tags": {
+    "amenity": "toilets",
+    "fee": "no",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/4404068200",
+   "pos": [
+    55.929438,
+    12.304053
+   ],
+   "tags": {
+    "amenity": "prison",
+    "name": "Hillerød Arrest"
+   }
+  },
+  {
+   "osm": "node/4404068201",
+   "pos": [
+    55.92934,
+    12.301658
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Strøg Kebab"
+   }
+  },
+  {
+   "osm": "node/4429455834",
+   "pos": [
+    55.927367,
+    12.31013
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Corner Sandwich og Kebab"
+   }
+  },
+  {
+   "osm": "node/4556122315",
+   "pos": [
+    55.935807,
+    12.294897
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Big Mamma",
+    "opening_hours": "Tu-Fr 11:00-21:00; Sa,Su 12:00-21:00"
+   }
+  },
+  {
+   "osm": "node/4557526466",
+   "pos": [
+    55.929485,
+    12.301266
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Slottes Kaffebar",
+    "opening_hours": "Mo-Th 08:00-16:00; Fr 08:00-18:00; Sa 08:00-15:00; Su off"
+   }
+  },
+  {
+   "osm": "node/4581580115",
+   "pos": [
+    55.941369,
+    12.296659
+   ],
+   "tags": {
+    "amenity": "social_facility",
+    "name": "Lions Park Plejecenter"
+   }
+  },
+  {
+   "osm": "node/4723308850",
+   "pos": [
+    55.929184,
+    12.303081
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Skänk Øl & Vinbar",
+    "opening_hours": "14:00-23:00, Fr-Sa 11:00-02:00,Su off"
+   }
+  },
+  {
+   "osm": "node/4879085670",
+   "pos": [
+    55.929383,
+    12.30232
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Halifax Hillerød",
+    "opening_hours": "Mo-Su 11:30-21:00",
+    "operator": "Halifax Burger Restaurant and Bar",
+    "start_date": "2017-08-01"
+   }
+  },
+  {
+   "osm": "node/5239383297",
+   "pos": [
+    55.929514,
+    12.306865
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/5304753599",
+   "pos": [
+    55.92882,
+    12.29874
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Espresso House Hillerød",
+    "operator": "Baresso Coffee"
+   }
+  },
+  {
+   "osm": "node/5310630994",
+   "pos": [
+    55.929932,
+    12.297582
+   ],
+   "tags": {
+    "artwork_type": "sculpture",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/5479068364",
+   "pos": [
+    55.928902,
+    12.299262
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Salto's Køkken"
+   }
+  },
+  {
+   "osm": "node/5725433921",
+   "pos": [
+    55.926461,
+    12.310272
+   ],
+   "tags": {
+    "amenity": "compressed_air"
+   }
+  },
+  {
+   "osm": "node/5725450676",
+   "pos": [
+    55.928322,
+    12.314159
+   ],
+   "tags": {
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/5725462187",
+   "pos": [
+    55.931767,
+    12.31366
+   ],
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "osm": "node/5805361655",
+   "pos": [
+    55.934696,
+    12.300263
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/5805369953",
+   "pos": [
+    55.940069,
+    12.308084
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/5805370053",
+   "pos": [
+    55.941226,
+    12.308663
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/5874033810",
+   "pos": [
+    55.930718,
+    12.305587
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Unkai sushi restaurant"
+   }
+  },
+  {
+   "osm": "node/5995929785",
+   "pos": [
+    55.941175,
+    12.295378
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929787",
+   "pos": [
+    55.940836,
+    12.295332
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929789",
+   "pos": [
+    55.940799,
+    12.295626
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929790",
+   "pos": [
+    55.940847,
+    12.295626
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929794",
+   "pos": [
+    55.941165,
+    12.295586
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929797",
+   "pos": [
+    55.941124,
+    12.296108
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929798",
+   "pos": [
+    55.941108,
+    12.29625
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929804",
+   "pos": [
+    55.94077,
+    12.2962
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995929855",
+   "pos": [
+    55.940414,
+    12.296041
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5995931087",
+   "pos": [
+    55.941377,
+    12.296962
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/5999360960",
+   "pos": [
+    55.937804,
+    12.304376
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360961",
+   "pos": [
+    55.93785,
+    12.304351
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360962",
+   "pos": [
+    55.937843,
+    12.304263
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360963",
+   "pos": [
+    55.937797,
+    12.304293
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360964",
+   "pos": [
+    55.937682,
+    12.304111
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360965",
+   "pos": [
+    55.937718,
+    12.304091
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360966",
+   "pos": [
+    55.937724,
+    12.304152
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360967",
+   "pos": [
+    55.937728,
+    12.304215
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360968",
+   "pos": [
+    55.937695,
+    12.304237
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360969",
+   "pos": [
+    55.937663,
+    12.304253
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360970",
+   "pos": [
+    55.937657,
+    12.304192
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999360971",
+   "pos": [
+    55.93765,
+    12.304127
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999361275",
+   "pos": [
+    55.938453,
+    12.304953
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999361276",
+   "pos": [
+    55.93842,
+    12.305044
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999361277",
+   "pos": [
+    55.938462,
+    12.305029
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/5999361278",
+   "pos": [
+    55.938411,
+    12.30497
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/6068763526",
+   "pos": [
+    55.933054,
+    12.297954
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurant Royal Taste",
+    "opening_hours": "11:30-22:00"
+   }
+  },
+  {
+   "osm": "node/6069136206",
+   "pos": [
+    55.932817,
+    12.298391
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Food House Ninos Pizza Bar"
+   }
+  },
+  {
+   "osm": "node/6225649387",
+   "pos": [
+    55.929982,
+    12.298116
+   ],
+   "tags": {
+    "amenity": "parking_entrance",
+    "name": "Slotsarkaderne"
+   }
+  },
+  {
+   "osm": "node/6286467339",
+   "pos": [
+    55.936252,
+    12.306507
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/6303039185",
+   "pos": [
+    55.937312,
+    12.315017
+   ],
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "osm": "node/6511584703",
+   "pos": [
+    55.926188,
+    12.299236
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "name": "139 Åmosevej",
+    "operator": "Verdo"
+   }
+  },
+  {
+   "osm": "node/6511584706",
+   "pos": [
+    55.925032,
+    12.312239
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "operator": "Verdo"
+   }
+  },
+  {
+   "osm": "node/6511584707",
+   "pos": [
+    55.926794,
+    12.298564
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "name": "140 Fredensvej",
+    "operator": "Verdo"
+   }
+  },
+  {
+   "osm": "node/6511584708",
+   "pos": [
+    55.927601,
+    12.301174
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "name": "5 Frederikshave",
+    "operator": "Verdo"
+   }
+  },
+  {
+   "osm": "node/6511584710",
+   "pos": [
+    55.925575,
+    12.313667
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "operator": "Verdo"
+   }
+  },
+  {
+   "osm": "node/6511584711",
+   "pos": [
+    55.927998,
+    12.299676
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "operator": "Nexel"
+   }
+  },
+  {
+   "osm": "node/7111588422",
+   "pos": [
+    55.926808,
+    12.310597
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Lagkagehuset",
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 07:00-16:00"
+   }
+  },
+  {
+   "osm": "node/7126025110",
+   "pos": [
+    55.939069,
+    12.30394
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7126025111",
+   "pos": [
+    55.938265,
+    12.302916
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7216704708",
+   "pos": [
+    55.929927,
+    12.295132
+   ],
+   "tags": {
+    "man_made": "street_cabinet"
+   }
+  },
+  {
+   "osm": "node/7216704715",
+   "pos": [
+    55.927535,
+    12.305653
+   ],
+   "tags": {
+    "man_made": "street_cabinet"
+   }
+  },
+  {
+   "osm": "node/7221288059",
+   "pos": [
+    55.931743,
+    12.299121
+   ],
+   "tags": {
+    "artist_name": "Helge Holmskov",
+    "artwork_type": "statue",
+    "name": "Springvand med fugle og fisk",
+    "start_date": "1970",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7684847306",
+   "pos": [
+    55.930027,
+    12.302885
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Cafe Kik",
+    "opening_hours": "10:00-23:00,Fr-Sa 10:00-01:00"
+   }
+  },
+  {
+   "osm": "node/7727875130",
+   "pos": [
+    55.937559,
+    12.304421
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875131",
+   "pos": [
+    55.93764,
+    12.304379
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875132",
+   "pos": [
+    55.937756,
+    12.30385
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "name": "Athene",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875133",
+   "pos": [
+    55.937773,
+    12.304001
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "name": "Herkules",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875134",
+   "pos": [
+    55.938018,
+    12.304135
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875135",
+   "pos": [
+    55.937819,
+    12.304708
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875136",
+   "pos": [
+    55.9378,
+    12.304901
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875137",
+   "pos": [
+    55.937925,
+    12.304758
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875138",
+   "pos": [
+    55.938107,
+    12.304013
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875139",
+   "pos": [
+    55.938088,
+    12.304283
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875140",
+   "pos": [
+    55.938536,
+    12.305103
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875141",
+   "pos": [
+    55.938614,
+    12.305401
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875142",
+   "pos": [
+    55.938538,
+    12.30544
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875143",
+   "pos": [
+    55.938715,
+    12.305101
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875144",
+   "pos": [
+    55.938706,
+    12.304961
+   ],
+   "tags": {
+    "artwork_type": "statue",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/7727875145",
+   "pos": [
+    55.938604,
+    12.304771
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875146",
+   "pos": [
+    55.938365,
+    12.305452
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875147",
+   "pos": [
+    55.938271,
+    12.304608
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875148",
+   "pos": [
+    55.938291,
+    12.304634
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875149",
+   "pos": [
+    55.938194,
+    12.304927
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875150",
+   "pos": [
+    55.93817,
+    12.304902
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875151",
+   "pos": [
+    55.937903,
+    12.304954
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875152",
+   "pos": [
+    55.938178,
+    12.304162
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/7727875153",
+   "pos": [
+    55.938229,
+    12.304858
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875154",
+   "pos": [
+    55.938274,
+    12.304725
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875155",
+   "pos": [
+    55.93824,
+    12.304734
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875156",
+   "pos": [
+    55.938251,
+    12.304791
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875157",
+   "pos": [
+    55.938207,
+    12.304741
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875158",
+   "pos": [
+    55.938217,
+    12.304801
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875159",
+   "pos": [
+    55.938553,
+    12.304655
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875160",
+   "pos": [
+    55.938316,
+    12.305336
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7727875161",
+   "pos": [
+    55.938098,
+    12.304148
+   ],
+   "tags": {
+    "amenity": "fountain"
+   }
+  },
+  {
+   "osm": "node/7780447683",
+   "pos": [
+    55.928777,
+    12.293687
+   ],
+   "tags": {
+    "amenity": "bicycle_parking",
+    "capacity": "10"
+   }
+  },
+  {
+   "osm": "node/7911025098",
+   "pos": [
+    55.929057,
+    12.304513
+   ],
+   "tags": {
+    "historic": "memorial",
+    "inscription": "I MINDET OM DANMARKS LYKKE-AAR, DA GRÆNSEN FLYTTEDES, STENEN STAAR, OG TALER TIL SLÆGTER, TIL KVINDE OG MAND, OM GLÆDEN VI FIK MED DET GENVUNDNE LAND",
+    "memorial": "stone",
+    "name": "Genforeningssten"
+   }
+  },
+  {
+   "osm": "node/8076203791",
+   "pos": [
+    55.928952,
+    12.300206
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurant Teddy",
+    "opening_hours": "12:00-15:00; Th-Sa 12:00-15:00,17:30-22:00; Su-Mo off"
+   }
+  },
+  {
+   "osm": "node/8117585728",
+   "pos": [
+    55.92628,
+    12.309364
+   ],
+   "tags": {
+    "access": "private",
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/8117602488",
+   "pos": [
+    55.927002,
+    12.310043
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Jernstangen"
+   }
+  },
+  {
+   "osm": "node/8117602531",
+   "pos": [
+    55.927284,
+    12.297208
+   ],
+   "tags": {
+    "amenity": "events_venue",
+    "name": "Kulturhuset Klaverfabrikken"
+   }
+  },
+  {
+   "osm": "node/8117602532",
+   "pos": [
+    55.931056,
+    12.298681
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Bodega Møllen",
+    "opening_hours": "10:00-20:00; Fr10:00-24:00; Sa 10:00-22:00"
+   }
+  },
+  {
+   "osm": "node/8117602533",
+   "pos": [
+    55.929783,
+    12.302245
+   ],
+   "tags": {
+    "amenity": "pub",
+    "name": "Old Irish Pub"
+   }
+  },
+  {
+   "osm": "node/8117602534",
+   "pos": [
+    55.929155,
+    12.30318
+   ],
+   "tags": {
+    "amenity": "nightclub",
+    "name": "Haze Nightclub"
+   }
+  },
+  {
+   "osm": "node/8117602548",
+   "pos": [
+    55.92913,
+    12.30377
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Crane Brothers",
+    "opening_hours": "Tu 16:00-23:00, We 16:00-24:00, Th 16:00-24:00, Fr 00:00-01:00, Fr 16:00-24:00, Sa 00:00-03:00, Sa 16:00-24:00, Su 00:00-03:00"
+   }
+  },
+  {
+   "osm": "node/8117602549",
+   "pos": [
+    55.928024,
+    12.305806
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Cafe Rosen",
+    "opening_hours": "12:00+"
+   }
+  },
+  {
+   "osm": "node/8132048128",
+   "pos": [
+    55.930382,
+    12.294058
+   ],
+   "tags": {
+    "amenity": "school",
+    "name": "SOSU Munkeengen",
+    "operator": "Sosu H"
+   }
+  },
+  {
+   "osm": "node/8185482853",
+   "pos": [
+    55.929289,
+    12.29914
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Juice Planet",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/8258956944",
+   "pos": [
+    55.929637,
+    12.300586
+   ],
+   "tags": {
+    "man_made": "street_cabinet",
+    "operator": "Verdo"
+   }
+  },
+  {
+   "osm": "node/8308683918",
+   "pos": [
+    55.930586,
+    12.293166
+   ],
+   "tags": {
+    "amenity": "school",
+    "name": "HF & VUC Nordsjælland"
+   }
+  },
+  {
+   "osm": "node/8361160095",
+   "pos": [
+    55.93285,
+    12.309035
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "node/8361160111",
+   "pos": [
+    55.931056,
+    12.307071
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "node/8366874880",
+   "pos": [
+    55.932122,
+    12.300314
+   ],
+   "tags": {
+    "access": "yes",
+    "leisure": "playground"
+   }
+  },
+  {
+   "osm": "node/8427638694",
+   "pos": [
+    55.939417,
+    12.304766
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/8427638695",
+   "pos": [
+    55.939821,
+    12.30505
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/8440803100",
+   "pos": [
+    55.934905,
+    12.294401
+   ],
+   "tags": {
+    "leisure": "playground"
+   }
+  },
+  {
+   "osm": "node/8505569906",
+   "pos": [
+    55.936782,
+    12.302102
+   ],
+   "tags": {
+    "amenity": "ferry_terminal",
+    "name": "Den lille færge"
+   }
+  },
+  {
+   "osm": "node/8509464987",
+   "pos": [
+    55.932752,
+    12.29959
+   ],
+   "tags": {
+    "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "osm": "node/8612360811",
+   "pos": [
+    55.941299,
+    12.296866
+   ],
+   "tags": {
+    "amenity": "kitchen",
+    "name": "Lions Park Plejecenter Afdelingskøkken 2.sal"
+   }
+  },
+  {
+   "osm": "node/8612360812",
+   "pos": [
+    55.941334,
+    12.296721
+   ],
+   "tags": {
+    "amenity": "kitchen",
+    "name": "Lions Park Plejecenter Afdelingskøkken 1.sal"
+   }
+  },
+  {
+   "osm": "node/8949465164",
+   "pos": [
+    55.927243,
+    12.310578
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "toilets",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/8949465165",
+   "pos": [
+    55.927315,
+    12.310779
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/8957953053",
+   "pos": [
+    55.931644,
+    12.301028
+   ],
+   "tags": {
+    "artist_name": "Søren Schaarup",
+    "artwork_type": "sculpture",
+    "name": "Talerstol",
+    "start_date": "2017",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/9122008602",
+   "pos": [
+    55.931271,
+    12.298839
+   ],
+   "tags": {
+    "artist_name": "Kirsten Dufour",
+    "artwork_type": "statue",
+    "name": "Nathalie",
+    "tourism": "artwork"
+   }
+  },
+  {
+   "osm": "node/9170636963",
+   "pos": [
+    55.928056,
+    12.297994
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Café Kaiser",
+    "opening_hours": "Mo-Su 10:00-21:00"
+   }
+  },
+  {
+   "osm": "node/9173401663",
+   "pos": [
+    55.931845,
+    12.298718
+   ],
+   "tags": {
+    "amenity": "restaurant"
+   }
+  },
+  {
+   "osm": "node/9208235202",
+   "pos": [
+    55.931059,
+    12.306046
+   ],
+   "tags": {
+    "amenity": "gambling",
+    "name": "Adventure Spil"
+   }
+  },
+  {
+   "osm": "node/9214363465",
+   "pos": [
+    55.932779,
+    12.298473
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurant Royal Style"
+   }
+  },
+  {
+   "osm": "node/9459676209",
+   "pos": [
+    55.93837,
+    12.303406
+   ],
+   "tags": {
+    "name": "Kongens Kilde",
+    "natural": "spring"
+   }
+  },
+  {
+   "osm": "node/9556248793",
+   "pos": [
+    55.928949,
+    12.300546
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Sushi Mura",
+    "opening_hours": "15:00-21:00"
+   }
+  },
+  {
+   "osm": "node/9653630259",
+   "pos": [
+    55.926241,
+    12.31268
+   ],
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "Smiley Fitness"
+   }
+  },
+  {
+   "osm": "node/9658642164",
+   "pos": [
+    55.933405,
+    12.313747
+   ],
+   "tags": {
+    "leisure": "fitness_centre",
+    "name": "PureGym"
+   }
+  },
+  {
+   "osm": "node/10039695135",
+   "pos": [
+    55.930012,
+    12.300197
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/10301012112",
+   "pos": [
+    55.933325,
+    12.313826
+   ],
+   "tags": {
+    "amenity": "doctors",
+    "name": "Lægehuset Københavnsvej"
+   }
+  },
+  {
+   "osm": "node/10777616321",
+   "pos": [
+    55.92971,
+    12.302263
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Torvets Cafe & Vinbar"
+   }
+  },
+  {
+   "osm": "node/10777616322",
+   "pos": [
+    55.928848,
+    12.303834
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Della Piazza, Trattoria",
+    "opening_hours": "Su-Th 11:00-21:00; Fr,Sa 11:00-22:00"
+   }
+  },
+  {
+   "osm": "node/10777616325",
+   "pos": [
+    55.928588,
+    12.298392
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Joe & The Juice",
+    "operator": "JOE & THE JUICE"
+   }
+  },
+  {
+   "osm": "node/10777616326",
+   "pos": [
+    55.928325,
+    12.305882
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Gourmet Sushi Hillerød",
+    "opening_hours": "14:00-21:00; Su 15:00-21:00"
+   }
+  },
+  {
+   "osm": "node/10811285709",
+   "pos": [
+    55.929715,
+    12.293453
+   ],
+   "tags": {
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "osm": "node/10865019043",
+   "pos": [
+    55.930083,
+    12.299778
+   ],
+   "tags": {
+    "amenity": "dentist",
+    "name": "Dentalklinikken Hillerød",
+    "opening_hours": "Mo 08:00-18:00; Tu,We 08:00-16:00; Th 08:00-15:30; Fr 08:00-14:00",
+    "operator": "Dentalklinikken"
+   }
+  },
+  {
+   "osm": "node/11066862419",
+   "pos": [
+    55.934762,
+    12.300069
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bicycle_parking",
+    "capacity": "10",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "node/11171124284",
+   "pos": [
+    55.928658,
+    12.300742
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/11171124285",
+   "pos": [
+    55.929319,
+    12.301314
+   ],
+   "tags": {
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/11194753190",
+   "pos": [
+    55.924633,
+    12.296366
+   ],
+   "tags": {
+    "access": "customers",
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/11194753193",
+   "pos": [
+    55.924675,
+    12.296306
+   ],
+   "tags": {
+    "access": "customers",
+    "entrance": "yes"
+   }
+  },
+  {
+   "osm": "node/11194753243",
+   "pos": [
+    55.924772,
+    12.296268
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "toilets"
+   }
+  },
+  {
+   "osm": "node/11194753247",
+   "pos": [
+    55.925468,
+    12.297088
+   ],
+   "tags": {
+    "access": "yes",
+    "leisure": "pitch"
+   }
+  },
+  {
+   "osm": "node/11838885582",
+   "pos": [
+    55.929179,
+    12.303605
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Indian Spice"
+   }
+  },
+  {
+   "osm": "node/11872995049",
+   "pos": [
+    55.929592,
+    12.300992
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Olelo"
+   }
+  },
+  {
+   "osm": "node/12052435065",
+   "pos": [
+    55.929572,
+    12.310121
+   ],
+   "tags": {
+    "amenity": "doctors",
+    "name": "Lægehuset Langesvej"
+   }
+  },
+  {
+   "osm": "node/12052435066",
+   "pos": [
+    55.935811,
+    12.294728
+   ],
+   "tags": {
+    "amenity": "doctors",
+    "name": "Lægerne Frederiksværksgade"
+   }
+  },
+  {
+   "osm": "node/12080226468",
+   "pos": [
+    55.931005,
+    12.307056
+   ],
+   "tags": {
+    "amenity": "charging_station"
+   }
+  },
+  {
+   "osm": "node/12080265755",
+   "pos": [
+    55.929958,
+    12.302295
+   ],
+   "tags": {
+    "amenity": "ice_cream",
+    "name": "Torvets Vaffelhus Hillerød"
+   }
+  },
+  {
+   "osm": "node/12085158205",
+   "pos": [
+    55.928494,
+    12.297415
+   ],
+   "tags": {
+    "amenity": "toilets",
+    "fee": "no",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/12122322614",
+   "pos": [
+    55.927415,
+    12.297617
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12122322615",
+   "pos": [
+    55.927165,
+    12.298228
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12122322616",
+   "pos": [
+    55.927632,
+    12.296942
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12122322617",
+   "pos": [
+    55.9273,
+    12.297524
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12122322618",
+   "pos": [
+    55.927513,
+    12.297299
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12122322619",
+   "pos": [
+    55.927399,
+    12.297439
+   ],
+   "tags": {
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/12122322621",
+   "pos": [
+    55.9275,
+    12.297005
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12122322622",
+   "pos": [
+    55.927404,
+    12.297667
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12122322623",
+   "pos": [
+    55.927425,
+    12.297576
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12122322624",
+   "pos": [
+    55.927372,
+    12.297614
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12122322625",
+   "pos": [
+    55.927381,
+    12.297496
+   ],
+   "tags": {
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/12122322626",
+   "pos": [
+    55.927359,
+    12.297603
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12123070656",
+   "pos": [
+    55.927966,
+    12.298303
+   ],
+   "tags": {
+    "amenity": "bicycle_parking",
+    "capacity": "20"
+   }
+  },
+  {
+   "osm": "node/12247061401",
+   "pos": [
+    55.924613,
+    12.314017
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12360492259",
+   "pos": [
+    55.936634,
+    12.304029
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12360492260",
+   "pos": [
+    55.936784,
+    12.304192
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12360492261",
+   "pos": [
+    55.936934,
+    12.304358
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12360492268",
+   "pos": [
+    55.937274,
+    12.304918
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12360492272",
+   "pos": [
+    55.936798,
+    12.305016
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12649590442",
+   "pos": [
+    55.930088,
+    12.302336
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12649592442",
+   "pos": [
+    55.930123,
+    12.302526
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12649608875",
+   "pos": [
+    55.930283,
+    12.301296
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12649631816",
+   "pos": [
+    55.930082,
+    12.302299
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12649637720",
+   "pos": [
+    55.93012,
+    12.302507
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12649638305",
+   "pos": [
+    55.930075,
+    12.30226
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12649641144",
+   "pos": [
+    55.930116,
+    12.302489
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12649895330",
+   "pos": [
+    55.941476,
+    12.30131
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12649908826",
+   "pos": [
+    55.937595,
+    12.302791
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/12649951373",
+   "pos": [
+    55.941654,
+    12.301691
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12649972762",
+   "pos": [
+    55.941459,
+    12.301302
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12650011510",
+   "pos": [
+    55.940731,
+    12.301016
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/12670700307",
+   "pos": [
+    55.942359,
+    12.311082
+   ],
+   "tags": {
+    "capacity": "2",
+    "man_made": "charge_point"
+   }
+  },
+  {
+   "osm": "node/12804212184",
+   "pos": [
+    55.928965,
+    12.299169
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Bones Hillerød",
+    "opening_hours": "10:00-21:00"
+   }
+  },
+  {
+   "osm": "node/12805731345",
+   "pos": [
+    55.934731,
+    12.299179
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Rabarbergaarden på Slottet",
+    "opening_hours": "Mo-Th 10:00-17:00; Fr-Sa 10:00-22:00"
+   }
+  },
+  {
+   "osm": "node/12806002550",
+   "pos": [
+    55.928753,
+    12.298415
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Bilka Quick Food"
+   }
+  },
+  {
+   "osm": "node/12806002558",
+   "pos": [
+    55.928088,
+    12.298087
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Pappa hillerød"
+   }
+  },
+  {
+   "osm": "node/12836761645",
+   "pos": [
+    55.929199,
+    12.303337
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Underground Hillerød",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/12836761648",
+   "pos": [
+    55.931527,
+    12.298847
+   ],
+   "tags": {
+    "amenity": "ice_cream",
+    "name": "Paradis Hillerød",
+    "opening_hours": "Mo-Su 11:00-20:00"
+   }
+  },
+  {
+   "osm": "node/12836761649",
+   "pos": [
+    55.93241,
+    12.298174
+   ],
+   "tags": {
+    "amenity": "bar",
+    "name": "Café Rosen Hillerød"
+   }
+  },
+  {
+   "osm": "node/12836761651",
+   "pos": [
+    55.935834,
+    12.294881
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Yuzu Sushi",
+    "opening_hours": "Mo-Su 11:00-21:30"
+   }
+  },
+  {
+   "osm": "node/12942220986",
+   "pos": [
+    55.928831,
+    12.298706
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "KUKU - Slotsarkaderne"
+   }
+  },
+  {
+   "osm": "node/12942220987",
+   "pos": [
+    55.928878,
+    12.298787
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Tacosu+"
+   }
+  },
+  {
+   "osm": "node/12942220988",
+   "pos": [
+    55.928848,
+    12.298752
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Tora Izayaka"
+   }
+  },
+  {
+   "osm": "node/12942220989",
+   "pos": [
+    55.928846,
+    12.298708
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Flæsk & Fries",
+    "opening_hours": "10:00-20:00; Fr-Sa 10:00-21:00"
+   }
+  },
+  {
+   "osm": "node/12942220990",
+   "pos": [
+    55.928888,
+    12.298738
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Fabio pasta",
+    "opening_hours": "10:00-20:00; Fr-Sa 10:00-21:00"
+   }
+  },
+  {
+   "osm": "node/12942220991",
+   "pos": [
+    55.928617,
+    12.298446
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Pepito"
+   }
+  },
+  {
+   "osm": "node/12942220992",
+   "pos": [
+    55.928647,
+    12.298471
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "El Santo - Balkonen"
+   }
+  },
+  {
+   "osm": "node/12987328671",
+   "pos": [
+    55.93283,
+    12.298784
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12987328672",
+   "pos": [
+    55.9329,
+    12.298765
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/12987328673",
+   "pos": [
+    55.932864,
+    12.298775
+   ],
+   "tags": {
+    "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/13008722725",
+   "pos": [
+    55.929995,
+    12.297743
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13008722726",
+   "pos": [
+    55.930054,
+    12.297801
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13008722727",
+   "pos": [
+    55.929954,
+    12.297368
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13008735083",
+   "pos": [
+    55.930683,
+    12.297736
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13008735084",
+   "pos": [
+    55.930728,
+    12.297856
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13008735085",
+   "pos": [
+    55.93076,
+    12.297901
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13008735086",
+   "pos": [
+    55.930661,
+    12.297948
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "bicycle_parking",
+    "capacity": "5"
+   }
+  },
+  {
+   "osm": "node/13061004475",
+   "pos": [
+    55.92774,
+    12.306637
+   ],
+   "tags": {
+    "amenity": "school",
+    "name": "Sputnik STU Hillerød"
+   }
+  },
+  {
+   "osm": "node/13061004477",
+   "pos": [
+    55.92906,
+    12.301316
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Pincho Nation",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13100851553",
+   "pos": [
+    55.928751,
+    12.293487
+   ],
+   "tags": {
+    "amenity": "parking_space",
+    "capacity": "1"
+   }
+  },
+  {
+   "osm": "node/13121674896",
+   "pos": [
+    55.936817,
+    12.302086
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13121690820",
+   "pos": [
+    55.937534,
+    12.302739
+   ],
+   "tags": {
+    "tourism": "information"
+   }
+  },
+  {
+   "osm": "node/13121693245",
+   "pos": [
+    55.938255,
+    12.303178
+   ],
+   "tags": {
+    "tourism": "information"
+   }
+  },
+  {
+   "osm": "node/13149737335",
+   "pos": [
+    55.930704,
+    12.306169
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "TôTô Kitchen",
+    "opening_hours": "15:30-21:00"
+   }
+  },
+  {
+   "osm": "node/13155168743",
+   "pos": [
+    55.929198,
+    12.301434
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurant Flammen Hillerød",
+    "opening_hours": "17:00-22:00;Fr-Sa 17:00-23:00",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13285861411",
+   "pos": [
+    55.928869,
+    12.303944
+   ],
+   "tags": {
+    "amenity": "dentist",
+    "name": "Dentis",
+    "opening_hours": "Mo 08:30-15:00; Tu 09:00-17:00; We 08:30-15:30; Th 08:30-15:00; Fr 08:30-13:00"
+   }
+  },
+  {
+   "osm": "node/13285971145",
+   "pos": [
+    55.927417,
+    12.301446
+   ],
+   "tags": {
+    "amenity": "recycling",
+    "opening_hours": "24/7",
+    "operator": "Hillerød kommune"
+   }
+  },
+  {
+   "osm": "node/13287735594",
+   "pos": [
+    55.929598,
+    12.298913
+   ],
+   "tags": {
+    "amenity": "pharmacy",
+    "name": "Frederiksborg Apotek",
+    "opening_hours": "Mo-Sa 08:00-21:00; Su 10:00-17:30",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13291267552",
+   "pos": [
+    55.925257,
+    12.313367
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291267553",
+   "pos": [
+    55.925291,
+    12.314356
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269518",
+   "pos": [
+    55.925805,
+    12.31432
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269520",
+   "pos": [
+    55.925734,
+    12.314087
+   ],
+   "tags": {
+    "entrance": "main",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13291269539",
+   "pos": [
+    55.925764,
+    12.313338
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269540",
+   "pos": [
+    55.925579,
+    12.312973
+   ],
+   "tags": {
+    "entrance": "main",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13291269545",
+   "pos": [
+    55.92554,
+    12.314592
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269547",
+   "pos": [
+    55.925484,
+    12.314365
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269549",
+   "pos": [
+    55.925607,
+    12.314439
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269551",
+   "pos": [
+    55.925594,
+    12.313648
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269556",
+   "pos": [
+    55.925307,
+    12.314923
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269558",
+   "pos": [
+    55.92525,
+    12.313155
+   ],
+   "tags": {
+    "entrance": "main",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13291269560",
+   "pos": [
+    55.925157,
+    12.312861
+   ],
+   "tags": {
+    "entrance": "main",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/13291269565",
+   "pos": [
+    55.925694,
+    12.314658
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13291269575",
+   "pos": [
+    55.926635,
+    12.314428
+   ],
+   "tags": {
+    "entrance": "main"
+   }
+  },
+  {
+   "osm": "node/13502887348",
+   "pos": [
+    55.932374,
+    12.297323
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Wokshop Hillerød",
+    "opening_hours": "11:30-22:00;Fr-Sa 11:30-23:00"
+   }
+  },
+  {
+   "osm": "node/13506601600",
+   "pos": [
+    55.928226,
+    12.305981
+   ],
+   "tags": {
+    "amenity": "restaurant",
+    "name": "Brutal"
+   }
+  },
+  {
+   "osm": "node/13506641601",
+   "pos": [
+    55.929323,
+    12.301984
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "Slots Bagel",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa 11:00-18:00"
+   }
+  },
+  {
+   "osm": "node/13516049381",
+   "pos": [
+    55.930461,
+    12.299712
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/13516102455",
+   "pos": [
+    55.928938,
+    12.301339
+   ],
+   "tags": {
+    "amenity": "cinema",
+    "name": "Hillerød Bio",
+    "name:etymology:wikidata": "Q27425",
+    "operator": "Nordisk Film Biografer"
+   }
+  },
+  {
+   "osm": "node/13532986509",
+   "pos": [
+    55.924741,
+    12.303221
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13532986519",
+   "pos": [
+    55.927611,
+    12.29854
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13532986520",
+   "pos": [
+    55.9276,
+    12.29859
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535283637",
+   "pos": [
+    55.934544,
+    12.311982
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535283638",
+   "pos": [
+    55.934531,
+    12.312054
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535283639",
+   "pos": [
+    55.93452,
+    12.312128
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535283640",
+   "pos": [
+    55.934515,
+    12.312165
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535283688",
+   "pos": [
+    55.933201,
+    12.31519
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535314656",
+   "pos": [
+    55.927696,
+    12.310519
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13535314657",
+   "pos": [
+    55.928025,
+    12.310108
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535314658",
+   "pos": [
+    55.928147,
+    12.310166
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535314663",
+   "pos": [
+    55.928858,
+    12.31078
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535314692",
+   "pos": [
+    55.930053,
+    12.295318
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13535314696",
+   "pos": [
+    55.930025,
+    12.294807
+   ],
+   "tags": {
+    "tourism": "information"
+   }
+  },
+  {
+   "osm": "node/13535314701",
+   "pos": [
+    55.930347,
+    12.293832
+   ],
+   "tags": {
+    "tourism": "information"
+   }
+  },
+  {
+   "osm": "node/13535314706",
+   "pos": [
+    55.929461,
+    12.294356
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/13535314726",
+   "pos": [
+    55.930034,
+    12.298507
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13535314775",
+   "pos": [
+    55.932535,
+    12.295246
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535314832",
+   "pos": [
+    55.933375,
+    12.296534
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13535314834",
+   "pos": [
+    55.932803,
+    12.298827
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13535314835",
+   "pos": [
+    55.931793,
+    12.299049
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13535314836",
+   "pos": [
+    55.931802,
+    12.299077
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13535314837",
+   "pos": [
+    55.931807,
+    12.299125
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13535314838",
+   "pos": [
+    55.931787,
+    12.299183
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13535314839",
+   "pos": [
+    55.931758,
+    12.299193
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13535314840",
+   "pos": [
+    55.931733,
+    12.2992
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/13535314841",
+   "pos": [
+    55.931712,
+    12.299218
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13535314842",
+   "pos": [
+    55.931667,
+    12.299187
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13535314845",
+   "pos": [
+    55.931691,
+    12.301395
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13785941671",
+   "pos": [
+    55.931866,
+    12.295176
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13808563480",
+   "pos": [
+    55.928861,
+    12.298731
+   ],
+   "tags": {
+    "amenity": "fast_food",
+    "name": "La Kantina"
+   }
+  },
+  {
+   "osm": "node/13808563481",
+   "pos": [
+    55.929738,
+    12.302249
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Oscars"
+   }
+  },
+  {
+   "osm": "node/13832177263",
+   "pos": [
+    55.929619,
+    12.30487
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832177264",
+   "pos": [
+    55.929568,
+    12.305322
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832177265",
+   "pos": [
+    55.929593,
+    12.305143
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381576",
+   "pos": [
+    55.928708,
+    12.29564
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381577",
+   "pos": [
+    55.928746,
+    12.296
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381578",
+   "pos": [
+    55.928745,
+    12.296027
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381579",
+   "pos": [
+    55.928879,
+    12.296433
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381580",
+   "pos": [
+    55.92868,
+    12.296918
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381581",
+   "pos": [
+    55.928622,
+    12.296868
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381582",
+   "pos": [
+    55.928393,
+    12.297424
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381583",
+   "pos": [
+    55.928564,
+    12.297374
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381584",
+   "pos": [
+    55.928148,
+    12.29706
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381585",
+   "pos": [
+    55.928097,
+    12.297163
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381586",
+   "pos": [
+    55.928159,
+    12.297041
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381587",
+   "pos": [
+    55.927872,
+    12.297281
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381588",
+   "pos": [
+    55.927776,
+    12.297636
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381589",
+   "pos": [
+    55.927758,
+    12.297712
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381590",
+   "pos": [
+    55.927893,
+    12.29913
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381591",
+   "pos": [
+    55.927789,
+    12.299085
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381592",
+   "pos": [
+    55.92727,
+    12.310677
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381593",
+   "pos": [
+    55.927249,
+    12.31067
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381594",
+   "pos": [
+    55.927143,
+    12.310755
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381595",
+   "pos": [
+    55.927174,
+    12.310707
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381596",
+   "pos": [
+    55.927166,
+    12.310581
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381597",
+   "pos": [
+    55.926974,
+    12.310706
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381598",
+   "pos": [
+    55.926948,
+    12.310555
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381599",
+   "pos": [
+    55.927011,
+    12.310833
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832381600",
+   "pos": [
+    55.926993,
+    12.310826
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382201",
+   "pos": [
+    55.927169,
+    12.30993
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382202",
+   "pos": [
+    55.927142,
+    12.310095
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382203",
+   "pos": [
+    55.927134,
+    12.310099
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382204",
+   "pos": [
+    55.926922,
+    12.310047
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382205",
+   "pos": [
+    55.926928,
+    12.310057
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382206",
+   "pos": [
+    55.926934,
+    12.309866
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382207",
+   "pos": [
+    55.926974,
+    12.309868
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382208",
+   "pos": [
+    55.927014,
+    12.309878
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13832382209",
+   "pos": [
+    55.927008,
+    12.309876
+   ],
+   "tags": {
+    "man_made": "surveillance"
+   }
+  },
+  {
+   "osm": "node/13836329517",
+   "pos": [
+    55.930566,
+    12.307374
+   ],
+   "tags": {
+    "amenity": "school",
+    "name": "10. Klasseskolen Hillerød",
+    "operator": "Hillerød Kommune"
+   }
+  },
+  {
+   "osm": "node/13897268371",
+   "pos": [
+    55.928413,
+    12.301934
+   ],
+   "tags": {
+    "amenity": "parking_entrance"
+   }
+  },
+  {
+   "osm": "node/13918173363",
+   "pos": [
+    55.935072,
+    12.300013
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "name": "Fadeburet",
+    "start_date": "2026-06-13"
+   }
+  },
+  {
+   "osm": "node/13943906580",
+   "pos": [
+    55.92484,
+    12.312709
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13948011117",
+   "pos": [
+    55.937353,
+    12.315425
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13948011131",
+   "pos": [
+    55.93903,
+    12.31523
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/13948011144",
+   "pos": [
+    55.936972,
+    12.314543
+   ],
+   "tags": {
+    "amenity": "grit_bin"
+   }
+  },
+  {
+   "osm": "node/13989598398",
+   "pos": [
+    55.924789,
+    12.3142
+   ],
+   "tags": {
+    "access": "yes",
+    "leisure": "bathing_place",
+    "name": "Teglgårdssøen"
+   }
+  },
+  {
+   "osm": "node/14189459547",
+   "pos": [
+    55.928742,
+    12.293556
+   ],
+   "tags": {
+    "amenity": "parking_space",
+    "capacity": "1"
+   }
+  },
+  {
+   "osm": "node/14218969894",
+   "pos": [
+    55.925074,
+    12.293148
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/14218969895",
+   "pos": [
+    55.925066,
+    12.293259
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/14281196341",
+   "pos": [
+    55.932659,
+    12.297748
+   ],
+   "tags": {
+    "leisure": "craft_studio",
+    "name": "Kreabasen"
+   }
+  },
+  {
+   "osm": "node/14286929911",
+   "pos": [
+    55.926484,
+    12.314344
+   ],
+   "tags": {
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/14298940506",
+   "pos": [
+    55.931694,
+    12.298786
+   ],
+   "tags": {
+    "leisure": "craft_studio",
+    "name": "Pensler og Perler"
+   }
+  },
+  {
+   "osm": "node/14319673301",
+   "pos": [
+    55.928443,
+    12.299023
+   ],
+   "tags": {
+    "man_made": "chimney"
+   }
+  },
+  {
+   "osm": "way/4871676",
+   "pos": [
+    55.928443,
+    12.296675
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "building": "yes",
+    "fee": "yes",
+    "name": "Slotsarkaderne P Hus",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/24999577",
+   "pos": [
+    55.939858,
+    12.302443
+   ],
+   "tags": {
+    "name": "Badstuedam",
+    "natural": "water"
+   }
+  },
+  {
+   "osm": "way/25016632",
+   "pos": [
+    55.93814,
+    12.306866
+   ],
+   "tags": {
+    "leisure": "park",
+    "name": "Barokhaven"
+   }
+  },
+  {
+   "osm": "way/25016633",
+   "pos": [
+    55.939395,
+    12.306109
+   ],
+   "tags": {
+    "name": "Rundedam",
+    "natural": "water"
+   }
+  },
+  {
+   "osm": "way/25016634",
+   "pos": [
+    55.940354,
+    12.307293
+   ],
+   "tags": {
+    "name": "Hesteskodammen",
+    "natural": "water"
+   }
+  },
+  {
+   "osm": "way/26389150",
+   "pos": [
+    55.929839,
+    12.298178
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "building": "yes",
+    "fee": "yes",
+    "name": "Slotsarkaderne P Hus"
+   }
+  },
+  {
+   "osm": "way/26406362",
+   "pos": [
+    55.932604,
+    12.293173
+   ],
+   "tags": {
+    "name": "Slotsmøllegrøften"
+   }
+  },
+  {
+   "osm": "way/26664063",
+   "pos": [
+    55.935246,
+    12.307332
+   ],
+   "tags": {
+    "description": "Park med udsigt til slottet med stier, bænke og gode muligheder for at spise madpakken, lufte hund og nyde naturen.",
+    "leisure": "park",
+    "name": "Batzkes Bakke",
+    "name:etymology:wikidata": "Q131382521"
+   }
+  },
+  {
+   "osm": "way/27020159",
+   "pos": [
+    55.929902,
+    12.305327
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/27077505",
+   "pos": [
+    55.931799,
+    12.299732
+   ],
+   "tags": {
+    "amenity": "parking",
+    "fee": "yes"
+   }
+  },
+  {
+   "osm": "way/27077508",
+   "pos": [
+    55.931886,
+    12.301015
+   ],
+   "tags": {
+    "leisure": "park",
+    "name": "Posen"
+   }
+  },
+  {
+   "osm": "way/27077684",
+   "pos": [
+    55.931365,
+    12.297066
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes"
+   }
+  },
+  {
+   "osm": "way/30925565",
+   "pos": [
+    55.93567,
+    12.29443
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "name": "Irma-torvet"
+   }
+  },
+  {
+   "osm": "way/44847562",
+   "pos": [
+    55.924657,
+    12.296563
+   ],
+   "tags": {
+    "fee": "yes",
+    "name": "Hillerød Camping",
+    "operator": "Hillerød Camping",
+    "tourism": "camp_site"
+   }
+  },
+  {
+   "osm": "way/67302141",
+   "pos": [
+    55.929444,
+    12.293408
+   ],
+   "tags": {
+    "name": "Pøleå"
+   }
+  },
+  {
+   "osm": "way/68045277",
+   "pos": [
+    55.924792,
+    12.298218
+   ],
+   "tags": {
+    "man_made": "pipeline",
+    "name": "Pøleå"
+   }
+  },
+  {
+   "osm": "way/87365694",
+   "pos": [
+    55.930364,
+    12.313708
+   ],
+   "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "UCC"
+   }
+  },
+  {
+   "osm": "way/110743739",
+   "pos": [
+    55.933362,
+    12.316988
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Skansegården"
+   }
+  },
+  {
+   "osm": "way/135047628",
+   "pos": [
+    55.94022,
+    12.300215
+   ],
+   "tags": {
+    "leisure": "park",
+    "name": "Louises Ø",
+    "name:en": "Louise's Island"
+   }
+  },
+  {
+   "osm": "way/135069872",
+   "pos": [
+    55.940929,
+    12.310344
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/135073952",
+   "pos": [
+    55.942166,
+    12.309293
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "surface": "gravel"
+   }
+  },
+  {
+   "osm": "way/147159255",
+   "pos": [
+    55.935439,
+    12.296637
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "operator": "Europark",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/147162053",
+   "pos": [
+    55.927543,
+    12.297793
+   ],
+   "tags": {
+    "amenity": "library",
+    "building": "yes",
+    "name": "Hillerød Bibliotek",
+    "name:etymology:wikidata": "Q27425",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "wikidata": "Q21098748"
+   }
+  },
+  {
+   "osm": "way/147168099",
+   "pos": [
+    55.929521,
+    12.30675
+   ],
+   "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Hillerød Kirke",
+    "name:etymology:wikidata": "Q27425",
+    "wikidata": "Q12316756",
+    "wikipedia": "da:Hillerød Kirke"
+   }
+  },
+  {
+   "osm": "way/147251961",
+   "pos": [
+    55.928182,
+    12.299692
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Folkemuseet",
+    "tourism": "museum",
+    "wikidata": "Q12316757",
+    "wikipedia": "da:Hillerød Bymuseum"
+   }
+  },
+  {
+   "osm": "way/149652640",
+   "pos": [
+    55.927041,
+    12.306568
+   ],
+   "tags": {
+    "amenity": "courthouse",
+    "building": "office",
+    "name": "Retten i Hillerød"
+   }
+  },
+  {
+   "osm": "way/149652642",
+   "pos": [
+    55.929041,
+    12.30511
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Hillerød Præstegård",
+    "wikidata": "Q100964197"
+   }
+  },
+  {
+   "osm": "way/149652644",
+   "pos": [
+    55.926279,
+    12.309965
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/151644156",
+   "pos": [
+    55.939044,
+    12.301184
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "castle",
+    "name": "Badstueslottet",
+    "name:en": "Bath House Castle",
+    "name:ru": "Купаленный замок",
+    "wikidata": "Q83638694"
+   }
+  },
+  {
+   "osm": "way/153650173",
+   "pos": [
+    55.941456,
+    12.308582
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "surface": "gravel"
+   }
+  },
+  {
+   "osm": "way/158936598",
+   "pos": [
+    55.928874,
+    12.292872
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "name": "Føtex P Hus",
+    "surface": "concrete"
+   }
+  },
+  {
+   "osm": "way/158936599",
+   "pos": [
+    55.928898,
+    12.292833
+   ],
+   "tags": {
+    "building": "supermarket",
+    "name": "Føtex",
+    "opening_hours": "Mo-Su 07:00-21:00"
+   }
+  },
+  {
+   "osm": "way/158938400",
+   "pos": [
+    55.935899,
+    12.293678
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Irma-torvet"
+   }
+  },
+  {
+   "osm": "way/158938403",
+   "pos": [
+    55.934641,
+    12.29921
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Slotsherrens Kro"
+   }
+  },
+  {
+   "osm": "way/158938409",
+   "pos": [
+    55.935106,
+    12.296501
+   ],
+   "tags": {
+    "building": "yes",
+    "description": "Kunstbygning der bruges af Hillerød Kunstforening",
+    "name": "Annaborg",
+    "opening_hours": "Th-Su 12:00-16:00",
+    "operator": "Hillerød Kommune",
+    "tourism": "gallery",
+    "wheelchair": "limited",
+    "wikidata": "Q100989061"
+   }
+  },
+  {
+   "osm": "way/167249069",
+   "pos": [
+    55.934229,
+    12.301038
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes",
+    "name": "Kancellihuset",
+    "start_date": "1613..1614"
+   }
+  },
+  {
+   "osm": "way/167249070",
+   "pos": [
+    55.935124,
+    12.299501
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes"
+   }
+  },
+  {
+   "osm": "way/167249071",
+   "pos": [
+    55.934083,
+    12.299093
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes"
+   }
+  },
+  {
+   "osm": "way/167249072",
+   "pos": [
+    55.934606,
+    12.300057
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes",
+    "name": "Slotsherrens Hus",
+    "start_date": "1613..1614"
+   }
+  },
+  {
+   "osm": "way/167249073",
+   "pos": [
+    55.93421,
+    12.300327
+   ],
+   "tags": {
+    "building": "tower",
+    "man_made": "tower",
+    "name": "Fangetårnet",
+    "start_date": "1618..1623"
+   }
+  },
+  {
+   "osm": "way/167249076",
+   "pos": [
+    55.933836,
+    12.300113
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes"
+   }
+  },
+  {
+   "osm": "way/170236959",
+   "pos": [
+    55.92917,
+    12.306398
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "yes"
+   }
+  },
+  {
+   "osm": "way/172392698",
+   "pos": [
+    55.933737,
+    12.308839
+   ],
+   "tags": {
+    "building": "yes",
+    "fee": "yes",
+    "name": "Nordsjællands folkemuseum",
+    "opening_hours": "\"open from april to october\"",
+    "tourism": "museum",
+    "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "way/172392703",
+   "pos": [
+    55.934964,
+    12.311381
+   ],
+   "tags": {
+    "building": "detached",
+    "name": "¨Det Røde Hus"
+   }
+  },
+  {
+   "osm": "way/172392732",
+   "pos": [
+    55.943165,
+    12.311815
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/172392736",
+   "pos": [
+    55.942654,
+    12.311843
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/172392748",
+   "pos": [
+    55.942585,
+    12.310827
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/172392759",
+   "pos": [
+    55.936189,
+    12.30735
+   ],
+   "tags": {
+    "building": "house",
+    "name": "Batzkes Hus",
+    "wikidata": "Q4873393",
+    "wikipedia": "da:Batzkes Hus"
+   }
+  },
+  {
+   "osm": "way/172394041",
+   "pos": [
+    55.941563,
+    12.311869
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/183210233",
+   "pos": [
+    55.931398,
+    12.307149
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/220381830",
+   "pos": [
+    55.9294,
+    12.303101
+   ],
+   "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "Café Vivaldi"
+   }
+  },
+  {
+   "osm": "way/220738820",
+   "pos": [
+    55.942801,
+    12.311408
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/230154490",
+   "pos": [
+    55.93052,
+    12.314046
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/256612153",
+   "pos": [
+    55.927868,
+    12.309961
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/276925898",
+   "pos": [
+    55.929776,
+    12.292974
+   ],
+   "tags": {
+    "name": "Pøleå"
+   }
+  },
+  {
+   "osm": "way/282454087",
+   "pos": [
+    55.933912,
+    12.300276
+   ],
+   "tags": {
+    "man_made": "tower",
+    "start_date": "1562"
+   }
+  },
+  {
+   "osm": "way/282454088",
+   "pos": [
+    55.934249,
+    12.299537
+   ],
+   "tags": {
+    "man_made": "tower",
+    "start_date": "1562"
+   }
+  },
+  {
+   "osm": "way/282454089",
+   "pos": [
+    55.933561,
+    12.298952
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes"
+   }
+  },
+  {
+   "osm": "way/282454090",
+   "pos": [
+    55.933392,
+    12.299309
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes"
+   }
+  },
+  {
+   "osm": "way/282454091",
+   "pos": [
+    55.934211,
+    12.299546
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes"
+   }
+  },
+  {
+   "osm": "way/316079360",
+   "pos": [
+    55.93271,
+    12.296145
+   ],
+   "tags": {
+    "amenity": "parking",
+    "fee": "yes"
+   }
+  },
+  {
+   "osm": "way/316079361",
+   "pos": [
+    55.932421,
+    12.296795
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/319383883",
+   "pos": [
+    55.929728,
+    12.295802
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/319383884",
+   "pos": [
+    55.927662,
+    12.301334
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/319383886",
+   "pos": [
+    55.926919,
+    12.297516
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/319383887",
+   "pos": [
+    55.929311,
+    12.293293
+   ],
+   "tags": {
+    "amenity": "parking",
+    "fee": "yes",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/319383888",
+   "pos": [
+    55.927983,
+    12.300279
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/319383891",
+   "pos": [
+    55.930792,
+    12.292304
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/326376104",
+   "pos": [
+    55.934809,
+    12.295364
+   ],
+   "tags": {
+    "amenity": "cinema",
+    "building": "yes",
+    "name": "Café Slotsbio"
+   }
+  },
+  {
+   "osm": "way/330316338",
+   "pos": [
+    55.929675,
+    12.301951
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/330316339",
+   "pos": [
+    55.928717,
+    12.303753
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/330316340",
+   "pos": [
+    55.928808,
+    12.302805
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/346513586",
+   "pos": [
+    55.927518,
+    12.30798
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/360596305",
+   "pos": [
+    55.941741,
+    12.307149
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "surface": "concrete"
+   }
+  },
+  {
+   "osm": "way/360597832",
+   "pos": [
+    55.940596,
+    12.306403
+   ],
+   "tags": {
+    "leisure": "garden",
+    "name": "Minature baroque Garden"
+   }
+  },
+  {
+   "osm": "way/372971602",
+   "pos": [
+    55.932205,
+    12.299613
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/379105815",
+   "pos": [
+    55.933338,
+    12.298741
+   ],
+   "tags": {
+    "man_made": "bridge",
+    "name": "Bybroen"
+   }
+  },
+  {
+   "osm": "way/379105817",
+   "pos": [
+    55.934117,
+    12.300099
+   ],
+   "tags": {
+    "man_made": "bridge"
+   }
+  },
+  {
+   "osm": "way/379105819",
+   "pos": [
+    55.934685,
+    12.300845
+   ],
+   "tags": {
+    "man_made": "bridge"
+   }
+  },
+  {
+   "osm": "way/384159072",
+   "pos": [
+    55.933485,
+    12.298944
+   ],
+   "tags": {
+    "barrier": "wall",
+    "name": "Byporten"
+   }
+  },
+  {
+   "osm": "way/384331630",
+   "pos": [
+    55.934433,
+    12.300576
+   ],
+   "tags": {
+    "amenity": "fountain",
+    "artist_name": "Adriaen de Vries",
+    "artwork_type": "sculpture",
+    "name": "Neptunfontænen",
+    "name:etymology:wikidata": "Q3954",
+    "start_date": "1622",
+    "tourism": "artwork",
+    "wikidata": "Q10599232"
+   }
+  },
+  {
+   "osm": "way/384455629",
+   "pos": [
+    55.934091,
+    12.299926
+   ],
+   "tags": {
+    "barrier": "wall",
+    "name": "Christian VI's Portal"
+   }
+  },
+  {
+   "osm": "way/384455638",
+   "pos": [
+    55.933575,
+    12.29938
+   ],
+   "tags": {
+    "man_made": "tower",
+    "name": "Herluf Trolles Tårn",
+    "start_date": "1561"
+   }
+  },
+  {
+   "osm": "way/384746447",
+   "pos": [
+    55.934251,
+    12.300977
+   ],
+   "tags": {
+    "man_made": "tower"
+   }
+  },
+  {
+   "osm": "way/384746450",
+   "pos": [
+    55.93457,
+    12.300111
+   ],
+   "tags": {
+    "man_made": "tower"
+   }
+  },
+  {
+   "osm": "way/384767011",
+   "pos": [
+    55.935427,
+    12.300992
+   ],
+   "tags": {
+    "man_made": "tower",
+    "name": "Kongens Runddel"
+   }
+  },
+  {
+   "osm": "way/384954867",
+   "pos": [
+    55.935092,
+    12.30015
+   ],
+   "tags": {
+    "building": "yes",
+    "historic": "yes",
+    "name": "Karruselporten"
+   }
+  },
+  {
+   "osm": "way/385346458",
+   "pos": [
+    55.93749,
+    12.30453
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/385346459",
+   "pos": [
+    55.938352,
+    12.304397
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/468490769",
+   "pos": [
+    55.927047,
+    12.305808
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/468491822",
+   "pos": [
+    55.924564,
+    12.301052
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/541939485",
+   "pos": [
+    55.930275,
+    12.310283
+   ],
+   "tags": {
+    "building": "kindergarten",
+    "name": "Vuggestue Magrethevej"
+   }
+  },
+  {
+   "osm": "way/541939493",
+   "pos": [
+    55.929944,
+    12.310756
+   ],
+   "tags": {
+    "amenity": "car_rental",
+    "building": "detached",
+    "name": "Europcar"
+   }
+  },
+  {
+   "osm": "way/552162751",
+   "pos": [
+    55.924941,
+    12.306881
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/552162768",
+   "pos": [
+    55.926728,
+    12.313957
+   ],
+   "tags": {
+    "access": "permit",
+    "amenity": "parking",
+    "capacity": "64",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/592620813",
+   "pos": [
+    55.932169,
+    12.296751
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/594928383",
+   "pos": [
+    55.927241,
+    12.301391
+   ],
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Frederikshave lille legeplads",
+    "surface": "gravel"
+   }
+  },
+  {
+   "osm": "way/594928388",
+   "pos": [
+    55.927446,
+    12.302148
+   ],
+   "tags": {
+    "access": "yes",
+    "leisure": "playground",
+    "name": "Frederikshave store legeplads",
+    "opening_hours": "24/7",
+    "surface": "gravel"
+   }
+  },
+  {
+   "osm": "way/594928403",
+   "pos": [
+    55.927367,
+    12.298539
+   ],
+   "tags": {
+    "leisure": "park",
+    "name": "Kulturhaven"
+   }
+  },
+  {
+   "osm": "way/594971751",
+   "pos": [
+    55.928481,
+    12.302258
+   ],
+   "tags": {
+    "amenity": "parking",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/598442302",
+   "pos": [
+    55.924836,
+    12.310304
+   ],
+   "tags": {
+    "man_made": "bridge"
+   }
+  },
+  {
+   "osm": "way/599778354",
+   "pos": [
+    55.931395,
+    12.309051
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/620585072",
+   "pos": [
+    55.92564,
+    12.299174
+   ],
+   "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Apostolsk Kirke Hillerød",
+    "name:etymology:wikidata": "Q27425"
+   }
+  },
+  {
+   "osm": "way/620950844",
+   "pos": [
+    55.930096,
+    12.302394
+   ],
+   "tags": {
+    "man_made": "pier"
+   }
+  },
+  {
+   "osm": "way/635716159",
+   "pos": [
+    55.940973,
+    12.29618
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Lions Park ældreboliger og plejehjem"
+   }
+  },
+  {
+   "osm": "way/635716213",
+   "pos": [
+    55.941423,
+    12.296809
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/635716215",
+   "pos": [
+    55.941366,
+    12.297226
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/635716221",
+   "pos": [
+    55.940336,
+    12.295834
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/636162758",
+   "pos": [
+    55.937554,
+    12.305209
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/636162759",
+   "pos": [
+    55.938104,
+    12.305137
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/636162760",
+   "pos": [
+    55.937788,
+    12.30375
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/668116620",
+   "pos": [
+    55.933204,
+    12.315912
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/679136291",
+   "pos": [
+    55.927041,
+    12.309293
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/734239113",
+   "pos": [
+    55.930674,
+    12.297855
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/734239114",
+   "pos": [
+    55.930514,
+    12.297944
+   ],
+   "tags": {
+    "amenity": "place_of_worship",
+    "building": "church",
+    "name": "Sankt Vilhelms Kirke",
+    "name:etymology:wikidata": "Q384245",
+    "wikidata": "Q70368490"
+   }
+  },
+  {
+   "osm": "way/802158938",
+   "pos": [
+    55.927068,
+    12.31403
+   ],
+   "tags": {
+    "amenity": "parking",
+    "capacity": "60"
+   }
+  },
+  {
+   "osm": "way/827786647",
+   "pos": [
+    55.938754,
+    12.304895
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/827786648",
+   "pos": [
+    55.938527,
+    12.305563
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/827786650",
+   "pos": [
+    55.938033,
+    12.305757
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/827786652",
+   "pos": [
+    55.937129,
+    12.304651
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/827786653",
+   "pos": [
+    55.938291,
+    12.303805
+   ],
+   "tags": {
+    "man_made": "embankment"
+   }
+  },
+  {
+   "osm": "way/846381848",
+   "pos": [
+    55.9247,
+    12.303157
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "paved"
+   }
+  },
+  {
+   "osm": "way/891186642",
+   "pos": [
+    55.930454,
+    12.296167
+   ],
+   "tags": {
+    "building": "apartments",
+    "name": "Axelhus"
+   }
+  },
+  {
+   "osm": "way/899915709",
+   "pos": [
+    55.931014,
+    12.306879
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/900695664",
+   "pos": [
+    55.929933,
+    12.297427
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/940863090",
+   "pos": [
+    55.92757,
+    12.312734
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/940863091",
+   "pos": [
+    55.928127,
+    12.312542
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1015653727",
+   "pos": [
+    55.927768,
+    12.293336
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1015658579",
+   "pos": [
+    55.931948,
+    12.297471
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Zleep Hotel Hillerød",
+    "tourism": "hotel"
+   }
+  },
+  {
+   "osm": "way/1033477326",
+   "pos": [
+    55.939245,
+    12.313291
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1064500777",
+   "pos": [
+    55.935496,
+    12.292628
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1141738037",
+   "pos": [
+    55.934988,
+    12.293965
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1162456903",
+   "pos": [
+    55.94285,
+    12.311153
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/1162465068",
+   "pos": [
+    55.9299,
+    12.294289
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1162465072",
+   "pos": [
+    55.930036,
+    12.295114
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1162465073",
+   "pos": [
+    55.930149,
+    12.294122
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1165106326",
+   "pos": [
+    55.927868,
+    12.311328
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/1210440877",
+   "pos": [
+    55.935274,
+    12.308715
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1323482967",
+   "pos": [
+    55.924658,
+    12.314
+   ],
+   "tags": {
+    "man_made": "pier"
+   }
+  },
+  {
+   "osm": "way/1323482971",
+   "pos": [
+    55.927364,
+    12.312542
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "bicycle_parking",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/1324631960",
+   "pos": [
+    55.936566,
+    12.293772
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1339937986",
+   "pos": [
+    55.937482,
+    12.312954
+   ],
+   "tags": {
+    "name": "Birkemosen",
+    "natural": "wetland",
+    "wikidata": "Q131382631"
+   }
+  },
+  {
+   "osm": "way/1383724879",
+   "pos": [
+    55.93498,
+    12.296893
+   ],
+   "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/1425327481",
+   "pos": [
+    55.92993,
+    12.29512
+   ],
+   "tags": {
+    "man_made": "street_cabinet"
+   }
+  },
+  {
+   "osm": "way/1469105576",
+   "pos": [
+    55.934366,
+    12.315538
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "paving_stones"
+   }
+  },
+  {
+   "osm": "way/1473273123",
+   "pos": [
+    55.92891,
+    12.301165
+   ],
+   "tags": {
+    "building": "yes",
+    "name": "Gallerierne"
+   }
+  },
+  {
+   "osm": "way/1475398090",
+   "pos": [
+    55.934583,
+    12.312688
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/1475398096",
+   "pos": [
+    55.933112,
+    12.313788
+   ],
+   "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "capacity": "11",
+    "fee": "no",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1475398101",
+   "pos": [
+    55.93334,
+    12.314018
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1475398109",
+   "pos": [
+    55.933689,
+    12.313861
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1475398131",
+   "pos": [
+    55.929661,
+    12.295279
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "paving_stones"
+   }
+  },
+  {
+   "osm": "way/1475398139",
+   "pos": [
+    55.930381,
+    12.298189
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "paving_stones"
+   }
+  },
+  {
+   "osm": "way/1475398140",
+   "pos": [
+    55.930727,
+    12.298594
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1475398144",
+   "pos": [
+    55.931673,
+    12.297159
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1475398151",
+   "pos": [
+    55.930791,
+    12.294948
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1475398159",
+   "pos": [
+    55.935054,
+    12.295947
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1475398160",
+   "pos": [
+    55.934897,
+    12.296057
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1475398163",
+   "pos": [
+    55.937016,
+    12.293063
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1504427920",
+   "pos": [
+    55.926356,
+    12.298974
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529895136",
+   "pos": [
+    55.9288,
+    12.31136
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1529895142",
+   "pos": [
+    55.929099,
+    12.311033
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906962",
+   "pos": [
+    55.930782,
+    12.310208
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "capacity": "8",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1529906963",
+   "pos": [
+    55.931387,
+    12.311072
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1529906965",
+   "pos": [
+    55.931467,
+    12.310022
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906966",
+   "pos": [
+    55.932348,
+    12.309607
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1529906967",
+   "pos": [
+    55.932823,
+    12.308953
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "surface": "paving_stones"
+   }
+  },
+  {
+   "osm": "way/1529906968",
+   "pos": [
+    55.933507,
+    12.308714
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906972",
+   "pos": [
+    55.933245,
+    12.309112
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906973",
+   "pos": [
+    55.933044,
+    12.309334
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906974",
+   "pos": [
+    55.933249,
+    12.309571
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906975",
+   "pos": [
+    55.933576,
+    12.311283
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906976",
+   "pos": [
+    55.933469,
+    12.311559
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906977",
+   "pos": [
+    55.933258,
+    12.312085
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906979",
+   "pos": [
+    55.934491,
+    12.311583
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906980",
+   "pos": [
+    55.935136,
+    12.313457
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906981",
+   "pos": [
+    55.935416,
+    12.31274
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906982",
+   "pos": [
+    55.935528,
+    12.312602
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906985",
+   "pos": [
+    55.928658,
+    12.312444
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1529906991",
+   "pos": [
+    55.93084,
+    12.313365
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906992",
+   "pos": [
+    55.930825,
+    12.313843
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1529906999",
+   "pos": [
+    55.926637,
+    12.312395
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1529907000",
+   "pos": [
+    55.925713,
+    12.312038
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1530385865",
+   "pos": [
+    55.943342,
+    12.310451
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/1530385866",
+   "pos": [
+    55.943113,
+    12.310025
+   ],
+   "tags": {
+    "amenity": "shelter",
+    "building": "yes"
+   }
+  },
+  {
+   "osm": "way/1530393895",
+   "pos": [
+    55.939269,
+    12.315205
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1530393896",
+   "pos": [
+    55.939871,
+    12.316061
+   ],
+   "tags": {
+    "amenity": "parking",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1530393899",
+   "pos": [
+    55.936882,
+    12.315912
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1540116099",
+   "pos": [
+    55.928443,
+    12.293081
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "capacity": "5",
+    "surface": "paving_stones"
+   }
+  }
+ ]
+}
