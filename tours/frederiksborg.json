@@ -1,0 +1,9182 @@
+{
+ "format": 1,
+ "id": "frederiksborg",
+ "name": "Frederiksborg Castle",
+ "subtitle": "Castle, museum and Baroque Garden, Hillerød, Denmark",
+ "operator": "The Museum of National History at Frederiksborg Castle (Carlsberg Foundation)",
+ "significance": 0.85,
+ "hours": {
+  "open": "10:00",
+  "close": "17:00",
+  "note": "Museum open every day 10:00–17:00; 24 and 31 December 10:00–15:00 (operator, December 2026). Baroque Garden 09:00 to sunset, about 15:40 in December. No hours published for 25 and 26 December."
+ },
+ "start": "station",
+ "exit": "station",
+ "introStop": "intro",
+ "walk": {
+  "detour": 1.15,
+  "indoorFactor": 1.6
+ },
+ "buildings": {
+  "castle": {
+   "name": "The castle museum",
+   "entrySeconds": 300,
+   "exitSeconds": 120,
+   "note": "Tickets and lockers in the lobby (no backpacks or large bags inside). Pushchairs are allowed: the custodians say where to leave them. Slings and umbrella pushchairs can be borrowed at the ticket office. A lift serves all floors except the chapel and the last ten steps to the Great Hall."
+  }
+ },
+ "breaks": {
+  "cafe": {
+   "label": "Lunch at Rabarbergaarden Slottet",
+   "minutes": 40,
+   "restore": 1,
+   "at": "rabarber"
+  },
+  "loo": {
+   "label": "Loo stop",
+   "minutes": 6,
+   "restore": 0.08
+  }
+ },
+ "topics": {
+  "engineering": "Building methods & engineering",
+  "physics": "Physics",
+  "space": "Space & astronomy",
+  "computing": "Computing & automation",
+  "history": "Links to wider history",
+  "habsburg": "Habsburg links",
+  "views": "Views & nice walks",
+  "people": "People & stories",
+  "architecture": "Architecture & style",
+  "gardens": "Garden design",
+  "art": "Art & sculpture",
+  "interiors": "Interiors, furniture & fabrics"
+ },
+ "defaultWeights": {
+  "engineering": 0.9,
+  "physics": 0.9,
+  "space": 0.9,
+  "computing": 0.9,
+  "history": 0.6,
+  "habsburg": 1,
+  "views": 0.8,
+  "people": 0.55,
+  "architecture": 0.5,
+  "gardens": 0.45,
+  "art": 0.35,
+  "interiors": 0.1
+ },
+ "eras": [
+  {
+   "id": "medieval",
+   "name": "Hillerødsholm manor",
+   "from": 1275,
+   "to": 1559,
+   "colour": "#8a6d3b",
+   "summary": "A manor on the northernmost island of the lake, held by the Gøye family and then Herluf Trolle."
+  },
+  {
+   "id": "frederick2",
+   "name": "Frederick II’s hunting castle",
+   "from": 1560,
+   "to": 1598,
+   "colour": "#3d6f8f",
+   "summary": "Frederick II takes the estate, names it Frederiksborg and builds a royal hunting seat; Christian IV is born here in 1577."
+  },
+  {
+   "id": "christian4",
+   "name": "Christian IV’s Renaissance castle",
+   "from": 1599,
+   "to": 1648,
+   "colour": "#a33",
+   "summary": "Christian IV rebuilds on the islands in Dutch Renaissance style: the main castle, chapel, Neptune Fountain and middle island."
+  },
+  {
+   "id": "absolutism",
+   "name": "Absolute monarchy and anointings",
+   "from": 1649,
+   "to": 1847,
+   "colour": "#8b3a62",
+   "summary": "Swedish plunder in 1659; kings anointed in the chapel from 1671 to 1840; the Audience House and the Baroque Garden."
+  },
+  {
+   "id": "frederick7",
+   "name": "Frederick VII and the fire",
+   "from": 1848,
+   "to": 1859,
+   "colour": "#b5651d",
+   "summary": "Frederick VII lives here with Countess Danner and lays out a landscape garden; in December 1859 fire guts the main castle."
+  },
+  {
+   "id": "rebuild",
+   "name": "Rebuilding and Jacobsen’s museum",
+   "from": 1860,
+   "to": 1899,
+   "colour": "#6b6b9a",
+   "summary": "Public money and the brewer J. C. Jacobsen rebuild the castle; the Museum of National History is founded in 1878."
+  },
+  {
+   "id": "museum",
+   "name": "The Museum of National History",
+   "from": 1900,
+   "to": 2026,
+   "colour": "#2f6b3c",
+   "summary": "The museum, backed by the Carlsberg Foundation, grows into Denmark’s National Portrait Gallery; the Baroque Garden is recreated."
+  }
+ ],
+ "events": [
+  {
+   "year": 1275,
+   "label": "Hillerødsholm first recorded",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1544,
+   "label": "Herluf Trolle and Birgitte Gøye take over Hillerødsholm",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1560,
+   "label": "Frederick II acquires the estate and names it Frederiksborg",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1561,
+   "label": "Herluf Trolle’s Tower and the outer island buildings",
+   "src": [
+    7
+   ],
+   "stop": "trolle"
+  },
+  {
+   "year": 1577,
+   "label": "Christian IV born at Frederiksborg",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1581,
+   "label": "Bath House completed",
+   "src": [
+    7
+   ],
+   "stop": "bathhouse"
+  },
+  {
+   "year": 1590,
+   "label": "James VI of Scotland visits with his bride Anne of Denmark",
+   "src": [
+    7
+   ],
+   "stop": "renaissance"
+  },
+  {
+   "year": 1599,
+   "label": "Christian IV pulls down the old castle and starts again",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1606,
+   "label": "Jacob Mores’s silver altarpiece for the chapel",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1610,
+   "label": "Compenius organ built",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1614,
+   "label": "Chancellery and Governor’s House built",
+   "src": [
+    7
+   ],
+   "stop": "chancellery"
+  },
+  {
+   "year": 1617,
+   "label": "Castle Chapel completed",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1620,
+   "label": "Main castle finished",
+   "src": [
+    7
+   ],
+   "stop": "courtyard"
+  },
+  {
+   "year": 1622,
+   "label": "Adriaen de Vries’s Neptune Fountain finished",
+   "src": [
+    7
+   ],
+   "stop": "neptune"
+  },
+  {
+   "year": 1659,
+   "label": "Swedish troops carry off the Neptune Fountain",
+   "src": [
+    7
+   ],
+   "stop": "neptune"
+  },
+  {
+   "year": 1671,
+   "label": "Christian V anointed in the chapel: the first of eight",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1685,
+   "label": "Audience House decorated for Christian V",
+   "src": [
+    7
+   ],
+   "stop": "audience"
+  },
+  {
+   "year": 1693,
+   "label": "Chapel becomes the chapel of the royal orders",
+   "src": [
+    7
+   ],
+   "stop": "orders"
+  },
+  {
+   "year": 1720,
+   "label": "Treaty of Frederiksborg ends Denmark’s Great Northern War",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1722,
+   "label": "J. C. Krieger lays out the Baroque Garden",
+   "src": [
+    7
+   ],
+   "stop": "cascade"
+  },
+  {
+   "year": 1747,
+   "label": "Frederick V, husband of George II’s daughter Louise, anointed here",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1840,
+   "label": "Christian VIII anointed: the last anointing",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1850,
+   "label": "Frederick VII’s landscape garden",
+   "src": [
+    7
+   ],
+   "stop": "bathhouse"
+  },
+  {
+   "year": 1859,
+   "label": "Fire guts the main castle",
+   "src": [
+    7
+   ],
+   "stop": "courtyard"
+  },
+  {
+   "year": 1864,
+   "label": "Chapel reconsecrated after the rebuilding",
+   "src": [
+    7
+   ],
+   "stop": "chapel"
+  },
+  {
+   "year": 1878,
+   "label": "Museum of National History founded with J. C. Jacobsen’s money",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1880,
+   "label": "Great Hall recreated",
+   "src": [
+    7
+   ],
+   "stop": "greathall"
+  },
+  {
+   "year": 1882,
+   "label": "Museum opens to the public",
+   "src": [
+    7
+   ]
+  },
+  {
+   "year": 1888,
+   "label": "Copy of the Neptune Fountain unveiled",
+   "src": [
+    7
+   ],
+   "stop": "neptune"
+  },
+  {
+   "year": 1996,
+   "label": "Baroque Garden recreated",
+   "src": [
+    7
+   ],
+   "stop": "cascade"
+  },
+  {
+   "year": 2025,
+   "label": "Sphaera Copernicana restored",
+   "src": [
+    7
+   ],
+   "stop": "sphere"
+  },
+  {
+   "year": 2026,
+   "label": "Chamber of Orders opens",
+   "src": [
+    7
+   ],
+   "stop": "orders"
+  }
+ ],
+ "waypoints": [
+  {
+   "id": "w1",
+   "name": "Søndre Jernbanevej",
+   "pos": [
+    55.928574,
+    12.305533
+   ]
+  },
+  {
+   "id": "w2",
+   "name": "Søndre Jernbanevej",
+   "pos": [
+    55.928087,
+    12.305943
+   ]
+  },
+  {
+   "id": "w3",
+   "name": "Østergade",
+   "pos": [
+    55.929113,
+    12.30576
+   ]
+  },
+  {
+   "id": "w4",
+   "name": "Path by Station",
+   "pos": [
+    55.928145,
+    12.311032
+   ]
+  },
+  {
+   "id": "w5",
+   "name": "Path by Station",
+   "pos": [
+    55.927522,
+    12.3109
+   ]
+  },
+  {
+   "id": "w6",
+   "name": "Nordre Jernbanevej",
+   "pos": [
+    55.927394,
+    12.310324
+   ]
+  },
+  {
+   "id": "w7",
+   "name": "Nordre Jernbanevej",
+   "pos": [
+    55.927558,
+    12.310332
+   ]
+  },
+  {
+   "id": "w8",
+   "name": "Nordre Jernbanevej",
+   "pos": [
+    55.927687,
+    12.310339
+   ]
+  },
+  {
+   "id": "w9",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.933178,
+    12.298595
+   ]
+  },
+  {
+   "id": "w10",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.93307,
+    12.298373
+   ]
+  },
+  {
+   "id": "w11",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.932992,
+    12.298517
+   ]
+  },
+  {
+   "id": "w12",
+   "name": "Vibekevej",
+   "pos": [
+    55.927187,
+    12.310284
+   ]
+  },
+  {
+   "id": "w13",
+   "name": "Vibekevej",
+   "pos": [
+    55.927619,
+    12.308684
+   ]
+  },
+  {
+   "id": "w14",
+   "name": "Vibekevej",
+   "pos": [
+    55.927869,
+    12.307843
+   ]
+  },
+  {
+   "id": "w15",
+   "name": "Søndre Jernbanevej",
+   "pos": [
+    55.929122,
+    12.304394
+   ]
+  },
+  {
+   "id": "w16",
+   "name": "Søndre Jernbanevej",
+   "pos": [
+    55.928936,
+    12.30443
+   ]
+  },
+  {
+   "id": "w17",
+   "name": "Søndre Jernbanevej",
+   "pos": [
+    55.928636,
+    12.305213
+   ]
+  },
+  {
+   "id": "w18",
+   "name": "Møntportvejen",
+   "pos": [
+    55.935095,
+    12.300167
+   ]
+  },
+  {
+   "id": "w19",
+   "name": "Møntportvejen",
+   "pos": [
+    55.935895,
+    12.300852
+   ]
+  },
+  {
+   "id": "w20",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.933633,
+    12.299255
+   ]
+  },
+  {
+   "id": "w21",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.934261,
+    12.3004
+   ]
+  },
+  {
+   "id": "w22",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.933336,
+    12.298752
+   ]
+  },
+  {
+   "id": "w23",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934533,
+    12.30068
+   ]
+  },
+  {
+   "id": "w24",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934615,
+    12.300776
+   ]
+  },
+  {
+   "id": "w25",
+   "name": "Frederiksborg Slot",
+   "pos": [
+    55.935034,
+    12.301236
+   ]
+  },
+  {
+   "id": "w26",
+   "name": "Rendelæggerbakken",
+   "pos": [
+    55.937116,
+    12.302198
+   ]
+  },
+  {
+   "id": "w27",
+   "name": "Path by Station",
+   "pos": [
+    55.926784,
+    12.31033
+   ]
+  },
+  {
+   "id": "w28",
+   "name": "Path by Station",
+   "pos": [
+    55.926528,
+    12.310215
+   ]
+  },
+  {
+   "id": "w29",
+   "name": "Path by Station",
+   "pos": [
+    55.926564,
+    12.310002
+   ]
+  },
+  {
+   "id": "w30",
+   "name": "Path by Station",
+   "pos": [
+    55.926798,
+    12.310169
+   ]
+  },
+  {
+   "id": "w31",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929609,
+    12.305944
+   ]
+  },
+  {
+   "id": "w32",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929775,
+    12.305426
+   ]
+  },
+  {
+   "id": "w33",
+   "name": "Møntportvejen",
+   "pos": [
+    55.934826,
+    12.299997
+   ]
+  },
+  {
+   "id": "w34",
+   "name": "Møntportvejen",
+   "pos": [
+    55.935047,
+    12.300136
+   ]
+  },
+  {
+   "id": "w35",
+   "name": "Møntportvejen",
+   "pos": [
+    55.935085,
+    12.30016
+   ]
+  },
+  {
+   "id": "w36",
+   "name": "Slotsgade",
+   "pos": [
+    55.931623,
+    12.299006
+   ]
+  },
+  {
+   "id": "w37",
+   "name": "Slotsgade",
+   "pos": [
+    55.93277,
+    12.298672
+   ]
+  },
+  {
+   "id": "w38",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928932,
+    12.303384
+   ]
+  },
+  {
+   "id": "w39",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928572,
+    12.303273
+   ]
+  },
+  {
+   "id": "w40",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928113,
+    12.304488
+   ]
+  },
+  {
+   "id": "w41",
+   "name": "Path by Station",
+   "pos": [
+    55.927584,
+    12.31071
+   ]
+  },
+  {
+   "id": "w42",
+   "name": "Path by Station",
+   "pos": [
+    55.928139,
+    12.310777
+   ]
+  },
+  {
+   "id": "w43",
+   "name": "Path by Station",
+   "pos": [
+    55.927128,
+    12.310453
+   ]
+  },
+  {
+   "id": "w44",
+   "name": "Rendelæggerbakken",
+   "pos": [
+    55.938132,
+    12.303344
+   ]
+  },
+  {
+   "id": "w45",
+   "name": "Rendelæggerbakken",
+   "pos": [
+    55.939683,
+    12.305062
+   ]
+  },
+  {
+   "id": "w46",
+   "name": "Rendelæggerbakken",
+   "pos": [
+    55.940471,
+    12.30595
+   ]
+  },
+  {
+   "id": "w47",
+   "name": "Rendelæggerbakken",
+   "pos": [
+    55.940788,
+    12.30631
+   ]
+  },
+  {
+   "id": "w48",
+   "name": "Rendelæggerbakken",
+   "pos": [
+    55.937576,
+    12.302717
+   ]
+  },
+  {
+   "id": "w49",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.92982,
+    12.30493
+   ]
+  },
+  {
+   "id": "w50",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929986,
+    12.304979
+   ]
+  },
+  {
+   "id": "w51",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929929,
+    12.305601
+   ]
+  },
+  {
+   "id": "w52",
+   "name": "Path by Station",
+   "pos": [
+    55.927478,
+    12.310692
+   ]
+  },
+  {
+   "id": "w53",
+   "name": "Path by Station",
+   "pos": [
+    55.927429,
+    12.310475
+   ]
+  },
+  {
+   "id": "w54",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934316,
+    12.30046
+   ]
+  },
+  {
+   "id": "w55",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934417,
+    12.300324
+   ]
+  },
+  {
+   "id": "w56",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934562,
+    12.300506
+   ]
+  },
+  {
+   "id": "w57",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934541,
+    12.300633
+   ]
+  },
+  {
+   "id": "w58",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934343,
+    12.300787
+   ]
+  },
+  {
+   "id": "w59",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934752,
+    12.300292
+   ]
+  },
+  {
+   "id": "w60",
+   "name": "Path by Station",
+   "pos": [
+    55.927504,
+    12.310815
+   ]
+  },
+  {
+   "id": "w61",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.93169,
+    12.299859
+   ]
+  },
+  {
+   "id": "w62",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931796,
+    12.299818
+   ]
+  },
+  {
+   "id": "w63",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931731,
+    12.299322
+   ]
+  },
+  {
+   "id": "w64",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931628,
+    12.299344
+   ]
+  },
+  {
+   "id": "w65",
+   "name": "Through the castle gates",
+   "pos": [
+    55.934289,
+    12.300431
+   ]
+  },
+  {
+   "id": "w66",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.929896,
+    12.302264
+   ]
+  },
+  {
+   "id": "w67",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.929904,
+    12.30244
+   ]
+  },
+  {
+   "id": "w68",
+   "name": "Path by Station",
+   "pos": [
+    55.928158,
+    12.307965
+   ]
+  },
+  {
+   "id": "w69",
+   "name": "Path by Station",
+   "pos": [
+    55.928275,
+    12.307487
+   ]
+  },
+  {
+   "id": "w70",
+   "name": "Vibekevej",
+   "pos": [
+    55.927755,
+    12.308796
+   ]
+  },
+  {
+   "id": "w71",
+   "name": "Vibekevej",
+   "pos": [
+    55.928006,
+    12.309002
+   ]
+  },
+  {
+   "id": "w72",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929519,
+    12.305914
+   ]
+  },
+  {
+   "id": "w73",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929406,
+    12.306659
+   ]
+  },
+  {
+   "id": "w74",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929326,
+    12.307094
+   ]
+  },
+  {
+   "id": "w75",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929314,
+    12.307157
+   ]
+  },
+  {
+   "id": "w76",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929662,
+    12.30706
+   ]
+  },
+  {
+   "id": "w77",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929803,
+    12.306009
+   ]
+  },
+  {
+   "id": "w78",
+   "name": "Østergade",
+   "pos": [
+    55.930981,
+    12.306372
+   ]
+  },
+  {
+   "id": "w79",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.931721,
+    12.300092
+   ]
+  },
+  {
+   "id": "w80",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.93171,
+    12.300006
+   ]
+  },
+  {
+   "id": "w81",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.930531,
+    12.304988
+   ]
+  },
+  {
+   "id": "w82",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.930805,
+    12.304356
+   ]
+  },
+  {
+   "id": "w83",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.930479,
+    12.30508
+   ]
+  },
+  {
+   "id": "w84",
+   "name": "Through the castle gates",
+   "pos": [
+    55.935157,
+    12.301368
+   ]
+  },
+  {
+   "id": "w85",
+   "name": "Cecilie Lillemors Stræde",
+   "pos": [
+    55.930686,
+    12.300333
+   ]
+  },
+  {
+   "id": "w86",
+   "name": "Cecilie Lillemors Stræde",
+   "pos": [
+    55.930484,
+    12.299696
+   ]
+  },
+  {
+   "id": "w87",
+   "name": "Slotsgade",
+   "pos": [
+    55.930461,
+    12.299712
+   ]
+  },
+  {
+   "id": "w88",
+   "name": "Slotsgade",
+   "pos": [
+    55.930435,
+    12.299605
+   ]
+  },
+  {
+   "id": "w89",
+   "name": "Slotsgade",
+   "pos": [
+    55.929981,
+    12.300127
+   ]
+  },
+  {
+   "id": "w90",
+   "name": "Slotsgade",
+   "pos": [
+    55.930012,
+    12.300197
+   ]
+  },
+  {
+   "id": "w91",
+   "name": "Slotsgade",
+   "pos": [
+    55.930456,
+    12.299586
+   ]
+  },
+  {
+   "id": "w92",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930101,
+    12.302725
+   ]
+  },
+  {
+   "id": "w93",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930109,
+    12.302737
+   ]
+  },
+  {
+   "id": "w94",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930387,
+    12.303183
+   ]
+  },
+  {
+   "id": "w95",
+   "name": "Helsingørsgade",
+   "pos": [
+    55.931919,
+    12.306926
+   ]
+  },
+  {
+   "id": "w96",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929201,
+    12.304201
+   ]
+  },
+  {
+   "id": "w97",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.93168,
+    12.301374
+   ]
+  },
+  {
+   "id": "w98",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.931463,
+    12.301398
+   ]
+  },
+  {
+   "id": "w99",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.931354,
+    12.301075
+   ]
+  },
+  {
+   "id": "w100",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930834,
+    12.301053
+   ]
+  },
+  {
+   "id": "w101",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930343,
+    12.301181
+   ]
+  },
+  {
+   "id": "w102",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.93013,
+    12.301583
+   ]
+  },
+  {
+   "id": "w103",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930047,
+    12.30196
+   ]
+  },
+  {
+   "id": "w104",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934821,
+    12.299007
+   ]
+  },
+  {
+   "id": "w105",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934574,
+    12.298954
+   ]
+  },
+  {
+   "id": "w106",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934613,
+    12.298298
+   ]
+  },
+  {
+   "id": "w107",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934817,
+    12.298471
+   ]
+  },
+  {
+   "id": "w108",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929249,
+    12.303534
+   ]
+  },
+  {
+   "id": "w109",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929248,
+    12.303348
+   ]
+  },
+  {
+   "id": "w110",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929246,
+    12.302855
+   ]
+  },
+  {
+   "id": "w111",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929244,
+    12.30258
+   ]
+  },
+  {
+   "id": "w112",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929244,
+    12.302537
+   ]
+  },
+  {
+   "id": "w113",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928259,
+    12.306493
+   ]
+  },
+  {
+   "id": "w114",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.931879,
+    12.301326
+   ]
+  },
+  {
+   "id": "w115",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932099,
+    12.301221
+   ]
+  },
+  {
+   "id": "w116",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932317,
+    12.300767
+   ]
+  },
+  {
+   "id": "w117",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932549,
+    12.300041
+   ]
+  },
+  {
+   "id": "w118",
+   "name": "Path by Batzkes Bakke",
+   "pos": [
+    55.936021,
+    12.305405
+   ]
+  },
+  {
+   "id": "w119",
+   "name": "Path by Batzkes Bakke",
+   "pos": [
+    55.936018,
+    12.306011
+   ]
+  },
+  {
+   "id": "w120",
+   "name": "Nordre Jernbanevej",
+   "pos": [
+    55.930986,
+    12.306294
+   ]
+  },
+  {
+   "id": "w121",
+   "name": "Helsingørsgade",
+   "pos": [
+    55.930835,
+    12.305583
+   ]
+  },
+  {
+   "id": "w122",
+   "name": "Helsingørsgade",
+   "pos": [
+    55.929732,
+    12.303266
+   ]
+  },
+  {
+   "id": "w123",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931268,
+    12.299055
+   ]
+  },
+  {
+   "id": "w124",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931158,
+    12.298646
+   ]
+  },
+  {
+   "id": "w125",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.93139,
+    12.298524
+   ]
+  },
+  {
+   "id": "w126",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.940901,
+    12.300909
+   ]
+  },
+  {
+   "id": "w127",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.941218,
+    12.300664
+   ]
+  },
+  {
+   "id": "w128",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.941154,
+    12.30112
+   ]
+  },
+  {
+   "id": "w129",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.938389,
+    12.302603
+   ]
+  },
+  {
+   "id": "w130",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.937676,
+    12.300608
+   ]
+  },
+  {
+   "id": "w131",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.938617,
+    12.300776
+   ]
+  },
+  {
+   "id": "w132",
+   "name": "Landscape garden by the Bath House",
+   "pos": [
+    55.938923,
+    12.300908
+   ]
+  },
+  {
+   "id": "w133",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.938611,
+    12.300174
+   ]
+  },
+  {
+   "id": "w134",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.937966,
+    12.299047
+   ]
+  },
+  {
+   "id": "w135",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.939139,
+    12.300487
+   ]
+  },
+  {
+   "id": "w136",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.939242,
+    12.301011
+   ]
+  },
+  {
+   "id": "w137",
+   "name": "Landscape garden by the Bath House",
+   "pos": [
+    55.939091,
+    12.300963
+   ]
+  },
+  {
+   "id": "w138",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.940329,
+    12.301271
+   ]
+  },
+  {
+   "id": "w139",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.930048,
+    12.302551
+   ]
+  },
+  {
+   "id": "w140",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.93007,
+    12.302547
+   ]
+  },
+  {
+   "id": "w141",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.936243,
+    12.300051
+   ]
+  },
+  {
+   "id": "w142",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.936053,
+    12.299616
+   ]
+  },
+  {
+   "id": "w143",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.936365,
+    12.298797
+   ]
+  },
+  {
+   "id": "w144",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.936595,
+    12.29959
+   ]
+  },
+  {
+   "id": "w145",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.936955,
+    12.300005
+   ]
+  },
+  {
+   "id": "w146",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.939855,
+    12.30657
+   ]
+  },
+  {
+   "id": "w147",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940351,
+    12.306365
+   ]
+  },
+  {
+   "id": "w148",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940655,
+    12.306756
+   ]
+  },
+  {
+   "id": "w149",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940861,
+    12.307536
+   ]
+  },
+  {
+   "id": "w150",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940537,
+    12.308191
+   ]
+  },
+  {
+   "id": "w151",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940191,
+    12.308166
+   ]
+  },
+  {
+   "id": "w152",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.939542,
+    12.307217
+   ]
+  },
+  {
+   "id": "w153",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938388,
+    12.305923
+   ]
+  },
+  {
+   "id": "w154",
+   "name": "Path by North façade view",
+   "pos": [
+    55.93629,
+    12.3064
+   ]
+  },
+  {
+   "id": "w155",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936926,
+    12.304585
+   ]
+  },
+  {
+   "id": "w156",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936994,
+    12.304369
+   ]
+  },
+  {
+   "id": "w157",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940705,
+    12.306588
+   ]
+  },
+  {
+   "id": "w158",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.939272,
+    12.306629
+   ]
+  },
+  {
+   "id": "w159",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938976,
+    12.305806
+   ]
+  },
+  {
+   "id": "w160",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.939015,
+    12.305639
+   ]
+  },
+  {
+   "id": "w161",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.93909,
+    12.305501
+   ]
+  },
+  {
+   "id": "w162",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.939562,
+    12.305587
+   ]
+  },
+  {
+   "id": "w163",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.939626,
+    12.305352
+   ]
+  },
+  {
+   "id": "w164",
+   "name": "Path by North façade view",
+   "pos": [
+    55.93748,
+    12.302968
+   ]
+  },
+  {
+   "id": "w165",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937439,
+    12.303088
+   ]
+  },
+  {
+   "id": "w166",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937296,
+    12.30351
+   ]
+  },
+  {
+   "id": "w167",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.937263,
+    12.303606
+   ]
+  },
+  {
+   "id": "w168",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.937248,
+    12.303652
+   ]
+  },
+  {
+   "id": "w169",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937727,
+    12.303537
+   ]
+  },
+  {
+   "id": "w170",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937584,
+    12.303967
+   ]
+  },
+  {
+   "id": "w171",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937177,
+    12.303854
+   ]
+  },
+  {
+   "id": "w172",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936779,
+    12.303417
+   ]
+  },
+  {
+   "id": "w173",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936897,
+    12.30307
+   ]
+  },
+  {
+   "id": "w174",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.937218,
+    12.303741
+   ]
+  },
+  {
+   "id": "w175",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937022,
+    12.304289
+   ]
+  },
+  {
+   "id": "w176",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937384,
+    12.30452
+   ]
+  },
+  {
+   "id": "w177",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937533,
+    12.304097
+   ]
+  },
+  {
+   "id": "w178",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932179,
+    12.305407
+   ]
+  },
+  {
+   "id": "w179",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932176,
+    12.305472
+   ]
+  },
+  {
+   "id": "w180",
+   "name": "Path by Station",
+   "pos": [
+    55.927191,
+    12.310542
+   ]
+  },
+  {
+   "id": "w181",
+   "name": "Path by Station",
+   "pos": [
+    55.92729,
+    12.310857
+   ]
+  },
+  {
+   "id": "w182",
+   "name": "Path by Station",
+   "pos": [
+    55.926915,
+    12.310899
+   ]
+  },
+  {
+   "id": "w183",
+   "name": "Path by Station",
+   "pos": [
+    55.927429,
+    12.311113
+   ]
+  },
+  {
+   "id": "w184",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938261,
+    12.305041
+   ]
+  },
+  {
+   "id": "w185",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938304,
+    12.30523
+   ]
+  },
+  {
+   "id": "w186",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938646,
+    12.304376
+   ]
+  },
+  {
+   "id": "w187",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938585,
+    12.304584
+   ]
+  },
+  {
+   "id": "w188",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938525,
+    12.305229
+   ]
+  },
+  {
+   "id": "w189",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938377,
+    12.3053
+   ]
+  },
+  {
+   "id": "w190",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938083,
+    12.305475
+   ]
+  },
+  {
+   "id": "w191",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938259,
+    12.305375
+   ]
+  },
+  {
+   "id": "w192",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938143,
+    12.305147
+   ]
+  },
+  {
+   "id": "w193",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938048,
+    12.305438
+   ]
+  },
+  {
+   "id": "w194",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938226,
+    12.305622
+   ]
+  },
+  {
+   "id": "w195",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938378,
+    12.305656
+   ]
+  },
+  {
+   "id": "w196",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938439,
+    12.305478
+   ]
+  },
+  {
+   "id": "w197",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938539,
+    12.305187
+   ]
+  },
+  {
+   "id": "w198",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938404,
+    12.305099
+   ]
+  },
+  {
+   "id": "w199",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.93833,
+    12.305441
+   ]
+  },
+  {
+   "id": "w200",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938289,
+    12.305435
+   ]
+  },
+  {
+   "id": "w201",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938373,
+    12.304691
+   ]
+  },
+  {
+   "id": "w202",
+   "name": "Path by Cascade",
+   "pos": [
+    55.93837,
+    12.304461
+   ]
+  },
+  {
+   "id": "w203",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938473,
+    12.304172
+   ]
+  },
+  {
+   "id": "w204",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938519,
+    12.304227
+   ]
+  },
+  {
+   "id": "w205",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938736,
+    12.304596
+   ]
+  },
+  {
+   "id": "w206",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938673,
+    12.304783
+   ]
+  },
+  {
+   "id": "w207",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938578,
+    12.305069
+   ]
+  },
+  {
+   "id": "w208",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938462,
+    12.304896
+   ]
+  },
+  {
+   "id": "w209",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938265,
+    12.305274
+   ]
+  },
+  {
+   "id": "w210",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938552,
+    12.304561
+   ]
+  },
+  {
+   "id": "w211",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938609,
+    12.304653
+   ]
+  },
+  {
+   "id": "w212",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938604,
+    12.304707
+   ]
+  },
+  {
+   "id": "w213",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938567,
+    12.304751
+   ]
+  },
+  {
+   "id": "w214",
+   "name": "Path by Cascade",
+   "pos": [
+    55.93853,
+    12.30474
+   ]
+  },
+  {
+   "id": "w215",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938505,
+    12.304673
+   ]
+  },
+  {
+   "id": "w216",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938513,
+    12.30461
+   ]
+  },
+  {
+   "id": "w217",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938354,
+    12.305243
+   ]
+  },
+  {
+   "id": "w218",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938368,
+    12.305393
+   ]
+  },
+  {
+   "id": "w219",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938206,
+    12.303872
+   ]
+  },
+  {
+   "id": "w220",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938127,
+    12.304074
+   ]
+  },
+  {
+   "id": "w221",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938312,
+    12.304376
+   ]
+  },
+  {
+   "id": "w222",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938299,
+    12.304362
+   ]
+  },
+  {
+   "id": "w223",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938147,
+    12.304206
+   ]
+  },
+  {
+   "id": "w224",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937893,
+    12.304749
+   ]
+  },
+  {
+   "id": "w225",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937918,
+    12.304829
+   ]
+  },
+  {
+   "id": "w226",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937911,
+    12.304899
+   ]
+  },
+  {
+   "id": "w227",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937874,
+    12.304943
+   ]
+  },
+  {
+   "id": "w228",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937831,
+    12.304927
+   ]
+  },
+  {
+   "id": "w229",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937803,
+    12.304858
+   ]
+  },
+  {
+   "id": "w230",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937812,
+    12.30478
+   ]
+  },
+  {
+   "id": "w231",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937853,
+    12.304732
+   ]
+  },
+  {
+   "id": "w232",
+   "name": "Path by Cascade",
+   "pos": [
+    55.93819,
+    12.304635
+   ]
+  },
+  {
+   "id": "w233",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938121,
+    12.304253
+   ]
+  },
+  {
+   "id": "w234",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938332,
+    12.304019
+   ]
+  },
+  {
+   "id": "w235",
+   "name": "Path by Cascade",
+   "pos": [
+    55.93815,
+    12.304127
+   ]
+  },
+  {
+   "id": "w236",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937584,
+    12.304914
+   ]
+  },
+  {
+   "id": "w237",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937876,
+    12.304269
+   ]
+  },
+  {
+   "id": "w238",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938036,
+    12.30419
+   ]
+  },
+  {
+   "id": "w239",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937621,
+    12.304568
+   ]
+  },
+  {
+   "id": "w240",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937855,
+    12.303876
+   ]
+  },
+  {
+   "id": "w241",
+   "name": "Path by Monograms",
+   "pos": [
+    55.938046,
+    12.304107
+   ]
+  },
+  {
+   "id": "w242",
+   "name": "Path by Monograms",
+   "pos": [
+    55.938011,
+    12.303664
+   ]
+  },
+  {
+   "id": "w243",
+   "name": "Path by Monograms",
+   "pos": [
+    55.93808,
+    12.304058
+   ]
+  },
+  {
+   "id": "w244",
+   "name": "Path by Monograms",
+   "pos": [
+    55.93788,
+    12.303414
+   ]
+  },
+  {
+   "id": "w245",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938503,
+    12.304102
+   ]
+  },
+  {
+   "id": "w246",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938861,
+    12.304522
+   ]
+  },
+  {
+   "id": "w247",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.939598,
+    12.305321
+   ]
+  },
+  {
+   "id": "w248",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.94017,
+    12.305916
+   ]
+  },
+  {
+   "id": "w249",
+   "name": "Path by Cascade",
+   "pos": [
+    55.93777,
+    12.305117
+   ]
+  },
+  {
+   "id": "w250",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.937959,
+    12.304559
+   ]
+  },
+  {
+   "id": "w251",
+   "name": "Path by Cascade",
+   "pos": [
+    55.9379,
+    12.305258
+   ]
+  },
+  {
+   "id": "w252",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.937828,
+    12.304432
+   ]
+  },
+  {
+   "id": "w253",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938097,
+    12.30471
+   ]
+  },
+  {
+   "id": "w254",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938138,
+    12.304754
+   ]
+  },
+  {
+   "id": "w255",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938066,
+    12.305051
+   ]
+  },
+  {
+   "id": "w256",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937418,
+    12.304734
+   ]
+  },
+  {
+   "id": "w257",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938066,
+    12.304253
+   ]
+  },
+  {
+   "id": "w258",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938,
+    12.304441
+   ]
+  },
+  {
+   "id": "w259",
+   "name": "Path by Monograms",
+   "pos": [
+    55.93785,
+    12.303494
+   ]
+  },
+  {
+   "id": "w260",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.92948,
+    12.303737
+   ]
+  },
+  {
+   "id": "w261",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929478,
+    12.303977
+   ]
+  },
+  {
+   "id": "w262",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938659,
+    12.305533
+   ]
+  },
+  {
+   "id": "w263",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938012,
+    12.305502
+   ]
+  },
+  {
+   "id": "w264",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938558,
+    12.305128
+   ]
+  },
+  {
+   "id": "w265",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937319,
+    12.304731
+   ]
+  },
+  {
+   "id": "w266",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937392,
+    12.304812
+   ]
+  },
+  {
+   "id": "w267",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.938796,
+    12.305095
+   ]
+  },
+  {
+   "id": "w268",
+   "name": "Path by Cascade",
+   "pos": [
+    55.938279,
+    12.306236
+   ]
+  },
+  {
+   "id": "w269",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937357,
+    12.305214
+   ]
+  },
+  {
+   "id": "w270",
+   "name": "Path by Batzkes Bakke",
+   "pos": [
+    55.936972,
+    12.304811
+   ]
+  },
+  {
+   "id": "w271",
+   "name": "Path by Batzkes Bakke",
+   "pos": [
+    55.936381,
+    12.306482
+   ]
+  },
+  {
+   "id": "w272",
+   "name": "Path by Batzkes Bakke",
+   "pos": [
+    55.93619,
+    12.306692
+   ]
+  },
+  {
+   "id": "w273",
+   "name": "Baroque Garden, up the central axis",
+   "pos": [
+    55.938879,
+    12.305487
+   ]
+  },
+  {
+   "id": "w274",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937017,
+    12.304684
+   ]
+  },
+  {
+   "id": "w275",
+   "name": "Path by Monograms",
+   "pos": [
+    55.937251,
+    12.304935
+   ]
+  },
+  {
+   "id": "w276",
+   "name": "Murer-Tonnys Stræde",
+   "pos": [
+    55.92957,
+    12.300802
+   ]
+  },
+  {
+   "id": "w277",
+   "name": "Murer-Tonnys Stræde",
+   "pos": [
+    55.929741,
+    12.301041
+   ]
+  },
+  {
+   "id": "w278",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936597,
+    12.303931
+   ]
+  },
+  {
+   "id": "w279",
+   "name": "Path by North façade view",
+   "pos": [
+    55.937089,
+    12.302528
+   ]
+  },
+  {
+   "id": "w280",
+   "name": "Fountain courtyard (Ydre Slotsgård)",
+   "pos": [
+    55.93438,
+    12.299897
+   ]
+  },
+  {
+   "id": "w281",
+   "name": "Fountain courtyard (Ydre Slotsgård)",
+   "pos": [
+    55.934046,
+    12.300777
+   ]
+  },
+  {
+   "id": "w282",
+   "name": "Fountain courtyard (Ydre Slotsgård)",
+   "pos": [
+    55.93446,
+    12.301232
+   ]
+  },
+  {
+   "id": "w283",
+   "name": "C.Wesenberg-Lund Gyden",
+   "pos": [
+    55.932026,
+    12.306437
+   ]
+  },
+  {
+   "id": "w284",
+   "name": "Path by Station",
+   "pos": [
+    55.927589,
+    12.310541
+   ]
+  },
+  {
+   "id": "w285",
+   "name": "Path by Station",
+   "pos": [
+    55.927684,
+    12.310548
+   ]
+  },
+  {
+   "id": "w286",
+   "name": "Path by Station",
+   "pos": [
+    55.928143,
+    12.310582
+   ]
+  },
+  {
+   "id": "w287",
+   "name": "Slotsgade",
+   "pos": [
+    55.929242,
+    12.30237
+   ]
+  },
+  {
+   "id": "w288",
+   "name": "Slotsgade",
+   "pos": [
+    55.929358,
+    12.301329
+   ]
+  },
+  {
+   "id": "w289",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929309,
+    12.3025
+   ]
+  },
+  {
+   "id": "w290",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929665,
+    12.302456
+   ]
+  },
+  {
+   "id": "w291",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.930808,
+    12.30421
+   ]
+  },
+  {
+   "id": "w292",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.931314,
+    12.305204
+   ]
+  },
+  {
+   "id": "w293",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932581,
+    12.305435
+   ]
+  },
+  {
+   "id": "w294",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.933659,
+    12.307158
+   ]
+  },
+  {
+   "id": "w295",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.934517,
+    12.307766
+   ]
+  },
+  {
+   "id": "w296",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.93554,
+    12.306221
+   ]
+  },
+  {
+   "id": "w297",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932797,
+    12.298976
+   ]
+  },
+  {
+   "id": "w298",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.932792,
+    12.298899
+   ]
+  },
+  {
+   "id": "w299",
+   "name": "Path by the town bridge",
+   "pos": [
+    55.932787,
+    12.298863
+   ]
+  },
+  {
+   "id": "w300",
+   "name": "Path by the town bridge",
+   "pos": [
+    55.932783,
+    12.298829
+   ]
+  },
+  {
+   "id": "w301",
+   "name": "Landscape garden by the Bath House",
+   "pos": [
+    55.939063,
+    12.301074
+   ]
+  },
+  {
+   "id": "w302",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931456,
+    12.300121
+   ]
+  },
+  {
+   "id": "w303",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929488,
+    12.303561
+   ]
+  },
+  {
+   "id": "w304",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.92921,
+    12.302855
+   ]
+  },
+  {
+   "id": "w305",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929217,
+    12.303349
+   ]
+  },
+  {
+   "id": "w306",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929208,
+    12.302578
+   ]
+  },
+  {
+   "id": "w307",
+   "name": "Path by Station",
+   "pos": [
+    55.927551,
+    12.310494
+   ]
+  },
+  {
+   "id": "w308",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934751,
+    12.299982
+   ]
+  },
+  {
+   "id": "w309",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934764,
+    12.299292
+   ]
+  },
+  {
+   "id": "w310",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934629,
+    12.299211
+   ]
+  },
+  {
+   "id": "w311",
+   "name": "Path by the Pantry",
+   "pos": [
+    55.934458,
+    12.299682
+   ]
+  },
+  {
+   "id": "w312",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929244,
+    12.307386
+   ]
+  },
+  {
+   "id": "w313",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929201,
+    12.307562
+   ]
+  },
+  {
+   "id": "w314",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929135,
+    12.307834
+   ]
+  },
+  {
+   "id": "w315",
+   "name": "Path by Station",
+   "pos": [
+    55.92912,
+    12.307895
+   ]
+  },
+  {
+   "id": "w316",
+   "name": "Path by Station",
+   "pos": [
+    55.929101,
+    12.307977
+   ]
+  },
+  {
+   "id": "w317",
+   "name": "Path by Station",
+   "pos": [
+    55.929068,
+    12.30811
+   ]
+  },
+  {
+   "id": "w318",
+   "name": "Path by Station",
+   "pos": [
+    55.929036,
+    12.308241
+   ]
+  },
+  {
+   "id": "w319",
+   "name": "Path by Station",
+   "pos": [
+    55.929008,
+    12.308356
+   ]
+  },
+  {
+   "id": "w320",
+   "name": "Path by Station",
+   "pos": [
+    55.928963,
+    12.308543
+   ]
+  },
+  {
+   "id": "w321",
+   "name": "Path by Station",
+   "pos": [
+    55.928875,
+    12.308863
+   ]
+  },
+  {
+   "id": "w322",
+   "name": "Path by Station",
+   "pos": [
+    55.928502,
+    12.308523
+   ]
+  },
+  {
+   "id": "w323",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928821,
+    12.306684
+   ]
+  },
+  {
+   "id": "w324",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928709,
+    12.307119
+   ]
+  },
+  {
+   "id": "w325",
+   "name": "Path by Station",
+   "pos": [
+    55.928595,
+    12.307565
+   ]
+  },
+  {
+   "id": "w326",
+   "name": "Path by Station",
+   "pos": [
+    55.928463,
+    12.308076
+   ]
+  },
+  {
+   "id": "w327",
+   "name": "Path by Station",
+   "pos": [
+    55.928378,
+    12.30841
+   ]
+  },
+  {
+   "id": "w328",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929671,
+    12.307499
+   ]
+  },
+  {
+   "id": "w329",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929634,
+    12.307319
+   ]
+  },
+  {
+   "id": "w330",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929648,
+    12.307192
+   ]
+  },
+  {
+   "id": "w331",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929658,
+    12.3071
+   ]
+  },
+  {
+   "id": "w332",
+   "name": "Path by Station",
+   "pos": [
+    55.929379,
+    12.308231
+   ]
+  },
+  {
+   "id": "w333",
+   "name": "Path by Station",
+   "pos": [
+    55.928663,
+    12.307741
+   ]
+  },
+  {
+   "id": "w334",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928799,
+    12.3072
+   ]
+  },
+  {
+   "id": "w335",
+   "name": "Path by Station",
+   "pos": [
+    55.928568,
+    12.308218
+   ]
+  },
+  {
+   "id": "w336",
+   "name": "Path by Station",
+   "pos": [
+    55.928587,
+    12.308108
+   ]
+  },
+  {
+   "id": "w337",
+   "name": "Path by Station",
+   "pos": [
+    55.928606,
+    12.307998
+   ]
+  },
+  {
+   "id": "w338",
+   "name": "Path by Station",
+   "pos": [
+    55.928626,
+    12.307882
+   ]
+  },
+  {
+   "id": "w339",
+   "name": "Path by Station",
+   "pos": [
+    55.928689,
+    12.307638
+   ]
+  },
+  {
+   "id": "w340",
+   "name": "Path by Station",
+   "pos": [
+    55.928697,
+    12.307605
+   ]
+  },
+  {
+   "id": "w341",
+   "name": "Path by Station",
+   "pos": [
+    55.928725,
+    12.307496
+   ]
+  },
+  {
+   "id": "w342",
+   "name": "Path by Station",
+   "pos": [
+    55.928323,
+    12.30801
+   ]
+  },
+  {
+   "id": "w343",
+   "name": "Path by Station",
+   "pos": [
+    55.92808,
+    12.308861
+   ]
+  },
+  {
+   "id": "w344",
+   "name": "Path by Station",
+   "pos": [
+    55.92815,
+    12.308212
+   ]
+  },
+  {
+   "id": "w345",
+   "name": "Path by Station",
+   "pos": [
+    55.927946,
+    12.308247
+   ]
+  },
+  {
+   "id": "w346",
+   "name": "Path by Station",
+   "pos": [
+    55.927807,
+    12.308609
+   ]
+  },
+  {
+   "id": "w347",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.92967,
+    12.303153
+   ]
+  },
+  {
+   "id": "w348",
+   "name": "Inner courtyard (Indre Slotsgård)",
+   "pos": [
+    55.934862,
+    12.301396
+   ]
+  },
+  {
+   "id": "w349",
+   "name": "Inner courtyard (Indre Slotsgård)",
+   "pos": [
+    55.93472,
+    12.301283
+   ]
+  },
+  {
+   "id": "w350",
+   "name": "Inner courtyard (Indre Slotsgård)",
+   "pos": [
+    55.934909,
+    12.300725
+   ]
+  },
+  {
+   "id": "w351",
+   "name": "Inner courtyard (Indre Slotsgård)",
+   "pos": [
+    55.93525,
+    12.301092
+   ]
+  },
+  {
+   "id": "w352",
+   "name": "Inner courtyard (Indre Slotsgård)",
+   "pos": [
+    55.935187,
+    12.301282
+   ]
+  },
+  {
+   "id": "w353",
+   "name": "Inner courtyard (Indre Slotsgård)",
+   "pos": [
+    55.935061,
+    12.30165
+   ]
+  },
+  {
+   "id": "w354",
+   "name": "Path by the town bridge",
+   "pos": [
+    55.933004,
+    12.298739
+   ]
+  },
+  {
+   "id": "w355",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.933084,
+    12.298805
+   ]
+  },
+  {
+   "id": "w356",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.93292,
+    12.298944
+   ]
+  },
+  {
+   "id": "w357",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.933136,
+    12.298735
+   ]
+  },
+  {
+   "id": "w358",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.933144,
+    12.298708
+   ]
+  },
+  {
+   "id": "w359",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.933152,
+    12.298838
+   ]
+  },
+  {
+   "id": "w360",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931401,
+    12.298518
+   ]
+  },
+  {
+   "id": "w361",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.937263,
+    12.299859
+   ]
+  },
+  {
+   "id": "w362",
+   "name": "Path by the Bath House",
+   "pos": [
+    55.937524,
+    12.298837
+   ]
+  },
+  {
+   "id": "w363",
+   "name": "Path by Station",
+   "pos": [
+    55.92896,
+    12.308313
+   ]
+  },
+  {
+   "id": "w364",
+   "name": "Path by Station",
+   "pos": [
+    55.928916,
+    12.308503
+   ]
+  },
+  {
+   "id": "w365",
+   "name": "Path by Station",
+   "pos": [
+    55.928936,
+    12.308419
+   ]
+  },
+  {
+   "id": "w366",
+   "name": "Path by Station",
+   "pos": [
+    55.929169,
+    12.307935
+   ]
+  },
+  {
+   "id": "w367",
+   "name": "Path by Station",
+   "pos": [
+    55.929407,
+    12.308129
+   ]
+  },
+  {
+   "id": "w368",
+   "name": "Path by Station",
+   "pos": [
+    55.929198,
+    12.30783
+   ]
+  },
+  {
+   "id": "w369",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.92943,
+    12.308042
+   ]
+  },
+  {
+   "id": "w370",
+   "name": "Path by Station",
+   "pos": [
+    55.929281,
+    12.308596
+   ]
+  },
+  {
+   "id": "w371",
+   "name": "Path by Station",
+   "pos": [
+    55.929058,
+    12.3084
+   ]
+  },
+  {
+   "id": "w372",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928659,
+    12.307082
+   ]
+  },
+  {
+   "id": "w373",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928598,
+    12.307037
+   ]
+  },
+  {
+   "id": "w374",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928427,
+    12.306911
+   ]
+  },
+  {
+   "id": "w375",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928704,
+    12.30659
+   ]
+  },
+  {
+   "id": "w376",
+   "name": "Path by Station",
+   "pos": [
+    55.928491,
+    12.307486
+   ]
+  },
+  {
+   "id": "w377",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928767,
+    12.306641
+   ]
+  },
+  {
+   "id": "w378",
+   "name": "Path by Station",
+   "pos": [
+    55.928321,
+    12.307355
+   ]
+  },
+  {
+   "id": "w379",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929618,
+    12.307824
+   ]
+  },
+  {
+   "id": "w380",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929761,
+    12.307911
+   ]
+  },
+  {
+   "id": "w381",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929735,
+    12.308033
+   ]
+  },
+  {
+   "id": "w382",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929595,
+    12.307948
+   ]
+  },
+  {
+   "id": "w383",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929635,
+    12.307731
+   ]
+  },
+  {
+   "id": "w384",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929642,
+    12.307693
+   ]
+  },
+  {
+   "id": "w385",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929657,
+    12.307613
+   ]
+  },
+  {
+   "id": "w386",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929678,
+    12.307442
+   ]
+  },
+  {
+   "id": "w387",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929692,
+    12.307325
+   ]
+  },
+  {
+   "id": "w388",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929705,
+    12.307213
+   ]
+  },
+  {
+   "id": "w389",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929715,
+    12.307134
+   ]
+  },
+  {
+   "id": "w390",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929887,
+    12.307322
+   ]
+  },
+  {
+   "id": "w391",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929865,
+    12.307428
+   ]
+  },
+  {
+   "id": "w392",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.92984,
+    12.307544
+   ]
+  },
+  {
+   "id": "w393",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929806,
+    12.307702
+   ]
+  },
+  {
+   "id": "w394",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929702,
+    12.307773
+   ]
+  },
+  {
+   "id": "w395",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.92971,
+    12.307735
+   ]
+  },
+  {
+   "id": "w396",
+   "name": "Path by Station",
+   "pos": [
+    55.928315,
+    12.307381
+   ]
+  },
+  {
+   "id": "w397",
+   "name": "Path by Station",
+   "pos": [
+    55.928471,
+    12.306724
+   ]
+  },
+  {
+   "id": "w398",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929407,
+    12.30707
+   ]
+  },
+  {
+   "id": "w399",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.92939,
+    12.307166
+   ]
+  },
+  {
+   "id": "w400",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.928536,
+    12.306453
+   ]
+  },
+  {
+   "id": "w401",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929429,
+    12.306927
+   ]
+  },
+  {
+   "id": "w402",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929231,
+    12.303953
+   ]
+  },
+  {
+   "id": "w403",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929857,
+    12.30285
+   ]
+  },
+  {
+   "id": "w404",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929981,
+    12.30265
+   ]
+  },
+  {
+   "id": "w405",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.930032,
+    12.302462
+   ]
+  },
+  {
+   "id": "w406",
+   "name": "Path by Lake view",
+   "pos": [
+    55.931954,
+    12.300978
+   ]
+  },
+  {
+   "id": "w407",
+   "name": "Path by Lake view",
+   "pos": [
+    55.932152,
+    12.300667
+   ]
+  },
+  {
+   "id": "w408",
+   "name": "Slotsgade",
+   "pos": [
+    55.930111,
+    12.299928
+   ]
+  },
+  {
+   "id": "w409",
+   "name": "Slotsgade",
+   "pos": [
+    55.931593,
+    12.298991
+   ]
+  },
+  {
+   "id": "w410",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.939624,
+    12.30524
+   ]
+  },
+  {
+   "id": "w411",
+   "name": "Path by Cascade",
+   "pos": [
+    55.937949,
+    12.305703
+   ]
+  },
+  {
+   "id": "w412",
+   "name": "Path by Garden top view",
+   "pos": [
+    55.939656,
+    12.305145
+   ]
+  },
+  {
+   "id": "w413",
+   "name": "Path by Lake view",
+   "pos": [
+    55.932118,
+    12.300327
+   ]
+  },
+  {
+   "id": "w414",
+   "name": "Path by Lake view",
+   "pos": [
+    55.931777,
+    12.300457
+   ]
+  },
+  {
+   "id": "w415",
+   "name": "Castle Lake path (Slotssøstien)",
+   "pos": [
+    55.93001,
+    12.30233
+   ]
+  },
+  {
+   "id": "w416",
+   "name": "Path by Station",
+   "pos": [
+    55.926752,
+    12.310712
+   ]
+  },
+  {
+   "id": "w417",
+   "name": "Slotsgade",
+   "pos": [
+    55.929206,
+    12.302372
+   ]
+  },
+  {
+   "id": "w418",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936946,
+    12.304607
+   ]
+  },
+  {
+   "id": "w419",
+   "name": "Path by North façade view",
+   "pos": [
+    55.936992,
+    12.304659
+   ]
+  },
+  {
+   "id": "w420",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940454,
+    12.306317
+   ]
+  },
+  {
+   "id": "w421",
+   "name": "Path by Café Havehuset",
+   "pos": [
+    55.940388,
+    12.306246
+   ]
+  },
+  {
+   "id": "w422",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929333,
+    12.303965
+   ]
+  },
+  {
+   "id": "w423",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929299,
+    12.303961
+   ]
+  },
+  {
+   "id": "w424",
+   "name": "The market square (Torvet)",
+   "pos": [
+    55.929328,
+    12.302365
+   ]
+  },
+  {
+   "id": "w425",
+   "name": "Slotsarkaderne",
+   "pos": [
+    55.931203,
+    12.298979
+   ]
+  },
+  {
+   "id": "w426",
+   "name": "Slotsarkaderne",
+   "pos": [
+    55.93116,
+    12.298382
+   ]
+  },
+  {
+   "id": "w427",
+   "name": "Slotsarkaderne",
+   "pos": [
+    55.9312,
+    12.298604
+   ]
+  },
+  {
+   "id": "w428",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931388,
+    12.29892
+   ]
+  },
+  {
+   "id": "w429",
+   "name": "Path by Slotsgade",
+   "pos": [
+    55.931662,
+    12.298849
+   ]
+  },
+  {
+   "id": "w430",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.929625,
+    12.300838
+   ]
+  },
+  {
+   "id": "w431",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929596,
+    12.30089
+   ]
+  },
+  {
+   "id": "w432",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929435,
+    12.301263
+   ]
+  },
+  {
+   "id": "w433",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.931114,
+    12.306249
+   ]
+  },
+  {
+   "id": "w434",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.930938,
+    12.305623
+   ]
+  },
+  {
+   "id": "w435",
+   "name": "Path by Lake from Torvet",
+   "pos": [
+    55.930099,
+    12.303797
+   ]
+  },
+  {
+   "id": "w436",
+   "name": "Path by the market square (Torvet)",
+   "pos": [
+    55.929285,
+    12.304348
+   ]
+  },
+  {
+   "id": "w437",
+   "name": "Path by Queen's Island",
+   "pos": [
+    55.937148,
+    12.300571
+   ]
+  }
+ ],
+ "paths": [
+  [
+   "w1",
+   "w2",
+   0.25,
+   "Søndre Jernbanevej",
+   null
+  ],
+  [
+   "w1",
+   "w3",
+   0.2,
+   "Østergade",
+   null
+  ],
+  [
+   "w4",
+   "w5",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w6",
+   "w7",
+   0.25,
+   "Nordre Jernbanevej",
+   null
+  ],
+  [
+   "w7",
+   "w8",
+   0.25,
+   "Nordre Jernbanevej",
+   null
+  ],
+  [
+   "w9",
+   "w10",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w10",
+   "w11",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w12",
+   "w13",
+   0.2,
+   "Vibekevej",
+   null
+  ],
+  [
+   "w13",
+   "w14",
+   0.2,
+   "Vibekevej",
+   null
+  ],
+  [
+   "w15",
+   "w16",
+   0.25,
+   "Søndre Jernbanevej",
+   null
+  ],
+  [
+   "w16",
+   "w17",
+   0.25,
+   "Søndre Jernbanevej",
+   null
+  ],
+  [
+   "w17",
+   "w1",
+   0.25,
+   "Søndre Jernbanevej",
+   null
+  ],
+  [
+   "w3",
+   "w15",
+   0.2,
+   "Kannikegade",
+   null
+  ],
+  [
+   "w18",
+   "w19",
+   0.2,
+   "Møntportvejen",
+   null
+  ],
+  [
+   "w20",
+   "w21",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w9",
+   "w22",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w22",
+   "w20",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w23",
+   "w24",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w24",
+   "w25",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w19",
+   "w26",
+   0.2,
+   "Rendelæggerbakken",
+   null
+  ],
+  [
+   "w27",
+   "w28",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w28",
+   "w29",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w29",
+   "w30",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w30",
+   "w12",
+   0.25,
+   "Søndre Jernbanevej",
+   null
+  ],
+  [
+   "w31",
+   "w32",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w33",
+   "w34",
+   0.4,
+   "Møntportvejen",
+   null
+  ],
+  [
+   "w34",
+   "w35",
+   0.4,
+   "Møntportvejen",
+   null
+  ],
+  [
+   "w36",
+   "w37",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w37",
+   "w11",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w38",
+   "w39",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w39",
+   "w40",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w40",
+   "w17",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w41",
+   "w42",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w27",
+   "w43",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w43",
+   "w12",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w44",
+   "w45",
+   0.2,
+   "Rendelæggerbakken",
+   null
+  ],
+  [
+   "w45",
+   "w46",
+   0.2,
+   "Rendelæggerbakken",
+   null
+  ],
+  [
+   "w46",
+   "w47",
+   0.2,
+   "Rendelæggerbakken",
+   null
+  ],
+  [
+   "w26",
+   "w48",
+   0.2,
+   "Rendelæggerbakken",
+   null
+  ],
+  [
+   "w48",
+   "w44",
+   0.2,
+   "Rendelæggerbakken",
+   null
+  ],
+  [
+   "w32",
+   "w49",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w49",
+   "w50",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w50",
+   "w51",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w51",
+   "w32",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w52",
+   "w53",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w53",
+   "w6",
+   0.25,
+   "Nordre Jernbanevej",
+   null
+  ],
+  [
+   "w54",
+   "w55",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w55",
+   "w56",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w56",
+   "w57",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w57",
+   "w23",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w23",
+   "w58",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w58",
+   "w54",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w56",
+   "w59",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w12",
+   "w6",
+   0.25,
+   "Søndre Jernbanevej",
+   null
+  ],
+  [
+   "w5",
+   "w60",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w60",
+   "w52",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w61",
+   "w62",
+   0.2,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w62",
+   "w63",
+   0.2,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w63",
+   "w64",
+   0.2,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w59",
+   "w33",
+   0.2,
+   "Frederiksborg Slot",
+   null
+  ],
+  [
+   "w21",
+   "w65",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w65",
+   "w54",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w66",
+   "w67",
+   0.2,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w14",
+   "w68",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w68",
+   "w69",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w13",
+   "w70",
+   0.2,
+   "Vibekevej",
+   null
+  ],
+  [
+   "w70",
+   "w71",
+   0.2,
+   "Vibekevej",
+   null
+  ],
+  [
+   "w72",
+   "w73",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w73",
+   "w74",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w74",
+   "w75",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w76",
+   "w77",
+   0.2,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w77",
+   "w78",
+   0.2,
+   "Østergade",
+   null
+  ],
+  [
+   "w79",
+   "w80",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w80",
+   "w61",
+   0.2,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w61",
+   "w64",
+   0.2,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w64",
+   "w36",
+   0.2,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w81",
+   "w82",
+   0.2,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w83",
+   "w81",
+   0.2,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w25",
+   "w84",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w85",
+   "w86",
+   0.2,
+   "Cecilie Lillemors Stræde",
+   null
+  ],
+  [
+   "w87",
+   "w88",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w89",
+   "w90",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w86",
+   "w91",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w92",
+   "w93",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w93",
+   "w94",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w52",
+   "w41",
+   0.2,
+   "Path past Station",
+   null
+  ],
+  [
+   "w78",
+   "w95",
+   0.2,
+   "Helsingørsgade",
+   null
+  ],
+  [
+   "w3",
+   "w72",
+   0.2,
+   "Østergade",
+   null
+  ],
+  [
+   "w72",
+   "w31",
+   0.2,
+   "Østergade",
+   null
+  ],
+  [
+   "w31",
+   "w77",
+   0.2,
+   "Østergade",
+   null
+  ],
+  [
+   "w96",
+   "w15",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w97",
+   "w98",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w98",
+   "w99",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w99",
+   "w100",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w100",
+   "w101",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w101",
+   "w102",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w102",
+   "w103",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w104",
+   "w105",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w105",
+   "w106",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w106",
+   "w107",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w107",
+   "w104",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w104",
+   "w33",
+   0.9,
+   "Møntportvejen",
+   null
+  ],
+  [
+   "w108",
+   "w109",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w109",
+   "w110",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w110",
+   "w111",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w111",
+   "w112",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w14",
+   "w113",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w113",
+   "w2",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w114",
+   "w115",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w115",
+   "w116",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w116",
+   "w117",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w26",
+   "w118",
+   0.9,
+   "Path past Batzkes Bakke",
+   null
+  ],
+  [
+   "w118",
+   "w119",
+   0.9,
+   "Path past Batzkes Bakke",
+   null
+  ],
+  [
+   "w78",
+   "w120",
+   0.25,
+   "Nordre Jernbanevej",
+   null
+  ],
+  [
+   "w120",
+   "w121",
+   0.4,
+   "Helsingørsgade",
+   null
+  ],
+  [
+   "w121",
+   "w83",
+   0.4,
+   "Helsingørsgade",
+   null
+  ],
+  [
+   "w83",
+   "w122",
+   0.4,
+   "Helsingørsgade",
+   null
+  ],
+  [
+   "w123",
+   "w124",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w124",
+   "w125",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w126",
+   "w127",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w127",
+   "w128",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w128",
+   "w126",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w129",
+   "w130",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w130",
+   "w131",
+   0.4,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w132",
+   "w131",
+   0.85,
+   "Landscape garden by the Bath House",
+   null
+  ],
+  [
+   "w131",
+   "w133",
+   0.4,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w133",
+   "w134",
+   0.4,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w44",
+   "w129",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w129",
+   "w132",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w132",
+   "w135",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w135",
+   "w136",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w132",
+   "w137",
+   0.85,
+   "Landscape garden by the Bath House",
+   null
+  ],
+  [
+   "w137",
+   "w136",
+   0.85,
+   "Landscape garden by the Bath House",
+   null
+  ],
+  [
+   "w136",
+   "w138",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w138",
+   "w126",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w139",
+   "w140",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w140",
+   "w103",
+   0.9,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w19",
+   "w141",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w141",
+   "w142",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w142",
+   "w143",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w143",
+   "w144",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w144",
+   "w145",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w146",
+   "w147",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w147",
+   "w148",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w148",
+   "w149",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w149",
+   "w150",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w150",
+   "w151",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w151",
+   "w152",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w152",
+   "w153",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w154",
+   "w155",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w155",
+   "w156",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w148",
+   "w157",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w157",
+   "w47",
+   0.4,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w146",
+   "w158",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w158",
+   "w159",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w159",
+   "w160",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w160",
+   "w161",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w161",
+   "w162",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w162",
+   "w163",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w48",
+   "w164",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w164",
+   "w165",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w165",
+   "w166",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w166",
+   "w167",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w167",
+   "w168",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w165",
+   "w169",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w169",
+   "w170",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w170",
+   "w167",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w171",
+   "w172",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w172",
+   "w173",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w166",
+   "w173",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w168",
+   "w174",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w174",
+   "w171",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w171",
+   "w175",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w175",
+   "w156",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w175",
+   "w176",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w176",
+   "w177",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w177",
+   "w174",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w178",
+   "w179",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w43",
+   "w180",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w180",
+   "w181",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w181",
+   "w60",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w182",
+   "w183",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w183",
+   "w5",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w184",
+   "w185",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w186",
+   "w187",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w188",
+   "w189",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w190",
+   "w191",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w184",
+   "w192",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w192",
+   "w193",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w193",
+   "w190",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w190",
+   "w194",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w194",
+   "w195",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w195",
+   "w196",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w196",
+   "w188",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w188",
+   "w197",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w197",
+   "w198",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w198",
+   "w184",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w195",
+   "w199",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w194",
+   "w200",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w201",
+   "w202",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w202",
+   "w203",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w203",
+   "w204",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w204",
+   "w186",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w186",
+   "w205",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w205",
+   "w206",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w206",
+   "w207",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w207",
+   "w208",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w208",
+   "w201",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w192",
+   "w209",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w210",
+   "w187",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w187",
+   "w211",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w211",
+   "w212",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w212",
+   "w213",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w213",
+   "w214",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w214",
+   "w215",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w215",
+   "w216",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w216",
+   "w210",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w189",
+   "w217",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w217",
+   "w185",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w185",
+   "w209",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w209",
+   "w191",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w191",
+   "w200",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w200",
+   "w199",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w199",
+   "w218",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w218",
+   "w189",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w198",
+   "w217",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w204",
+   "w210",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w201",
+   "w215",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w208",
+   "w214",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w205",
+   "w211",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w202",
+   "w216",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w207",
+   "w213",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w219",
+   "w220",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w221",
+   "w222",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w222",
+   "w223",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w224",
+   "w225",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w225",
+   "w226",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w226",
+   "w227",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w227",
+   "w228",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w228",
+   "w229",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w229",
+   "w230",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w230",
+   "w231",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w231",
+   "w224",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w232",
+   "w233",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w234",
+   "w235",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w196",
+   "w218",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w236",
+   "w229",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w237",
+   "w238",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w239",
+   "w230",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w240",
+   "w241",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w242",
+   "w243",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w164",
+   "w244",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w244",
+   "w245",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w245",
+   "w246",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w246",
+   "w247",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w247",
+   "w163",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w163",
+   "w248",
+   0.4,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w248",
+   "w146",
+   0.4,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w146",
+   "w152",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w203",
+   "w245",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w249",
+   "w228",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w250",
+   "w224",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w251",
+   "w227",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w252",
+   "w231",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w250",
+   "w253",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w253",
+   "w254",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w254",
+   "w255",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w255",
+   "w251",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w251",
+   "w249",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w249",
+   "w236",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w236",
+   "w256",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w256",
+   "w239",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w239",
+   "w252",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w252",
+   "w250",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w255",
+   "w226",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w254",
+   "w225",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w220",
+   "w235",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w235",
+   "w223",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w223",
+   "w233",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w233",
+   "w257",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w257",
+   "w238",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w238",
+   "w241",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w241",
+   "w243",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w243",
+   "w220",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w232",
+   "w258",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w258",
+   "w237",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w237",
+   "w240",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w240",
+   "w259",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w259",
+   "w242",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w242",
+   "w219",
+   0.9,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w219",
+   "w234",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w234",
+   "w222",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w222",
+   "w221",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w221",
+   "w232",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w260",
+   "w261",
+   0.4,
+   "Path past the market square (Torvet)",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w159",
+   "w262",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w262",
+   "w153",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w193",
+   "w263",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w207",
+   "w264",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w264",
+   "w197",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w259",
+   "w244",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w156",
+   "w265",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w265",
+   "w266",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w266",
+   "w263",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w263",
+   "w153",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w161",
+   "w267",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w267",
+   "w246",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w153",
+   "w268",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w268",
+   "w269",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w270",
+   "w271",
+   0.4,
+   "Path past Batzkes Bakke",
+   null
+  ],
+  [
+   "w271",
+   "w154",
+   0.4,
+   "Path past Batzkes Bakke",
+   null
+  ],
+  [
+   "w154",
+   "w272",
+   0.4,
+   "Path past Batzkes Bakke",
+   null
+  ],
+  [
+   "w272",
+   "w119",
+   0.4,
+   "Path past Batzkes Bakke",
+   null
+  ],
+  [
+   "w256",
+   "w266",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w264",
+   "w273",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w273",
+   "w160",
+   0.95,
+   "Baroque Garden, up the central axis",
+   null
+  ],
+  [
+   "w270",
+   "w274",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w274",
+   "w275",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w275",
+   "w265",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w276",
+   "w277",
+   0.4,
+   "Murer-Tonnys Stræde",
+   null
+  ],
+  [
+   "w277",
+   "w102",
+   0.4,
+   "Murer-Tonnys Stræde",
+   null
+  ],
+  [
+   "w172",
+   "w278",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w278",
+   "w156",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w173",
+   "w279",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w279",
+   "w164",
+   0.9,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w280",
+   "w21",
+   0.7,
+   "Fountain courtyard (Ydre Slotsgård)",
+   null
+  ],
+  [
+   "w21",
+   "w281",
+   0.7,
+   "Fountain courtyard (Ydre Slotsgård)",
+   null
+  ],
+  [
+   "w281",
+   "w282",
+   0.7,
+   "Fountain courtyard (Ydre Slotsgård)",
+   null
+  ],
+  [
+   "w282",
+   "w24",
+   0.7,
+   "Fountain courtyard (Ydre Slotsgård)",
+   null
+  ],
+  [
+   "w24",
+   "w59",
+   0.7,
+   "Fountain courtyard (Ydre Slotsgård)",
+   null
+  ],
+  [
+   "w59",
+   "w280",
+   0.7,
+   "Fountain courtyard (Ydre Slotsgård)",
+   null
+  ],
+  [
+   "w179",
+   "w283",
+   0.4,
+   "C.Wesenberg-Lund Gyden",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w283",
+   "w95",
+   0.4,
+   "C.Wesenberg-Lund Gyden",
+   null
+  ],
+  [
+   "w284",
+   "w285",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w285",
+   "w286",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w286",
+   "w42",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w5",
+   "w41",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w41",
+   "w284",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w287",
+   "w288",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w288",
+   "w276",
+   0.4,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w289",
+   "w290",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w290",
+   "w67",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w289",
+   "w112",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w94",
+   "w291",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w291",
+   "w292",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w292",
+   "w178",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w178",
+   "w293",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w293",
+   "w294",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w294",
+   "w295",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w295",
+   "w296",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w296",
+   "w119",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w297",
+   "w298",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w299",
+   "w300",
+   0.9,
+   "Path past the town bridge",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w137",
+   "w301",
+   0.85,
+   "Landscape garden by the Bath House",
+   null
+  ],
+  [
+   "w97",
+   "w302",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w302",
+   "w80",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w260",
+   "w303",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w110",
+   "w304",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w305",
+   "w38",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w109",
+   "w305",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w111",
+   "w306",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w7",
+   "w307",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w284",
+   "w307",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w307",
+   "w53",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w308",
+   "w309",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w309",
+   "w310",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w310",
+   "w311",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w311",
+   "w280",
+   0.9,
+   "Path past Chancellery",
+   null
+  ],
+  [
+   "w312",
+   "w75",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w75",
+   "w312",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w312",
+   "w313",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w313",
+   "w314",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w314",
+   "w315",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w315",
+   "w316",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w316",
+   "w317",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w317",
+   "w318",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w318",
+   "w319",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w319",
+   "w320",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w320",
+   "w321",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w321",
+   "w322",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w323",
+   "w324",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w324",
+   "w325",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w325",
+   "w326",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w326",
+   "w327",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w327",
+   "w322",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w328",
+   "w329",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w329",
+   "w330",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w330",
+   "w331",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w331",
+   "w76",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w332",
+   "w317",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w317",
+   "w333",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w324",
+   "w334",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w334",
+   "w313",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w322",
+   "w335",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w335",
+   "w336",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w336",
+   "w337",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w337",
+   "w338",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w338",
+   "w333",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w333",
+   "w339",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w339",
+   "w340",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w340",
+   "w341",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w341",
+   "w334",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w68",
+   "w342",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w342",
+   "w326",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w71",
+   "w343",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w343",
+   "w344",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w344",
+   "w345",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w345",
+   "w346",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w346",
+   "w70",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w108",
+   "w303",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w303",
+   "w347",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w348",
+   "w349",
+   0.7,
+   "Inner courtyard (Indre Slotsgård)",
+   null
+  ],
+  [
+   "w349",
+   "w350",
+   0.7,
+   "Inner courtyard (Indre Slotsgård)",
+   null
+  ],
+  [
+   "w350",
+   "w351",
+   0.7,
+   "Inner courtyard (Indre Slotsgård)",
+   null
+  ],
+  [
+   "w351",
+   "w352",
+   0.7,
+   "Inner courtyard (Indre Slotsgård)",
+   null
+  ],
+  [
+   "w352",
+   "w84",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w84",
+   "w353",
+   0.7,
+   "Inner courtyard (Indre Slotsgård)",
+   null
+  ],
+  [
+   "w353",
+   "w348",
+   0.7,
+   "Inner courtyard (Indre Slotsgård)",
+   null
+  ],
+  [
+   "w280",
+   "w55",
+   0.9,
+   "Path past Chancellery",
+   null
+  ],
+  [
+   "w33",
+   "w308",
+   0.4,
+   "Møntportvejen",
+   null
+  ],
+  [
+   "w308",
+   "w311",
+   0.9,
+   "Path past the Pantry",
+   null
+  ],
+  [
+   "w35",
+   "w18",
+   0.4,
+   "Møntportvejen",
+   null
+  ],
+  [
+   "w11",
+   "w354",
+   0.9,
+   "Path past the town bridge",
+   null
+  ],
+  [
+   "w354",
+   "w299",
+   0.9,
+   "Path past the town bridge",
+   null
+  ],
+  [
+   "w299",
+   "w298",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w298",
+   "w355",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w355",
+   "w356",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w357",
+   "w358",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w358",
+   "w9",
+   0.7,
+   "Through the castle gates",
+   null
+  ],
+  [
+   "w359",
+   "w357",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w125",
+   "w360",
+   0.4,
+   "Path past Slotsgade",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w145",
+   "w361",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w361",
+   "w362",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w362",
+   "w134",
+   0.9,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w316",
+   "w340",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w314",
+   "w341",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w318",
+   "w338",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w319",
+   "w363",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w363",
+   "w337",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w320",
+   "w364",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w364",
+   "w335",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w364",
+   "w365",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w365",
+   "w363",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w365",
+   "w336",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w315",
+   "w366",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w366",
+   "w367",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w366",
+   "w332",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w366",
+   "w368",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w368",
+   "w369",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w368",
+   "w369",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w369",
+   "w367",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w367",
+   "w332",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w370",
+   "w371",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w319",
+   "w371",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w371",
+   "w370",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w318",
+   "w370",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w324",
+   "w372",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w372",
+   "w373",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w373",
+   "w374",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w375",
+   "w373",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w373",
+   "w376",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w377",
+   "w372",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w378",
+   "w376",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w376",
+   "w325",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w325",
+   "w339",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w379",
+   "w380",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w381",
+   "w382",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w382",
+   "w379",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w379",
+   "w383",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w383",
+   "w384",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w384",
+   "w385",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w385",
+   "w328",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w328",
+   "w386",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w386",
+   "w387",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w387",
+   "w388",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w388",
+   "w389",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w331",
+   "w389",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w389",
+   "w390",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w390",
+   "w391",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w391",
+   "w392",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w392",
+   "w393",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w393",
+   "w380",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w380",
+   "w381",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w388",
+   "w390",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w387",
+   "w391",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w386",
+   "w392",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w385",
+   "w393",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w383",
+   "w394",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w394",
+   "w395",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w395",
+   "w384",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w394",
+   "w395",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w381",
+   "w382",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w396",
+   "w397",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w344",
+   "w342",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w343",
+   "w346",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w330",
+   "w398",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w329",
+   "w399",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w399",
+   "w74",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w74",
+   "w323",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w323",
+   "w377",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w377",
+   "w375",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w375",
+   "w400",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w400",
+   "w397",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w397",
+   "w374",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w374",
+   "w378",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w378",
+   "w396",
+   0.5,
+   "Path past Station",
+   null
+  ],
+  [
+   "w396",
+   "w69",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w76",
+   "w401",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w73",
+   "w401",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w401",
+   "w398",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w398",
+   "w399",
+   0.5,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w130",
+   "w134",
+   0.4,
+   "Path past the Bath House",
+   null
+  ],
+  [
+   "w108",
+   "w402",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w402",
+   "w96",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w347",
+   "w403",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w403",
+   "w404",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w404",
+   "w405",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w122",
+   "w347",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w347",
+   "w289",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w406",
+   "w407",
+   0.4,
+   "Path past Lake view",
+   null
+  ],
+  [
+   "w407",
+   "w116",
+   0.9,
+   "Path past Lake view",
+   null
+  ],
+  [
+   "w258",
+   "w257",
+   0.9,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w276",
+   "w89",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w89",
+   "w408",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w408",
+   "w88",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w88",
+   "w91",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w91",
+   "w123",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w123",
+   "w409",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w409",
+   "w36",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w67",
+   "w405",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w410",
+   "w247",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w212",
+   "w206",
+   0.9,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w270",
+   "w269",
+   0.4,
+   "Path past Monograms",
+   null
+  ],
+  [
+   "w269",
+   "w411",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w411",
+   "w263",
+   0.4,
+   "Path past Cascade",
+   null
+  ],
+  [
+   "w45",
+   "w412",
+   0.4,
+   "Path past Garden top view",
+   null
+  ],
+  [
+   "w412",
+   "w410",
+   0.4,
+   "Path past Garden top view",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w82",
+   "w291",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w407",
+   "w413",
+   0.4,
+   "Path past Lake view",
+   null
+  ],
+  [
+   "w413",
+   "w414",
+   0.4,
+   "Path past Lake view",
+   null
+  ],
+  [
+   "w289",
+   "w287",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w100",
+   "w85",
+   0.4,
+   "Cecilie Lillemors Stræde",
+   null
+  ],
+  [
+   "w79",
+   "w414",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w414",
+   "w406",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w406",
+   "w114",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w117",
+   "w297",
+   0.9,
+   "Slotssøstien",
+   null
+  ],
+  [
+   "w297",
+   "w356",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w356",
+   "w359",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w290",
+   "w403",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w405",
+   "w139",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w139",
+   "w92",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w103",
+   "w415",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w415",
+   "w405",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w112",
+   "w287",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w27",
+   "w416",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w416",
+   "w182",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w27",
+   "w30",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w288",
+   "w417",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w418",
+   "w419",
+   0.4,
+   "Path past North façade view",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w155",
+   "w418",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w419",
+   "w274",
+   0.4,
+   "Path past North façade view",
+   null
+  ],
+  [
+   "w114",
+   "w97",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w300",
+   "w37",
+   0.9,
+   "Path past the town bridge",
+   null
+  ],
+  [
+   "w354",
+   "w358",
+   0.9,
+   "Path past the town bridge",
+   null
+  ],
+  [
+   "w157",
+   "w420",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w420",
+   "w421",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w46",
+   "w421",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w421",
+   "w147",
+   0.9,
+   "Path past Café Havehuset",
+   null
+  ],
+  [
+   "w261",
+   "w422",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w422",
+   "w423",
+   0.4,
+   "Path past the market square (Torvet)",
+   null,
+   {
+    "steps": true
+   }
+  ],
+  [
+   "w423",
+   "w402",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w115",
+   "w406",
+   0.9,
+   "Path past Lake view",
+   null
+  ],
+  [
+   "w424",
+   "w287",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w287",
+   "w417",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w408",
+   "w425",
+   0.4,
+   "Slotsarkaderne",
+   null
+  ],
+  [
+   "w425",
+   "w426",
+   0.4,
+   "Slotsarkaderne",
+   null
+  ],
+  [
+   "w426",
+   "w427",
+   0.4,
+   "Slotsarkaderne",
+   null
+  ],
+  [
+   "w427",
+   "w360",
+   0.4,
+   "Slotsarkaderne",
+   null
+  ],
+  [
+   "w360",
+   "w428",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w428",
+   "w429",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w429",
+   "w409",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w409",
+   "w86",
+   0.4,
+   "Path past Slotsgade",
+   null
+  ],
+  [
+   "w86",
+   "w87",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w87",
+   "w90",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w90",
+   "w430",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w430",
+   "w277",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w277",
+   "w431",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w431",
+   "w432",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w432",
+   "w424",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w122",
+   "w120",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w120",
+   "w433",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w433",
+   "w434",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w434",
+   "w81",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w81",
+   "w435",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w435",
+   "w122",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w417",
+   "w306",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w306",
+   "w304",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w304",
+   "w305",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w305",
+   "w96",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w96",
+   "w436",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w436",
+   "w423",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w423",
+   "w260",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w260",
+   "w122",
+   0.4,
+   "Path past the market square (Torvet)",
+   null
+  ],
+  [
+   "w122",
+   "w93",
+   0.4,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w93",
+   "w140",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w140",
+   "w415",
+   0.9,
+   "Castle Lake path (Slotssøstien)",
+   null
+  ],
+  [
+   "w415",
+   "w66",
+   0.9,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w66",
+   "w424",
+   0.9,
+   "Path past Lake from Torvet",
+   null
+  ],
+  [
+   "w424",
+   "w287",
+   0.5,
+   "The market square (Torvet)",
+   null
+  ],
+  [
+   "w287",
+   "w417",
+   0.45,
+   "Slotsgade",
+   null
+  ],
+  [
+   "w145",
+   "w437",
+   0.9,
+   "Path past Queen's Island",
+   null
+  ],
+  [
+   "w437",
+   "w130",
+   0.9,
+   "Path past Queen's Island",
+   null
+  ],
+  [
+   "w8",
+   "w285",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w53",
+   "w180",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "w42",
+   "w4",
+   0.4,
+   "Path past Station",
+   null
+  ],
+  [
+   "station",
+   "w182",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "intro",
+   "w22",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "torvet",
+   "w404",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "lakeview",
+   "w117",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "trolle",
+   "w20",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "neptune",
+   "w57",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "chancellery",
+   "w65",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "courtyard",
+   "w25",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "pantry",
+   "w34",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "rabarber",
+   "w35",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "toilets",
+   "w348",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "entrance",
+   "w352",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "northview",
+   "w168",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "monograms",
+   "w170",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "cascade",
+   "w253",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "gardentop",
+   "w273",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "havehuset",
+   "w420",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "bathhouse",
+   "w301",
+   0.3,
+   "",
+   null
+  ],
+  [
+   "entrance",
+   "rose",
+   0.3,
+   "Into the museum",
+   "castle"
+  ],
+  [
+   "rose",
+   "cellar",
+   0,
+   "Down the spiral stairs to the wine cellar",
+   "castle",
+   {
+    "steps": true
+   }
+  ],
+  [
+   "rose",
+   "chapel",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "chapel",
+   "oratory",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "chapel",
+   "orders",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "chapel",
+   "greathall",
+   0,
+   "Up to the Great Hall (last ten steps on foot)",
+   "castle"
+  ],
+  [
+   "rose",
+   "renaissance",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "renaissance",
+   "passage",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "passage",
+   "audience",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "renaissance",
+   "pink",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "pink",
+   "sphere",
+   0,
+   "",
+   "castle"
+  ],
+  [
+   "sphere",
+   "modern",
+   0,
+   "Up to the third floor",
+   "castle"
+  ],
+  [
+   "rose",
+   "snowqueen",
+   0,
+   "",
+   "castle"
+  ]
+ ],
+ "stops": [
+  {
+   "id": "station",
+   "name": "Hillerød Station",
+   "short": "Station",
+   "kind": "facility",
+   "pos": [
+    55.92694,
+    12.31083
+   ],
+   "approx": false,
+   "date": 1864,
+   "era": "rebuild",
+   "dwell": 0,
+   "wow": 0,
+   "facilities": [],
+   "look": "S-train line A terminus from Copenhagen. Leave by the front of the station; the castle is about 15 minutes’ walk north-west.",
+   "note": "Start and end of the day. Bus 301 or 302 runs from the station to near the castle if legs are tired (operator’s practical information).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "intro",
+   "name": "Frederiksborg in brief",
+   "short": "Introduction",
+   "kind": "intro",
+   "pos": [
+    55.93334,
+    12.29874
+   ],
+   "approx": true,
+   "date": 1275,
+   "dateLabel": "1275–today",
+   "era": "medieval",
+   "dwell": 15,
+   "wow": 0,
+   "facilities": [],
+   "look": "The whole story in a few points, to put every stop in context. Also on the Timeline tab any time.",
+   "note": "",
+   "kids": [],
+   "bullets": [],
+   "attnBoost": 0.15
+  },
+  {
+   "id": "torvet",
+   "name": "Frederik VII’s statue and the lake from the market square",
+   "short": "Lake from Torvet",
+   "kind": "sight",
+   "pos": [
+    55.92994,
+    12.30257
+   ],
+   "approx": false,
+   "date": 1859,
+   "dateLabel": "statue 1880s (to confirm)",
+   "era": "frederick7",
+   "dwell": 90,
+   "wow": 3,
+   "photoSpot": true,
+   "facilities": [],
+   "look": "Stand by Frederik VII’s statue and look north across the Castle Lake: the castle’s towers rise over the water.",
+   "note": "On the walk from the station along Slotsgade. The little ferry to the castle leaves from here in summer only (to confirm).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "lakeview",
+   "name": "The castle across the lake from Slotssøstien",
+   "short": "Lake view",
+   "kind": "sight",
+   "pos": [
+    55.932555,
+    12.300046
+   ],
+   "approx": false,
+   "date": 1620,
+   "era": "christian4",
+   "dwell": 60,
+   "wow": 4,
+   "photoSpot": true,
+   "facilities": [],
+   "look": "Look north across the water: the whole castle on its three islands, from Herluf Trolle’s Tower on the left to the main castle behind.",
+   "note": "On the lakeside path at the south end of the lake. Flat and paved.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "trolle",
+   "name": "Herluf Trolle’s Tower, the town gate and the stables",
+   "short": "Trolle’s Tower",
+   "kind": "sight",
+   "pos": [
+    55.933575,
+    12.29938
+   ],
+   "approx": false,
+   "date": 1561,
+   "dateLabel": "about 1560–1562",
+   "era": "frederick2",
+   "dwell": 120,
+   "wow": 3,
+   "facilities": [],
+   "look": "Cross the town bridge and stop under the round tower on the first island: the oldest standing part of Frederiksborg.",
+   "note": "Outer island, free to walk through. Cobbles.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "neptune",
+   "name": "The Neptune Fountain and the outer courtyard",
+   "short": "Neptune Fountain",
+   "kind": "sight",
+   "pos": [
+    55.934433,
+    12.300576
+   ],
+   "approx": false,
+   "date": 1888,
+   "dateLabel": "1620–1622 original; copy 1888",
+   "era": "rebuild",
+   "dwell": 180,
+   "wow": 4,
+   "mustSee": true,
+   "facilities": [],
+   "look": "Walk round the fountain: Neptune on top, with the main castle rising beyond the bridge to the north.",
+   "note": "Middle island, free. Cobbles throughout. The fountain may be off or covered in winter (to confirm).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "chancellery",
+   "name": "The Chancellery, the Governor’s House and the Prison Tower",
+   "short": "Chancellery",
+   "kind": "sight",
+   "pos": [
+    55.9343,
+    12.3004
+   ],
+   "approx": true,
+   "date": 1613,
+   "dateLabel": "1613–1614; tower 1618–1623",
+   "era": "christian4",
+   "dwell": 60,
+   "wow": 2,
+   "facilities": [],
+   "look": "The low gabled buildings around the fountain courtyard, and the tall tower on its west side.",
+   "note": "Outside only.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "courtyard",
+   "name": "The inner courtyard and the main castle façades",
+   "short": "Inner courtyard",
+   "kind": "sight",
+   "pos": [
+    55.93504,
+    12.30122
+   ],
+   "approx": false,
+   "date": 1620,
+   "dateLabel": "1599–1620",
+   "era": "christian4",
+   "dwell": 150,
+   "wow": 5,
+   "mustSee": true,
+   "facilities": [],
+   "look": "Stand in the middle of the inner courtyard and turn slowly: the King’s Wing ahead, the Chapel Wing and Princess Wing to either side, sandstone gods on the gables.",
+   "note": "Free to enter. Christian IV’s Marble Gallery on the King’s Wing is being restored and recreated, so may be under scaffolding (operator, 2026).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "pantry",
+   "name": "Fadeburet (The Pantry): coffee, maps and information",
+   "short": "The Pantry",
+   "kind": "facility",
+   "pos": [
+    55.935072,
+    12.300013
+   ],
+   "approx": false,
+   "date": 1575,
+   "era": "frederick2",
+   "dwell": 0,
+   "wow": 0,
+   "facilities": [
+    "cafe"
+   ],
+   "look": "The old pantry house of 1575, now a coffee and takeaway counter with maps and family activities.",
+   "note": "Opened in June 2026. Winter opening hours not found yet.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "rabarber",
+   "name": "Rabarbergaarden Slottet (museum restaurant)",
+   "short": "Restaurant",
+   "kind": "facility",
+   "pos": [
+    55.935092,
+    12.30015
+   ],
+   "approx": false,
+   "date": 1620,
+   "era": "christian4",
+   "dwell": 0,
+   "wow": 0,
+   "facilities": [
+    "cafe"
+   ],
+   "look": "The museum restaurant in the former carriage gateway and stables on the middle island.",
+   "note": "Organic lunch restaurant. December opening hours to be found.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "toilets",
+   "name": "Toilets and baby-changing, inner courtyard",
+   "short": "Toilets",
+   "kind": "facility",
+   "pos": [
+    55.934872,
+    12.301367
+   ],
+   "approx": false,
+   "era": "museum",
+   "dwell": 0,
+   "wow": 0,
+   "facilities": [
+    "toilet",
+    "babychange"
+   ],
+   "look": "Public toilets with baby-changing spaces by the inner courtyard.",
+   "note": "Not wheelchair accessible; the accessible toilet is in the Princess Wing basement, reached by the museum lift.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "entrance",
+   "name": "Museum entrance, ticket office and cloakroom",
+   "short": "Museum entrance",
+   "kind": "facility",
+   "pos": [
+    55.93525,
+    12.30135
+   ],
+   "approx": true,
+   "era": "museum",
+   "dwell": 0,
+   "wow": 0,
+   "facilities": [
+    "entrance"
+   ],
+   "look": "The museum entrance off the inner courtyard: tickets, cloakroom lockers, and slings or umbrella pushchairs to borrow.",
+   "note": "Bags bigger than 15 × 30 × 25 cm, backpacks, umbrellas and water bottles must go in the lobby lockers. Pushchairs are allowed in; the custodians say where to leave them. Step-free entrance to the right of the main door (press the button).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "chapel",
+   "name": "Frederiksborg Castle Chapel",
+   "short": "Castle Chapel",
+   "kind": "sight",
+   "pos": [
+    55.935089,
+    12.30079
+   ],
+   "approx": false,
+   "date": 1617,
+   "dateLabel": "1606–1617",
+   "era": "christian4",
+   "dwell": 300,
+   "wow": 5,
+   "mustSee": true,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "Stand at the west end and look down the chapel to the gold, silver and ebony altarpiece, then up at the galleries hung with knights’ coats of arms.",
+   "note": "Not reachable by wheelchair (operator). Organ recital on the Compenius organ every Thursday at 13:30, free with a ticket.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "oratory",
+   "name": "The King’s Oratory (Christian IV’s prayer room)",
+   "short": "King’s Oratory",
+   "kind": "sight",
+   "pos": [
+    55.93515,
+    12.3007
+   ],
+   "approx": true,
+   "date": 1870,
+   "dateLabel": "about 1617; recreated after 1859",
+   "era": "rebuild",
+   "dwell": 150,
+   "wow": 4,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The small panelled room off the chapel: inlaid wood, the silver altar and Carl Bloch’s paintings of the life of Christ.",
+   "note": "Reached from the chapel.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "orders",
+   "name": "The Chamber of Orders",
+   "short": "Chamber of Orders",
+   "kind": "sight",
+   "pos": [
+    55.93505,
+    12.3006
+   ],
+   "approx": true,
+   "date": 2026,
+   "dateLabel": "opened 2026",
+   "era": "museum",
+   "dwell": 120,
+   "wow": 3,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The display of Danish orders, including the Order of the Elephant, with a view down into the chapel and its coats of arms.",
+   "note": "New permanent exhibition (2026), in a former royal prayer chamber overlooking the chapel.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "greathall",
+   "name": "The Great Hall (Riddersalen)",
+   "short": "Great Hall",
+   "kind": "sight",
+   "pos": [
+    55.93512,
+    12.30085
+   ],
+   "approx": true,
+   "date": 1880,
+   "dateLabel": "about 1615; recreated 1860s–1880",
+   "era": "rebuild",
+   "dwell": 240,
+   "wow": 5,
+   "mustSee": true,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "Walk to the middle of the hall and look up: the carved and painted ceiling, the tapestries, the trumpeters’ gallery and the huge fireplace.",
+   "note": "At the top of the Chapel Wing. The lift does not reach it: the last ten steps must be walked (operator).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "rose",
+   "name": "The Rose (the old dining hall) and Gods Recreated",
+   "short": "The Rose",
+   "kind": "sight",
+   "pos": [
+    55.93535,
+    12.3013
+   ],
+   "approx": true,
+   "date": 1620,
+   "era": "christian4",
+   "dwell": 120,
+   "wow": 3,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The former dining hall on the ground floor, and the start of the Gods Recreated exhibition about the castle’s sandstone gods.",
+   "note": "Ground floor. The introductory room of Gods Recreated is here; the rest is down steep spiral stairs.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "cellar",
+   "name": "Gods Recreated in Christian IV’s wine cellar",
+   "short": "Wine cellar gods",
+   "kind": "sight",
+   "pos": [
+    55.93545,
+    12.3014
+   ],
+   "approx": true,
+   "date": 2024,
+   "dateLabel": "exhibition 2024–2028",
+   "era": "museum",
+   "dwell": 240,
+   "wow": 4,
+   "building": "castle",
+   "indoor": true,
+   "steps": true,
+   "facilities": [],
+   "look": "Original and newly carved sandstone gods from the castle façades, down in the vaulted cellar under the King’s Wing.",
+   "note": "Steep spiral stairs only: carry the toddler, leave the pushchair above. Exhibition runs to 3 July 2028.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "renaissance",
+   "name": "Christian IV and the Renaissance kings (portrait rooms)",
+   "short": "Renaissance rooms",
+   "kind": "sight",
+   "pos": [
+    55.93555,
+    12.3015
+   ],
+   "approx": true,
+   "date": 1600,
+   "dateLabel": "1500s–1660",
+   "era": "christian4",
+   "dwell": 180,
+   "wow": 3,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The portrait rooms of the early Oldenburg kings, Christian IV and his family: look for his sister Anne, Queen of Scotland and England.",
+   "note": "Room layout and what hangs where to be confirmed by research.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "passage",
+   "name": "The Audience Passage",
+   "short": "Audience Passage",
+   "kind": "sight",
+   "pos": [
+    55.9349,
+    12.3021
+   ],
+   "approx": true,
+   "date": 1685,
+   "dateLabel": "1680s",
+   "era": "absolutism",
+   "dwell": 90,
+   "wow": 4,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The blue-and-white stucco passage over the water, with angels, garlands and the four elements at the ends.",
+   "note": "Spared by the 1859 fire: original 1680s decoration, restored in the 2010s.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "audience",
+   "name": "The Audience Chamber",
+   "short": "Audience Chamber",
+   "kind": "sight",
+   "pos": [
+    55.9346,
+    12.3022
+   ],
+   "approx": true,
+   "date": 1685,
+   "dateLabel": "1680s",
+   "era": "absolutism",
+   "dwell": 210,
+   "wow": 5,
+   "mustSee": true,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The domed Baroque hall where the absolute king received visitors: look for the lift chair of 1693 and the portraits of the Oldenburg kings.",
+   "note": "Spared by the 1859 fire. The National Portrait Gallery starts here with the first Oldenburg kings.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "pink",
+   "name": "The Pink Corridor and the 1660–1800 rooms",
+   "short": "Pink Corridor",
+   "kind": "sight",
+   "pos": [
+    55.9356,
+    12.301
+   ],
+   "approx": true,
+   "date": 1750,
+   "dateLabel": "1660–1800 exhibition",
+   "era": "absolutism",
+   "dwell": 150,
+   "wow": 4,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The Rococo corridor of gilding, porcelain and ticking clocks: one of the most photographed spots in the museum.",
+   "note": "Part of the permanent exhibition on absolute monarchy and the Enlightenment.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "sphere",
+   "name": "The Sphaera Copernicana (the Gottorp heliocentric globe)",
+   "short": "Copernican globe",
+   "kind": "sight",
+   "pos": [
+    55.9357,
+    12.3007
+   ],
+   "approx": true,
+   "date": 1657,
+   "dateLabel": "1654–1657 (dates differ)",
+   "era": "absolutism",
+   "dwell": 150,
+   "wow": 3,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The brass celestial globe with the Sun at its centre and the planets around it, restored in 2025.",
+   "note": "In the 1660–1800 exhibition (operator). Exact room to be confirmed.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "modern",
+   "name": "Portraits from 1900 to today (third floor)",
+   "short": "Modern portraits",
+   "kind": "sight",
+   "pos": [
+    55.9355,
+    12.3005
+   ],
+   "approx": true,
+   "date": 1950,
+   "dateLabel": "1900–today",
+   "era": "museum",
+   "dwell": 180,
+   "wow": 3,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The top-floor galleries of modern portraits: scientists, writers and the royal family, including Frederik X’s new portrait.",
+   "note": "Third floor, by lift.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "snowqueen",
+   "name": "Icy Christmas: Hans Christian Andersen and The Snow Queen",
+   "short": "Snow Queen",
+   "kind": "sight",
+   "pos": [
+    55.9353,
+    12.3012
+   ],
+   "approx": true,
+   "date": 2026,
+   "dateLabel": "31 October 2026 – 3 January 2027",
+   "era": "museum",
+   "dwell": 180,
+   "wow": 3,
+   "building": "castle",
+   "indoor": true,
+   "facilities": [],
+   "look": "The Christmas exhibition built around Andersen’s Snow Queen, with the children’s activity Mirror Shards and Delicate Snowflakes.",
+   "note": "Temporary, until 3 January 2027. Where in the museum it is set up is not yet known.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "northview",
+   "name": "The north façade from Queen’s Island and the lower garden",
+   "short": "North façade view",
+   "kind": "sight",
+   "pos": [
+    55.937227,
+    12.303631
+   ],
+   "approx": false,
+   "date": 1620,
+   "era": "christian4",
+   "dwell": 60,
+   "wow": 4,
+   "photoSpot": true,
+   "facilities": [],
+   "look": "Turn back towards the castle: the King’s Wing rises straight out of the water, with the chapel spire to the right.",
+   "note": "Paths are gravel. Leave the castle by the bridge towards the garden.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "monograms",
+   "name": "The royal monograms on the lower terraces",
+   "short": "Monograms",
+   "kind": "sight",
+   "pos": [
+    55.9376,
+    12.304
+   ],
+   "approx": true,
+   "date": 1996,
+   "dateLabel": "1720s; recreated 1990s",
+   "era": "museum",
+   "dwell": 90,
+   "wow": 3,
+   "facilities": [],
+   "look": "The four royal monograms clipped in box on the lowest terraces: Frederik IV, Christian VI, Frederik V and Margrethe II.",
+   "note": "Baroque Garden: open 09:00 to sunset, so in December it closes about 15:40.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "cascade",
+   "name": "The Baroque Garden cascade",
+   "short": "Cascade",
+   "kind": "sight",
+   "pos": [
+    55.9381,
+    12.3047
+   ],
+   "approx": true,
+   "date": 1722,
+   "dateLabel": "1720s; recreated 1990s",
+   "era": "absolutism",
+   "dwell": 120,
+   "wow": 4,
+   "mustSee": true,
+   "facilities": [],
+   "look": "Stand at the foot of the cascade and look up the central axis of terraces and water steps.",
+   "note": "Steps on the terraces; ramped side paths to be confirmed. The water is probably turned off in winter (to confirm).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "gardentop",
+   "name": "The view back to the castle from the top of the Baroque Garden",
+   "short": "Garden top view",
+   "kind": "sight",
+   "pos": [
+    55.938869,
+    12.305517
+   ],
+   "approx": false,
+   "date": 1722,
+   "era": "absolutism",
+   "dwell": 90,
+   "wow": 5,
+   "photoSpot": true,
+   "facilities": [],
+   "look": "From the top terrace look straight down the cascade and terraces to the castle across the lake: the classic Frederiksborg view.",
+   "note": "Top of the Baroque Garden. Same opening times as the garden.",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "havehuset",
+   "name": "Café Havehuset and the garden toilets",
+   "short": "Café Havehuset",
+   "kind": "facility",
+   "pos": [
+    55.94048,
+    12.30624
+   ],
+   "approx": false,
+   "date": 1720,
+   "era": "absolutism",
+   "dwell": 0,
+   "wow": 0,
+   "facilities": [
+    "cafe",
+    "toilet"
+   ],
+   "look": "The half-timbered, thatched garden house at the top of the Baroque Garden. Free public toilets beside it.",
+   "note": "The café may be closed in winter (summer hours found only). The toilets are open 24 hours and accessible (OpenStreetMap).",
+   "kids": [],
+   "bullets": []
+  },
+  {
+   "id": "bathhouse",
+   "name": "The Bath House Castle (Badstueslottet)",
+   "short": "Bath House",
+   "kind": "sight",
+   "pos": [
+    55.939044,
+    12.301184
+   ],
+   "approx": false,
+   "date": 1581,
+   "dateLabel": "completed 1581",
+   "era": "frederick2",
+   "dwell": 60,
+   "wow": 3,
+   "facilities": [],
+   "look": "The little white hunting lodge in the landscape garden west of the Baroque Garden.",
+   "note": "Outside only: still used by the royal family for hunts, and open only on occasional guided tours.",
+   "kids": [],
+   "bullets": []
+  }
+ ],
+ "sources": {
+  "1": [
+   "Frederiksborg (Museum of National History): Practical information",
+   "https://frederiksborg.dk/en/practical-information"
+  ],
+  "2": [
+   "Frederiksborg: The Castle",
+   "https://frederiksborg.dk/en/the-castle"
+  ],
+  "3": [
+   "Frederiksborg: Museum (rooms and collections)",
+   "https://frederiksborg.dk/en/museum"
+  ],
+  "4": [
+   "Frederiksborg: Castle gardens",
+   "https://frederiksborg.dk/en/castle-gardens"
+  ],
+  "5": [
+   "Frederiksborg: The Chamber of Orders",
+   "https://frederiksborg.dk/en/the-chamber-of-orders"
+  ],
+  "6": [
+   "Frederiksborg: Eat",
+   "https://frederiksborg.dk/en/eat"
+  ],
+  "7": [
+   "Wikipedia: Frederiksborg Castle (pointer only)",
+   "https://en.wikipedia.org/wiki/Frederiksborg_Castle"
+  ],
+  "8": [
+   "Wikipedia (Danish): Frederiksborg Slot (pointer only)",
+   "https://da.wikipedia.org/wiki/Frederiksborg_Slot"
+  ],
+  "9": [
+   "Frederiksborg press release: 400-year-old celestial globe restored (October 2025)",
+   "https://frederiksborg.dk/wp-content/uploads/2025/10/400-Year-Old-Celestial-Globe-Restored_Frederiksborg_Denmark.pdf"
+  ],
+  "10": [
+   "OpenStreetMap contributors",
+   "https://www.openstreetmap.org/"
+  ],
+  "gk": [
+   "General knowledge (background only)",
+   ""
+  ]
+ },
+ "map": {
+  "osm": "tours/frederiksborg.map.json",
+  "osmNote": "Paths follow the OpenStreetMap footpaths (fetched 2 December 2026); rooms inside the castle are placed approximately.",
+  "features": []
+ },
+ "knowledge": {
+  "site": "knowledge/frederiksborg",
+  "reference": [
+   "rulers",
+   "habsburgs",
+   "garden-styles"
+  ]
+ }
+}
