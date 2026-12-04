@@ -19,6 +19,16 @@
     32.654971
    ],
    "operator": "Egyptian Ministry of Tourism and Antiquities"
+  },
+  {
+   "id": "frederiksborg",
+   "name": "Frederiksborg Castle",
+   "file": "frederiksborg.json",
+   "pos": [
+    55.935,
+    12.3012
+   ],
+   "operator": "Museum of National History at Frederiksborg Castle (Carlsberg Foundation)"
   }
  ]
 }

@@ -1,6 +1,6 @@
 # Frederiksborg Castle: status
 
-Stage: check (research merged 2026-12-04; photos downloaded; reference packs deferred; fact-check next)
+Stage: publish (merged, fact-checked and fixed; listed in tours/index.json and the offline cache; waiting for the merge of this branch into main)
 Updated: 2026-12-02
 
 ## Stages
@@ -8,7 +8,7 @@ Updated: 2026-12-02
 - [x] site-survey: sources, stops, paths, timeline, research plan
 - [x] site-research: bullets, notes and dates for every stop (merged 2026-12-04)
 - [ ] reference-packs: shared background reused or written
-- [ ] site-check: validator, knowledge checks, fact-check
+- [x] site-check: validator, knowledge checks, fact-check (sites/frederiksborg/factcheck.md; wrong items fixed)
 - [ ] site-publish: listed in the app, pushed, report sent
 
 ## Supplied by Eliot
@@ -45,6 +45,7 @@ Updated: 2026-12-02
 - **Housekeeping.** Unify source keys (trap-slks and trap-slot, lex-slot and others) across batches and add about 90 to the tour `sources`. De-duplicate shared ids on merge (fire-1859, rebuilding, christian-iv, frederick-vii, ferdinand-meldahl, j-c-jacobsen, tycho-brahe, museum). Batch 5 asks for christian-iv, frederick-ii and tycho-brahe events to be added. Photos: run the download request after merge; some toddler tasks have no photo.
 
 ## Log
+- 2026-12-04: fact-check done (about 192 claims: 9 wrong, all fixed; 7 unsupported; 15 disagreements, 4 not yet mentioned in the app text: museum press release says opened 1882, exterior ready by summer 1864 (lex.dk), museum credits Christian V with the Audience House rebuild after 1665, steps to the Great Hall four or ten). Site listed in tours/index.json, offline cache v20 includes photos and knowledge. Not tried in a browser or on the phone.
 - 2026-12-04: batches merged; corrections applied; 37 photos downloaded; habsburgs and garden-styles packs removed from this tour (they reference people defined only in wrest-park dates; fix in reference-packs stage); validate OK, check-knowledge 0 errors, npm test passes
 - 2026-12-04: all research batches and visitor scores returned and committed as drafts. Next: review, merge (merge-research.mjs --dry first), photos, validate. Best done in a fresh chat on Opus ("continue frederiksborg").
 - 2026-12-04: batches 1 to 4 and visitors returned; 5 to 8 dispatched. Decisions pending at merge: fire date 17 Dec 1859 about 03:30; 1602 for the old castle pulled down; Great Hall 1884; anointings "first of six"; orders chapel 1694 (statutes 1693); statue 1880; gate tower not Prison Tower; Trolle tower is a gabled house, not round

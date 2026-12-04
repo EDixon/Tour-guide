@@ -380,7 +380,7 @@ Kind: person
 About: christian-v
 Christian V (1646 to 1699) was king of Denmark and Norway from 1670. He was the first king to be anointed rather than crowned, in the Castle Chapel at Frederiksborg on 7 June 1671, after his father Frederick III had made the monarchy absolute. He founded the Order of the Dannebrog in 1671 and under him the Order of the Elephant's insignia took their present form. In 1693 statutes were issued for both orders, requiring each knight to supply his painted coat of arms, and in 1694 the Castle Chapel was made the chapel of the orders.
 
-At Frederiksborg he had the Audience House decorated in the 1680s and its lift chair made in 1693 (museum page). The Commons painting of his anointing shows him with his queen, Charlotte Amalie of Hesse-Kassel, in the chapel.
+At Frederiksborg he had the Audience House decorated in the 1680s and its lift chair installed in 1692 (Trap Danmark; the museum page says 1693). The Commons painting of his anointing shows him with his queen, Charlotte Amalie of Hesse-Kassel, in the chapel.
 
 Sources: Danmarkshistorien (lex.dk), Kroning, salving og kongeudråbelse; lex.dk, Dannebrogordenen and Elefantordenen; kongehuset.dk; Frederiksborg museum page, Museum; Wikimedia Commons description of the 1671 anointing picture.
 
