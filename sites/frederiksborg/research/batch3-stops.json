@@ -1,0 +1,364 @@
+{
+ "chapel": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Castle Chapel, built for Christian IV between 1606 and 1617, and one of the few rooms to survive the 1859 fire. Look up at the carved, gilded galleries.",
+    "imp": 5,
+    "tags": {
+     "architecture": 0.7,
+     "art": 0.5,
+     "history": 0.4
+    },
+    "src": [
+     "lex-slotskirke",
+     "lex-slot",
+     "3"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The fire of 17 December 1859 gutted the castle but spared most of the chapel. At the north end, vaults and gallery floors fell in and the big organ was lost. The altarpiece survived.",
+    "imp": 4,
+    "tags": {
+     "engineering": 0.5,
+     "history": 0.5
+    },
+    "needs": 1,
+    "src": [
+     "hillerod-leksikon",
+     "wiki-slotskirke-da"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Straight ahead is the altarpiece of gold, silver and ebony, bought in 1606 and credited to the Hamburg goldsmith Jacob Mores. The big silver relief shows the Crucifixion, with the Resurrection above.",
+    "imp": 4,
+    "tags": {
+     "art": 0.7,
+     "people": 0.3
+    },
+    "src": [
+     "3",
+     "lex-slotskirke",
+     "wiki-slotskirke-da"
+    ]
+   },
+   {
+    "id": 4,
+    "t": "Opposite the pulpit is the king's closed pew, with inlaid wood panels. Its courtyard window has an iron grille outside. The pulpit is ebony and silver, with a silver Christ holding a lamb.",
+    "imp": 2,
+    "tags": {
+     "interiors": 0.5,
+     "art": 0.4
+    },
+    "src": [
+     "lex-slotskirke"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "High in the gallery stands the Compenius organ, the oldest instrument here. Built about 1610 for a German duke, it was given to Christian IV in 1616 or 1617 by his sister Elisabeth.",
+    "imp": 4,
+    "tags": {
+     "history": 0.5,
+     "people": 0.5,
+     "physics": 0.3
+    },
+    "src": [
+     "greifenberger",
+     "visitdenmark-chapel",
+     "lex-slotskirke"
+    ],
+    "photo": "compenius-organ-case"
+   },
+   {
+    "id": 6,
+    "t": "It is a mechanical organ with no electric blower: the air comes from bellows worked by a person. Its pipes are wood, and it is tuned about a semitone above modern concert pitch.",
+    "imp": 4,
+    "tags": {
+     "physics": 1,
+     "engineering": 0.5
+    },
+    "needs": 5,
+    "src": [
+     "greifenberger",
+     "wiki-compenius",
+     "pipeorganmap"
+    ],
+    "verify": true,
+    "photo": "compenius-bellows"
+   },
+   {
+    "id": 7,
+    "t": "Kings were anointed here, not crowned. After 1660 an absolute king took his power from God alone, so no subject could crown him. Six kings were anointed in this chapel, from 1671 to 1840.",
+    "imp": 5,
+    "tags": {
+     "history": 0.9,
+     "people": 0.5
+    },
+    "src": [
+     "dk-kroning",
+     "lex-kroning",
+     "hillerod-leksikon"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "Frederick V was anointed here in 1747 with his queen Louise, daughter of George II of Great Britain. Christian VII and Caroline Matilda, sister of George III, were anointed in Copenhagen in 1767.",
+    "imp": 3,
+    "tags": {
+     "history": 0.9,
+     "people": 0.6
+    },
+    "needs": 7,
+    "src": [
+     "wiki-coronation",
+     "lex-kroning"
+    ],
+    "verify": true
+   },
+   {
+    "id": 9,
+    "t": "Look at the galleries for painted coats of arms. Since 1694 this has been the chapel of Denmark's two royal orders, and each knight's shield is hung here. Niels Bohr's is among them.",
+    "imp": 3,
+    "tags": {
+     "history": 0.5,
+     "physics": 0.3,
+     "art": 0.3
+    },
+    "src": [
+     "kh-orders-chapel",
+     "lex-elefant",
+     "5"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Look up in the gallery for the organ and its rows of tall wooden pipes. How many tall pipes can you count?",
+    "photo": "compenius-pipes"
+   }
+  ],
+  "look": "Stand where you enter and look down the chapel to the gold, silver and ebony altarpiece, then up at the gilded galleries hung with painted shields. The Compenius organ is in the gallery.",
+  "note": "Up ten steps from the lobby, with no lift: leave the pushchair below. It is a working parish church, so it can be closed for a service, christening or wedding; if so, the Chamber of Orders (next stop) looks down into it. Organ recital on the Compenius organ every Thursday at 13:30, about 30 minutes, free with a ticket (museum page; times for 24 and 31 December are not published and the castle closes at 15:00 then).",
+  "photo": "chapel-nave"
+ },
+ "oratory": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This small room off the chapel is the King's Oratory, Christian IV's private prayer chamber. The 1859 fire destroyed it, and it was recreated with inlaid panels and ivory ceiling ornament.",
+    "imp": 5,
+    "tags": {
+     "art": 0.5,
+     "interiors": 0.5,
+     "history": 0.4
+    },
+    "src": [
+     "3",
+     "hillerod-leksikon",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 2,
+    "t": "The walls carry 23 paintings of the life of Christ by Carl Bloch, from the Annunciation to the Resurrection. J. C. Jacobsen of Carlsberg commissioned them in 1865, and Bloch worked until 1879.",
+    "imp": 5,
+    "tags": {
+     "art": 0.8,
+     "people": 0.5
+    },
+    "src": [
+     "lex-bloch",
+     "3"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Sources differ on the end date. Den Store Danske gives 1865 to 1879, the museum says the 1870s, and one museum product page says 1865 to 1873. The best-supported answer is 1865 to 1879.",
+    "imp": 1,
+    "tags": {
+     "art": 0.2
+    },
+    "needs": 2,
+    "src": [
+     "lex-bloch",
+     "3",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 4,
+    "t": "The original room was fitted out about 1620. A table inlaid with semi-precious stones, made in Florence about 1620 for the oratory, is now at Rosenborg in Copenhagen, listed by the royal collection.",
+    "imp": 2,
+    "tags": {
+     "interiors": 0.4,
+     "history": 0.3
+    },
+    "src": [
+     "hillerod-leksikon",
+     "rosenborg-table"
+    ],
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "The museum lists Christian IV's silver altar in this room. Its maker is uncertain: one source names Matthäus Wallbaum of Augsburg, about 1600. It is not the big altarpiece by Mores in the chapel.",
+    "imp": 2,
+    "tags": {
+     "art": 0.4
+    },
+    "src": [
+     "3",
+     "flickr-chapel"
+    ],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "Jacobsen also paid for much of the rebuilding after the fire, and in 1878 he founded the Museum of National History that fills the castle today. The oratory is partly his gift.",
+    "imp": 3,
+    "tags": {
+     "history": 0.6,
+     "people": 0.5
+    },
+    "src": [
+     "hillerod-leksikon",
+     "wiki-frederiksborg-da"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Look along the walls of paintings for the birth of baby Jesus, with the manger and the shepherds."
+   }
+  ],
+  "look": "Look at the panelled walls with their inlaid wood patterns, the ceiling ornament, the silver altar and Carl Bloch's 23 paintings hung around the room.",
+  "note": "Reached from the chapel, so the same ten steps apply and the pushchair stays below. The room is small and dim, and the paintings are best seen from close to the walls. The museum also calls the room that now holds the Chamber of Orders a 'former royal prayer chamber'; it is a separate room from this oratory, which still has its Bloch paintings."
+ },
+ "orders": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "The Chamber of Orders opened in June 2026, in a former royal prayer chamber overlooking the chapel. It shows Denmark's orders and medals, led by the Elephant and the Dannebrog.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "art": 0.3
+    },
+    "src": [
+     "5",
+     "sn-orders-opening"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The Order of the Elephant is Denmark's oldest and highest honour: founded by Christian I by 1457, revived in 1580. Its badge is an elephant carrying a tower, and its chain alternates towers and elephants.",
+    "imp": 4,
+    "tags": {
+     "history": 0.7,
+     "art": 0.4
+    },
+    "src": [
+     "lex-elefant",
+     "sn-orders-opening"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Christian V founded the Order of the Dannebrog in 1671. In 1808 Frederick VI remodelled it on the French Legion of Honour, so that ordinary citizens, not only nobles, could be honoured for service.",
+    "imp": 3,
+    "tags": {
+     "history": 0.7
+    },
+    "src": [
+     "lex-dannebrog",
+     "5"
+    ]
+   },
+   {
+    "id": 4,
+    "t": "The chapel became the chapel of the orders under Christian V. Statutes of 1 December 1693 required each knight's painted arms; the chapel dates from 1694. The museum's pages give both years.",
+    "imp": 3,
+    "tags": {
+     "history": 0.5
+    },
+    "src": [
+     "kh-orders-chapel",
+     "lex-elefant",
+     "lex-dannebrog",
+     "3",
+     "5"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "The armorial books cover about 800 Elephant knights and over 3,000 Dannebrog knights. A heraldic painter, attached to the orders since the 1690s, paints each shield. Some of the oldest burned in 1859.",
+    "imp": 2,
+    "tags": {
+     "history": 0.4,
+     "art": 0.3
+    },
+    "src": [
+     "kh-orders-chapel",
+     "kh-chivalry"
+    ]
+   },
+   {
+    "id": 6,
+    "t": "Look for Niels Bohr's shield: a red and black yin-yang on silver, with the motto Contraria sunt complementa, 'opposites are complementary'. He was made a Knight of the Elephant in 1947.",
+    "imp": 5,
+    "tags": {
+     "physics": 1,
+     "history": 0.4,
+     "people": 0.6
+    },
+    "src": [
+     "nb-archive",
+     "lex-elefant",
+     "numericana"
+    ],
+    "verify": true,
+    "photo": "bohr-arms"
+   },
+   {
+    "id": 7,
+    "t": "Foreign knights have shields here too. Wikimedia photographs are titled as the coats of arms in this church of Vigdís Finnbogadóttir, former President of Iceland, and of the Scouts' founder Robert Baden-Powell.",
+    "imp": 2,
+    "tags": {
+     "history": 0.5,
+     "people": 0.4
+    },
+    "src": [
+     "commons-arms"
+    ],
+    "verify": true,
+    "photo": "vigdis-arms"
+   },
+   {
+    "id": 8,
+    "t": "A British parallel is the Garter and its chapel at Windsor. The royal house says only Denmark, Britain and Sweden keep knights' arms in a chapel. Edward VII became an Elephant knight in 1863.",
+    "imp": 3,
+    "tags": {
+     "history": 0.8,
+     "people": 0.4
+    },
+    "src": [
+     "kh-chivalry",
+     "kh-orders-chapel",
+     "wiki-elephant-list",
+     "gk"
+    ],
+    "verify": true
+   }
+  ],
+  "kids": [
+   "Find an elephant with a little tower on its back. It is the badge of the Order of the Elephant."
+  ],
+  "look": "Look for the display of the Order of the Elephant and the Order of the Dannebrog, then look out through the opening to the chapel galleries and their painted coats of arms below.",
+  "note": "New permanent exhibition, opened 16 June 2026 (public from 17 June), in a former royal prayer chamber that overlooks the chapel. I could not find a floor plan, so follow the museum signs from the chapel; it is probably reached by the same steps as the chapel, so the pushchair probably stays below."
+ }
+}
