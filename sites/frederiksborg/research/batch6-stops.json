@@ -1,0 +1,476 @@
+{
+ "sphere": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Sphaera Copernicana, a brass clockwork model of the solar system with the Sun fixed in the middle. The gunsmith Andreas Bösch built it at Gottorp Castle in 1654 to 1657.",
+    "imp": 5,
+    "tags": {
+     "space": 1,
+     "computing": 0.4,
+     "engineering": 0.4,
+     "history": 0.3
+    },
+    "src": [
+     "fb-podcast128",
+     "fb-1660",
+     "commons-globe"
+    ],
+    "photo": "sphaera-whole"
+   },
+   {
+    "id": 2,
+    "t": "In the middle the Sun is a still brass ball, circled by Earth and the five other known planets. The outer sphere carries star pictures, such as the Twins, the Crab and the Lion.",
+    "imp": 5,
+    "tags": {
+     "space": 1,
+     "physics": 0.4
+    },
+    "src": [
+     "fb-podcast128",
+     "dewiki-gottorf"
+    ],
+    "needs": 1
+   },
+   {
+    "id": 3,
+    "t": "One spring-driven clock in the base, running eight days, drives 24 movements at once through gear trains. The gearing is the calculation, so this is a mechanical computer for the planets.",
+    "imp": 5,
+    "tags": {
+     "computing": 0.9,
+     "engineering": 0.8,
+     "physics": 0.5
+    },
+    "src": [
+     "dewiki-gottorf",
+     "gk"
+    ],
+    "needs": 1,
+    "verify": true
+   },
+   {
+    "id": 4,
+    "t": "Do not expect to see it move. At true pace the Moon needs 27 days round the Earth and Saturn nearly 30 years round the Sun, which is why a hand crank was built in.",
+    "imp": 4,
+    "tags": {
+     "physics": 0.7,
+     "space": 0.6
+    },
+    "src": [
+     "dewiki-gottorf",
+     "gk"
+    ],
+    "needs": 3,
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "The inner of the two outer spheres turns once in about 26,000 years. It models the slow wobble of Earth's axis, which changes the pole star. Sources give 25,000 to 26,700 years.",
+    "imp": 3,
+    "tags": {
+     "physics": 0.8,
+     "space": 0.7
+    },
+    "src": [
+     "dewiki-gottorf",
+     "schooner-globe",
+     "gk"
+    ],
+    "needs": 2,
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "It had a giant sibling at Gottorp: a walk-in globe 3.1 metres across, built 1650 to 1664, with Earth outside and stars inside. That showed the old Earth-centred sky; this one centres the Sun.",
+    "imp": 4,
+    "tags": {
+     "space": 0.8,
+     "history": 0.5,
+     "engineering": 0.3
+    },
+    "src": [
+     "kunstkamera-globe",
+     "gottorf-globe-site",
+     "dewiki-gottorf"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "The giant globe went to Peter the Great and has been in St Petersburg since 1717. This one came to Denmark as war booty, says the museum; brewer J. C. Jacobsen bought it in 1879.",
+    "imp": 3,
+    "tags": {
+     "history": 0.7,
+     "people": 0.3
+    },
+    "src": [
+     "kunstkamera-globe",
+     "fb-podcast128"
+    ],
+    "needs": 6
+   },
+   {
+    "id": 8,
+    "t": "Frederick II, who made this place Frederiksborg, funded the astronomer Tycho Brahe, giving him the island of Ven in 1576. Tycho's portrait, with an armillary sphere, is in the 1500 to 1660 gallery.",
+    "imp": 4,
+    "tags": {
+     "space": 0.8,
+     "history": 0.6,
+     "people": 0.5
+    },
+    "src": [
+     "lex-tycho",
+     "fb-1500"
+    ]
+   },
+   {
+    "id": 9,
+    "t": "Tycho later served the Habsburg Emperor Rudolf II in Prague, from 1599, where Johannes Kepler became his assistant. Kepler used Tycho's data to show planets move in ellipses, which gears can only approximate.",
+    "imp": 3,
+    "tags": {
+     "habsburg": 0.9,
+     "space": 0.7,
+     "history": 0.5
+    },
+    "src": [
+     "lex-tycho",
+     "gk"
+    ],
+    "needs": 8,
+    "verify": true
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the shiny brass Sun in the very middle.",
+    "photo": "sphaera-whole"
+   },
+   "Find the little silver figures that stand for the planets.",
+   "Spot the lion among the star pictures on the outer sphere."
+  ],
+  "look": "A brass sphere on a wooden base, about 2.4 metres tall: a polished Sun in the middle, rings and little silver planets around it, and painted star figures on the outer frame.",
+  "photo": "sphaera-whole",
+  "note": "In the permanent exhibition for 1660 to 1800, reportedly in its own tower room, which visitors describe as blue-painted. The museum does not publish the floor. One 2020 visit account puts it after the Valdemar Room and before the Angels' Hall, on the way up to the third floor. The museum says the clockwork was repaired in October 2025 and the globe 'works again', but not whether it is turning for visitors, and it moves too slowly to see anyway. Sources differ on the date: 1654 to 1657 is used here, while the museum's Danish material gives 1654 to 1667. The museum says it came as war booty and was bought by J. C. Jacobsen in 1879; German scholarship has it in the royal Kunstkammer in Copenhagen from 1750."
+ },
+ "pink": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Pink Corridor, a Rococo passage of gilded decoration, porcelain and ticking clocks. It belongs to the museum's rooms for 1660 to 1800, the age of absolute monarchy and the Enlightenment.",
+    "imp": 4,
+    "tags": {
+     "interiors": 0.4,
+     "architecture": 0.4,
+     "art": 0.3,
+     "history": 0.4
+    },
+    "src": [
+     "fb-visit",
+     "fb-1660"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The museum calls this one of its most photographed spots, perhaps just behind the Audience Chamber, the chapel and the Great Hall. That is the museum's own claim, not a count of visitors.",
+    "imp": 2,
+    "tags": {
+     "art": 0.2,
+     "interiors": 0.2
+    },
+    "src": [
+     "fb-visit"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "It is probably not original. The 1859 fire gutted the main castle, and only the chapel, the Long Gallery and the Audience Hall keep interiors from the 1680s. I found no date for this corridor.",
+    "imp": 4,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.4
+    },
+    "src": [
+     "trap-slot",
+     "fb-visit"
+    ],
+    "needs": 1,
+    "verify": true
+   },
+   {
+    "id": 4,
+    "t": "Rococo was a lighter, curvier style that followed the heavy Baroque. In 1739 to 1741 the royal wings here were remodelled, with Rococo stucco ceilings replacing the old carved timber ones.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.5,
+     "interiors": 0.3,
+     "history": 0.3
+    },
+    "src": [
+     "trap5-sogn",
+     "gk"
+    ],
+    "needs": 1
+   },
+   {
+    "id": 5,
+    "t": "Listen for the clocks. Most clocks of this age keep time with a swinging pendulum, invented by Christiaan Huygens in 1656, so each tick is a gear tooth released by the swing.",
+    "imp": 3,
+    "tags": {
+     "physics": 0.8,
+     "engineering": 0.7
+    },
+    "src": [
+     "fb-visit",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "These rooms also hold portraits of the scientist Niels Steensen, called Steno, regarded as the founder of geology, and of Queen Juliane Marie, who co-founded the Royal Porcelain Factory, now Royal Copenhagen.",
+    "imp": 3,
+    "tags": {
+     "people": 0.5,
+     "history": 0.4,
+     "physics": 0.2
+    },
+    "src": [
+     "fb-1660"
+    ]
+   }
+  ],
+  "kids": [
+   "Find a clock and listen: can you hear it tick?",
+   "Find something shiny and golden."
+  ],
+  "look": "Walk the length of the corridor: gilding on the walls, porcelain in the cases and the small sound of ticking clocks. The museum itself calls it one of its most photographed spots.",
+  "note": "The museum lists the Pink Corridor with the Princess Wing and does not give the floor. An older museum description puts the Princess Wing's second floor in the time of Frederick V (1746 to 1766), so the second floor is likely but not confirmed. It is on the lift route; the lift serves every floor except the chapel and the last ten steps to the Great Hall. No visitor account I read mentions it, so the 'most photographed' claim is the museum's own."
+ },
+ "modern": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "The third floor tells Denmark's story from 1900 to today through portraits: writers, artists, scientists, astronauts, politicians and sporting stars. The museum added its twentieth-century section in 1993.",
+    "imp": 4,
+    "tags": {
+     "history": 0.5,
+     "people": 0.6
+    },
+    "src": [
+     "fb-1900",
+     "lex-museum"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "Science has its place. Morten Meldal, who shared the 2022 Nobel Prize in Chemistry for click chemistry, was painted by John Kørner in 2025, and the newest bust is of the seismologist Inge Lehmann.",
+    "imp": 5,
+    "tags": {
+     "physics": 0.5,
+     "people": 0.6,
+     "space": 0.2
+    },
+    "src": [
+     "fb-1900",
+     "lex-meldal",
+     "fa-meldal",
+     "lex-lehmann"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Inge Lehmann found in 1936 that Earth has a solid inner core, by studying how earthquake waves cross the planet. Her bust is in Room 76, which has a fine view of the Baroque Garden.",
+    "imp": 4,
+    "tags": {
+     "physics": 0.8,
+     "views": 0.5,
+     "people": 0.5
+    },
+    "src": [
+     "lex-lehmann",
+     "fb-1900"
+    ],
+    "needs": 2
+   },
+   {
+    "id": 4,
+    "t": "Krøyer's Men of Industry, 1903 to 1904, shows 53 engineers and industrialists under electric light at a new power station. One sitter is Valdemar Poulsen, who invented a magnetic sound recorder in 1898.",
+    "imp": 5,
+    "tags": {
+     "engineering": 0.9,
+     "computing": 0.6,
+     "history": 0.4,
+     "art": 0.3
+    },
+    "src": [
+     "ing-industriens",
+     "lex-poulsen",
+     "fb-1900"
+    ],
+    "photo": "kroyer-men-of-industry"
+   },
+   {
+    "id": 5,
+    "t": "Space link: Niels Bohr's original Nobel medal was lent by this museum and flew to the International Space Station in 2023 with Danish astronaut Andreas Mogensen. I could not confirm whether it is on show.",
+    "imp": 4,
+    "tags": {
+     "space": 0.9,
+     "physics": 0.7,
+     "people": 0.4
+    },
+    "src": [
+     "esa-nobel-space",
+     "esa-huginn-landed"
+    ],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "Mogensen's own portrait is a glass painting by Maria Wandel, 2.3 metres tall, painted on both sides and lit by LEDs, showing him floating weightless. Unveiled in 2024; I cannot confirm where it hangs.",
+    "imp": 3,
+    "tags": {
+     "space": 0.8,
+     "art": 0.4
+    },
+    "src": [
+     "ritzau-mogensen",
+     "esa-mogensen-portrait"
+    ],
+    "needs": 5
+   },
+   {
+    "id": 7,
+    "t": "Peter Carlsen's Denmark 2009 shows a pot-bellied shopper with a bag waving the flag through crisp packets and pizza boxes: a very different history painting from the heroic ones on the floors below.",
+    "imp": 2,
+    "tags": {
+     "art": 0.4,
+     "history": 0.3
+    },
+    "src": [
+     "fb-1900"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "The new official portrait of King Frederik X, unveiled on 25 September 2026, hangs in the Great Hall, not here. Up here are earlier portraits of him as Crown Prince, including Kasper Eistrup's of 2018.",
+    "imp": 2,
+    "tags": {
+     "people": 0.5,
+     "history": 0.3
+    },
+    "src": [
+     "fb-frederik-x",
+     "fb-1900"
+    ]
+   }
+  ],
+  "kids": [
+   "Find the heads without bodies in the bust gallery, Room 76.",
+   "Find the painting of a man with a shopping bag waving a flag.",
+   "Look out of the window in Room 76: can you see the garden?"
+  ],
+  "look": "Start in Room 76, the bust gallery with its view over the Baroque Garden, then look for the portraits of scientists and Krøyer's Men of Industry, with its power station lit by electric light.",
+  "photo": "kroyer-men-of-industry",
+  "note": "Third floor, by lift (the lift serves every floor except the chapel and the last ten steps to the Great Hall). The museum says the exhibition for 1900 to today is on the third floor and names Room 76 and the portraits above. The new Frederik X portrait is in the Great Hall, not here. Which portraits of Bohr, Rømer and Mogensen hang on this floor is not confirmed: a 2024 news report says Bohr and Rømer are in the portrait gallery, and Mogensen's was shown in a special section until 16 September 2024. In December daylight fades by about 15:40, so use the Room 76 view early."
+ },
+ "snowqueen": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "In the domed Audience Hall, scenographer Benjamin la Cour has made the Snow Queen's realm: a monumental eye in the middle, with light, reflections and wintry mood around it. Open to 3 January 2027.",
+    "imp": 5,
+    "tags": {
+     "art": 0.5,
+     "history": 0.2
+    },
+    "src": [
+     "fb-icy",
+     "fb-icy-press"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The story: a splinter of a troll's mirror lodges in Kay's eye and heart, so everything good looks ugly. His friend Gerda sets out to find him. Hans Christian Andersen published it in December 1844.",
+    "imp": 4,
+    "tags": {
+     "history": 0.3,
+     "people": 0.4
+    },
+    "src": [
+     "fb-icy",
+     "hca-snowqueen"
+    ],
+    "needs": 1
+   },
+   {
+    "id": 3,
+    "t": "In Valdemar Hall are the original costumes from the Royal Danish Theatre's staging, the story told in words and pictures, and the museum's own portraits of Hans Christian Andersen.",
+    "imp": 3,
+    "tags": {
+     "people": 0.4,
+     "art": 0.3,
+     "interiors": 0.2
+    },
+    "src": [
+     "fb-icy-press",
+     "fb-icy"
+    ]
+   },
+   {
+    "id": 4,
+    "t": "At the workshop in Valdemar Hall you can etch patterns into a silver card mirror shard, or fold and cut paper snowflakes inspired by Andersen's own paper cuttings. It comes with museum admission.",
+    "imp": 4,
+    "tags": {
+     "art": 0.3
+    },
+    "src": [
+     "fb-mirror",
+     "lex-andersen"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "Museum educators help on selected weekends: 5 and 6, 12 and 13, and 19 and 20 December, 10:30 to 12:30 and 14:00 to 15:00. Otherwise it is self-service. There is also a reading corner.",
+    "imp": 3,
+    "tags": {},
+    "src": [
+     "fb-mirror"
+    ],
+    "needs": 4
+   },
+   {
+    "id": 6,
+    "t": "The installation is inspired by the Royal Danish Theatre's staging of The Snow Queen, played outdoors at Moesgaard near Aarhus in 2026, whose promotional image is a ring of white lines forming an eye.",
+    "imp": 2,
+    "tags": {
+     "art": 0.3
+    },
+    "src": [
+     "kgl-snow-queen",
+     "fb-icy-press"
+    ],
+    "needs": 1
+   },
+   {
+    "id": 7,
+    "t": "Snowflakes have six sides because ice crystals are hexagonal. Johannes Kepler, Tycho Brahe's assistant, wrote a booklet on exactly that in 1611, so fold your paper in six.",
+    "imp": 3,
+    "tags": {
+     "physics": 0.7,
+     "space": 0.3,
+     "history": 0.2
+    },
+    "src": [
+     "gk"
+    ],
+    "verify": true
+   }
+  ],
+  "kids": [
+   "Find the giant eye in the middle of the room.",
+   "Find the costumes from the theatre in Valdemar Hall.",
+   "Find the cosy reading corner by the fireplace."
+  ],
+  "look": "Step into the domed Audience Hall and find the giant eye at its heart; then go to Valdemar Hall for the costumes, the reading corner and the paper workshop.",
+  "note": "Temporary, until 3 January 2027. The installation fills the Audience Hall, the domed room with the king's lift chair, and the costumes and the workshop are in Valdemar Hall. The museum does not publish Valdemar Hall's floor; Trap Danmark places the old royal apartments there on the floor above the ground floor. The workshop comes with admission, with staff help only on the weekend dates in bullet 5. For a two-year-old the draw is the eye, the lights, the costumes and the paper; the theatre recommends its play from age eight. Nothing found says how the installation affects pushchair access."
+ }
+}
