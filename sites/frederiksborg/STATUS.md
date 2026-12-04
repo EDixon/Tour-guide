@@ -1,6 +1,6 @@
 # Frederiksborg Castle: status
 
-Stage: research
+Stage: research (all batches returned; next: review and merge, then reference-packs)
 Updated: 2026-12-02
 
 ## Stages
@@ -22,7 +22,7 @@ Updated: 2026-12-02
 | 3. The chapel, the oratory and the orders | chapel, oratory, orders | returned, unreviewed 2026-12-04 |
 | 4. The Great Hall and the gods | greathall, rose, cellar | returned, unreviewed 2026-12-04 |
 | 5. The Audience House and the Renaissance kings | passage, audience, renaissance | returned, unreviewed 2026-12-04 |
-| 6. Science, splendour and the modern rooms | pink, sphere, modern, snowqueen | dispatched 2026-12-04 |
+| 6. Science, splendour and the modern rooms | pink, sphere, modern, snowqueen | returned, unreviewed 2026-12-04 |
 | 7. The Baroque Garden | northview, monograms, cascade, gardentop | returned, unreviewed 2026-12-04 |
 | 8. The story of Frederiksborg and who owned it | intro (notes and owners), bathhouse | returned, unreviewed 2026-12-04 |
 | Visitors | all sights | returned, unreviewed 2026-12-04 |
@@ -36,7 +36,15 @@ Updated: 2026-12-02
 - **Survey placeholders to correct in research:** the Audience House event year (1685), the Baroque Garden event year (1722), the owners from 1275 to the Gøyes, and when the castle passed from the king to the state.
 - **Sources disagree** on the 1859 fire date (three versions), 1693 or 1694 for the orders chapel, the museum's opening date and the globe's dates (see `sources.md`).
 
+## Merge decisions (apply when merging; from the batch reports, drafts in sites/frederiksborg/research/)
+- **Tour-file corrections.** Fire: early 17 Dec 1859, about 03:30 (say some sources differ; check the fire's start room, batch 2 and 4 disagree). Old castle pulled down: 1602 (not 1599). Main castle event relabel "walls and Marble Gallery complete" (1620). Great Hall: 1884 (handed over 17 Dec 1884; verify in the 1887 report). Statue of Frederick VII: 1880 (stop date and era). Anointings: "first of six". Orders chapel: 1694 (statutes 1 Dec 1693; 1957 guide says 1692, weigh). Oratory: about 1620. Audience House decoration: 1686. Lift chair: 1692 (museum says 1693). Baroque Garden: 1720 (not 1722); add 1771 cascade out of use; leave out Krieger 1744. Bath House: 1580 (not 1581), drop "white". Landscape garden: relabel, about 1850, say Trap gives 1826 to 1850s (Elers Koch). Museum: founded 1878, public from 1881 (decide 1881 or 1882). Trolle: Hillerødsholm 1544 by marriage; 1560 exchange; owners before 1544 from Trap 1906; crown to state not dated by any source (try once more; else state the uncertainty).
+- **Stops.** Trolle's Tower is a gabled house, not round (fix trolle and lakeview look lines). "Prison Tower" becomes gate tower (Porttårn). Move `audience` to about [55.93556, 12.30053] and `passage` to about [55.9354, 12.3006]. Route order rose, passage, audience, renaissance, pink. `snowqueen` is in the Audience Hall (same room as `audience`; costumes and workshop in Valdemar Hall; workshop staffed 5 to 6, 12 to 13, 19 to 20 December only): move it and link it to the Audience House. `modern`: Frederik X's new portrait hangs in the Great Hall, not the third floor. No ferry in December. Lake path mixed surface, no lighting found.
+- **Scores.** From visitor-scores.md: lakeview wow 5, courtyard 4, audience 4, cascade 3, gardentop 4, torvet 2; cellar wow 3 and optional. mustSee: lakeview, trolle, neptune, courtyard, chapel, greathall, audience (with snowqueen), sphere, gardentop; oratory conditional; not chancellery, cascade, cellar, rose, passage, renaissance, torvet, bathhouse.
+- **Weak or single-source (for the fact-check).** James VI at Frederiksborg 1590 (keep out of bullets); anointing dates 1700 to 1815 (English Wikipedia); oratory description; Marble Gallery stone (sandstone or limestone); carving method (general knowledge); Sphaera dates (1654 to 1657 or 1667) and mechanism (German Wikipedia via Lühning only); Christian IX and Alexandra portraits in the Great Hall (unconfirmed); cascade supply arithmetic (agent's own); pushchair access in the Baroque Garden (inferred); Krøyer photo licence; biographical dates in batches 3 and 1 from general knowledge.
+- **Housekeeping.** Unify source keys (trap-slks and trap-slot, lex-slot and others) across batches and add about 90 to the tour `sources`. De-duplicate shared ids on merge (fire-1859, rebuilding, christian-iv, frederick-vii, ferdinand-meldahl, j-c-jacobsen, tycho-brahe, museum). Batch 5 asks for christian-iv, frederick-ii and tycho-brahe events to be added. Photos: run the download request after merge; some toddler tasks have no photo.
+
 ## Log
+- 2026-12-04: all research batches and visitor scores returned and committed as drafts. Next: review, merge (merge-research.mjs --dry first), photos, validate. Best done in a fresh chat on Opus ("continue frederiksborg").
 - 2026-12-04: batches 1 to 4 and visitors returned; 5 to 8 dispatched. Decisions pending at merge: fire date 17 Dec 1859 about 03:30; 1602 for the old castle pulled down; Great Hall 1884; anointings "first of six"; orders chapel 1694 (statutes 1693); statue 1880; gate tower not Prison Tower; Trolle tower is a gabled house, not round
 - 2026-12-04: research batches 1, 2, 3 and visitors dispatched (batches 4 to 8 next)
 - 2026-12-02: started; brief written; `copenhagen` branch created

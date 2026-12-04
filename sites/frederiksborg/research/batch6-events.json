@@ -1,0 +1,73 @@
+[
+ {
+  "year": 2025,
+  "label": "Sphaera Copernicana restored",
+  "more": "Clockmaker Rune Bakkendorff repaired the clockwork of the Sun-centred brass model that Andreas Bösch built at Gottorp in 1654 to 1657. The museum says it works again, and showed it at the opening of the ICONIC exhibition on 10 October 2025.",
+  "src": [
+   "fb-podcast128",
+   "9",
+   "visitdenmark-iconic"
+  ],
+  "stop": "sphere"
+ },
+ {
+  "year": 1657,
+  "label": "Andreas Bösch finishes the Sphaera Copernicana at Gottorp",
+  "more": "The Limburg gunsmith built the Sun-centred model for Duke Frederick III of Holstein-Gottorp, as a companion to the giant Gottorp Globe. Work began in 1654, and an inscription is reported as dated 1657. The museum's Danish material gives 1654 to 1667.",
+  "src": [
+   "dewiki-gottorf",
+   "schooner-globe",
+   "commons-globe",
+   "9"
+  ],
+  "stop": "sphere"
+ },
+ {
+  "year": 1879,
+  "label": "J. C. Jacobsen buys the Gottorp globe for the museum",
+  "more": "The museum says the globe had come to Denmark as war booty. The Carlsberg brewer bought it in 1879 for his new Museum of National History at Frederiksborg, founded the year before.",
+  "src": [
+   "fb-podcast128"
+  ],
+  "stop": "sphere"
+ },
+ {
+  "year": 1576,
+  "label": "Frederick II gives Tycho Brahe the island of Ven",
+  "more": "The king gave the astronomer the island for life and money for Uraniborg, whose foundation stone was laid on 8 August 1576. It cost roughly 1 to 2 per cent of the crown's income. Tycho left in 1597, when Christian IV cut research funding.",
+  "src": [
+   "lex-tycho"
+  ],
+  "stop": "sphere"
+ },
+ {
+  "year": 1993,
+  "label": "Museum adds a section on the twentieth century",
+  "more": "The permanent exhibitions gained a department on twentieth-century history, which has been extended since. Today the exhibition for 1900 to the present day is on the third floor, with portraits of scientists, artists and astronauts.",
+  "src": [
+   "lex-museum",
+   "fb-1900"
+  ],
+  "stop": "modern"
+ },
+ {
+  "year": 2023,
+  "label": "Niels Bohr's Nobel medal flies to the space station",
+  "more": "Bohr's original Nobel Prize medal, lent by the Museum of National History, went to the International Space Station with Danish astronaut Andreas Mogensen on his Huginn mission, and was photographed in the Cupola on 2 October 2023. Mogensen landed on 12 March 2024.",
+  "src": [
+   "esa-nobel-space",
+   "esa-huginn-landed"
+  ],
+  "stop": "modern"
+ },
+ {
+  "year": 2026,
+  "label": "Icy Christmas: Snow Queen exhibition opens",
+  "more": "In the Audience Hall, Benjamin la Cour's installation puts a monumental eye at the heart of the Snow Queen's realm, and Valdemar Hall shows costumes from the Royal Danish Theatre's staging. It runs from 31 October 2026 to 3 January 2027.",
+  "src": [
+   "fb-icy",
+   "fb-icy-press"
+  ],
+  "stop": "snowqueen"
+ }
+]
