@@ -8875,7 +8875,7 @@
         },
         {
           "id": 2,
-          "t": "The bronze king is Frederick VII, in everyday coat, fez and pipe. Hillerød's branch of the Danish Brothers in Arms, a society of war veterans, commissioned it, and it was unveiled in 1880.",
+          "t": "The bronze king is Frederick VII, in everyday coat, fez and pipe. The Danish Brothers in Arms of Frederiksborg county, a society of war veterans, commissioned it, and it was unveiled in 1880.",
           "imp": 4,
           "tags": {
             "people": 0.5,
@@ -11135,7 +11135,7 @@
         },
         {
           "id": 3,
-          "t": "It is probably not original. The 1859 fire gutted the main castle, and only the chapel, the Long Gallery and the Audience Hall keep interiors from the 1680s. I found no date for this corridor.",
+          "t": "It is probably not original. The 1859 fire gutted the main castle, and only the chapel, the Long Gallery and the Audience Hall keep interiors older than the fire. No source gives a date for this corridor.",
           "imp": 4,
           "tags": {
             "history": 0.6,
