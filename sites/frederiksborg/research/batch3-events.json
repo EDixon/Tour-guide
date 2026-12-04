@@ -1,0 +1,92 @@
+[
+{
+"year": 1606,
+"label": "Jacob Mores’s silver altarpiece for the chapel",
+"more": "Christian IV acquired a gold, silver and ebony altarpiece for his new chapel, hallmarked in Hamburg and credited to the goldsmith Jacob Mores. It was taken down in 1663 to 1664 because of the Swedish wars, and again in 1854, and it survived the 1859 fire.",
+"src": [
+"3",
+"lex-slotskirke",
+"wiki-slotskirke-da"
+]
+},
+{
+"year": 1610,
+"label": "Compenius organ built",
+"more": "Esaias Compenius built it for Duke Heinrich Julius of Brunswick-Wolfenbüttel, not for Frederiksborg. His widow Elisabeth, Christian IV’s sister, gave it to the king in 1616 or 1617, and it was set up here in 1617.",
+"src": [
+"greifenberger",
+"visitdenmark-chapel",
+"lex-slotskirke"
+]
+},
+{
+"year": 1617,
+"label": "Castle Chapel completed",
+"more": "Building had begun in 1606 as a private royal chapel in the western wing, with galleries, star vaults and gilded decoration by craftsmen from across Europe. Today it is also a parish church.",
+"src": [
+"lex-slotskirke",
+"visitdenmark-chapel"
+]
+},
+{
+"year": 1671,
+"label": "Christian V anointed in the chapel: the first of six",
+"was": "Christian V anointed in the chapel: the first of eight",
+"more": "On 7 June 1671 Christian V became the first absolute king to be anointed, not crowned, as no subject could crown him. Six kings were anointed here, to 1840; Christian VII’s anointing in 1767 was at Christiansborg.",
+"src": [
+"dk-kroning",
+"lex-kroning",
+"hillerod-leksikon"
+]
+},
+{
+"year": 1693,
+"label": "Chapel becomes the chapel of the royal orders",
+"more": "Statutes of 1 December 1693 made every knight of the Elephant and Dannebrog supply his painted arms and motto. The chapel was established for them in 1694, a year the royal house and Den Store Danske give; the museum’s pages give both years.",
+"src": [
+"kh-orders-chapel",
+"kh-chivalry",
+"lex-elefant",
+"3",
+"5"
+]
+},
+{
+"year": 1747,
+"label": "Frederick V, husband of George II’s daughter Louise, anointed here",
+"more": "Frederick V and his queen Louise, youngest daughter of George II of Great Britain, were anointed on 4 September 1747, the fourth of six anointings here. Louise died in 1751.",
+"src": [
+"wiki-coronation",
+"hillerod-leksikon"
+]
+},
+{
+"year": 1840,
+"label": "Christian VIII anointed: the last anointing",
+"more": "Christian VIII was anointed on 28 June 1840, the last absolute king to be so. Anointings ended with the Constitution of 1849, and later kings were simply proclaimed.",
+"src": [
+"dk-kroning",
+"hillerod-leksikon",
+"lex-kroning"
+]
+},
+{
+"year": 1864,
+"label": "Chapel reconsecrated after the rebuilding",
+"more": "The chapel mostly survived the 1859 fire, but vaults at its north end fell in and the main organ was lost. After repairs under Ferdinand Meldahl it was reconsecrated in 1864 (28 August in Danish Wikipedia).",
+"src": [
+"hillerod-leksikon",
+"wiki-slotskirke-da",
+"lex-slot"
+]
+},
+{
+"year": 2026,
+"label": "Chamber of Orders opens",
+"more": "King Frederik X opened the Chamber of Orders on 16 June 2026, and it opened to the public on 17 June. It shows Denmark’s orders and medals in a former royal prayer chamber overlooking the chapel.",
+"src": [
+"5",
+"sn-orders-opening"
+]
+}
+]

@@ -1,0 +1,8 @@
+[
+{"id": "chapel-nave", "file": "File:Chapel in Frederiksborg Castle, Hillerød, Denmark.JPG", "width": 900, "for": "chapel.look"},
+{"id": "compenius-organ-case", "file": "File:Frederiksborg Slotskirke Hilleroed Denmark Compenius organ1.jpg", "width": 900, "for": "chapel.5"},
+{"id": "compenius-bellows", "file": "File:BellowForCompeniusOrganFrederiksborg.jpg", "width": 900, "for": "chapel.6"},
+{"id": "compenius-pipes", "file": "File:FrederiksborgCompeniusPipes.JPG", "width": 900, "for": "chapel.kids"},
+{"id": "bohr-arms", "file": "File:Niels David Henrik Bohr - Coat of arms in Frederiksborg Castle Church.jpg", "width": 900, "for": "orders.6"},
+{"id": "vigdis-arms", "file": "File:Vigdis Finnbogadottir - Coat of arms in Frederiksborg Castle Church.jpg", "width": 900, "for": "orders.7"}
+]
