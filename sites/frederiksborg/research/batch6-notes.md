@@ -56,7 +56,7 @@ Sources: Lex.dk (Den Store Danske), Tycho Brahe; Frederiksborg, Permanent exhibi
 
 ## The Pink Corridor and the 1660 to 1800 rooms
 Kind: site
-About: pink-corridor, rococo-remodelling
+About: rococo-remodelling
 The Pink Corridor is on the museum's list of must-see places. The museum describes it as a Rococo passage with gilded interiors, porcelain and "the gentle ticking of clocks", part of the permanent exhibition for 1660 to 1800. The museum says it is "one of the most photographed spots at Frederiksborg, perhaps just behind the Audience Chamber, the Castle Chapel and the Great Hall". No independent visitor account I read mentions it, so that is the museum's own claim.
 
 Where: the museum lists it with the Princess Wing. The floor is not stated. An older museum description in Lex.dk puts the Princess Wing's second floor, the period of Frederick V (1746 to 1766), so the second floor is likely but not confirmed. The exhibition rooms for 1660 to 1800 are numbered 37 to 43: the Angels' Hall is Room 37, a copy of the Royal Law of 1665 is in Room 40, the Alexander tapestry room is Room 42 and Frederick IV's portrait in Room 43.

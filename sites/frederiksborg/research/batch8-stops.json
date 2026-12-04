@@ -1,0 +1,260 @@
+{
+ "intro": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "Frederiksborg is the largest Renaissance castle complex in the Nordic region, on three lake islands. It began as a manor first recorded in 1275 and is now a national history museum.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.3
+    },
+    "src": [
+     "fb-home",
+     "trap3-1906"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "Before 1560 it was a manor called Hillerødsholm. Admiral Herluf Trolle and his wife Birgitte Gøye held it from 1544, though one source says 1551. Before them the owners are barely known.",
+    "imp": 3,
+    "tags": {
+     "history": 0.5,
+     "people": 0.3
+    },
+    "src": [
+     "trap3-1906",
+     "dbl-goye-birgitte",
+     "lex-hillerodsholm"
+    ],
+    "verify": true
+   },
+   {
+    "id": 3,
+    "t": "In 1560 King Frederick II swapped the estate with Trolle for a former monastery, renamed it Frederiksborg and used it for hunting. His son Christian IV was born here on 12 April 1577.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "people": 0.5
+    },
+    "src": [
+     "lex-hillerodsholm",
+     "dbl-christian4",
+     "trap3-1906"
+    ],
+    "needs": 2
+   },
+   {
+    "id": 4,
+    "t": "Christian IV pulled down his father's castle and built the present one between 1602 and 1625, with the chapel and the Neptune Fountain. Swedish troops stripped the castle in 1659, taking the fountain's figures.",
+    "imp": 4,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.4
+    },
+    "src": [
+     "lex-slot",
+     "dh-slot"
+    ],
+    "needs": 3
+   },
+   {
+    "id": 5,
+    "t": "From 1671 to 1840 nearly every absolute king was anointed in the chapel. Christian VII was the exception. The castle was a stage for the monarchy until Frederick VII's time.",
+    "imp": 3,
+    "tags": {
+     "history": 0.7,
+     "habsburg": 0.1
+    },
+    "src": [
+     "dh-slot",
+     "lex-slot"
+    ]
+   },
+   {
+    "id": 6,
+    "t": "In 1720 Frederick IV signed the peace with Sweden at Frederiksborg, ending Denmark's part in the Great Northern War. Britain's envoy, Lord Carteret, helped mediate for George I.",
+    "imp": 3,
+    "tags": {
+     "history": 0.8
+    },
+    "src": [
+     "snl-freden",
+     "lex-frederiksborgfreden"
+    ],
+    "needs": 4
+   },
+   {
+    "id": 7,
+    "t": "On 17 December 1859 fire gutted the main castle while Frederick VII was living in it. Public money and the Carlsberg brewer J. C. Jacobsen paid for the rebuilding, which ran from 1860 to 1884.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "engineering": 0.4,
+     "people": 0.3
+    },
+    "src": [
+     "beretning-1887",
+     "lex-slot"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "Jacobsen proposed in 1877 that the castle become a national history museum; it was founded in 1878. The Carlsberg Foundation runs it, while the Danish state owns the building and gardens.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "people": 0.4
+    },
+    "src": [
+     "cf-museum",
+     "trap3-1906",
+     "lex-museum"
+    ],
+    "needs": 7
+   }
+  ],
+  "kids": [],
+  "look": "The whole story in a few points, to put every stop in context. Also on the Timeline tab any time.",
+  "note": "Hillerødsholm's early owners are mostly unrecorded. Where sources disagree, the Timeline says so (1544 or 1551 for the Trolles; 1881 or 1882 for the museum's opening)."
+ },
+ "bathhouse": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Bath House Castle (Badstueslottet), a small lodge first mentioned in 1580. It is one of the few buildings left from Frederick II's castle. It is normally closed, so we look from outside.",
+    "imp": 5,
+    "tags": {
+     "history": 0.5,
+     "architecture": 0.4,
+     "views": 0.3
+    },
+    "src": [
+     "trap-slks",
+     "kh-frederiksborg",
+     "vd-bathhouse"
+    ],
+    "photo": "bath-house"
+   },
+   {
+    "id": 2,
+    "t": "Frederick II built it as a summer house and bathhouse. After a day's hunting the king and his men could bathe and have lunch here. It had a bathroom, a kitchen and sleeping places.",
+    "imp": 4,
+    "tags": {
+     "history": 0.5,
+     "people": 0.3
+    },
+    "src": [
+     "trap-slks",
+     "vd-bathhouse"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Trap Danmark names its builder as Hans Floris, who had come from Antwerp to work on Kronborg. Like the Steenwinckels who later built the main castle, he came from the Low Countries.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.5,
+     "history": 0.3
+    },
+    "src": [
+     "trap-slks",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 4,
+    "t": "When Christian IV pulled down his father's castle in the early 1600s, this lodge was left standing. It is a rare survivor of the first Frederiksborg.",
+    "imp": 4,
+    "tags": {
+     "history": 0.5,
+     "architecture": 0.3
+    },
+    "src": [
+     "kh-frederiksborg",
+     "wiki-badstue-da"
+    ],
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "The bath room was lined with tin, presumably to keep water off the walls, and the lining was taken out in 1794. Warm baths in a timber and plaster lodge needed careful waterproofing.",
+    "imp": 2,
+    "tags": {
+     "engineering": 0.5,
+     "physics": 0.2
+    },
+    "src": [
+     "trap-slks"
+    ],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "Frederick VII ordered a restoration in the 1850s and insisted on the old style. The interior was finished in 1866, three years after his death, under the architect Ferdinand Meldahl.",
+    "imp": 3,
+    "tags": {
+     "history": 0.4,
+     "interiors": 0.3,
+     "people": 0.4
+    },
+    "src": [
+     "trap-slks",
+     "lex-frederik7"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "The lodge is the centrepiece of a romantic landscape garden with winding paths and small lakes, west of the Baroque Garden. This part of the garden is open at all hours.",
+    "imp": 4,
+    "tags": {
+     "views": 0.8,
+     "gardens": 0.6
+    },
+    "src": [
+     "trap-slks",
+     "trap-slotshave",
+     "4"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "On an island in a pond called Ødammen stands a miniature Norwegian manor, Frederick VII's retreat with Countess Danner. There is no public access, but the island can be seen from the garden.",
+    "imp": 3,
+    "tags": {
+     "people": 0.6,
+     "history": 0.4,
+     "views": 0.3
+    },
+    "src": [
+     "vd-louise",
+     "vd-gardens"
+    ],
+    "verify": true
+   },
+   {
+    "id": 9,
+    "t": "The royal family still uses the Bath House for hunting lunches. It opens to the public only on special occasions, such as the museum's guided series Fantastiske Frederiksborg.",
+    "imp": 2,
+    "tags": {
+     "history": 0.3,
+     "people": 0.3
+    },
+    "src": [
+     "vd-bathhouse",
+     "kh-frederiksborg"
+    ],
+    "verify": true
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the tiny castle among the trees and give it a wave. It is where the king went to have a bath after hunting.",
+    "photo": "bath-house"
+   }
+  ],
+  "look": "The small hunting lodge in the landscape garden west of the Baroque Garden. Look at the outside and its setting, since it is normally shut.",
+  "note": "Outside only: normally closed, used by the royal family for hunting lunches, and open to the public only on special occasions. The landscape garden is open at all hours. Path surfaces for a pushchair are not confirmed, and may be soft in December."
+ }
+}

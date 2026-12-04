@@ -24,7 +24,7 @@ Updated: 2026-12-02
 | 5. The Audience House and the Renaissance kings | passage, audience, renaissance | returned, unreviewed 2026-12-04 |
 | 6. Science, splendour and the modern rooms | pink, sphere, modern, snowqueen | dispatched 2026-12-04 |
 | 7. The Baroque Garden | northview, monograms, cascade, gardentop | dispatched 2026-12-04 |
-| 8. The story of Frederiksborg and who owned it | intro (notes and owners), bathhouse | dispatched 2026-12-04 |
+| 8. The story of Frederiksborg and who owned it | intro (notes and owners), bathhouse | returned, unreviewed 2026-12-04 |
 | Visitors | all sights | returned, unreviewed 2026-12-04 |
 
 ## Flags for Eliot
