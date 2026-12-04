@@ -1,12 +1,12 @@
 # Frederiksborg Castle: status
 
-Stage: research (all batches returned; next: review and merge, then reference-packs)
+Stage: check (research merged 2026-12-04; photos downloaded; reference packs deferred; fact-check next)
 Updated: 2026-12-02
 
 ## Stages
 - [x] new-site: brief
 - [x] site-survey: sources, stops, paths, timeline, research plan
-- [ ] site-research: bullets, notes and dates for every stop
+- [x] site-research: bullets, notes and dates for every stop (merged 2026-12-04)
 - [ ] reference-packs: shared background reused or written
 - [ ] site-check: validator, knowledge checks, fact-check
 - [ ] site-publish: listed in the app, pushed, report sent
@@ -45,6 +45,7 @@ Updated: 2026-12-02
 - **Housekeeping.** Unify source keys (trap-slks and trap-slot, lex-slot and others) across batches and add about 90 to the tour `sources`. De-duplicate shared ids on merge (fire-1859, rebuilding, christian-iv, frederick-vii, ferdinand-meldahl, j-c-jacobsen, tycho-brahe, museum). Batch 5 asks for christian-iv, frederick-ii and tycho-brahe events to be added. Photos: run the download request after merge; some toddler tasks have no photo.
 
 ## Log
+- 2026-12-04: batches merged; corrections applied; 37 photos downloaded; habsburgs and garden-styles packs removed from this tour (they reference people defined only in wrest-park dates; fix in reference-packs stage); validate OK, check-knowledge 0 errors, npm test passes
 - 2026-12-04: all research batches and visitor scores returned and committed as drafts. Next: review, merge (merge-research.mjs --dry first), photos, validate. Best done in a fresh chat on Opus ("continue frederiksborg").
 - 2026-12-04: batches 1 to 4 and visitors returned; 5 to 8 dispatched. Decisions pending at merge: fire date 17 Dec 1859 about 03:30; 1602 for the old castle pulled down; Great Hall 1884; anointings "first of six"; orders chapel 1694 (statutes 1693); statue 1880; gate tower not Prison Tower; Trolle tower is a gabled house, not round
 - 2026-12-04: research batches 1, 2, 3 and visitors dispatched (batches 4 to 8 next)
