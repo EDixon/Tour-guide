@@ -1,0 +1,611 @@
+{
+ "sources": {
+  "lex-slot": [
+   "lex.dk: Frederiksborg Slot (Den Store Danske)",
+   "https://lex.dk/Frederiksborg_Slot"
+  ],
+  "lex-slotshave": [
+   "lex.dk: Frederiksborg Slotshave (Den Store Danske)",
+   "https://lex.dk/Frederiksborg_Slotshave"
+  ],
+  "lex-slotskirke": [
+   "lex.dk: Frederiksborg Slotskirke (Den Store Danske)",
+   "https://lex.dk/Frederiksborg_Slotskirke"
+  ],
+  "lex-museum": [
+   "lex.dk: Frederiksborg, Nationalhistorisk Museum (Den Store Danske)",
+   "https://lex.dk/Frederiksborg_-_Nationalhistorisk_Museum"
+  ],
+  "lex-frederiksborgfreden": [
+   "lex.dk: Frederiksborgfreden 1720 (Den Store Danske)",
+   "https://lex.dk/Frederiksborgfreden_1720"
+  ],
+  "lex-hillerodsholm": [
+   "lex.dk: Hillerødsholm (Den Store Danske)",
+   "https://lex.dk/Hillerødsholm"
+  ],
+  "lex-frederik2": [
+   "lex.dk: Frederik 2.",
+   "https://lex.dk/Frederik_2."
+  ],
+  "lex-frederik4": [
+   "lex.dk: Frederik 4.",
+   "https://lex.dk/Frederik_4."
+  ],
+  "lex-frederik7": [
+   "lex.dk: Frederik 7.",
+   "https://lex.dk/Frederik_7."
+  ],
+  "lex-christian2": [
+   "lex.dk: Christian 2.",
+   "https://lex.dk/Christian_2."
+  ],
+  "lex-christian4": [
+   "lex.dk: Christian 4.",
+   "https://lex.dk/Christian_4."
+  ],
+  "lex-devries": [
+   "lex.dk: Adriaen de Vries (Den Store Danske)",
+   "https://lex.dk/Adriaen_de_Vries"
+  ],
+  "lex-bloch": [
+   "lex.dk: Carl Bloch",
+   "https://lex.dk/Carl_Bloch"
+  ],
+  "lex-andersen": [
+   "lex.dk: H.C. Andersen",
+   "https://lex.dk/H.C._Andersen"
+  ],
+  "lex-dagar": [
+   "lex.dk: Jacob d'Agar",
+   "https://lex.dk/Jacob_d’Agar"
+  ],
+  "lex-haven": [
+   "lex.dk: Lambert van Haven",
+   "https://lex.dk/Lambert_van_Haven"
+  ],
+  "lex-dannebrog": [
+   "lex.dk: Dannebrogordenen",
+   "https://lex.dk/Dannebrogordenen"
+  ],
+  "lex-elefant": [
+   "lex.dk: Elefantordenen",
+   "https://lex.dk/Elefantordenen"
+  ],
+  "lex-jacobsen": [
+   "lex.dk: J.C. Jacobsen",
+   "https://lex.dk/J.C._Jacobsen"
+  ],
+  "lex-knieper": [
+   "lex.dk: Hans Knieper",
+   "https://lex.dk/Hans_Knieper"
+  ],
+  "lex-krieger": [
+   "lex.dk: Johan Cornelius Krieger",
+   "https://lex.dk/Johan_Cornelius_Krieger"
+  ],
+  "lex-kroning": [
+   "lex.dk: Kroning",
+   "https://lex.dk/kroning"
+  ],
+  "lex-lehmann": [
+   "lex.dk: Inge Lehmann",
+   "https://lex.dk/Inge_Lehmann"
+  ],
+  "lex-louise": [
+   "lex.dk: Louise, dansk dronning (1724 to 1751)",
+   "https://lex.dk/Louise_-_dansk_dronning"
+  ],
+  "lex-meldal": [
+   "lex.dk: Morten Meldal",
+   "https://lex.dk/Morten_Meldal"
+  ],
+  "lex-poulsen": [
+   "lex.dk: Valdemar Poulsen",
+   "https://lex.dk/Valdemar_Poulsen"
+  ],
+  "lex-skanske": [
+   "lex.dk: Skånske Krig",
+   "https://lex.dk/Skånske_Krig"
+  ],
+  "lex-tycho": [
+   "lex.dk: Tycho Brahe",
+   "https://lex.dk/Tycho_Brahe"
+  ],
+  "dbl-christian4": [
+   "Dansk Biografisk Leksikon: Christian 4.",
+   "https://biografiskleksikon.lex.dk/Christian_4."
+  ],
+  "dbl-goye-birgitte": [
+   "Dansk Biografisk Leksikon: Birgitte Gøye",
+   "https://biografiskleksikon.lex.dk/Birgitte_Gøye"
+  ],
+  "dbl-hv-bissen": [
+   "Dansk Biografisk Leksikon: H.V. Bissen",
+   "https://biografiskleksikon.lex.dk/H.V._Bissen"
+  ],
+  "dbl-trolle": [
+   "Dansk Biografisk Leksikon: Herluf Trolle",
+   "https://biografiskleksikon.lex.dk/Herluf_Trolle"
+  ],
+  "dh-slot": [
+   "Danmarkshistorien (lex.dk): Frederiksborg Slot, ca. 1560-",
+   "https://danmarkshistorien.lex.dk/Frederiksborg_Slot,_ca._1560-"
+  ],
+  "dk-kroning": [
+   "Danmarkshistorien (lex.dk): Kroning, salving og kongeudråbelse, 1170-",
+   "https://danmarkshistorien.lex.dk/Kroning,_salving_og_kongeudråbelse,_1170-"
+  ],
+  "trap-slot": [
+   "Trap Danmark: Frederiksborg Slot (Slots- og Kulturstyrelsen, 2018)",
+   "https://trap.lex.dk/Frederiksborg_Slot"
+  ],
+  "trap-slotshave": [
+   "Trap Danmark: Frederiksborg Slotshave (Christine Waage Rasmussen, 2018)",
+   "https://trap.lex.dk/Frederiksborg_Slotshave"
+  ],
+  "trap-slotssoe": [
+   "Trap Danmark: Frederiksborg Slotssø (Bo Thyge Johansen, 2018)",
+   "https://trap.lex.dk/Frederiksborg_Slotssø"
+  ],
+  "trap-hillerod": [
+   "Trap Danmark: Hillerød (6th edition, 2018)",
+   "https://trap.lex.dk/Hillerød"
+  ],
+  "trap-statue": [
+   "Trap Danmark: Frederik VII, statue (Karen Elsebeth Jensen, 2018)",
+   "https://trap.lex.dk/Frederik_VII_-_statue"
+  ],
+  "trap5-slotssogn": [
+   "Trap Danmark, 5th edition (1953 to 1972): Frederiksborg Slotssogn",
+   "https://trap5.lex.dk/sogn/frederiksborg-slotssogn-lynge-frederiksborg-herred/"
+  ],
+  "trap3-1906": [
+   "Trap, Kongeriget Danmark, 3rd edition (1906): Frederiksborg Slotssogn and Frederiksborg Slot, pp. 116 to 118 and 134 to 135 (Project Runeberg)",
+   "https://runeberg.org/trap/3-2/0132.html"
+  ],
+  "snl-devries": [
+   "Store norske leksikon: Adriaen de Vries",
+   "https://snl.no/Adriaen_de_Vries"
+  ],
+  "snl-freden": [
+   "Store norske leksikon: freden i Frederiksborg",
+   "https://snl.no/freden_i_Frederiksborg"
+  ],
+  "hillerod-leksikon": [
+   "Hillerød Leksikon: Frederiksborg Slotskirke (from Danmarks Kirker, 1971)",
+   "https://hilleroedleksikon.dk/leksikonartikler/frederiksborg-slotskirke"
+  ],
+  "hillerod-barokhaven": [
+   "Hillerød Leksikon: Barokhaven (Asger Berg, 2026)",
+   "https://hilleroedleksikon.dk/leksikonartikler/barokhaven"
+  ],
+  "fb-home": [
+   "Frederiksborg (Museum of National History): home page",
+   "https://frederiksborg.dk/en"
+  ],
+  "fb-visit": [
+   "Frederiksborg: Visit",
+   "https://frederiksborg.dk/en/visit"
+  ],
+  "fb-1500": [
+   "Frederiksborg: Permanent exhibition 1500 to 1660",
+   "https://frederiksborg.dk/en/permanentexhibition-1500-1660"
+  ],
+  "fb-1660": [
+   "Frederiksborg: Permanent exhibition 1660 to 1800",
+   "https://frederiksborg.dk/en/permanentexhibition-1660-1800"
+  ],
+  "fb-1900": [
+   "Frederiksborg: 1900 to the present day",
+   "https://frederiksborg.dk/en/1900-to-the-present-day"
+  ],
+  "fb-frederik-x": [
+   "Frederiksborg: Frederik X portrait page",
+   "https://frederiksborg.dk/en/frederik-x"
+  ],
+  "fb-icy": [
+   "Frederiksborg: Icy Christmas, Hans Christian Andersen and The Snow Queen (2026)",
+   "https://frederiksborg.dk/en/icychristmas"
+  ],
+  "fb-icy-press": [
+   "Frederiksborg press release: Icy Christmas (2026)",
+   "https://frederiksborg.dk/en/press/icy-christmas"
+  ],
+  "fb-mirror": [
+   "Frederiksborg: Mirror Shards and Delicate Snowflakes (activity, 2026)",
+   "https://frederiksborg.dk/en/mirror-shards-and-delicate-snowflakes"
+  ],
+  "fb-podcast128": [
+   "Frederiksborg PORTRÆT podcast 128: Mennesket i universet, en af Frederiksborgs største skatte (Sphaera Copernicana)",
+   "https://frederiksborg.dk/portraet-128-mennesket-i-universet-en-af-frederiksborgs-stoerste-skatte"
+  ],
+  "dnm-podcast46": [
+   "Frederiksborg PORTRÆT podcast 46: Guder genskabt 1 af 2, Marmorgalleriet på Frederiksborg",
+   "https://frederiksborg.dk/portraet-46-guder-genskabt-1-2-marmorgalleriet-paa-frederiksborg"
+  ],
+  "dnm-gods": [
+   "Frederiksborg: Gods Recreated (Guder genskabt) exhibition page",
+   "https://frederiksborg.dk/en/gods-recreated"
+  ],
+  "fred-barokhaven": [
+   "Frederiksborg: Slotshaverne, Barokhaven page",
+   "https://frederiksborg.dk/barokhaven"
+  ],
+  "cf-museum": [
+   "Carlsberg Foundation: Frederiksborg, Museum of National History",
+   "https://carlsbergfondet.dk/en/about-the-foundation/the-carlsberg-family/frederiksborg-museum-of-national-history/"
+  ],
+  "carlsberg-archive": [
+   "Carlsberg Foundation: J. C. Jacobsen Archive (jcjacobsenarkiv.carlsbergfondet.dk)",
+   "https://jcjacobsenarkiv.carlsbergfondet.dk/"
+  ],
+  "jjarchive-1882": [
+   "Carlsberg Foundation, J. C. Jacobsen Archive: letter of 2 March 1882 on Frederiksborg",
+   "https://jcjacobsenarkiv.carlsbergfondet.dk/"
+  ],
+  "jjarchive-1885": [
+   "Carlsberg Foundation, J. C. Jacobsen Archive: letters of 22 August and 12 September 1885 on the Neptune Fountain copy",
+   "https://jcjacobsenarkiv.carlsbergfondet.dk/"
+  ],
+  "kh-frederiksborg": [
+   "Kongehuset: Frederiksborg Palace",
+   "https://www.kongehuset.dk/en/palaces-and-the-royal-yacht/frederiksborg-palace/"
+  ],
+  "kh-orders-chapel": [
+   "Kongehuset: Chapel of chivalry and armourial books (the chapel of the royal orders of knighthood)",
+   "https://kongehuset.dk/en/royal-collections/the-chapel-of-the-royal-orders-of-knighthood"
+  ],
+  "kh-audience-2016": [
+   "Kongehuset: Genåbning af Audienssalen på Frederiksborg Slot (11 May 2016)",
+   "https://www.kongehuset.dk/nyheder/genaabning-af-audienssalen-paa-frederiksborg-slot"
+  ],
+  "visitdenmark-castle": [
+   "VisitDenmark: Like a fairytale, Frederiksborg Castle and Museum of National History",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/frederiksborg-castle-danish-royal-history-gdk631258"
+  ],
+  "visitdk-frederiksborg": [
+   "VisitDenmark: Frederiksborg Castle",
+   "https://www.visitdenmark.com/denmark/things-do/history-heritage/frederiksborg-castle"
+  ],
+  "visitdenmark-chapel": [
+   "VisitDenmark: Frederiksborg Castle Chapel",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/frederiksborg-castle-chapel-gdk631248"
+  ],
+  "visitdenmark-gardens": [
+   "VisitDenmark: Frederiksborg Castle Gardens, formal Baroque and romantic landscape",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/frederiksborg-castle-gardens-formal-baroque-and-romantic-landscape-gdk631252"
+  ],
+  "visitdenmark-iconic": [
+   "VisitDenmark: Iconic at Frederiksborg Castle, seven works that define Danish history",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/iconic-at-frederiksborg-castle-seven-works-that-define-danish-history-gdk1152915"
+  ],
+  "vd-bathhouse": [
+   "VisitDenmark: The Bath House Castle",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/the-bath-house-castle-gdk1101182"
+  ],
+  "vd-louise": [
+   "VisitDenmark: Louise's Island",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/louises-island-gdk1111418"
+  ],
+  "vd-ferry": [
+   "VisitDenmark: The little ferry MF Frederiksborg on the Castle Lake",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/the-little-ferry-mf-frederiksborg-on-the-castle-lake-gdk1117972"
+  ],
+  "vd-lakepath": [
+   "VisitDenmark: The Lake Path in Hillerød",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/the-lake-path-in-hillerod-gdk620573"
+  ],
+  "vd-stationwalk": [
+   "VisitDenmark: The most beautiful walk to Frederiksborg Castle",
+   "https://www.visitdenmark.com/denmark/plan-your-trip/the-most-beautiful-walk-to-frederiksborg-castle-experience-hillerods-gem-all-year-round-gdk1144252"
+  ],
+  "slks-renaissance06": [
+   "Slots- og Kulturstyrelsen: Bygningskulturens Dag 2006, Renæssance (booklet)",
+   "https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/bygninger/aarshefte/2006/renaissance06.pdf"
+  ],
+  "slks-aarsrapport-2025": [
+   "Slots- og Kulturstyrelsen: Årsrapport 2025",
+   "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Om_styrelsen/Aarsrapporter_og_brugerundersoegelser/Slots-_og_Kulturstyrelsens_aarsrapport_2025.pdf"
+  ],
+  "slks-udbud-marmorgalleriet": [
+   "Slots- og Kulturstyrelsen: Udbudsbekendtgørelse, restoration of the Marble Gallery at Frederiksborg Slot",
+   "https://slks.dk/fileadmin/user_upload/0_SLKS/Dokumenter/Slotte_ejendomme_haver/Udbud/Marmorgalleriet/1_Udbudsbekendtgoerelse.pdf"
+  ],
+  "kulturarv-fbb": [
+   "Slots- og Kulturstyrelsen: Fredede og bevaringsværdige bygninger (FBB), entries for the Frederiksborg buildings",
+   "https://www.kulturarv.dk/fbb/"
+  ],
+  "kjell-p": [
+   "Kjell Pedersen A/S: Nyt tag- og facadeprojekt på Frederiksborg Slot (contractor notice, Princess Wing)",
+   ""
+  ],
+  "overbyen": [
+   "Over Byen Arkitekter: Frederiksborg Slot (project page)",
+   ""
+  ],
+  "kancellihus-2013": [
+   "Frederiksborg Amts Avis (2013): Se billeder, En kongelig restaurering af Kancellihuset",
+   "https://www.sn.dk/art4153046/hilleroed-kommune/se-billeder-en-kongelig-restaurering-af-kancellihuset/"
+  ],
+  "dac-frederiksborg": [
+   "Danish Architecture Centre: Frederiksborg Castle, from royal residence to historical museum",
+   "https://dac.dk/en/magazine/places/frederiksborg-castle-from-royal-residence-to-historical-museum-447"
+  ],
+  "aud-1994": [
+   "Kulturarvsstyrelsen: Arkæologiske udgravninger i Danmark 1994 (electronic edition 2006), entry 10 Kaskaderne (Flemming Beyer) and entry 12 Sparepenge",
+   "https://slks.dk/fileadmin/user_upload/kulturarv/publikationer/emneopdelt/arkaeologi/aud/1994kat.pdf"
+  ],
+  "fa-barokhaven-2011": [
+   "Frederiksborg Amts Avis (3 July 2011, updated 22 May 2024): Bag om Barokhaven ved Frederiksborg Slot",
+   "https://www.sn.dk/art5363576/hilleroed-kommune/bag-om-barokhaven-ved-frederiksborg-slot/"
+  ],
+  "fa-monogrammer-2019": [
+   "Frederiksborg Amts Avis (24 April 2019): Efter ormeangreb, Kongelige monogrammer ryddet i barokhave",
+   ""
+  ],
+  "tv2-2019": [
+   "TV 2 (28 March 2019): Slotspark under ormeangreb",
+   ""
+  ],
+  "cphpost-2019": [
+   "Copenhagen Post (28 March 2019): Baroque castle garden plagued by worms",
+   "https://cphpost.dk/2019-03-28/news/baroque-castle-garden-plagued-by-worms/"
+  ],
+  "ebts-2019": [
+   "European Box and Topiary Society UK (13 July 2019): Restoring the Parterre de Broderie",
+   "https://ebts.org/uk/2019/restoring-the-parterre-de-broderie/"
+  ],
+  "billedbladet-2016": [
+   "Billed-Bladet (3 June 2016): article on the Baroque Garden at Frederiksborg",
+   ""
+  ],
+  "fa-meldal": [
+   "Frederiksborg Amts Avis (January 2026): Nu hænger nobelprismodtager på slottet (Morten Meldal portrait)",
+   "https://www.sn.dk/art6490449/hilleroed-kommune/kultur/nyt-portraet-afsloeret-paa-slottet"
+  ],
+  "ritzau-mogensen": [
+   "Ritzau, via Nordvestnyt and sn.dk (4 May 2024): Svævende Andreas Mogensen får astronautportræt på Frederiksborg",
+   "https://www.sn.dk/art318919/koebenhavn/indland/svaevende-andreas-mogensen-faar-astronautportraet-paa-frederiksborg/"
+  ],
+  "sn-orders-opening": [
+   "Frederiksborg Amtsavis (Ritzau, 16 and 17 June 2026): Kong Frederik indvier ny samling af danske ridderordener i Hillerød (Chamber of Orders)",
+   "https://www.sn.dk/art6590283/hilleroed-kommune/indland/her-indvier-kong-frederik-ny-samling/"
+  ],
+  "mns-fire-1859": [
+   "Museum Nordsjælland (Ida Rosenstand Faurholdt, 2023): Tragedien den 17.12 1859 (museum Christmas calendar, republished by Frederiksborg Amts Avis)",
+   "https://www.sn.dk/art572663/region-hovedstaden/museets-julekalender/tragedien-den-17-december-1859/"
+  ],
+  "ing-industriens": [
+   "Ingeniøren (12 January 1996): Industriens Mænd (Birgitte Wistoft and Henry Nielsen)",
+   "https://ing.dk/artikel/industriens-maend"
+  ],
+  "esa-nobel-space": [
+   "European Space Agency: Nobel Prize in Space (14 December 2023)",
+   "https://www.esa.int/ESA_Multimedia/Images/2023/12/Nobel_Prize_in_Space"
+  ],
+  "esa-huginn-landed": [
+   "European Space Agency: Huginn has landed (12 March 2024)",
+   "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Huginn_has_landed"
+  ],
+  "esa-mogensen-portrait": [
+   "European Space Agency: Painted portrait of Andreas Mogensen (23 May 2024)",
+   "https://www.esa.int/ESA_Multimedia/Images/2024/05/Painted_portrait_of_Andreas_Mogensen"
+  ],
+  "nb-archive": [
+   "Niels Bohr Archive: Some Niels Bohr quotations",
+   "https://nbarchive.ku.dk/outreach/bohr-quotations/"
+  ],
+  "numericana": [
+   "Numericana: Escutcheons of Science, Niels Bohr (secondary)",
+   "https://numericana.com/arms/bohr.htm"
+  ],
+  "commons-arms": [
+   "Wikimedia Commons: Vigdis Finnbogadottir, coat of arms in Frederiksborg Castle Church (also Robert Baden Powell, same series)",
+   "https://commons.wikimedia.org/wiki/File:Vigdis_Finnbogadottir_-_Coat_of_arms_in_Frederiksborg_Castle_Church.jpg"
+  ],
+  "commons-diana": [
+   "Wikimedia Commons: Hillerød, Mapillary (statue of Diana in the Baroque Garden, 2015)",
+   "https://commons.wikimedia.org/wiki/File:Hiller%C3%B8d_-_Mapillary_(FrXbAhShM2gq-507uOYkbg).jpg"
+  ],
+  "commons-globe": [
+   "Wikimedia Commons: Frederiksborg slot, Museum 20090818 23 (Sphaera Copernicana)",
+   "https://commons.wikimedia.org/wiki/File:Frederiksborg_slot_-_Museum_20090818_23.jpg"
+  ],
+  "commons-knieper": [
+   "Wikimedia Commons: 1581 Frederik 2. (portrait by Hans Knieper)",
+   "https://commons.wikimedia.org/wiki/File:1581_Frederik_2..jpg"
+  ],
+  "commons-winter-view": [
+   "Wikimedia Commons: winter photograph of the Baroque Garden axis (file not identified)",
+   ""
+  ],
+  "dewiki-gottorf": [
+   "Wikipedia (German): Gottorfer Riesenglobus (pointer only)",
+   "https://de.wikipedia.org/wiki/Gottorfer_Riesenglobus"
+  ],
+  "wiki-badstue-da": [
+   "Wikipedia (Danish): Badstueslottet (pointer only)",
+   "https://da.wikipedia.org/wiki/Badstueslottet"
+  ],
+  "wiki-compenius": [
+   "Wikipedia: Compenius Organ (pointer only)",
+   "https://en.wikipedia.org/wiki/Compenius_Organ"
+  ],
+  "wiki-coronation": [
+   "Wikipedia: Coronation of the Danish monarch (pointer only)",
+   "https://en.wikipedia.org/wiki/Coronation_of_the_Danish_monarch"
+  ],
+  "wiki-elephant-list": [
+   "Wikipedia: List of knights of the Order of the Elephant (pointer only)",
+   "https://en.wikipedia.org/wiki/List_of_knights_of_the_Order_of_the_Elephant"
+  ],
+  "wiki-hillerodsholm-da": [
+   "Wikipedia (Danish): Hillerødsholm (pointer only)",
+   "https://da.wikipedia.org/wiki/Hillerødsholm"
+  ],
+  "wiki-slotskirke-da": [
+   "Wikipedia (Danish): Frederiksborg Slotskirke (pointer only)",
+   "https://da.wikipedia.org/wiki/Frederiksborg_Slotskirke"
+  ],
+  "hca-snowqueen": [
+   "Wikipedia: The Snow Queen (pointer only; cites the H. C. Andersen Centre, University of Southern Denmark)",
+   "https://en.wikipedia.org/wiki/The_Snow_Queen"
+  ],
+  "rijks-triton": [
+   "Rijksmuseum: Triton Blowing a Conch Shell, Adriaen de Vries (BK-C-1997-2), catalogue entry",
+   "https://www.rijksmuseum.nl/en/collection/BK-C-1997-2/catalogue-entry"
+  ],
+  "nyrb-devries": [
+   "New York Review of Books (18 November 1999): Dutch Treat (on Adriaen de Vries)",
+   "https://www.nybooks.com/articles/1999/11/18/dutch-treat-4/"
+  ],
+  "kunstkamera-globe": [
+   "Kunstkamera, St Petersburg: The Gottorp Globe (museum exhibition page)",
+   "https://www.kunstkamera.ru/en/museum/museum_exhibitions/globe1/"
+  ],
+  "gottorf-globe-site": [
+   "Gottorfer Globus (Schleswig): The Gottorf Globe",
+   "https://gottorfer-globus.de/en/the-gottorf-globe"
+  ],
+  "schooner-globe": [
+   "A Schooner of Science (blog, 10 September 2012): Brilliant brass astronomical clock in Denmark's finest castle",
+   "https://aschoonerofscience.com/science-art/brilliant-brass-astronomical-clock-in-denmarks-finest-castle/"
+  ],
+  "ency-george": [
+   "Encyclopedia.com: George of Denmark, Prince",
+   "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/george-denmark-prince"
+  ],
+  "encounter-marble": [
+   "ENCOUNTER network: Restoring the Marble Gallery at Frederiksborg Castle (2021)",
+   ""
+  ],
+  "kragelund-2019": [
+   "Patrick Kragelund, Historisk Tidsskrift 119 (2019): Marmorgalleriet på Frederiksborg (1619 to 2019). Var der et oprindeligt projekt? Og blev det nogensinde fuldført?",
+   "https://tidsskrift.dk/historisktidsskrift/article/view/126713"
+  ],
+  "marryat-1860": [
+   "Horace Marryat, A Residence in Jutland, the Danish Isles and Copenhagen, vol. 2 (1860), account of the fire at Frederiksborg (Project Runeberg)",
+   "https://runeberg.org/jutland/2/0423.html"
+  ],
+  "nivaagaard-hansen": [
+   "Nivaagaard Collection: Heinrich Hansen, The Great Hall at Frederiksborg Castle during the Reign of Christian IV (1859)",
+   "https://nivaagaard.dk/en/?p=37950"
+  ],
+  "rkd-gerson": [
+   "RKD, Gerson Digital: Denmark, 2.5 Tapestries for Christian IV",
+   "https://gersondenmark.rkdstudies.nl/2-horst-gersons-text-on-denmark/25-tapestries-for-christian-iv"
+  ],
+  "godadgang": [
+   "God Adgang: access fact sheet for Riddersalen (Great Hall), Frederiksborg",
+   ""
+  ],
+  "european-traveler": [
+   "European Traveler (updated 4 February 2025): Visit Frederiksborg Slot Castle near Copenhagen in Denmark",
+   "https://www.european-traveler.com/denmark/visit-frederiksborg-slot-castle-near-copenhagen-in-denmark"
+  ],
+  "beretning-1887": [
+   "Beretning om Frederiksborg Slots gjenopførelse og restaurering efter branden d. 17. december 1859 (Indenrigsministeriet, 1887)",
+   ""
+  ],
+  "museum-guide-1957": [
+   "Jørgen Paulsen: Frederiksborg Museum of National History, museum guide (1957)",
+   ""
+  ],
+  "trolle-letters": [
+   "Breve til og fra Herluf Trolle og Birgitte Gjøe, vol. 1 (Danmarks Breve, Royal Library): letters to Frederick II of 19 November 1561, 28 November 1561 and 27 February 1562",
+   "https://danmarksbreve.kb.dk/"
+  ],
+  "dnb-anne": [
+   "Dictionary of National Biography (1885): Anne of Denmark (Adolphus William Ward; Wikisource)",
+   "https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Anne_of_Denmark"
+  ],
+  "kerr-peterson-2020": [
+   "Kerr-Peterson and Pearce, Scottish History Society Miscellany XVI (2020): James VI's visit to Frederiksborg, 13 March 1590",
+   ""
+  ],
+  "ross-sojourn": [
+   "John F. L. Ross: \"Innumerable Others\": Reassessing King James VI/I's Scandinavian Sojourn (Temp)",
+   "https://tidsskrift.dk/temp/article/view/22877"
+  ],
+  "ssne-christian4": [
+   "Scotland, Scandinavia and Northern European Biographical Database (St Andrews): Oldenburg, Christian IV [SSNE 5356]",
+   "https://www.st-andrews.ac.uk/history/ssne/item.php?id=5356"
+  ],
+  "jonson-twokings": [
+   "The Cambridge Edition of the Works of Ben Jonson (James Knowles): The Entertainment of the Two Kings at Theobalds (1606)",
+   "https://hcmc.uvic.ca/eol/cambridge/benjonson/works/masques/ver_twokings_msp.html"
+  ],
+  "lyngby-chair": [
+   "Thomas Lyngby: The Flying Chair in the Audience Chamber at Frederiksborg Castle (conference abstract, National Museum of Agriculture, Prague)",
+   "https://www.nzm.cz/en/research/research-projects-and-conferences-conducted-in-english/magical-flying-and-confidence-tables-intimate-dining-of-the-18th-century-nobility/abstracts/the-flying-chair-in-the-audience-chamber-at-frederiksborg-castle-and-the-history-of-denmarks-now-lost-flying-tables-and-chairs-thomas-lyngby"
+  ],
+  "apm-audience": [
+   "A.P. Møller Foundation: project page, Audienssalen på Frederiksborg Slot (restoration 2012 to 2016)",
+   ""
+  ],
+  "artmatter-2016": [
+   "Art Matter (2016): Audiens hos Christian V",
+   ""
+  ],
+  "gads-audience": [
+   "Gads Forlag (2023): Audienssalen, på Frederiksborg Slot (ed. Stefan Pajung, Thomas Lyngby and Jakob Ørnbjerg), publisher press release",
+   "https://gad.dk/media/e5ccfeaf-0587-48aa-a72e-e18d49bd8785/g4cEYg/PDF/Pressemeddelelse/Audienssalen%20-%20pressemeddelelse.pdf"
+  ],
+  "greifenberger": [
+   "Greifenberger Institut für Musikinstrumentenkunde: Frederiksborg organ (Esaias Compenius, 1610)",
+   "https://greifenberger-institut.de/en/wissenswertes/orgel/norddt/frederiksborg_text.php"
+  ],
+  "pipeorganmap": [
+   "Pipe Organ Map: Frederiksborg Slotskirke, Compenius organ (secondary)",
+   ""
+  ],
+  "rosenborg-table": [
+   "Den Kongelige Samling, Rosenborg: Christian IV's Winter Room, table from Christian IV's Oratory at Frederiksborg",
+   "https://kongernessamling.dk/en/rosenborg/room/christian-ivs-winter-room"
+  ],
+  "flickr-chapel": [
+   "Flickr and Wikipedia-derived photo description of the silver altar attributed to Matthäus Wallbaum (weak)",
+   ""
+  ],
+  "kgl-snow-queen": [
+   "Royal Danish Theatre: The Snow Queen (2025/26 season)",
+   "https://www.kglteater.dk/en/drama/2526/the-snow-queen/"
+  ]
+ },
+ "aliases": {
+  "trap-slks": "trap-slot",
+  "trap5-sogn": "trap5-slotssogn",
+  "lex-frederik-4": "lex-frederik4",
+  "vd-gardens": "visitdenmark-gardens",
+  "kh-chivalry": "kh-orders-chapel",
+  "visit-page": "fb-visit",
+  "wiki-frederiksborg-da": "8"
+ },
+ "unresolved": {
+  "commons-winter-view": "A Commons winter photograph of the Baroque Garden axis (pond frozen, bare limes). The file name is not recorded anywhere in the repo or research notes and the Commons API could not be queried, so no URL.",
+  "commons-globe": "Cited for the Sphaera Copernicana from Commons file descriptions for 'Frederiksborg slot - Museum 20090818 23 and 28'. File 23 exists; file 28 returned 404 under the guessed name, so only 23 is linked.",
+  "fa-monogrammer-2019": "Frederiksborg Amts Avis, 24 April 2019, on clearing the box monograms after the nematode attack. It is probably on sn.dk but the article was not found by search.",
+  "tv2-2019": "TV 2 report of 28 March 2019 on the nematode attack on the Baroque Garden. Not found by search, so no URL.",
+  "billedbladet-2016": "Billed-Bladet, 3 June 2016, probably on the Queen's visit marking the garden's 20th anniversary and the Rendelæggerbakken avenue. Not found online.",
+  "apm-audience": "A.P. Møller Foundation project page on the Audience Chamber restoration (funder of the 2012 to 2016 work). Not found by search. A 2011 Folketing document (ft.dk aktstykke 76, 2011/12) confirms the donation but is not the cited page.",
+  "artmatter-2016": "'Art Matter, Audiens hos Christian V (2016)' is not traceable; the 2016 exhibition 'Audiens hos Christian V' ran 12 May to 4 September 2016 at Frederiksborg. Probably a catalogue or review. Best guess only.",
+  "gads-audience": "The 2023 book Audienssalen på Frederiksborg Slot (Gads Forlag). The URL given is the publisher's press release PDF, not a book page.",
+  "godadgang": "Cited for the Great Hall tapestries (woven 1900 to 1928). Probably a 'God Adgang' (accessibility) fact sheet for Riddersalen; no such document was found. Best guess only.",
+  "encounter-marble": "ENCOUNTER (a European heritage-science network) report on restoring the Marble Gallery, 2021. Not found online.",
+  "kjell-p": "Kjell Pedersen A/S notice on the roof and facade project at the Princess Wing. Not found by search.",
+  "overbyen": "Over Byen Arkitekter project page for Frederiksborg Slot. Not found by search.",
+  "pipeorganmap": "Pipe Organ Map entry for the Compenius organ (secondary source for pitch and the 1859 move). Not found by search.",
+  "flickr-chapel": "A weak Flickr or Wikipedia-derived description naming Matthäus Wallbaum as maker of Christian IV's silver altar. Not traceable; treat the attribution as uncertain.",
+  "beretning-1887": "Official report on the rebuilding, Indenrigsministeriet, 1887. No digitised copy was found, so no URL. Cited with page numbers in the notes.",
+  "museum-guide-1957": "Jørgen Paulsen's 1957 museum guide. The exact title is not recorded in the notes, so the title is descriptive.",
+  "kerr-peterson-2020": "Print volume (Scottish History Society Miscellany XVI, 2020), cited via English Wikipedia. No URL.",
+  "kulturarv-fbb": "The Danish listed-buildings register (FBB). The site could not be reached from this workspace, so the URL is the register's home page and is unchecked.",
+  "jjarchive-1882": "Links only to the archive's home page; the individual letter (2 March 1882) was not located.",
+  "jjarchive-1885": "Links only to the archive's home page; the individual letters (22 August and 12 September 1885) were not located.",
+  "trolle-letters": "Links only to the Danmarks Breve home page; the individual letters of 1561 and 1562 were not located.",
+  "sn-orders-opening": "The notes say 'Frederiksborg Amtsavis (Ritzau), 16 and 17 June 2026'. The linked sn.dk article is the Ritzau report found by search; a second article of 17 June may also exist.",
+  "hca-snowqueen": "Assumed to be English Wikipedia 'The Snow Queen' (batch 6 notes say so), not the H. C. Andersen Centre page.",
+  "dnm-gods": "Taken to be the exhibition page frederiksborg.dk/en/gods-recreated; the notes also mention an event page (frederiksborg.dk/event/guder-genskabt-2-2)."
+ }
+}
