@@ -21,7 +21,7 @@ Updated: 2026-12-02
 | 2. The middle island and the main castle outside | neptune, chancellery, courtyard | returned, unreviewed 2026-12-04 |
 | 3. The chapel, the oratory and the orders | chapel, oratory, orders | returned, unreviewed 2026-12-04 |
 | 4. The Great Hall and the gods | greathall, rose, cellar | returned, unreviewed 2026-12-04 |
-| 5. The Audience House and the Renaissance kings | passage, audience, renaissance | dispatched 2026-12-04 |
+| 5. The Audience House and the Renaissance kings | passage, audience, renaissance | returned, unreviewed 2026-12-04 |
 | 6. Science, splendour and the modern rooms | pink, sphere, modern, snowqueen | dispatched 2026-12-04 |
 | 7. The Baroque Garden | northview, monograms, cascade, gardentop | dispatched 2026-12-04 |
 | 8. The story of Frederiksborg and who owned it | intro (notes and owners), bathhouse | dispatched 2026-12-04 |
