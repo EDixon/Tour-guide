@@ -28,6 +28,7 @@ Updated: 2026-12-02
 | Visitors | all sights | returned, unreviewed 2026-12-04 |
 
 ## Flags for Eliot
+- **Visit date set: Monday 7 December 2026** (told 4 December). Open 10:00 to 17:00; sunset about 15:40; no organ recital (Thursdays only); no Snow Queen workshop (weekends only). Only three days to go, so merge, check and publish come before the reference packs.
 - **Branch.** Work is on the `copenhagen` branch. GitHub Pages publishes `main`, so the site won't reach the phone until the branch is merged into `main`. The map and photo workflows only start by themselves on `main`; on this branch they were started by hand (workflow_dispatch with `ref=copenhagen`).
 - **Visit date not set.** The museum is open 10:00–17:00 every day, but 10:00–15:00 on 24 and 31 December, and nothing is published for 25 and 26 December. The Baroque Garden closes at sunset (about 15:40). The app plans the garden first, while it is light.
 - **Rooms inside the castle are placed approximately**, and the order of rooms inside the museum is a guess until research finds the visitor route. Walking times inside are therefore rough.

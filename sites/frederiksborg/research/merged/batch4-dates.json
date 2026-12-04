@@ -1,0 +1,565 @@
+{
+ "things": [
+  {
+   "id": "great-hall",
+   "name": "the Great Hall (Riddersalen)",
+   "names": [
+    "great hall",
+    "riddersalen",
+    "knights' hall",
+    "knights hall",
+    "ballroom",
+    "dance hall",
+    "dansesalen"
+   ],
+   "from": 1615,
+   "to": 1620,
+   "approx": true,
+   "verb": "built",
+   "people": [
+    "christian-iv"
+   ],
+   "who": "built above the chapel as Christian IV's ballroom, destroyed in the 1859 fire and recreated by 1884",
+   "related": [
+    "great-hall-rebuilding",
+    "van-mander-tapestries",
+    "new-tapestries",
+    "hansen-painting",
+    "rosen",
+    "fire-1859"
+   ],
+   "stops": [
+    "greathall"
+   ]
+  },
+  {
+   "id": "van-mander-tapestries",
+   "name": "Karel van Mander II's tapestries for the Great Hall",
+   "names": [
+    "van mander tapestries",
+    "original tapestries",
+    "karel van mander",
+    "kalmar war tapestries"
+   ],
+   "from": 1619,
+   "to": 1621,
+   "verb": "delivered",
+   "plural": true,
+   "people": [
+    "karel-van-mander-ii",
+    "christian-iv"
+   ],
+   "who": "a set of 26 tapestries on Christian IV's coronation and the Kalmar War, contracted in 1616 and destroyed in the 1859 fire",
+   "related": [
+    "new-tapestries",
+    "great-hall",
+    "fire-1859"
+   ],
+   "stops": [
+    "greathall"
+   ]
+  },
+  {
+   "id": "new-tapestries",
+   "name": "the present tapestries in the Great Hall",
+   "names": [
+    "tapestries",
+    "gobelins",
+    "new tapestries",
+    "tapestry workshop",
+    "gobelin workshop"
+   ],
+   "from": 1900,
+   "to": 1928,
+   "verb": "woven",
+   "plural": true,
+   "people": [],
+   "who": "woven in the museum's own tapestry workshop on the subjects of the lost originals (Trap gives 1900 to 1928; other sources 1901 to 1928)",
+   "related": [
+    "van-mander-tapestries",
+    "great-hall"
+   ],
+   "stops": [
+    "greathall"
+   ]
+  },
+  {
+   "id": "hansen-painting",
+   "name": "Heinrich Hansen's painting of the Great Hall",
+   "names": [
+    "hansen painting",
+    "painting of the great hall",
+    "heinrich hansen painting"
+   ],
+   "from": 1859,
+   "to": 1859,
+   "verb": "painted",
+   "people": [
+    "heinrich-hansen"
+   ],
+   "who": "painted just before the fire, showing the hall in Christian IV's time; it now hangs at Nivaagaard (a version on Commons is dated 1858)",
+   "related": [
+    "great-hall-rebuilding",
+    "great-hall"
+   ],
+   "stops": [
+    "greathall"
+   ]
+  },
+  {
+   "id": "great-hall-rebuilding",
+   "name": "the rebuilding of the Great Hall",
+   "names": [
+    "great hall rebuilding",
+    "rebuilding of the great hall",
+    "recreation of the great hall",
+    "great hall restoration"
+   ],
+   "from": 1860,
+   "to": 1884,
+   "verb": "carried out",
+   "people": [
+    "ferdinand-meldahl",
+    "heinrich-hansen",
+    "j-c-jacobsen"
+   ],
+   "who": "led by Ferdinand Meldahl from paintings and drawings, funded by the Art Industry Lottery and J. C. Jacobsen; substantially complete in 1881 and handed over on 17 December 1884",
+   "related": [
+    "great-hall",
+    "rebuilding",
+    "hansen-painting",
+    "fire-1859"
+   ],
+   "stops": [
+    "greathall"
+   ]
+  },
+  {
+   "id": "rosen",
+   "name": "the Rose (Rosen)",
+   "names": [
+    "rose",
+    "rosen",
+    "ridderstuen",
+    "dining hall",
+    "old dining hall"
+   ],
+   "from": 1620,
+   "to": 1620,
+   "approx": true,
+   "verb": "built",
+   "people": [
+    "christian-iv",
+    "j-c-jacobsen"
+   ],
+   "who": "Christian IV's dining room for the noblemen at court, destroyed in 1859 and recreated by 1884 with Jacobsen's help",
+   "related": [
+    "great-hall-rebuilding",
+    "gods-recreated"
+   ],
+   "stops": [
+    "rose"
+   ]
+  },
+  {
+   "id": "marble-gallery",
+   "name": "the Marble Gallery",
+   "names": [
+    "marble gallery",
+    "marmorgalleriet",
+    "gods",
+    "stone gods",
+    "statues of the gods"
+   ],
+   "from": 1619,
+   "to": 1621,
+   "verb": "built",
+   "people": [
+    "christian-iv",
+    "hendrick-de-keyser",
+    "hans-van-steenwinckel-younger"
+   ],
+   "who": "designed by Hans van Steenwinckel the Younger, with 19 statues and 13 reliefs made in Hendrick de Keyser's Amsterdam workshop",
+   "related": [
+    "marble-gallery-restoration",
+    "gods-recreated",
+    "gods-recarving"
+   ],
+   "stops": [
+    "rose",
+    "cellar"
+   ]
+  },
+  {
+   "id": "marble-gallery-restoration",
+   "name": "the restoration of the Marble Gallery after the fire",
+   "names": [
+    "marble gallery restoration",
+    "zinc statues",
+    "zinc figures"
+   ],
+   "from": 1860,
+   "to": 1875,
+   "approx": true,
+   "verb": "carried out",
+   "people": [
+    "ferdinand-meldahl"
+   ],
+   "who": "carried out after the fire, with the lower figures carved in sandstone and the seven uppermost cast in zinc, and finished in mid-1875 according to the 1887 report",
+   "related": [
+    "marble-gallery",
+    "gods-recarving"
+   ],
+   "stops": [
+    "cellar"
+   ]
+  },
+  {
+   "id": "gods-recarving",
+   "name": "the recarving of the Marble Gallery gods",
+   "names": [
+    "recarving",
+    "recreating the gods",
+    "new gods",
+    "carving the gods"
+   ],
+   "from": 2017,
+   "to": 2028,
+   "verb": "carried out",
+   "people": [],
+   "who": "a project by the Danish Agency for Culture and Palaces, with the museum's research, to carve 19 new sandstone figures for the façade in 2028",
+   "related": [
+    "gods-recreated",
+    "marble-gallery"
+   ],
+   "stops": [
+    "cellar"
+   ]
+  },
+  {
+   "id": "gods-recreated",
+   "name": "the Gods Recreated exhibition",
+   "names": [
+    "gods recreated",
+    "guder genskabt",
+    "sandstone gods",
+    "wine cellar",
+    "cellar"
+   ],
+   "from": 2024,
+   "to": 2028,
+   "verb": "shown",
+   "who": "an exhibition on the ground floor and in Christian IV's former wine cellar, 9 February 2024 to 3 July 2028",
+   "related": [
+    "gods-recarving",
+    "marble-gallery"
+   ],
+   "stops": [
+    "rose",
+    "cellar"
+   ]
+  },
+  {
+   "id": "fire-1859",
+   "name": "the fire of 1859",
+   "names": [
+    "fire",
+    "1859 fire",
+    "burned",
+    "great fire"
+   ],
+   "from": 1859,
+   "to": 1859,
+   "verb": "happened",
+   "people": [
+    "frederick-vii",
+    "countess-danner"
+   ],
+   "who": "a fire that began early on 17 December 1859 (sources vary by a night; about 03:30 in Trap Danmark) in a room being fitted out for Frederick VII's antiquities, and gutted the main castle while the king and Countess Danner were staying",
+   "related": [
+    "rebuilding",
+    "main-castle",
+    "great-hall-rebuilding"
+   ],
+   "stops": [
+    "courtyard",
+    "greathall"
+   ]
+  },
+  {
+   "id": "rebuilding",
+   "name": "the rebuilding after the fire",
+   "names": [
+    "rebuilding",
+    "reconstruction",
+    "restoration",
+    "meldahl"
+   ],
+   "from": 1860,
+   "to": 1884,
+   "verb": "carried out",
+   "people": [
+    "ferdinand-meldahl",
+    "j-c-jacobsen"
+   ],
+   "who": "led by Ferdinand Meldahl, paid for by a national collection, the Art Industry Lottery, the king and J. C. Jacobsen; the church was reconsecrated in 1864 and the exterior was finished by 1875",
+   "related": [
+    "fire-1859",
+    "main-castle",
+    "great-hall-rebuilding"
+   ],
+   "stops": [
+    "courtyard",
+    "greathall"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "ferdinand-meldahl",
+   "name": "Ferdinand Meldahl",
+   "names": [
+    "meldahl",
+    "ferdinand meldahl"
+   ],
+   "born": [
+    1827,
+    3
+   ],
+   "died": [
+    1908,
+    2
+   ],
+   "who": "the architect who led the rebuilding after the fire",
+   "events": [
+    [
+     1860,
+     "was appointed building inspector for the rebuilding of Frederiksborg"
+    ],
+    [
+     1860,
+     "began the rebuilding of Frederiksborg"
+    ],
+    [
+     1869,
+     "was authorised to restore the Marble Gallery"
+    ],
+    [
+     1884,
+     "handed the rebuilt Great Hall and King's Wing to the museum board"
+    ]
+   ]
+  },
+  {
+   "id": "christian-ix",
+   "name": "Christian IX",
+   "names": [
+    "christian ix",
+    "christian 9",
+    "father-in-law of europe"
+   ],
+   "born": [
+    1818,
+    4
+   ],
+   "died": [
+    1906,
+    1
+   ],
+   "who": "King of Denmark 1863 to 1906, first of the House of Glücksburg and called the father-in-law of Europe",
+   "events": [
+    [
+     1863,
+     "became king; his daughter Alexandra married the future Edward VII and his son became King George I of Greece"
+    ],
+    [
+     1864,
+     "lost Schleswig, Holstein and Lauenburg in war"
+    ],
+    [
+     1884,
+     "was king when the rebuilt Great Hall was handed over"
+    ]
+   ]
+  },
+  {
+   "id": "alexandra",
+   "name": "Queen Alexandra",
+   "names": [
+    "alexandra",
+    "queen alexandra"
+   ],
+   "born": [
+    1844,
+    12
+   ],
+   "died": [
+    1925,
+    11
+   ],
+   "who": "Christian IX's daughter, who married the future Edward VII and was Queen from 1901 to 1910",
+   "events": [
+    [
+     1863,
+     "married Albert Edward, Prince of Wales"
+    ],
+    [
+     1901,
+     "became queen consort"
+    ]
+   ]
+  },
+  {
+   "id": "edward-vii",
+   "name": "Edward VII",
+   "names": [
+    "edward vii",
+    "prince of wales"
+   ],
+   "born": [
+    1841,
+    11
+   ],
+   "died": [
+    1910,
+    5
+   ],
+   "who": "King of the United Kingdom from 1901, husband of Christian IX's daughter Alexandra",
+   "events": [
+    [
+     1863,
+     "married Alexandra of Denmark"
+    ],
+    [
+     1901,
+     "became king"
+    ]
+   ]
+  },
+  {
+   "id": "heinrich-hansen",
+   "name": "Heinrich Hansen",
+   "names": [
+    "heinrich hansen",
+    "hansen"
+   ],
+   "born": [
+    1821
+   ],
+   "died": [
+    1890
+   ],
+   "who": "the Danish architectural painter whose 1859 painting of the Great Hall helped the rebuilding",
+   "events": [
+    [
+     1859,
+     "painted the Great Hall just before the fire"
+    ],
+    [
+     1860,
+     "began helping Meldahl with decoration plans"
+    ]
+   ]
+  },
+  {
+   "id": "karel-van-mander-ii",
+   "name": "Karel van Mander II",
+   "names": [
+    "karel van mander",
+    "van mander"
+   ],
+   "born": [
+    1579
+   ],
+   "died": [
+    1623
+   ],
+   "who": "the Delft tapestry master (about 1579 to 1623) who made the Kalmar War tapestries for Christian IV",
+   "events": [
+    [
+     1616,
+     "agreed to supply 26 tapestries to Christian IV"
+    ],
+    [
+     1619,
+     "began delivering them"
+    ]
+   ]
+  },
+  {
+   "id": "hendrick-de-keyser",
+   "name": "Hendrick de Keyser",
+   "names": [
+    "hendrick de keyser",
+    "de keyser"
+   ],
+   "born": [
+    1565
+   ],
+   "died": [
+    1621
+   ],
+   "who": "the Amsterdam sculptor and architect whose workshop made the 19 gods",
+   "events": [
+    [
+     1619,
+     "his workshop began the Marble Gallery figures"
+    ]
+   ]
+  },
+  {
+   "id": "geeraert-lambertsz",
+   "name": "Geeraert Lambertsz",
+   "names": [
+    "geeraert lambertsz",
+    "geraert lambertz",
+    "lambertsz"
+   ],
+   "who": "the sculptor in de Keyser's workshop to whom the Marble Gallery figures are attributed"
+  },
+  {
+   "id": "hans-van-steenwinckel-younger",
+   "name": "Hans van Steenwinckel the Younger",
+   "names": [
+    "hans van steenwinckel the younger"
+   ],
+   "born": [
+    1587
+   ],
+   "died": [
+    1639
+   ],
+   "who": "the son who drew the Carousel Gate, the gate tower and the Marble Gallery, and was the castle's last architect (birth and death years from Structurae and Wikipedia)",
+   "events": [
+    [
+     1614,
+     "drew the Carousel Gate at Frederiksborg"
+    ],
+    [
+     1618,
+     "began the gate tower on the middle island"
+    ],
+    [
+     1619,
+     "began the Marble Gallery"
+    ]
+   ]
+  },
+  {
+   "id": "f-c-lund",
+   "name": "Frederik Christian Lund",
+   "names": [
+    "f. c. lund",
+    "lund",
+    "frederik christian lund"
+   ],
+   "who": "the painter whose 1858 drawings of the tapestries survive",
+   "events": [
+    [
+     1858,
+     "drew copies of the Great Hall tapestries"
+    ]
+   ]
+  }
+ ]
+}

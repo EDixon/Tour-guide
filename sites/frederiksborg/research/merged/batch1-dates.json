@@ -1,0 +1,285 @@
+{
+ "things": [
+  {
+   "id": "trolle-tower",
+   "name": "Herluf Trolle's Tower",
+   "names": [
+    "herluf trolle's tower",
+    "herluf trolles tårn",
+    "trolle tower",
+    "trolle's tower",
+    "herluf trolle tower"
+   ],
+   "from": 1561,
+   "to": 1562,
+   "verb": "built",
+   "people": [
+    "herluf-trolle",
+    "frederick-ii"
+   ],
+   "who": "a two-storey brick house on the outer island, built for Frederick II (1561 in the Danish listing, 1562 in Trap Danmark) and named after Herluf Trolle, who oversaw the early works",
+   "related": [
+    "round-towers",
+    "stables",
+    "latin-school",
+    "exchange-1560"
+   ],
+   "stops": [
+    "trolle"
+   ]
+  },
+  {
+   "id": "round-towers",
+   "name": "the two round towers on the outer island (Østre and Vestre Runddel)",
+   "names": [
+    "round towers",
+    "round tower",
+    "runddel",
+    "østre runddel",
+    "vestre runddel",
+    "rondeller",
+    "onion caps"
+   ],
+   "from": 1562,
+   "to": 1562,
+   "verb": "built",
+   "plural": true,
+   "people": [
+    "frederick-ii"
+   ],
+   "who": "built for Frederick II as the first work he began on the island, dated 1562 by iron wall anchors that spell his motto, 'Mein Hoffnung zu Gott allein' (my hope is in God alone)",
+   "related": [
+    "trolle-tower",
+    "stables"
+   ],
+   "stops": [
+    "trolle",
+    "lakeview"
+   ]
+  },
+  {
+   "id": "stables",
+   "name": "the stables on the outer island (Staldgade)",
+   "names": [
+    "stables",
+    "stable street",
+    "staldgade",
+    "outer island",
+    "first island",
+    "kongens stald",
+    "husarstalden"
+   ],
+   "from": 1560,
+   "to": 1562,
+   "approx": true,
+   "verb": "built",
+   "plural": true,
+   "people": [
+    "frederick-ii"
+   ],
+   "who": "the two long, low stable ranges along Staldgade, which the museum and lex.dk trace back to Frederick II's first castle (Trap Danmark gives no exact date for the ranges)",
+   "related": [
+    "trolle-tower",
+    "round-towers",
+    "s-bridge"
+   ],
+   "stops": [
+    "trolle"
+   ]
+  },
+  {
+   "id": "latin-school",
+   "name": "Frederick II's Latin school in Herluf Trolle's Tower",
+   "names": [
+    "latin school",
+    "latinskole"
+   ],
+   "from": 1568,
+   "to": 1586,
+   "verb": "run",
+   "people": [
+    "frederick-ii"
+   ],
+   "who": "housed in Herluf Trolle's Tower for Frederick II; the building then became the steward's residence until about 1680",
+   "related": [
+    "trolle-tower"
+   ],
+   "stops": [
+    "trolle"
+   ]
+  },
+  {
+   "id": "s-bridge",
+   "name": "the S-bridge",
+   "names": [
+    "s-bridge",
+    "s bridge",
+    "curved bridge",
+    "s-broen",
+    "s-shaped bridge"
+   ],
+   "from": 1602,
+   "to": 1625,
+   "approx": true,
+   "verb": "built",
+   "people": [
+    "christian-iv"
+   ],
+   "who": "the curved bridge of four granite-clad brick barrel vaults between the outer and middle islands, first built as a drawbridge and bent to join the old stable street to the axis of Christian IV's castle (the sources used give no exact date)",
+   "related": [
+    "stables",
+    "main-castle"
+   ],
+   "stops": [
+    "trolle"
+   ]
+  },
+  {
+   "id": "castle-lake-dam",
+   "name": "the damming of the Castle Lake and its feeder canals",
+   "names": [
+    "castle lake",
+    "slotssøen",
+    "slotssø",
+    "dam",
+    "mill pond",
+    "feeder canals",
+    "canals",
+    "watermill"
+   ],
+   "from": 1560,
+   "to": 1572,
+   "approx": true,
+   "verb": "carried out",
+   "people": [
+    "frederick-ii"
+   ],
+   "who": "ordered by Frederick II: a dam and watermill at the south-western end of the lake and, in 1572, long canals dug by Zealand peasants from Allerød Lake in the south and Gribsø in the north",
+   "related": [
+    "hillerodsholm"
+   ],
+   "stops": [
+    "lakeview",
+    "torvet"
+   ]
+  },
+  {
+   "id": "frederik-vii-statue",
+   "name": "the statue of Frederick VII on Torvet",
+   "names": [
+    "king's statue",
+    "frederik vii statue",
+    "frederick vii statue",
+    "statue of frederick vii",
+    "torvet",
+    "bissen"
+   ],
+   "from": 1880,
+   "to": 1880,
+   "verb": "unveiled",
+   "people": [
+    "frederick-vii",
+    "h-w-bissen",
+    "vilhelm-bissen"
+   ],
+   "who": "begun by H. W. Bissen and finished by his son Vilhelm, commissioned by De Danske Vaabenbrødre in Frederiksborg county; it shows the king in everyday dress with a fez and a pipe",
+   "stops": [
+    "torvet"
+   ]
+  },
+  {
+   "id": "exchange-1560",
+   "name": "the exchange of Hillerødsholm for Skovkloster",
+   "names": [
+    "exchange",
+    "skovkloster",
+    "swap",
+    "1560 exchange"
+   ],
+   "from": 1560,
+   "to": 1560,
+   "verb": "agreed",
+   "people": [
+    "herluf-trolle",
+    "frederick-ii",
+    "birgitte-goye"
+   ],
+   "who": "agreed in 1560 (1 July in Danish sources): Frederick II received Hillerødsholm, and the Trolles received the former monastery of Skovkloster near Næstved, which they renamed Herlufsholm",
+   "related": [
+    "hillerodsholm",
+    "herlufsholm"
+   ],
+   "stops": [
+    "trolle"
+   ]
+  },
+  {
+   "id": "herlufsholm",
+   "name": "Herlufsholm School",
+   "names": [
+    "herlufsholm",
+    "herlufsholm school"
+   ],
+   "from": 1565,
+   "to": 1565,
+   "verb": "founded",
+   "people": [
+    "herluf-trolle",
+    "birgitte-goye"
+   ],
+   "who": "founded by charter of 23 May 1565 as a free school for the sons of nobles and other honourable men, in the former Skovkloster near Næstved; Herluf Trolle died before it opened",
+   "related": [
+    "exchange-1560"
+   ],
+   "stops": [
+    "trolle"
+   ]
+  }
+ ],
+ "people": [
+  {
+   "id": "h-w-bissen",
+   "name": "H. W. Bissen",
+   "names": [
+    "h. w. bissen",
+    "hw bissen",
+    "bissen",
+    "herman wilhelm bissen",
+    "h. v. bissen"
+   ],
+   "born": [
+    1798
+   ],
+   "died": [
+    1868
+   ],
+   "who": "the sculptor who began the statue of Frederick VII on Torvet; he made three standing statues of the king and the equestrian one at Christiansborg",
+   "events": [
+    [
+     1868,
+     "died, leaving the Hillerød statue to be finished by his son"
+    ]
+   ]
+  },
+  {
+   "id": "vilhelm-bissen",
+   "name": "Vilhelm Bissen",
+   "names": [
+    "vilhelm bissen"
+   ],
+   "born": [
+    1836
+   ],
+   "died": [
+    1913
+   ],
+   "who": "the sculptor, son of H. W. Bissen, who finished the Frederick VII statue on Torvet in 1880",
+   "events": [
+    [
+     1880,
+     "finished the statue of Frederick VII on Torvet"
+    ]
+   ]
+  }
+ ]
+}
