@@ -79,14 +79,14 @@
    "id": "frederick2",
    "name": "Frederick II’s hunting castle",
    "from": 1560,
-   "to": 1598,
+   "to": 1601,
    "colour": "#3d6f8f",
    "summary": "Frederick II takes the estate, names it Frederiksborg and builds a royal hunting seat; Christian IV is born here in 1577."
   },
   {
    "id": "christian4",
    "name": "Christian IV’s Renaissance castle",
-   "from": 1599,
+   "from": 1602,
    "to": 1648,
    "colour": "#a33",
    "summary": "Christian IV rebuilds on the islands in Dutch Renaissance style: the main castle, chapel, Neptune Fountain and middle island."
@@ -129,249 +129,494 @@
    "year": 1275,
    "label": "Hillerødsholm first recorded",
    "src": [
-    7
-   ]
+    "trap3-1906",
+    "lex-hillerodsholm",
+    "wiki-hillerodsholm-da"
+   ],
+   "more": "The manor Hillerødsholm, on islets in a lake, is first recorded in 1275, as Hilderuthholm. Trap Danmark (1906) says it then seems to have belonged to Anders Pedersen Wæther. Lex.dk says only that it is first mentioned in the thirteenth century. No earlier owner is known."
   },
   {
    "year": 1544,
    "label": "Herluf Trolle and Birgitte Gøye take over Hillerødsholm",
    "src": [
-    7
-   ]
+    "dbl-goye-birgitte",
+    "dbl-trolle",
+    "trap3-1906",
+    "lex-hillerodsholm"
+   ],
+   "more": "Herluf Trolle married Birgitte Gøye on 16 November 1544, and the estate came with her; her father, the Steward of the Realm Mogens Gøye, had died that April. Dansk Biografisk Leksikon and Trap give 1544. Lex.dk says she inherited it from him in 1551."
   },
   {
    "year": 1560,
    "label": "Frederick II acquires the estate and names it Frederiksborg",
    "src": [
-    7
-   ]
+    "trap3-1906",
+    "lex-hillerodsholm",
+    "dbl-goye-birgitte",
+    "trap-slks"
+   ],
+   "more": "By an exchange dated 1 July 1560, Frederick II took Hillerødsholm from Herluf Trolle, who received the former monastery of Skovkloster near Næstved. The king wanted a large hunting area in North Zealand and renamed the estate Frederiksborg. Danish sources agree on 1560; the 1550 sometimes given is not supported."
   },
   {
    "year": 1561,
    "label": "Herluf Trolle’s Tower and the outer island buildings",
    "src": [
-    7
+    "trap5-slotssogn",
+    "trap-slks",
+    "trolle-letters",
+    "kulturarv-fbb"
    ],
-   "stop": "trolle"
+   "stop": "trolle",
+   "more": "Frederick II rebuilt the outer island after acquiring the estate in 1560. The two round towers are dated 1562; Herluf Trolle’s Tower is 1561 in the Danish listing and 1562 in Trap Danmark. Trolle, the king’s governor, reported on the works, and the tower bears his name."
+  },
+  {
+   "year": 1572,
+   "label": "Canals dug to feed the castle lake",
+   "more": "Frederick II had Zealand peasants dig long canals from Allerød Lake in the south and Gribsø in the north. With his dam and watermill to the south-west, they raised and fed the lake round the castle, which Trap Danmark calls a dammed mill pond.",
+   "src": [
+    "trap5-slotssogn"
+   ],
+   "stop": "lakeview"
+  },
+  {
+   "year": 1576,
+   "label": "Frederick II gives Tycho Brahe the island of Ven",
+   "more": "The king gave the astronomer the island for life and money for Uraniborg, whose foundation stone was laid on 8 August 1576. It cost roughly 1 to 2 per cent of the crown's income. Tycho left in 1597, when Christian IV cut research funding.",
+   "src": [
+    "lex-tycho"
+   ],
+   "stop": "sphere"
   },
   {
    "year": 1577,
    "label": "Christian IV born at Frederiksborg",
    "src": [
-    7
-   ]
+    "dbl-christian4",
+    "lex-slot"
+   ],
+   "more": "Christian IV was born at Frederiksborg on 12 April 1577, the son of Frederick II. He became king at eleven in 1588 and, from 1602, replaced his father's castle with the present one.",
+   "stop": "intro"
   },
   {
-   "year": 1581,
-   "label": "Bath House completed",
+   "year": 1580,
+   "label": "Bath House built",
    "src": [
-    7
+    "trap-slks",
+    "kh-frederiksborg",
+    "vd-bathhouse"
    ],
-   "stop": "bathhouse"
+   "stop": "bathhouse",
+   "more": "Frederick II's small summer house and bathhouse is first mentioned in 1580. Trap, the Royal House and VisitDenmark give 1580, and only a few pages 1580 to 1581. Trap names Hans Floris of Antwerp as builder. Christian IV left it standing, and Frederick VII had it restored from the 1850s."
   },
   {
    "year": 1590,
    "label": "James VI of Scotland visits with his bride Anne of Denmark",
    "src": [
-    7
+    "kerr-peterson-2020",
+    "7",
+    "ross-sojourn",
+    "dnb-anne"
    ],
-   "stop": "renaissance"
+   "stop": "renaissance",
+   "more": "On 13 March 1590, during James and Anne's winter in Denmark, James VI's accounts record him giving money at Frederiksborg, including 100 daler to the captain of the castle. This comes from his accounts, edited by Kerr-Peterson and Pearce (2020); no Danish source confirms it. The castle was Frederick II's, not today's."
   },
   {
-   "year": 1599,
+   "year": 1602,
    "label": "Christian IV pulls down the old castle and starts again",
+   "more": "Christian IV had his father's hunting castle demolished to build the present one. Trap Danmark's castle article records his demolition contract with the master builder Jørgen Friborg on 15 January 1602, with foundations in 1603 and the work running to about 1625. Some sources give 1599 or 1600 for the start.",
    "src": [
-    7
+    8,
+    "trap-slot",
+    "lex-slot",
+    "dac-frederiksborg"
    ]
   },
   {
    "year": 1606,
    "label": "Jacob Mores’s silver altarpiece for the chapel",
    "src": [
-    7
+    "3",
+    "lex-slotskirke",
+    "wiki-slotskirke-da"
    ],
-   "stop": "chapel"
+   "stop": "chapel",
+   "more": "Christian IV acquired a gold, silver and ebony altarpiece for his new chapel, hallmarked in Hamburg and credited to the goldsmith Jacob Mores. It was taken down in 1663 to 1664 because of the Swedish wars, and again in 1854, and it survived the 1859 fire."
+  },
+  {
+   "year": 1606,
+   "label": "Christian IV visits his sister Anne and James I in England",
+   "more": "Christian IV made a state visit in July and August 1606, met by James I and Prince Henry and entertained at Greenwich and Theobalds. He gave Prince Henry a warship. He came again, incognito, in July 1614. Both visits were to his sister Anne, queen of England since 1603.",
+   "src": [
+    "ssne-christian4",
+    "jonson-twokings",
+    "dnb-anne"
+   ],
+   "stop": "renaissance"
   },
   {
    "year": 1610,
    "label": "Compenius organ built",
    "src": [
-    7
+    "greifenberger",
+    "visitdenmark-chapel",
+    "lex-slotskirke"
    ],
-   "stop": "chapel"
+   "stop": "chapel",
+   "more": "Esaias Compenius built it for Duke Heinrich Julius of Brunswick-Wolfenbüttel, not for Frederiksborg. His widow Elisabeth, Christian IV’s sister, gave it to the king in 1616 or 1617, and it was set up here in 1617."
   },
   {
    "year": 1614,
    "label": "Chancellery and Governor’s House built",
    "src": [
-    7
+    8,
+    "trap-slot",
+    "dac-frederiksborg",
+    "beretning-1887",
+    10
    ],
-   "stop": "chancellery"
+   "stop": "chancellery",
+   "more": "Two matching buildings stand either side of the fountain courtyard. Trap Danmark gives the Governor's House (where the castle governor lived) as 1611 and the Chancellery (government offices) as 1614 to 1616; OpenStreetMap says 1613 to 1614. Both escaped the 1859 fire."
   },
   {
    "year": 1617,
    "label": "Castle Chapel completed",
    "src": [
-    7
+    "lex-slotskirke",
+    "visitdenmark-chapel"
    ],
-   "stop": "chapel"
+   "stop": "chapel",
+   "more": "Building had begun in 1606 as a private royal chapel in the western wing, with galleries, star vaults and gilded decoration by craftsmen from across Europe. Today it is also a parish church."
   },
   {
    "year": 1620,
-   "label": "Main castle finished",
+   "label": "Walls and Marble Gallery of the main castle complete",
    "src": [
-    7
+    "lex-slot",
+    "dac-frederiksborg",
+    8,
+    "kragelund-2019"
    ],
-   "stop": "courtyard"
+   "stop": "courtyard",
+   "more": "The walls and the Marble Gallery were largely complete about 1620 to 1621. The interior was finished in 1623 to 1625, and Den Store Danske and the Danish Architecture Centre date the whole project to 1625. It is red brick with sandstone trim on three lake islands."
   },
   {
    "year": 1622,
    "label": "Adriaen de Vries’s Neptune Fountain finished",
    "src": [
-    7
+    "rijks-triton",
+    "lex-devries",
+    "trap-slot",
+    "snl-devries"
    ],
-   "stop": "neptune"
+   "stop": "neptune",
+   "more": "Christian IV ordered Neptune and fifteen other bronze figures from de Vries in 1615. They were cast in Prague and set up here by about 1620 to 1622. Sources give completion between 1620 and 1624; 1622 is the usual Danish date."
+  },
+  {
+   "year": 1657,
+   "label": "Andreas Bösch finishes the Sphaera Copernicana at Gottorp",
+   "more": "The Limburg gunsmith built the Sun-centred model for Duke Frederick III of Holstein-Gottorp, as a companion to the giant Gottorp Globe. Work began in 1654, and an inscription is reported as dated 1657. The museum's Danish material gives 1654 to 1667.",
+   "src": [
+    "dewiki-gottorf",
+    "schooner-globe",
+    "commons-globe",
+    "9"
+   ],
+   "stop": "sphere"
   },
   {
    "year": 1659,
    "label": "Swedish troops carry off the Neptune Fountain",
    "src": [
-    7
+    "rijks-triton",
+    "lex-slot",
+    "beretning-1887",
+    8
    ],
-   "stop": "neptune"
+   "stop": "neptune",
+   "more": "In the war with Sweden, Charles X Gustav's troops dismantled the bronze figures and took them to Sweden, along with much of the castle's art. They stood in the Drottningholm garden from about 1690. Christian V later put up a simpler fountain here."
   },
   {
-   "year": 1671,
-   "label": "Christian V anointed in the chapel: the first of eight",
+   "year": 1665,
+   "label": "Fire destroys the Audience House and its passage",
+   "more": "On 9 December 1665 fire destroyed the Audience House and its passage, which Christian IV had built in 1612 to 1616, and burned all their woodwork. They were rebuilt by 1669 under Frederick III and roofed in copper. Christian V had them fitted out in the 1680s.",
    "src": [
-    7
-   ],
-   "stop": "chapel"
-  },
-  {
-   "year": 1685,
-   "label": "Audience House decorated for Christian V",
-   "src": [
-    7
+    "trap-slot",
+    "museum-guide-1957"
    ],
    "stop": "audience"
   },
   {
-   "year": 1693,
+   "year": 1671,
+   "label": "Christian V anointed in the chapel: the first of six",
+   "src": [
+    "dk-kroning",
+    "lex-kroning",
+    "hillerod-leksikon"
+   ],
+   "stop": "chapel",
+   "more": "On 7 June 1671 Christian V became the first absolute king to be anointed, not crowned, as no subject could crown him. Six kings were anointed here, to 1840; Christian VII’s anointing in 1767 was at Christiansborg."
+  },
+  {
+   "year": 1686,
+   "label": "Audience House decorated for Christian V",
+   "src": [
+    "lex-haven",
+    "lex-dagar",
+    "trap-slot",
+    "artmatter-2016"
+   ],
+   "stop": "audience",
+   "more": "Christian V's chief builder, Lambert van Haven, fitted out the Audience Chamber and passage between 1680 and 1687, for receiving guests and ambassadors. Jacob d'Agar painted the royal portraits in 1686, and the passage stucco is about 1683. Christian IV had built the house in 1612 to 1616, and it survived the fire of 1859."
+  },
+  {
+   "year": 1692,
+   "label": "King’s lift chair installed in the Audience Chamber",
+   "more": "A lift chair in a shaft from the ground floor was installed for Christian V, so that the king could be raised to the hall. Trap Danmark, VisitDenmark and the historian Thomas Lyngby say 1692; the museum’s page says 1693. It survives and is said to be fully working.",
+   "src": [
+    "trap-slot",
+    "lyngby-chair",
+    "visitdk-frederiksborg",
+    "3"
+   ],
+   "stop": "audience"
+  },
+  {
+   "year": 1694,
    "label": "Chapel becomes the chapel of the royal orders",
    "src": [
-    7
+    "kh-orders-chapel",
+    "kh-chivalry",
+    "lex-elefant",
+    "3",
+    "5"
    ],
-   "stop": "orders"
+   "stop": "orders",
+   "more": "Statutes of 1 December 1693 made every knight of the Elephant and Dannebrog supply his painted arms and motto. The chapel was established for them in 1694, a year the royal house and Den Store Danske give; the museum’s pages give both years."
   },
   {
    "year": 1720,
    "label": "Treaty of Frederiksborg ends Denmark’s Great Northern War",
    "src": [
-    7
-   ]
+    "snl-freden",
+    "lex-frederiksborgfreden",
+    "lex-frederik4"
+   ],
+   "more": "Denmark-Norway signed peace with Sweden at Frederiksborg on 3 July 1720 (Old Style). Denmark gave back its conquests for 600,000 riksdaler; Sweden lost its Sound toll exemption and backing for Gottorp. Britain mediated, and Britain and France guaranteed Frederick IV's hold on Schleswig."
   },
   {
-   "year": 1722,
-   "label": "J. C. Krieger lays out the Baroque Garden",
+   "year": 1720,
+   "label": "Frederick IV commissions J. C. Krieger to lay out the Baroque Garden",
    "src": [
-    7
+    "lex-slotshave",
+    "trap-slotshave",
+    "hillerod-barokhaven"
    ],
-   "stop": "cascade"
+   "stop": "cascade",
+   "more": "Frederick IV commissioned the royal gardener Johan Cornelius Krieger to design a terraced garden across the lake from the castle, partly inspired by Italian gardens. Soldiers built it between 1720 and 1725, and the planting was finished about 1729."
   },
   {
    "year": 1747,
    "label": "Frederick V, husband of George II’s daughter Louise, anointed here",
    "src": [
-    7
+    "wiki-coronation",
+    "hillerod-leksikon"
    ],
-   "stop": "chapel"
+   "stop": "chapel",
+   "more": "Frederick V and his queen Louise, youngest daughter of George II of Great Britain, were anointed on 4 September 1747, the fourth of six anointings here. Louise died in 1751."
+  },
+  {
+   "year": 1771,
+   "label": "Cascade taken out of use",
+   "more": "After decades of neglect the cascade was taken out of use in 1771, according to Trap Danmark. The garden decayed, though its hedged compartments survived. The cascade was rebuilt only in the 1990s, on Krieger's plan and after archaeological digging.",
+   "src": [
+    "trap-slotshave",
+    "hillerod-barokhaven"
+   ],
+   "stop": "cascade"
   },
   {
    "year": 1840,
    "label": "Christian VIII anointed: the last anointing",
    "src": [
-    7
+    "dk-kroning",
+    "hillerod-leksikon",
+    "lex-kroning"
    ],
-   "stop": "chapel"
+   "stop": "chapel",
+   "more": "Christian VIII was anointed on 28 June 1840, the last absolute king to be so. Anointings ended with the Constitution of 1849, and later kings were simply proclaimed."
   },
   {
    "year": 1850,
    "label": "Frederick VII’s landscape garden",
    "src": [
-    7
+    "trap-slotshave",
+    "trap-slks",
+    "vd-gardens"
    ],
-   "stop": "bathhouse"
+   "stop": "bathhouse",
+   "more": "A romantic landscape garden was made west of the Baroque Garden, with the Bath House at its centre. Trap's garden article dates it from 1826 into the 1850s, mainly under H. C. Elers Koch; the castle article and VisitDenmark credit Frederick VII in the mid-nineteenth century."
   },
   {
    "year": 1859,
    "label": "Fire guts the main castle",
    "src": [
-    7
+    "beretning-1887",
+    "marryat-1860",
+    "mns-fire-1859",
+    "trap-slot",
+    8
    ],
-   "stop": "courtyard"
+   "stop": "courtyard",
+   "more": "The fire broke out early on 17 December 1859, about 03:30 by the Danish castle article, in a room being fitted out for Frederick VII's antiquities; Trap places it at a fireplace in the north-west corner tower. The king and Countess Danner were staying. Frozen pipes and ice hampered the firefighting. The chapel's lower floor, the Audience House and the outer islands survived. Some sources give the night of 16 to 17 or 17 to 18 December; an English traveller's account written that day supports 17 December."
   },
   {
    "year": 1864,
    "label": "Chapel reconsecrated after the rebuilding",
    "src": [
-    7
+    "hillerod-leksikon",
+    "wiki-slotskirke-da",
+    "lex-slot"
    ],
-   "stop": "chapel"
+   "stop": "chapel",
+   "more": "The chapel mostly survived the 1859 fire, but vaults at its north end fell in and the main organ was lost. After repairs under Ferdinand Meldahl it was reconsecrated in 1864 (28 August in Danish Wikipedia)."
   },
   {
    "year": 1878,
    "label": "Museum of National History founded with J. C. Jacobsen’s money",
    "src": [
-    7
-   ]
+    "trap3-1906",
+    "beretning-1887",
+    "cf-museum",
+    "lex-museum"
+   ],
+   "more": "After J. C. Jacobsen offered 200,000 kroner in 1877 for the King's Wing, on condition that the castle become a national history museum, the museum was set up by royal decree on 5 April 1878. It is now an independent department of the Carlsberg Foundation."
+  },
+  {
+   "year": 1879,
+   "label": "J. C. Jacobsen buys the Gottorp globe for the museum",
+   "more": "The museum says the globe had come to Denmark as war booty. The Carlsberg brewer bought it in 1879 for his new Museum of National History at Frederiksborg, founded the year before.",
+   "src": [
+    "fb-podcast128"
+   ],
+   "stop": "sphere"
   },
   {
    "year": 1880,
-   "label": "Great Hall recreated",
+   "label": "Statue of Frederick VII unveiled on Torvet",
+   "more": "A bronze statue of the king, begun by H. W. Bissen and finished by his son Vilhelm, was unveiled in Hillerød’s market square. De Danske Vaabenbrødre in Frederiksborg county commissioned it. It shows him in everyday dress with a fez and a pipe.",
    "src": [
-    7
+    "trap-statue",
+    "dbl-hv-bissen"
    ],
-   "stop": "greathall"
+   "stop": "torvet"
   },
   {
-   "year": 1882,
+   "year": 1881,
    "label": "Museum opens to the public",
    "src": [
-    7
-   ]
+    "beretning-1887",
+    "jjarchive-1882",
+    "wiki-frederiksborg-da"
+   ],
+   "more": "Visitors were admitted to the finished King's Wing from 1881, according to the official report of 1887 and Danish Wikipedia. English Wikipedia gives 1 February 1882, which no Danish source confirms, and ticket control was still being arranged in March 1882. The rooms were formally handed to the museum board on 17 December 1884."
+  },
+  {
+   "year": 1884,
+   "label": "Great Hall recreated",
+   "more": "The fire of 1859 gutted the hall. It was rebuilt from paintings and drawings made just before, partly paid for by the lottery and by J. C. Jacobsen. Work was substantially complete in 1881; on 17 December 1884 it was handed to the museum board.",
+   "src": [
+    "beretning-1887",
+    "carlsberg-archive",
+    "nivaagaard-hansen",
+    "trap5-sogn"
+   ],
+   "stop": "greathall"
   },
   {
    "year": 1888,
    "label": "Copy of the Neptune Fountain unveiled",
    "src": [
-    7
+    "beretning-1887",
+    "trap-slot",
+    "rijks-triton",
+    "jjarchive-1885",
+    "lex-jacobsen"
    ],
-   "stop": "neptune"
+   "stop": "neptune",
+   "more": "The brewer J. C. Jacobsen paid for a new fountain on the old foundations, with bronzes cast in Stockholm from the figures at Drottningholm and one missing figure newly modelled by John Börjeson. Jacobsen died in 1887, before it went up."
+  },
+  {
+   "year": 1993,
+   "label": "Museum adds a section on the twentieth century",
+   "more": "The permanent exhibitions gained a department on twentieth-century history, which has been extended since. Today the exhibition for 1900 to the present day is on the third floor, with portraits of scientists, artists and astronauts.",
+   "src": [
+    "lex-museum",
+    "fb-1900"
+   ],
+   "stop": "modern"
   },
   {
    "year": 1996,
    "label": "Baroque Garden recreated",
    "src": [
-    7
+    "trap-slotshave",
+    "aud-1994",
+    "hillerod-barokhaven",
+    "fa-monogrammer-2019"
    ],
-   "stop": "cascade"
+   "stop": "cascade",
+   "more": "Work began in 1993. Archaeologists uncovered half of Krieger's cascade in 1994, giving the plan for its rebuilding. Queen Margrethe II opened the garden on Constitution Day, 5 June 1996. The box monograms were planted that year and replanted from 2019 after root worms killed them."
+  },
+  {
+   "year": 2016,
+   "label": "Audience Chamber reopens after four years’ restoration",
+   "more": "On 11 May 2016 the restored Audience Chamber and passage reopened. The Danish Palaces and Culture Agency and the museum did the work, paid for by a 23.5 million kroner gift from the A.P. Møller Foundation. Paintings were cleaned and the crumbling stucco was repaired.",
+   "src": [
+    "kh-audience-2016",
+    "apm-audience"
+   ],
+   "stop": "audience"
+  },
+  {
+   "year": 2023,
+   "label": "Niels Bohr's Nobel medal flies to the space station",
+   "more": "Bohr's original Nobel Prize medal, lent by the Museum of National History, went to the International Space Station with Danish astronaut Andreas Mogensen on his Huginn mission, and was photographed in the Cupola on 2 October 2023. Mogensen landed on 12 March 2024.",
+   "src": [
+    "esa-nobel-space",
+    "esa-huginn-landed"
+   ],
+   "stop": "modern"
   },
   {
    "year": 2025,
    "label": "Sphaera Copernicana restored",
    "src": [
-    7
+    "fb-podcast128",
+    "9",
+    "visitdenmark-iconic"
    ],
-   "stop": "sphere"
+   "stop": "sphere",
+   "more": "Clockmaker Rune Bakkendorff repaired the clockwork of the Sun-centred brass model that Andreas Bösch built at Gottorp in 1654 to 1657. The museum says it works again, and showed it at the opening of the ICONIC exhibition on 10 October 2025."
   },
   {
    "year": 2026,
    "label": "Chamber of Orders opens",
    "src": [
-    7
+    "5",
+    "sn-orders-opening"
    ],
-   "stop": "orders"
+   "stop": "orders",
+   "more": "King Frederik X opened the Chamber of Orders on 16 June 2026, and it opened to the public on 17 June. It shows Denmark’s orders and medals in a former royal prayer chamber overlooking the chapel."
+  },
+  {
+   "year": 2026,
+   "label": "Icy Christmas: Snow Queen exhibition opens",
+   "more": "In the Audience Hall, Benjamin la Cour's installation puts a monumental eye at the heart of the Snow Queen's realm, and Valdemar Hall shows costumes from the Royal Danish Theatre's staging. It runs from 31 October 2026 to 3 January 2027.",
+   "src": [
+    "fb-icy",
+    "fb-icy-press"
+   ],
+   "stop": "snowqueen"
   }
  ],
  "waypoints": [
@@ -8381,14 +8626,14 @@
   ],
   [
    "rose",
-   "renaissance",
+   "passage",
    0,
    "",
    "castle"
   ],
   [
+   "audience",
    "renaissance",
-   "passage",
    0,
    "",
    "castle"
@@ -8422,7 +8667,7 @@
    "castle"
   ],
   [
-   "rose",
+   "audience",
    "snowqueen",
    0,
    "",
@@ -8467,9 +8712,122 @@
    "wow": 0,
    "facilities": [],
    "look": "The whole story in a few points, to put every stop in context. Also on the Timeline tab any time.",
-   "note": "",
+   "note": "Hillerødsholm's early owners are mostly unrecorded. Where sources disagree, the Timeline says so (1544 or 1551 for the Trolles; 1881 or 1882 for the museum's opening).",
    "kids": [],
-   "bullets": [],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "Frederiksborg is the largest Renaissance castle complex in the Nordic region, on three lake islands. It began as a manor first recorded in 1275 and is now a national history museum.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.3
+     },
+     "src": [
+      "fb-home",
+      "trap3-1906"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Before 1560 it was a manor called Hillerødsholm. Admiral Herluf Trolle and his wife Birgitte Gøye held it from 1544, though one source says 1551. Before them the owners are barely known.",
+     "imp": 3,
+     "tags": {
+      "history": 0.5,
+      "people": 0.3
+     },
+     "src": [
+      "trap3-1906",
+      "dbl-goye-birgitte",
+      "lex-hillerodsholm"
+     ],
+     "verify": true
+    },
+    {
+     "id": 3,
+     "t": "In 1560 King Frederick II swapped the estate with Trolle for a former monastery, renamed it Frederiksborg and used it for hunting. His son Christian IV was born here on 12 April 1577.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "people": 0.5
+     },
+     "src": [
+      "lex-hillerodsholm",
+      "dbl-christian4",
+      "trap3-1906"
+     ],
+     "needs": 2
+    },
+    {
+     "id": 4,
+     "t": "Christian IV pulled down his father's castle and built the present one between 1602 and 1625, with the chapel and the Neptune Fountain. Swedish troops stripped the castle in 1659, taking the fountain's figures.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.4
+     },
+     "src": [
+      "lex-slot",
+      "dh-slot"
+     ],
+     "needs": 3
+    },
+    {
+     "id": 5,
+     "t": "From 1671 to 1840 nearly every absolute king was anointed in the chapel. Christian VII was the exception. The castle was a stage for the monarchy until Frederick VII's time.",
+     "imp": 3,
+     "tags": {
+      "history": 0.7,
+      "habsburg": 0.1
+     },
+     "src": [
+      "dh-slot",
+      "lex-slot"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "In 1720 Frederick IV signed the peace with Sweden at Frederiksborg, ending Denmark's part in the Great Northern War. Britain's envoy, Lord Carteret, helped mediate for George I.",
+     "imp": 3,
+     "tags": {
+      "history": 0.8
+     },
+     "src": [
+      "snl-freden",
+      "lex-frederiksborgfreden"
+     ],
+     "needs": 4
+    },
+    {
+     "id": 7,
+     "t": "On 17 December 1859 fire gutted the main castle while Frederick VII was living in it. Public money and the Carlsberg brewer J. C. Jacobsen paid for the rebuilding, which ran from 1860 to 1884.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "engineering": 0.4,
+      "people": 0.3
+     },
+     "src": [
+      "beretning-1887",
+      "lex-slot"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "Jacobsen proposed in 1877 that the castle become a national history museum; it was founded in 1878. The Carlsberg Foundation runs it, while the Danish state owns the building and gardens.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "people": 0.4
+     },
+     "src": [
+      "cf-museum",
+      "trap3-1906",
+      "lex-museum"
+     ],
+     "needs": 7
+    }
+   ],
    "attnBoost": 0.15
   },
   {
@@ -8482,17 +8840,120 @@
     12.30257
    ],
    "approx": false,
-   "date": 1859,
-   "dateLabel": "statue 1880s (to confirm)",
-   "era": "frederick7",
+   "date": 1880,
+   "dateLabel": "statue 1880",
+   "era": "rebuild",
    "dwell": 90,
-   "wow": 3,
+   "wow": 2,
    "photoSpot": true,
    "facilities": [],
-   "look": "Stand by Frederik VII’s statue and look north across the Castle Lake: the castle’s towers rise over the water.",
-   "note": "On the walk from the station along Slotsgade. The little ferry to the castle leaves from here in summer only (to confirm).",
-   "kids": [],
-   "bullets": []
+   "look": "Stand beside the statue of Frederik VII and look north across the Castle Lake: the castle's green spires rise from three small islands in the water.",
+   "note": "Torvet is flat but cobbled. The little ferry from the jetty below the statue runs only from 15 May to 15 September and takes no pushchairs, so in December you walk. The lake path is open all year and described as suitable for prams; I found no information on lighting, and the light fades by about 15:40, so keep the lakeside walk to daylight.",
+   "kids": [
+    {
+     "t": "Find the king standing high on his stone block. He wears a little round hat called a fez.",
+     "photo": "frederik-vii-statue-close"
+    },
+    {
+     "t": "Find the gulls that sit on the jetty and on the water by the square.",
+     "photo": "torvet-gulls"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "Stand by the statue and look north across the Castle Lake. Frederiksborg sits on three small islands, its red brick, pale stone and green copper spires doubled in the water on a still day.",
+     "imp": 5,
+     "tags": {
+      "views": 1,
+      "architecture": 0.3
+     },
+     "src": [
+      "trap-slks",
+      "2"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The bronze king is Frederick VII, in everyday coat, fez and pipe. Hillerød's branch of the Danish Brothers in Arms, a society of war veterans, commissioned it, and it was unveiled in 1880.",
+     "imp": 4,
+     "tags": {
+      "people": 0.5,
+      "history": 0.5,
+      "art": 0.3
+     },
+     "src": [
+      "trap-statue",
+      "dbl-hv-bissen"
+     ],
+     "verify": true
+    },
+    {
+     "id": 3,
+     "t": "Sculptor H. W. Bissen began it and died in 1868, so his son Vilhelm finished it. The king stands with his back to the castle, facing the town.",
+     "imp": 3,
+     "tags": {
+      "art": 0.5,
+      "people": 0.3
+     },
+     "src": [
+      "trap-statue",
+      "dbl-hv-bissen"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "Frederick VII became king in January 1848 as an absolute monarch and signed Denmark's first free constitution in 1849. The same revolutions of 1848 toppled Metternich in Habsburg Vienna.",
+     "imp": 3,
+     "tags": {
+      "history": 0.8,
+      "habsburg": 0.6
+     },
+     "src": [
+      "lex-frederik7",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "He knew this castle well. He married Louise Rasmussen, later Countess Danner, in its chapel in 1850, and he had moved in for the winter of 1859 when the great fire broke out.",
+     "imp": 3,
+     "tags": {
+      "people": 0.7,
+      "history": 0.3
+     },
+     "src": [
+      "lex-frederik7",
+      "mns-fire-1859"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "In summer a small ferry sails to the castle gardens from the jetty below this statue, but only from 15 May to 15 September, and it cannot carry pushchairs. In December we walk.",
+     "imp": 2,
+     "tags": {
+      "views": 0.3
+     },
+     "src": [
+      "vd-ferry"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "The lake path, Søstien, runs about two and a half kilometres round the water. It is open all year and suits prams, and it gives the best views of the castle.",
+     "imp": 3,
+     "tags": {
+      "views": 0.7
+     },
+     "src": [
+      "vd-lakepath",
+      "vd-stationwalk"
+     ]
+    }
+   ],
+   "photo": "torvet-statue-lake",
+   "popular": 0
   },
   {
    "id": "lakeview",
@@ -8507,13 +8968,123 @@
    "date": 1620,
    "era": "christian4",
    "dwell": 60,
-   "wow": 4,
+   "wow": 5,
    "photoSpot": true,
    "facilities": [],
-   "look": "Look north across the water: the whole castle on its three islands, from Herluf Trolle’s Tower on the left to the main castle behind.",
-   "note": "On the lakeside path at the south end of the lake. Flat and paved.",
-   "kids": [],
-   "bullets": []
+   "look": "Look north across the water: the nearest island has the dark-capped round tower and the long stables; behind rise the tall green spire of the gate tower, the clock tower and the main castle.",
+   "note": "On the lakeside path just south of the first island. The path is open all year and described as suitable for prams, with asphalt and gravel stretches; I found nothing on lighting, so keep to daylight (sunset about 15:40). In a cold spell the edge of the lake may freeze, so keep the pushchair on the path.",
+   "kids": [
+    {
+     "t": "Find the round tower with the dark, onion-shaped hat on the nearest island.",
+     "photo": "lake-towers-close"
+    },
+    {
+     "t": "Find the tallest, thinnest green spire. It looks like a giant pencil.",
+     "photo": "lake-towers-close"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "Across the water is Frederiksborg on its three islands. Nearest is Frederick II's first castle from the 1560s, then Christian IV's gatehouse and chancellery, and behind them his red-brick main castle, begun in 1602.",
+     "imp": 5,
+     "tags": {
+      "views": 0.8,
+      "architecture": 0.6,
+      "history": 0.4
+     },
+     "src": [
+      "trap-slks",
+      "trap5-slotssogn",
+      "2"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Only the main castle on the third island burned, in 1859. The two islands in front escaped the fire, so what you see there is still the castle of Christian IV's day.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.3
+     },
+     "src": [
+      "2"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "The squat round tower with the dark onion cap is Frederick II's, from 1562. The green needle is the gate tower of 1618 to 1621, its spire nearly twice the tower's height.",
+     "imp": 4,
+     "tags": {
+      "architecture": 0.6,
+      "engineering": 0.4,
+      "views": 0.5
+     },
+     "src": [
+      "trap-slks",
+      "trap5-slotssogn"
+     ],
+     "photo": "lake-towers-close"
+    },
+    {
+     "id": 4,
+     "t": "The slimmer tower with a clock belongs to the Chapel Wing, the west wing of the main castle. In the fire of 1859 its great copper spire fell into the burning hall below.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.5,
+      "history": 0.4
+     },
+     "needs": 3,
+     "src": [
+      "trap-slks"
+     ],
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "The lake began as a dead-ice hole, a hollow left when a buried block of glacier ice melted after the Ice Age. It covers about 22 hectares and is up to about 9 metres deep.",
+     "imp": 3,
+     "tags": {
+      "physics": 0.5,
+      "engineering": 0.3
+     },
+     "src": [
+      "trap-hillerod",
+      "trap-slotssoe"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "Frederick II then raised and fed it: a dam and watermill to the south-west, and in 1572 long canals, dug by Zealand peasants, from Allerød Lake and Gribsø. Trap calls it a dammed mill pond.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.9,
+      "physics": 0.3
+     },
+     "needs": 5,
+     "src": [
+      "trap5-slotssogn"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "The look is Dutch: red brick, pale sandstone bands, ornate gables. Hans van Steenwinckel the Elder, credited with the plan, came from Antwerp in 1578, while the Netherlands were fighting Habsburg Spain.",
+     "imp": 3,
+     "tags": {
+      "habsburg": 0.6,
+      "architecture": 0.7,
+      "history": 0.4
+     },
+     "src": [
+      "slks-renaissance06",
+      "gk"
+     ],
+     "verify": true
+    }
+   ],
+   "photo": "lake-first-island",
+   "popular": 4,
+   "mustSee": true
   },
   {
    "id": "trolle",
@@ -8531,10 +9102,139 @@
    "dwell": 120,
    "wow": 3,
    "facilities": [],
-   "look": "Cross the town bridge and stop under the round tower on the first island: the oldest standing part of Frederiksborg.",
-   "note": "Outer island, free to walk through. Cobbles.",
-   "kids": [],
-   "bullets": []
+   "look": "Cross the town bridge and walk up Staldgade, the paved street between two long stable ranges. The steep-gabled brick house is Herluf Trolle's Tower; two round towers stand at the island's north end.",
+   "note": "Outer island, free to walk through. The bridge and street are cobbled, so the pushchair will rattle. People live in Herluf Trolle's Tower and the round towers, so look from the street. This is the route on to the S-bridge and the museum.",
+   "kids": [
+    {
+     "t": "Find the two stone figures standing guard on either side of the gateway.",
+     "photo": "outer-island-gateway"
+    },
+    {
+     "t": "Find the tall brick house with the very steep roof.",
+     "photo": "herluf-trolles-tower"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "You are on the first island, the oldest part of Frederiksborg. Frederick II built these walls and towers in 1560 to 1562, after swapping estates with Herluf Trolle, and Christian IV kept them.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.4,
+      "people": 0.3
+     },
+     "src": [
+      "trap5-slotssogn",
+      "slks-renaissance06",
+      "2"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The steep-gabled brick house is Herluf Trolle's Tower, though it is no fortress. The Danish listing dates it 1561, Trap 1562. From 1568 it housed Frederick II's Latin school, and today it is a home.",
+     "imp": 4,
+     "tags": {
+      "architecture": 0.5,
+      "history": 0.5
+     },
+     "src": [
+      "trap-slks",
+      "trap5-slotssogn",
+      "kulturarv-fbb"
+     ],
+     "photo": "herluf-trolles-tower"
+    },
+    {
+     "id": 3,
+     "t": "It bears Trolle's name as he oversaw the works for the king. On 28 November 1561 he wrote from here that bridge and moat would be nearly done by Christmas, a bigger job than thought.",
+     "imp": 4,
+     "tags": {
+      "people": 0.6,
+      "engineering": 0.4
+     },
+     "needs": 2,
+     "src": [
+      "trolle-letters",
+      "trap-slks"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "Two heavy round towers with onion caps close the island's north end. Iron wall anchors spell out 1562 and Frederick II's German motto, 'Mein Hoffnung zu Gott allein': my hope is in God alone.",
+     "imp": 4,
+     "tags": {
+      "architecture": 0.6,
+      "history": 0.4
+     },
+     "src": [
+      "trap5-slotssogn",
+      "trap-slks"
+     ],
+     "photo": "lake-towers-close"
+    },
+    {
+     "id": 5,
+     "t": "Staldgade, the paved street ahead, runs between two long, low stable ranges, entered through a sandstone gateway with two stone figures. The museum says the stables go back to Frederick II's first castle.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.4,
+      "history": 0.3
+     },
+     "src": [
+      "trap-slks",
+      "2",
+      "lex-hillerodsholm"
+     ],
+     "photo": "outer-island-gateway"
+    },
+    {
+     "id": 6,
+     "t": "Look at the bridges. The town bridge has one granite-clad brick arch, and the curved S-bridge ahead has four. The bend joins the old stable street to the new castle, which did not line up.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.9,
+      "architecture": 0.3
+     },
+     "src": [
+      "trap-slks",
+      "slks-renaissance06"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "Frederick II, who built these walls, backed Tycho Brahe's observatory Uraniborg on Hven, built 1576 to 1580. His daughter Anne of Denmark became queen of Scotland, then England, as wife of James VI and I.",
+     "imp": 4,
+     "tags": {
+      "space": 0.7,
+      "history": 0.5,
+      "people": 0.4
+     },
+     "src": [
+      "lex-frederik2",
+      "slks-renaissance06",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 8,
+     "t": "In 1560 Frederick II, wanting a big hunting estate in North Zealand, swapped Skovkloster, a former monastery near Næstved, for Hillerødsholm. Trolle made it the school Herlufsholm, then died of sea-battle wounds in 1565.",
+     "imp": 3,
+     "tags": {
+      "people": 0.7,
+      "history": 0.4
+     },
+     "src": [
+      "lex-hillerodsholm",
+      "dbl-trolle",
+      "trap5-slotssogn"
+     ]
+    }
+   ],
+   "photo": "staldgade-street",
+   "popular": 0,
+   "mustSee": true
   },
   {
    "id": "neptune",
@@ -8553,14 +9253,165 @@
    "wow": 4,
    "mustSee": true,
    "facilities": [],
-   "look": "Walk round the fountain: Neptune on top, with the main castle rising beyond the bridge to the north.",
-   "note": "Middle island, free. Cobbles throughout. The fountain may be off or covered in winter (to confirm).",
-   "kids": [],
-   "bullets": []
+   "look": "Walk once round the fountain: Neptune on top, tritons round the rim, and the main castle rising beyond the bridge to the north.",
+   "note": "Middle island, free; cobbles throughout. The fountain is probably switched off in winter (no published winter schedule was found), but the bronze figures can be seen dry. These are 1888 copies, not the originals.",
+   "kids": [
+    {
+     "t": "Find Neptune standing on the very top of the fountain!",
+     "photo": "neptune-fountain"
+    },
+    {
+     "t": "Find the sea-men, the tritons, blowing their shells round the rim.",
+     "photo": "neptune-fountain"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This Neptune is a copy, put up in 1888. Christian IV's original bronze fountain, made by Adriaen de Vries in Prague, was finished here in 1622 and carried off by the Swedes in 1659.",
+     "imp": 5,
+     "tags": {
+      "art": 0.6,
+      "history": 0.6,
+      "habsburg": 0.3
+     },
+     "src": [
+      "lex-devries",
+      "rijks-triton",
+      "beretning-1887",
+      "trap-slot"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Christian IV ordered it in 1615, after his war with Sweden ended in 1613. Neptune on top stands for the king as lord of the seas. Sources date its completion anywhere from 1620 to 1624.",
+     "imp": 4,
+     "needs": 1,
+     "tags": {
+      "history": 0.6,
+      "art": 0.4,
+      "people": 0.3
+     },
+     "src": [
+      "rijks-triton",
+      "lex-devries",
+      "snl-devries",
+      "trap-slot"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "De Vries had been court sculptor to the Habsburg Emperor Rudolf II in Prague from 1601 and still worked there, so the bronzes were cast in Prague, not in Denmark.",
+     "imp": 4,
+     "needs": 1,
+     "tags": {
+      "habsburg": 1,
+      "history": 0.4,
+      "art": 0.4
+     },
+     "src": [
+      "lex-devries",
+      "rijks-triton"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "By October 1616 the four biggest figures, Neptune and three tritons, were cast. One surviving triton is 157 centimetres tall, cast in a single pour of high-tin bronze, with a water pipe inside.",
+     "imp": 3,
+     "needs": 1,
+     "tags": {
+      "engineering": 1,
+      "physics": 0.3,
+      "art": 0.3
+     },
+     "src": [
+      "rijks-triton"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Water spouted from the tritons' shells into a six-sided basin of dark marble. There were sixteen bronzes: Neptune, river gods, water nymphs, tritons, cherubs, and figures of Victory, Fame and Mercury.",
+     "imp": 3,
+     "needs": 1,
+     "tags": {
+      "art": 0.7,
+      "engineering": 0.3
+     },
+     "src": [
+      "rijks-triton",
+      "beretning-1887"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "In 1659 Charles X Gustav's Swedish troops took the bronzes home. They stood in the Drottningholm garden from about 1690 and are now in a museum there. One triton is on loan in Amsterdam.",
+     "imp": 4,
+     "needs": 1,
+     "tags": {
+      "history": 0.8,
+      "art": 0.3
+     },
+     "src": [
+      "rijks-triton",
+      "lex-slot",
+      "beretning-1887",
+      "snl-devries"
+     ],
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "Swedish troops looted Prague in 1648, near the end of the Thirty Years' War, taking Rudolf II's collections and the garden bronzes de Vries made for Wallenstein. His work reached Sweden by two routes.",
+     "imp": 3,
+     "needs": 6,
+     "tags": {
+      "habsburg": 1,
+      "history": 0.6
+     },
+     "src": [
+      "nyrb-devries"
+     ],
+     "verify": true
+    },
+    {
+     "id": 8,
+     "t": "The 1888 fountain was paid for by the brewer J. C. Jacobsen, who died in 1887. Bronzes were cast in Stockholm from the Drottningholm figures, and John Börjeson modelled one that was missing.",
+     "imp": 4,
+     "needs": 1,
+     "tags": {
+      "history": 0.5,
+      "people": 0.5,
+      "art": 0.4
+     },
+     "src": [
+      "beretning-1887",
+      "trap-slot",
+      "rijks-triton",
+      "jjarchive-1885",
+      "lex-jacobsen"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "The new basin sits on the old foundations, found under this courtyard, and follows a description of 1646. The 1887 plan was to pump water up from the castle lake through 57 jets.",
+     "imp": 3,
+     "needs": 8,
+     "tags": {
+      "engineering": 1,
+      "physics": 0.5
+     },
+     "src": [
+      "beretning-1887"
+     ],
+     "verify": true
+    }
+   ],
+   "photo": "neptune-fountain",
+   "popular": 3
   },
   {
    "id": "chancellery",
-   "name": "The Chancellery, the Governor’s House and the Prison Tower",
+   "name": "The Chancellery, the Governor’s House and the gate tower",
    "short": "Chancellery",
    "kind": "sight",
    "pos": [
@@ -8574,10 +9425,108 @@
    "dwell": 60,
    "wow": 2,
    "facilities": [],
-   "look": "The low gabled buildings around the fountain courtyard, and the tall tower on its west side.",
-   "note": "Outside only.",
-   "kids": [],
-   "bullets": []
+   "look": "The two low gabled buildings either side of the fountain courtyard, and the gate tower with its tall spire to the south.",
+   "note": "Outside only; cobbles. The former carriage gateway beside the tower is now the Rabarbergaarden Slottet restaurant. Dates differ: Trap gives 1611 and 1614 to 1616, OpenStreetMap 1613 to 1614.",
+   "kids": [
+    {
+     "t": "Find the tall tower with the pointy spire!",
+     "photo": "gate-tower-spire"
+    },
+    {
+     "t": "Find the two twin houses, one on each side of the fountain.",
+     "photo": "chancellery-building"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "Two matching buildings flank the fountain courtyard: the Governor's House (Slotsherrens Hus) on the west, from 1611, and the Chancellery (Kancellihuset) on the east, built 1614 to 1616 according to Trap Danmark.",
+     "imp": 4,
+     "tags": {
+      "architecture": 0.6,
+      "history": 0.4
+     },
+     "src": [
+      "trap-slot",
+      8,
+      10
+     ],
+     "verify": true
+    },
+    {
+     "id": 2,
+     "t": "The castle governor lived in the Governor's House, and the Chancellery held government offices. The Governor's House later became the county governor's residence.",
+     "imp": 3,
+     "needs": 1,
+     "tags": {
+      "history": 0.6,
+      "people": 0.3
+     },
+     "src": [
+      "dac-frederiksborg",
+      8
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Only the main castle burned in 1859. The buildings on this island and the outer one stood untouched, so this courtyard is the part of Christian IV's castle that never burned.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "engineering": 0.3
+     },
+     "src": [
+      "beretning-1887",
+      2
+     ]
+    },
+    {
+     "id": 4,
+     "t": "The Chancellery was restored about 2012 to 2013: the whole roof came off, rotten beams were replaced and sandstone renewed, and a black tile roof went on. A forgotten loft with original rosettes turned up.",
+     "imp": 2,
+     "needs": 1,
+     "tags": {
+      "engineering": 0.8,
+      "architecture": 0.4
+     },
+     "src": [
+      "kancellihus-2013"
+     ],
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "When the fountain was rebuilt in the 1880s, the plan was to pump lake water to it from engines in the Chancellery, so the plan made this office building Neptune's machine room.",
+     "imp": 3,
+     "needs": 1,
+     "tags": {
+      "engineering": 1,
+      "physics": 0.3
+     },
+     "src": [
+      "beretning-1887"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "Turn south to the gate tower with its tall spire, built 1618 to 1621 to a drawing by Hans van Steenwinckel the Younger. Maps call it the Prison Tower; no source found confirms a prison.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.7,
+      "views": 0.3,
+      "history": 0.3
+     },
+     "src": [
+      8,
+      "trap-slot",
+      10
+     ],
+     "verify": true
+    }
+   ],
+   "photo": "chancellery-building",
+   "popular": 0
   },
   {
    "id": "courtyard",
@@ -8590,16 +9539,166 @@
    ],
    "approx": false,
    "date": 1620,
-   "dateLabel": "1599–1620",
+   "dateLabel": "1602–1620",
    "era": "christian4",
    "dwell": 150,
-   "wow": 5,
+   "wow": 4,
    "mustSee": true,
    "facilities": [],
-   "look": "Stand in the middle of the inner courtyard and turn slowly: the King’s Wing ahead, the Chapel Wing and Princess Wing to either side, sandstone gods on the gables.",
-   "note": "Free to enter. Christian IV’s Marble Gallery on the King’s Wing is being restored and recreated, so may be under scaffolding (operator, 2026).",
-   "kids": [],
-   "bullets": []
+   "look": "Stand in the middle of the inner courtyard and turn slowly: the King's Wing with the Marble Gallery ahead, the Chapel Wing to the left, the Princess Wing to the right.",
+   "note": "Free to enter; cobbles, bumpy with a pushchair. The Marble Gallery restoration runs to about 2029, so part of the King's Wing is probably under scaffolding or hoardings; if so, the other three sides still show the brick and sandstone style, and the courtyard stays open.",
+   "kids": [
+    {
+     "t": "Find the stone lion beside the bridge into the courtyard!",
+     "photo": "bridge-lion"
+    },
+    {
+     "t": "Look up high for a gargoyle, a stone spout that poured rain off the roof.",
+     "photo": "courtyard-gargoyle"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is Christian IV's castle, built about 1602 to 1625 in red brick with sandstone trim and copper roofs. The 1859 fire spared its walls, and Meldahl rebuilt the roofs, spires and rooms.",
+     "imp": 5,
+     "tags": {
+      "architecture": 0.8,
+      "history": 0.5,
+      "engineering": 0.4
+     },
+     "src": [
+      "lex-slot",
+      "dac-frederiksborg",
+      "beretning-1887",
+      "trap-slot"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Christian IV signed the demolition contract on 15 January 1602, foundations followed in 1603 and three wings were roofed by 1606 to 1608. The walls rise from the lake on cut-stone foundations.",
+     "imp": 4,
+     "needs": 1,
+     "tags": {
+      "engineering": 1
+     },
+     "src": [
+      8,
+      "trap-slot"
+     ],
+     "verify": true
+    },
+    {
+     "id": 3,
+     "t": "Hans van Steenwinckel the Elder, a Flemish architect, probably planned it but died in 1601. His sons Hans the Younger and Lorenz carried on, with Hans the Younger as the last architect.",
+     "imp": 3,
+     "needs": 1,
+     "tags": {
+      "people": 0.6,
+      "architecture": 0.6
+     },
+     "src": [
+      "lex-slot",
+      "dac-frederiksborg",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "Face north: the King's Wing is ahead, the Chapel Wing to your left and the Princess Wing to your right. A low terrace building closes the courtyard behind you.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.8,
+      "views": 0.3
+     },
+     "src": [
+      "dac-frederiksborg",
+      2,
+      8
+     ]
+    },
+    {
+     "id": 5,
+     "t": "The Marble Gallery, a columned open arcade, ties the King's Wing's two stair towers together; built 1619 to 1621. It is being restored until about 2029, so part of it may be under scaffolding.",
+     "imp": 4,
+     "needs": 4,
+     "tags": {
+      "architecture": 1,
+      "engineering": 0.6,
+      "art": 0.4
+     },
+     "src": [
+      "slks-udbud-marmorgalleriet",
+      "slks-aarsrapport-2025",
+      "lex-slot",
+      2
+     ]
+    },
+    {
+     "id": 6,
+     "t": "The gallery carries 19 statues of ancient gods in three rows. Historian Patrick Kragelund argues its core theme was the seven planet gods: Mercury, Saturn, the Moon, Jupiter, Venus, the Sun and Mars.",
+     "imp": 3,
+     "needs": 5,
+     "tags": {
+      "space": 0.8,
+      "art": 0.6,
+      "history": 0.3
+     },
+     "src": [
+      "kragelund-2019",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "Early on 17 December 1859, about 03:30 by Trap Danmark, fire broke out in a room being fitted for King Frederick VII's antiquities. Some sources date it a night earlier or later.",
+     "imp": 5,
+     "tags": {
+      "history": 0.7,
+      "people": 0.5
+     },
+     "src": [
+      8,
+      "trap-slot",
+      "mns-fire-1859",
+      "beretning-1887"
+     ],
+     "verify": true
+    },
+    {
+     "id": 8,
+     "t": "The lake was frozen, and the engines' too-short pipes froze too, so they could not at first be worked. English writer Horace Marryat rode over that day and saw the roofless castle still burning.",
+     "imp": 4,
+     "needs": 7,
+     "tags": {
+      "physics": 0.6,
+      "engineering": 0.6,
+      "history": 0.5
+     },
+     "src": [
+      "marryat-1860"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "Ferdinand Meldahl, appointed in 1860, was told to follow the original design as closely as possible, and surviving dormers lying in the ruins served as patterns. The exterior was finished by 1875.",
+     "imp": 4,
+     "needs": 7,
+     "tags": {
+      "engineering": 1,
+      "architecture": 0.5,
+      "history": 0.4
+     },
+     "src": [
+      "beretning-1887",
+      8
+     ]
+    }
+   ],
+   "photo": "inner-courtyard",
+   "popular": 2
   },
   {
    "id": "pantry",
@@ -8707,10 +9806,150 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "Stand at the west end and look down the chapel to the gold, silver and ebony altarpiece, then up at the galleries hung with knights’ coats of arms.",
-   "note": "Not reachable by wheelchair (operator). Organ recital on the Compenius organ every Thursday at 13:30, free with a ticket.",
-   "kids": [],
-   "bullets": []
+   "look": "Stand where you enter and look down the chapel to the gold, silver and ebony altarpiece, then up at the gilded galleries hung with painted shields. The Compenius organ is in the gallery.",
+   "note": "Up ten steps from the lobby, with no lift: leave the pushchair below. It is a working parish church, so it can be closed for a service, christening or wedding; if so, the Chamber of Orders (next stop) looks down into it. Organ recital on the Compenius organ every Thursday at 13:30, about 30 minutes, free with a ticket (museum page; times for 24 and 31 December are not published and the castle closes at 15:00 then).",
+   "kids": [
+    {
+     "t": "Look up in the gallery for the organ and its rows of tall wooden pipes. How many tall pipes can you count?",
+     "photo": "compenius-pipes"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Castle Chapel, built for Christian IV between 1606 and 1617, and one of the few rooms to survive the 1859 fire. Look up at the carved, gilded galleries.",
+     "imp": 5,
+     "tags": {
+      "architecture": 0.7,
+      "art": 0.5,
+      "history": 0.4
+     },
+     "src": [
+      "lex-slotskirke",
+      "lex-slot",
+      "3"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The fire of 17 December 1859 gutted the castle but spared most of the chapel. At the north end, vaults and gallery floors fell in and the big organ was lost. The altarpiece survived.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.5,
+      "history": 0.5
+     },
+     "needs": 1,
+     "src": [
+      "hillerod-leksikon",
+      "wiki-slotskirke-da"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Straight ahead is the altarpiece of gold, silver and ebony, bought in 1606 and credited to the Hamburg goldsmith Jacob Mores. The big silver relief shows the Crucifixion, with the Resurrection above.",
+     "imp": 4,
+     "tags": {
+      "art": 0.7,
+      "people": 0.3
+     },
+     "src": [
+      "3",
+      "lex-slotskirke",
+      "wiki-slotskirke-da"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "Opposite the pulpit is the king's closed pew, with inlaid wood panels. Its courtyard window has an iron grille outside. The pulpit is ebony and silver, with a silver Christ holding a lamb.",
+     "imp": 2,
+     "tags": {
+      "interiors": 0.5,
+      "art": 0.4
+     },
+     "src": [
+      "lex-slotskirke"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "High in the gallery stands the Compenius organ, the oldest instrument here. Built about 1610 for a German duke, it was given to Christian IV in 1616 or 1617 by his sister Elisabeth.",
+     "imp": 4,
+     "tags": {
+      "history": 0.5,
+      "people": 0.5,
+      "physics": 0.3
+     },
+     "src": [
+      "greifenberger",
+      "visitdenmark-chapel",
+      "lex-slotskirke"
+     ],
+     "photo": "compenius-organ-case"
+    },
+    {
+     "id": 6,
+     "t": "It is a mechanical organ with no electric blower: the air comes from bellows worked by a person. Its pipes are wood, and it is tuned about a semitone above modern concert pitch.",
+     "imp": 4,
+     "tags": {
+      "physics": 1,
+      "engineering": 0.5
+     },
+     "needs": 5,
+     "src": [
+      "greifenberger",
+      "wiki-compenius",
+      "pipeorganmap"
+     ],
+     "verify": true,
+     "photo": "compenius-bellows"
+    },
+    {
+     "id": 7,
+     "t": "Kings were anointed here, not crowned. After 1660 an absolute king took his power from God alone, so no subject could crown him. Six kings were anointed in this chapel, from 1671 to 1840.",
+     "imp": 5,
+     "tags": {
+      "history": 0.9,
+      "people": 0.5
+     },
+     "src": [
+      "dk-kroning",
+      "lex-kroning",
+      "hillerod-leksikon"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "Frederick V was anointed here in 1747 with his queen Louise, daughter of George II of Great Britain. Christian VII and Caroline Matilda, sister of George III, were anointed in Copenhagen in 1767.",
+     "imp": 3,
+     "tags": {
+      "history": 0.9,
+      "people": 0.6
+     },
+     "needs": 7,
+     "src": [
+      "wiki-coronation",
+      "lex-kroning"
+     ],
+     "verify": true
+    },
+    {
+     "id": 9,
+     "t": "Look at the galleries for painted coats of arms. Since 1694 this has been the chapel of Denmark's two royal orders, and each knight's shield is hung here. Niels Bohr's is among them.",
+     "imp": 3,
+     "tags": {
+      "history": 0.5,
+      "physics": 0.3,
+      "art": 0.3
+     },
+     "src": [
+      "kh-orders-chapel",
+      "lex-elefant",
+      "5"
+     ]
+    }
+   ],
+   "photo": "chapel-nave",
+   "popular": 4
   },
   {
    "id": "oratory",
@@ -8723,17 +9962,107 @@
    ],
    "approx": true,
    "date": 1870,
-   "dateLabel": "about 1617; recreated after 1859",
+   "dateLabel": "about 1620; recreated after 1859",
    "era": "rebuild",
    "dwell": 150,
    "wow": 4,
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The small panelled room off the chapel: inlaid wood, the silver altar and Carl Bloch’s paintings of the life of Christ.",
-   "note": "Reached from the chapel.",
-   "kids": [],
-   "bullets": []
+   "look": "Look at the panelled walls with their inlaid wood patterns, the ceiling ornament, the silver altar and Carl Bloch's 23 paintings hung around the room.",
+   "note": "Reached from the chapel, so the same ten steps apply and the pushchair stays below. The room is small and dim, and the paintings are best seen from close to the walls. The museum also calls the room that now holds the Chamber of Orders a 'former royal prayer chamber'; it is a separate room from this oratory, which still has its Bloch paintings.",
+   "kids": [
+    {
+     "t": "Look along the walls of paintings for the birth of baby Jesus, with the manger and the shepherds."
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This small room off the chapel is the King's Oratory, Christian IV's private prayer chamber. The 1859 fire destroyed it, and it was recreated with inlaid panels and ivory ceiling ornament.",
+     "imp": 5,
+     "tags": {
+      "art": 0.5,
+      "interiors": 0.5,
+      "history": 0.4
+     },
+     "src": [
+      "3",
+      "hillerod-leksikon",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 2,
+     "t": "The walls carry 23 paintings of the life of Christ by Carl Bloch, from the Annunciation to the Resurrection. J. C. Jacobsen of Carlsberg commissioned them in 1865, and Bloch worked until 1879.",
+     "imp": 5,
+     "tags": {
+      "art": 0.8,
+      "people": 0.5
+     },
+     "src": [
+      "lex-bloch",
+      "3"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Sources differ on the end date. Den Store Danske gives 1865 to 1879, the museum says the 1870s, and one museum product page says 1865 to 1873. The best-supported answer is 1865 to 1879.",
+     "imp": 1,
+     "tags": {
+      "art": 0.2
+     },
+     "needs": 2,
+     "src": [
+      "lex-bloch",
+      "3",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "The original room was fitted out about 1620. A table inlaid with semi-precious stones, made in Florence about 1620 for the oratory, is now at Rosenborg in Copenhagen, listed by the royal collection.",
+     "imp": 2,
+     "tags": {
+      "interiors": 0.4,
+      "history": 0.3
+     },
+     "src": [
+      "hillerod-leksikon",
+      "rosenborg-table"
+     ],
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "The museum lists Christian IV's silver altar in this room. Its maker is uncertain: one source names Matthäus Wallbaum of Augsburg, about 1600. It is not the big altarpiece by Mores in the chapel.",
+     "imp": 2,
+     "tags": {
+      "art": 0.4
+     },
+     "src": [
+      "3",
+      "flickr-chapel"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "Jacobsen also paid for much of the rebuilding after the fire, and in 1878 he founded the Museum of National History that fills the castle today. The oratory is partly his gift.",
+     "imp": 3,
+     "tags": {
+      "history": 0.6,
+      "people": 0.5
+     },
+     "src": [
+      "hillerod-leksikon",
+      "wiki-frederiksborg-da"
+     ]
+    }
+   ],
+   "popular": 1
   },
   {
    "id": "orders",
@@ -8753,10 +10082,127 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The display of Danish orders, including the Order of the Elephant, with a view down into the chapel and its coats of arms.",
-   "note": "New permanent exhibition (2026), in a former royal prayer chamber overlooking the chapel.",
-   "kids": [],
-   "bullets": []
+   "look": "Look for the display of the Order of the Elephant and the Order of the Dannebrog, then look out through the opening to the chapel galleries and their painted coats of arms below.",
+   "note": "New permanent exhibition, opened 16 June 2026 (public from 17 June), in a former royal prayer chamber that overlooks the chapel. I could not find a floor plan, so follow the museum signs from the chapel; it is probably reached by the same steps as the chapel, so the pushchair probably stays below.",
+   "kids": [
+    "Find an elephant with a little tower on its back. It is the badge of the Order of the Elephant."
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "The Chamber of Orders opened in June 2026, in a former royal prayer chamber overlooking the chapel. It shows Denmark's orders and medals, led by the Elephant and the Dannebrog.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "art": 0.3
+     },
+     "src": [
+      "5",
+      "sn-orders-opening"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The Order of the Elephant is Denmark's oldest and highest honour: founded by Christian I by 1457, revived in 1580. Its badge is an elephant carrying a tower, and its chain alternates towers and elephants.",
+     "imp": 4,
+     "tags": {
+      "history": 0.7,
+      "art": 0.4
+     },
+     "src": [
+      "lex-elefant",
+      "sn-orders-opening"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Christian V founded the Order of the Dannebrog in 1671. In 1808 Frederick VI remodelled it on the French Legion of Honour, so that ordinary citizens, not only nobles, could be honoured for service.",
+     "imp": 3,
+     "tags": {
+      "history": 0.7
+     },
+     "src": [
+      "lex-dannebrog",
+      "5"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "The chapel became the chapel of the orders under Christian V. Statutes of 1 December 1693 required each knight's painted arms; the chapel dates from 1694. The museum's pages give both years.",
+     "imp": 3,
+     "tags": {
+      "history": 0.5
+     },
+     "src": [
+      "kh-orders-chapel",
+      "lex-elefant",
+      "lex-dannebrog",
+      "3",
+      "5"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "The armorial books cover about 800 Elephant knights and over 3,000 Dannebrog knights. A heraldic painter, attached to the orders since the 1690s, paints each shield. Some of the oldest burned in 1859.",
+     "imp": 2,
+     "tags": {
+      "history": 0.4,
+      "art": 0.3
+     },
+     "src": [
+      "kh-orders-chapel",
+      "kh-chivalry"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "Look for Niels Bohr's shield: a red and black yin-yang on silver, with the motto Contraria sunt complementa, 'opposites are complementary'. He was made a Knight of the Elephant in 1947.",
+     "imp": 5,
+     "tags": {
+      "physics": 1,
+      "history": 0.4,
+      "people": 0.6
+     },
+     "src": [
+      "nb-archive",
+      "lex-elefant",
+      "numericana"
+     ],
+     "verify": true,
+     "photo": "bohr-arms"
+    },
+    {
+     "id": 7,
+     "t": "Foreign knights have shields here too. Wikimedia photographs are titled as the coats of arms in this church of Vigdís Finnbogadóttir, former President of Iceland, and of the Scouts' founder Robert Baden-Powell.",
+     "imp": 2,
+     "tags": {
+      "history": 0.5,
+      "people": 0.4
+     },
+     "src": [
+      "commons-arms"
+     ],
+     "verify": true,
+     "photo": "vigdis-arms"
+    },
+    {
+     "id": 8,
+     "t": "A British parallel is the Garter and its chapel at Windsor. The royal house says only Denmark, Britain and Sweden keep knights' arms in a chapel. Edward VII became an Elephant knight in 1863.",
+     "imp": 3,
+     "tags": {
+      "history": 0.8,
+      "people": 0.4
+     },
+     "src": [
+      "kh-chivalry",
+      "kh-orders-chapel",
+      "wiki-elephant-list",
+      "gk"
+     ],
+     "verify": true
+    }
+   ],
+   "popular": 0
   },
   {
    "id": "greathall",
@@ -8768,8 +10214,8 @@
     12.30085
    ],
    "approx": true,
-   "date": 1880,
-   "dateLabel": "about 1615; recreated 1860s–1880",
+   "date": 1884,
+   "dateLabel": "about 1615; recreated 1860s–1884",
    "era": "rebuild",
    "dwell": 240,
    "wow": 5,
@@ -8777,10 +10223,139 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "Walk to the middle of the hall and look up: the carved and painted ceiling, the tapestries, the trumpeters’ gallery and the huge fireplace.",
-   "note": "At the top of the Chapel Wing. The lift does not reach it: the last ten steps must be walked (operator).",
-   "kids": [],
-   "bullets": []
+   "look": "Walk to the middle of the hall and look up at the carved and painted ceiling, then along the tapestries to the big black fireplace at the end.",
+   "note": "Reached by steps only (no pushchair): the lift stops short and the last ten steps must be walked, so leave the pushchair below and carry the toddler. It is mostly lit by daylight, so in December see it before about 14:00. The 1859 fire date varies by source (17 December, early hours, is best supported); rebuilding finished in 1884, not 1880 as the timeline said. Not every portrait here could be confirmed.",
+   "kids": [
+    {
+     "t": "Find the tapestry with people playing cards.",
+     "photo": "great-hall-card-tapestry"
+    },
+    "Find the big black fireplace with silver decoration.",
+    "Look up: how many shiny brass chandeliers can you count?"
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Great Hall (Riddersalen), about 600 square metres, filling the top floor of the Chapel Wing. It looks 400 years old, but the 1859 fire destroyed it and it was recreated by 1884.",
+     "imp": 5,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.5,
+      "engineering": 0.3
+     },
+     "src": [
+      "trap-slot",
+      "beretning-1887"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Look up at the timber ceiling, carved, painted and divided into coffers. Tradition says 26 carvers spent seven years on the original. When rebuilt, the ceiling was raised by half a metre.",
+     "imp": 5,
+     "tags": {
+      "engineering": 0.7,
+      "art": 0.5
+     },
+     "src": [
+      "trap-slot",
+      "trap5-sogn"
+     ],
+     "verify": true,
+     "photo": "great-hall-ceiling"
+    },
+    {
+     "id": 3,
+     "t": "How do you rebuild a burned room? From pictures. Heinrich Hansen painted this hall in 1859, just before the fire, and F. C. Lund drew its tapestries in 1858. Architect Ferdinand Meldahl worked from them.",
+     "imp": 5,
+     "tags": {
+      "engineering": 0.7,
+      "history": 0.5,
+      "art": 0.3
+     },
+     "needs": 1,
+     "src": [
+      "nivaagaard-hansen",
+      "rkd-gerson",
+      "beretning-1887"
+     ],
+     "photo": "hansen-riddersalen"
+    },
+    {
+     "id": 4,
+     "t": "The tapestries show Christian IV's coronation and his Kalmar War against Sweden, 1611 to 1613. Karel van Mander II's originals burned in 1859; these were woven in the museum's workshop, 1900 to 1928.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "interiors": 0.3
+     },
+     "needs": 3,
+     "src": [
+      "rkd-gerson",
+      "trap-slot",
+      "godadgang"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Find the tapestry of people playing cards. A card-playing company was one of the scenes in the lost set, which Lund drew in 1858.",
+     "imp": 2,
+     "tags": {
+      "history": 0.3,
+      "interiors": 0.2
+     },
+     "needs": 4,
+     "src": [
+      "rkd-gerson"
+     ],
+     "verify": true,
+     "photo": "great-hall-card-tapestry"
+    },
+    {
+     "id": 6,
+     "t": "Near the entrance is the trumpeters' and musicians' stall in ebony and silver. Sources differ on whether it is a raised gallery or a chair. The present one was remade in 1890.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.3,
+      "interiors": 0.3
+     },
+     "src": [
+      "trap-slot",
+      "8"
+     ],
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "At the end is a very large black marble fireplace with silvered decoration. Brewer J. C. Jacobsen of Carlsberg paid for the silvered ornaments, and in 1874 offered to fund the hall's rebuilding.",
+     "imp": 3,
+     "tags": {
+      "people": 0.5,
+      "history": 0.4
+     },
+     "needs": 3,
+     "src": [
+      "trap-slot",
+      "beretning-1887",
+      "carlsberg-archive"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "Portraits of the Glücksburg royal family hang here. Its first king, Christian IX, reigned 1863 to 1906 and was called the father-in-law of Europe: his daughter Alexandra became Edward VII's queen.",
+     "imp": 3,
+     "tags": {
+      "history": 0.7,
+      "people": 0.5
+     },
+     "src": [
+      "visitdenmark-castle",
+      "gk"
+     ],
+     "verify": true
+    }
+   ],
+   "photo": "great-hall-whole",
+   "popular": 3
   },
   {
    "id": "rose",
@@ -8799,10 +10374,86 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The former dining hall on the ground floor, and the start of the Gods Recreated exhibition about the castle’s sandstone gods.",
-   "note": "Ground floor. The introductory room of Gods Recreated is here; the rest is down steep spiral stairs.",
-   "kids": [],
-   "bullets": []
+   "look": "The old dining hall on the ground floor: look at the marble columns, the dark fireplace and the deer on the panelling, then find the door to the tower room where Gods Recreated begins.",
+   "note": "Ground floor, so it is on the pushchair route. The tower room that introduces Gods Recreated is reached through it. The rest of the exhibition is down steep spiral stairs (no lift).",
+   "kids": [
+    {
+     "t": "Find the white stucco deer with real antlers.",
+     "photo": "rose-stucco-deer"
+    },
+    "Count the big marble columns: how many are there?"
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Rose (Rosen), once the Ridderstuen, the dining room for the noblemen at Christian IV's court. The fire of 1859 destroyed it, and it was recreated as he knew it.",
+     "imp": 5,
+     "tags": {
+      "history": 0.5,
+      "architecture": 0.4
+     },
+     "src": [
+      "trap5-sogn",
+      "trap-slot"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Look for the five marble columns and the black marble fireplace. Trap Danmark says four columns are red and one black; Danish Wikipedia says all five are black. Decide for yourselves.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.4,
+      "interiors": 0.2
+     },
+     "src": [
+      "trap-slot",
+      "8"
+     ],
+     "verify": true
+    },
+    {
+     "id": 3,
+     "t": "On the panelling are stucco deer with real antlers, a hint of the royal hunt. Christian IV's walls once carried hunting reliefs above Spanish leather.",
+     "imp": 3,
+     "tags": {
+      "art": 0.3,
+      "history": 0.3
+     },
+     "src": [
+      "trap5-sogn",
+      "8"
+     ],
+     "verify": true,
+     "photo": "rose-stucco-deer"
+    },
+    {
+     "id": 4,
+     "t": "J. C. Jacobsen of Carlsberg offered 20,000 kroner for this room at the end of 1876. The King's Wing rooms, including the Rose, were substantially complete by August 1881.",
+     "imp": 2,
+     "tags": {
+      "people": 0.4,
+      "history": 0.3
+     },
+     "src": [
+      "beretning-1887",
+      "carlsberg-archive"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Gods Recreated starts here, in the tower room off the Rose. It is about the 19 stone gods of the Marble Gallery, being carved anew since 2017 and due back on the façade in 2028.",
+     "imp": 4,
+     "tags": {
+      "art": 0.6,
+      "engineering": 0.4
+     },
+     "src": [
+      "dnm-gods",
+      "dnm-podcast46"
+     ]
+    }
+   ],
+   "popular": 2
   },
   {
    "id": "cellar",
@@ -8818,15 +10469,133 @@
    "dateLabel": "exhibition 2024–2028",
    "era": "museum",
    "dwell": 240,
-   "wow": 4,
+   "wow": 3,
    "building": "castle",
    "indoor": true,
    "steps": true,
    "facilities": [],
-   "look": "Original and newly carved sandstone gods from the castle façades, down in the vaulted cellar under the King’s Wing.",
-   "note": "Steep spiral stairs only: carry the toddler, leave the pushchair above. Exhibition runs to 3 July 2028.",
-   "kids": [],
-   "bullets": []
+   "look": "Down in the cellar, original and newly carved gods stand side by side: compare the weathered old stone with the crisp new carving.",
+   "note": "Steep spiral stairs only, no lift: carry the toddler and leave the pushchair above. Runs to 3 July 2028. The museum's hands-on activities (draw a god, make a rubbing) are listed for the whole run, but whether they are set up in December is not stated; the children's room in the cellar runs only from Easter to mid-October.",
+   "kids": [
+    "Find a stone god with a long beard and tell Mummy what he is holding.",
+    "How many stone gods can you count down here?"
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "Christian IV's old wine cellar now holds Gods Recreated: original statues, later repairs and brand new copies of the 19 stone gods of the Marble Gallery, due back on the façade in 2028.",
+     "imp": 5,
+     "tags": {
+      "art": 0.7,
+      "engineering": 0.5
+     },
+     "src": [
+      "dnm-gods",
+      "dnm-podcast46"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The gods normally stand in the Marble Gallery in the inner courtyard, in three rows above the museum entrance. In December 2026 it is under restoration, so expect empty niches or scaffolding.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.4,
+      "views": 0.2
+     },
+     "needs": 1,
+     "src": [
+      "dnm-gods",
+      "2"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Hendrick de Keyser's Amsterdam workshop made the 19 gods and 13 reliefs in 1619 to 1621, attributed to Geeraert Lambertsz. Christian IV wanted to look a learned king, in step with Europe's taste for antiquity.",
+     "imp": 4,
+     "tags": {
+      "art": 0.6,
+      "history": 0.5
+     },
+     "src": [
+      "encounter-marble",
+      "dnm-gods"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "The 1859 fire badly damaged them. After it, many were replaced with zinc casts and some carved afresh in sandstone, then repaired again in the 1870s and 1940s. The result was a mismatched mix.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.7,
+      "history": 0.4
+     },
+     "needs": 3,
+     "src": [
+      "encounter-marble",
+      "beretning-1887",
+      "dnm-podcast46"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Why recarve? Water in sandstone expands by about nine per cent when it freezes, flaking the surface. After four hundred Danish winters the figures needed replacing; the arcade-top ones came down in 2009 to 2011.",
+     "imp": 5,
+     "tags": {
+      "physics": 0.8,
+      "engineering": 0.8
+     },
+     "needs": 4,
+     "src": [
+      "encounter-marble",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "Space link: lex.dk calls these the ancient planet gods. Saturn is the first new one finished: the Roman god of the planet we call Saturn, shown eating a child, so perhaps not for a toddler.",
+     "imp": 4,
+     "tags": {
+      "space": 0.7,
+      "art": 0.4
+     },
+     "needs": 1,
+     "src": [
+      "lex-slot",
+      "dnm-gods",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "Compare originals from the 1600s with the 1870s, 1940s and 2020s versions, and see how today's sculptors work in the Danish Agency for Culture and Palaces' workshop.",
+     "imp": 3,
+     "tags": {
+      "engineering": 0.6,
+      "art": 0.4
+     },
+     "needs": 1,
+     "src": [
+      "dnm-gods",
+      "dnm-podcast46"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "The gallery's design was published in Amsterdam in 1631, in a book on de Keyser's work. That made this Danish courtyard unusually well known across Europe.",
+     "imp": 2,
+     "tags": {
+      "history": 0.5,
+      "architecture": 0.4
+     },
+     "needs": 3,
+     "src": [
+      "encounter-marble"
+     ]
+    }
+   ],
+   "popular": 0
   },
   {
    "id": "renaissance",
@@ -8846,10 +10615,154 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The portrait rooms of the early Oldenburg kings, Christian IV and his family: look for his sister Anne, Queen of Scotland and England.",
-   "note": "Room layout and what hangs where to be confirmed by research.",
-   "kids": [],
-   "bullets": []
+   "look": "Follow the numbered rooms 25 to 32 along the King's Wing, from Christian I to Christian IV: look for Frederick II in black armour, the portraits of Christian IV and, in room 30, the painted ceiling of Gefion.",
+   "note": "The museum's pages do not list the rooms. Room numbers and contents come from the museum's own 1957 guide (rooms 25 to 32 on the King's Wing) and are confirmed for room 26 (the 1550 Bible) and room 30 (Christian IV paintings, Gefion ceiling) by a 2025 blog, so the layout is probably unchanged but any picture may have been re-hung. Frederick II's portrait may hang in room 27 or in the ticket lobby. Anne's miniature and Tycho Brahe's items are recorded in 1957 only. Two-year-olds tire of portraits fast: Frederick II, room 30 and the ceilings are the best short visit.",
+   "kids": [
+    {
+     "t": "Find the king in black armour with a red and yellow sash. His helmet and metal gloves are on the floor beside him.",
+     "photo": "frederick-ii-knieper"
+    },
+    {
+     "t": "In room 30, look up at the painted ceiling for the goddess Gefion ploughing."
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "These are the early portrait rooms, rooms 25 to 32, from Christian I to Christian IV. The museum sums up 1500 to 1660 as wars, power struggles and religious upheaval.",
+     "imp": 5,
+     "tags": {
+      "history": 0.7,
+      "people": 0.5,
+      "art": 0.3
+     },
+     "src": [
+      "museum-guide-1957",
+      "european-traveler",
+      "visit-page"
+     ],
+     "verify": true
+    },
+    {
+     "id": 2,
+     "t": "Christian II, king from 1513 to 1523, married Elisabeth of Habsburg, the sister of Emperor Charles V. His portraits in room 25 were painted abroad, in the Netherlands.",
+     "imp": 2,
+     "tags": {
+      "habsburg": 0.9,
+      "history": 0.5
+     },
+     "src": [
+      "lex-christian2",
+      "museum-guide-1957"
+     ],
+     "verify": true
+    },
+    {
+     "id": 3,
+     "t": "Look for Frederick II in black armour with a red and yellow sash, painted full-length in 1581 by Hans Knieper. Den Store Danske says it introduced the princely full-length portrait to Denmark.",
+     "imp": 5,
+     "tags": {
+      "art": 0.6,
+      "history": 0.6,
+      "people": 0.5
+     },
+     "src": [
+      "lex-knieper",
+      "museum-guide-1957",
+      "commons-knieper"
+     ],
+     "verify": true,
+     "photo": "frederick-ii-knieper"
+    },
+    {
+     "id": 4,
+     "t": "Den Store Danske says the portrait shows knowledge of Titian's Habsburg portraits, so the imperial style of showing a ruler had reached the Danish court.",
+     "imp": 3,
+     "tags": {
+      "habsburg": 0.9,
+      "art": 0.5
+     },
+     "needs": 3,
+     "src": [
+      "lex-knieper"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Look for the astronomer Tycho Brahe. Frederick II gave him the island of Hven, where Uraniborg began in 1576. The 1957 guide lists a cast of his Prague tombstone in this room.",
+     "imp": 4,
+     "tags": {
+      "space": 0.9,
+      "history": 0.4,
+      "habsburg": 0.3
+     },
+     "src": [
+      "lex-tycho",
+      "museum-guide-1957"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "Frederick II's daughter Anne married James VI of Scotland in 1589. His accounts record him at Frederiksborg on 13 March 1590, giving 100 daler to the captain of the castle.",
+     "imp": 4,
+     "tags": {
+      "history": 0.9,
+      "people": 0.6
+     },
+     "src": [
+      "kerr-peterson-2020",
+      "7",
+      "dnb-anne"
+     ],
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "Look in room 30 for a small miniature of Christian IV's sister Anne, Queen of England, by Isaac Oliver, in an enamelled gold case. The 1957 guide placed it there, and it may have moved.",
+     "imp": 3,
+     "tags": {
+      "history": 0.8,
+      "people": 0.6,
+      "art": 0.4
+     },
+     "src": [
+      "museum-guide-1957"
+     ],
+     "verify": true
+    },
+    {
+     "id": 8,
+     "t": "Christian IV, born at Frederiksborg in 1577, is shown from youth to old age. In 1606 he visited his sister Anne and James I in England, the year work began on the chapel.",
+     "imp": 4,
+     "tags": {
+      "history": 0.8,
+      "people": 0.6
+     },
+     "src": [
+      "lex-christian4",
+      "museum-guide-1957",
+      "ssne-christian4",
+      "jonson-twokings"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "Room 30, the Winter Room, is where Frederick III gave a famous banquet in 1658 for his enemy, King Charles X Gustav of Sweden. Look up for the ceiling painting of Gefion ploughing.",
+     "imp": 3,
+     "tags": {
+      "history": 0.8,
+      "art": 0.3
+     },
+     "src": [
+      "trap-slot",
+      "museum-guide-1957",
+      "european-traveler"
+     ]
+    }
+   ],
+   "photo": "frederick-ii-knieper",
+   "popular": 2
   },
   {
    "id": "passage",
@@ -8857,11 +10770,11 @@
    "short": "Audience Passage",
    "kind": "sight",
    "pos": [
-    55.9349,
-    12.3021
+    55.9354,
+    12.3006
    ],
    "approx": true,
-   "date": 1685,
+   "date": 1686,
    "dateLabel": "1680s",
    "era": "absolutism",
    "dwell": 90,
@@ -8869,10 +10782,126 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The blue-and-white stucco passage over the water, with angels, garlands and the four elements at the ends.",
-   "note": "Spared by the 1859 fire: original 1680s decoration, restored in the 2010s.",
-   "kids": [],
-   "bullets": []
+   "look": "Walk along the white stucco gallery with the water glittering below the windows, and look up at the garlands on the ceiling and the four painted elements at the ends.",
+   "note": "Spared by the 1859 fire, with decoration of the 1680s, restored in the 2010s. It is a narrow gallery on two narrow floors over arches and its width is not published, so a pushchair may have to be left where the custodians say. The windows give daylight on both sides, so it is best in daylight, before about 15:00 in December. In the 1957 route you came through the Mint Tower round room (room 23) to reach it, and it ends in the Audience Chamber.",
+   "kids": [
+    "Look up at the white plaster ceiling and find the stone curtains over the doors, with little flying angels. How many angels can you find?"
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Audience Passage, the grand approach to the king. It was designed so that even the walk to an audience showed the near divine power of an absolute monarch.",
+     "imp": 5,
+     "tags": {
+      "architecture": 0.6,
+      "history": 0.6,
+      "art": 0.4
+     },
+     "src": [
+      "3",
+      "trap-slot"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The 1859 fire spared this passage, so it is one of the few places in the castle with decoration older than the fire. It was restored in the 2010s.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "engineering": 0.2
+     },
+     "src": [
+      "3",
+      "lex-slot",
+      "museum-guide-1957"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Underneath you, five masonry barrel vaults on granite blocks carry the passage across the water from the castle's Mint Tower to the Audience House. You are on its upper floor.",
+     "imp": 4,
+     "tags": {
+      "engineering": 1,
+      "architecture": 0.5
+     },
+     "src": [
+      "trap-slot",
+      "museum-guide-1957"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "Look up at the white stucco ceiling of leaves, fruit garlands and wreaths, made about 1683 by the Dutchman Jan Wilckens van Verelt, working with Christian Nerger. Painted panels are set into it.",
+     "imp": 4,
+     "tags": {
+      "art": 0.7,
+      "architecture": 0.5,
+      "interiors": 0.3
+     },
+     "src": [
+      "trap-slot",
+      "museum-guide-1957"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "At each end, paintings by Peder Andersen Nordmand show the four elements: earth, fire, water and air. Above the doors, look for stucco drapery with flying figures.",
+     "imp": 3,
+     "tags": {
+      "art": 0.7,
+      "interiors": 0.2
+     },
+     "src": [
+      "trap-slot",
+      "museum-guide-1957",
+      "3"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "The small portraits of Christian V's four sons on the walls were added later by Jacob d'Agar. They were not part of the original decoration.",
+     "imp": 2,
+     "tags": {
+      "history": 0.5,
+      "people": 0.5,
+      "art": 0.3
+     },
+     "src": [
+      "3",
+      "trap-slot",
+      "museum-guide-1957"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "Large windows line both sides. The museum says that when daylight reflects off the water beneath, the passage looks magical, even in midwinter. Come while there is light, before about 15:30.",
+     "imp": 3,
+     "tags": {
+      "views": 0.8,
+      "physics": 0.3
+     },
+     "src": [
+      "3",
+      "trap-slot"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "An English link: in 1683, about when this stucco was made, Christian V's younger brother Prince George of Denmark married Princess Anne of England, who became Queen Anne in 1702.",
+     "imp": 2,
+     "tags": {
+      "history": 0.9,
+      "people": 0.5
+     },
+     "src": [
+      "ency-george",
+      "trap-slot",
+      "gk"
+     ],
+     "verify": true
+    }
+   ],
+   "popular": 0
   },
   {
    "id": "audience",
@@ -8880,23 +10909,169 @@
    "short": "Audience Chamber",
    "kind": "sight",
    "pos": [
-    55.9346,
-    12.3022
+    55.93556,
+    12.30053
    ],
    "approx": true,
-   "date": 1685,
+   "date": 1686,
    "dateLabel": "1680s",
    "era": "absolutism",
    "dwell": 210,
-   "wow": 5,
+   "wow": 4,
    "mustSee": true,
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The domed Baroque hall where the absolute king received visitors: look for the lift chair of 1693 and the portraits of the Oldenburg kings.",
-   "note": "Spared by the 1859 fire. The National Portrait Gallery starts here with the first Oldenburg kings.",
-   "kids": [],
-   "bullets": []
+   "look": "Stand in the doorway and take in the white marble floor, the painted marble panels, the battle scenes under the ceiling and the dome with its angels and gilded stag chandelier. The lift chair is in the south-east corner.",
+   "note": "Spared by the 1859 fire and restored from 2012 to 2016. The museum's portrait collection begins here. Lit mostly by daylight from its windows, so see it before about 14:00 in December. Whether the lift chair is shown out or hidden under its floor hatch is not published, so if the corner floor looks plain, the chair is under the hatch. Visitor accounts reported a one-off closure of the room in October 2026 and nothing for December. The museum lift serves this floor, but the custodians say where to leave a pushchair.",
+   "kids": [
+    {
+     "t": "Find the golden stag standing on the big chandelier in the middle of the room. Can you see its antlers?",
+     "photo": "stag-chandelier"
+    },
+    {
+     "t": "Look up near the ceiling for the little white stucco angels. They are holding the king's crown."
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Audience Chamber, where the absolute king Christian V received ambassadors and guests. Fitted out in the 1680s, it is the best preserved Baroque state room in Denmark.",
+     "imp": 5,
+     "tags": {
+      "history": 0.8,
+      "architecture": 0.5,
+      "interiors": 0.3
+     },
+     "src": [
+      "3",
+      "trap-slot",
+      "museum-guide-1957",
+      "artmatter-2016"
+     ],
+     "photo": "audience-chamber"
+    },
+    {
+     "id": 2,
+     "t": "In the south-east corner is the king's lift chair, which can hide under a floor hatch. It runs in a shaft from the ground floor to this hall and was installed in 1692.",
+     "imp": 5,
+     "tags": {
+      "engineering": 1,
+      "physics": 0.4,
+      "computing": 0.2
+     },
+     "src": [
+      "trap-slot",
+      "lyngby-chair",
+      "visitdk-frederiksborg"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "The museum dates the chair 1693; Trap Danmark, a historian's paper and VisitDenmark say 1692. VisitDenmark mentions a pulley system and says the king could be lowered to the Mint Gate below.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.8,
+      "physics": 0.5
+     },
+     "needs": 2,
+     "src": [
+      "3",
+      "trap-slot",
+      "lyngby-chair",
+      "visitdk-frederiksborg"
+     ],
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "Nine paintings by Jacob d'Agar, a French painter who had worked at Charles II's English court, show Christian V and his family as Roman heroes. Earlier Oldenburg kings hang on the window piers.",
+     "imp": 4,
+     "tags": {
+      "history": 0.8,
+      "art": 0.5,
+      "people": 0.4
+     },
+     "src": [
+      "trap-slot",
+      "lex-dagar",
+      "museum-guide-1957"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Ten battle scenes high on the walls show Christian V's victories in the Scanian War of 1675 to 1679. The peace, dictated by France, gave Sweden back what Denmark had won.",
+     "imp": 4,
+     "tags": {
+      "history": 0.9
+     },
+     "src": [
+      "trap-slot",
+      "lex-skanske"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "Look at the panels: the red and grey marble on the walls is painted, so skilfully that it passes for real stone. The floor, by contrast, is real marble.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.7,
+      "art": 0.5,
+      "architecture": 0.4
+     },
+     "src": [
+      "museum-guide-1957",
+      "apm-audience"
+     ],
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "In the dome, stucco angels seem to float down bearing Christian V's crown and monogram. Under the dome hangs a gilded stag chandelier with twelve arms of wood and brass.",
+     "imp": 4,
+     "tags": {
+      "art": 0.6,
+      "architecture": 0.5,
+      "interiors": 0.3
+     },
+     "src": [
+      "kh-audience-2016",
+      "trap-slot",
+      "gads-audience"
+     ],
+     "photo": "stag-chandelier"
+    },
+    {
+     "id": 8,
+     "t": "Christian V's chief builder, Lambert van Haven, fitted a southern European domed hall into a northern gabled house. Danish sources date his work here 1680 to 1687, with the portraits painted in 1686.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.8,
+      "engineering": 0.4,
+      "people": 0.3
+     },
+     "src": [
+      "lex-haven",
+      "lex-dagar",
+      "museum-guide-1957"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "Four years of restoration, paid for by the A.P. Møller Foundation with 23.5 million kroner, ended in May 2016. Paintings were taken down and cleaned, and the crumbling stucco was repaired.",
+     "imp": 3,
+     "tags": {
+      "engineering": 0.5,
+      "art": 0.4
+     },
+     "src": [
+      "apm-audience",
+      "kh-audience-2016"
+     ]
+    }
+   ],
+   "photo": "audience-chamber",
+   "popular": 2
   },
   {
    "id": "pink",
@@ -8916,10 +11091,99 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The Rococo corridor of gilding, porcelain and ticking clocks: one of the most photographed spots in the museum.",
-   "note": "Part of the permanent exhibition on absolute monarchy and the Enlightenment.",
-   "kids": [],
-   "bullets": []
+   "look": "Walk the length of the corridor: gilding on the walls, porcelain in the cases and the small sound of ticking clocks. The museum itself calls it one of its most photographed spots.",
+   "note": "The museum lists the Pink Corridor with the Princess Wing and does not give the floor. An older museum description puts the Princess Wing's second floor in the time of Frederick V (1746 to 1766), so the second floor is likely but not confirmed. It is on the lift route; the lift serves every floor except the chapel and the last ten steps to the Great Hall. No visitor account I read mentions it, so the 'most photographed' claim is the museum's own.",
+   "kids": [
+    "Find a clock and listen: can you hear it tick?",
+    "Find something shiny and golden."
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Pink Corridor, a Rococo passage of gilded decoration, porcelain and ticking clocks. It belongs to the museum's rooms for 1660 to 1800, the age of absolute monarchy and the Enlightenment.",
+     "imp": 4,
+     "tags": {
+      "interiors": 0.4,
+      "architecture": 0.4,
+      "art": 0.3,
+      "history": 0.4
+     },
+     "src": [
+      "fb-visit",
+      "fb-1660"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The museum calls this one of its most photographed spots, perhaps just behind the Audience Chamber, the chapel and the Great Hall. That is the museum's own claim, not a count of visitors.",
+     "imp": 2,
+     "tags": {
+      "art": 0.2,
+      "interiors": 0.2
+     },
+     "src": [
+      "fb-visit"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "It is probably not original. The 1859 fire gutted the main castle, and only the chapel, the Long Gallery and the Audience Hall keep interiors from the 1680s. I found no date for this corridor.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.4
+     },
+     "src": [
+      "trap-slot",
+      "fb-visit"
+     ],
+     "needs": 1,
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "Rococo was a lighter, curvier style that followed the heavy Baroque. In 1739 to 1741 the royal wings here were remodelled, with Rococo stucco ceilings replacing the old carved timber ones.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.5,
+      "interiors": 0.3,
+      "history": 0.3
+     },
+     "src": [
+      "trap5-sogn",
+      "gk"
+     ],
+     "needs": 1
+    },
+    {
+     "id": 5,
+     "t": "Listen for the clocks. Most clocks of this age keep time with a swinging pendulum, invented by Christiaan Huygens in 1656, so each tick is a gear tooth released by the swing.",
+     "imp": 3,
+     "tags": {
+      "physics": 0.8,
+      "engineering": 0.7
+     },
+     "src": [
+      "fb-visit",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "These rooms also hold portraits of the scientist Niels Steensen, called Steno, regarded as the founder of geology, and of Queen Juliane Marie, who co-founded the Royal Porcelain Factory, now Royal Copenhagen.",
+     "imp": 3,
+     "tags": {
+      "people": 0.5,
+      "history": 0.4,
+      "physics": 0.2
+     },
+     "src": [
+      "fb-1660"
+     ]
+    }
+   ],
+   "popular": 0
   },
   {
    "id": "sphere",
@@ -8939,10 +11203,158 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The brass celestial globe with the Sun at its centre and the planets around it, restored in 2025.",
-   "note": "In the 1660–1800 exhibition (operator). Exact room to be confirmed.",
-   "kids": [],
-   "bullets": []
+   "look": "A brass sphere on a wooden base, about 2.4 metres tall: a polished Sun in the middle, rings and little silver planets around it, and painted star figures on the outer frame.",
+   "note": "In the permanent exhibition for 1660 to 1800, reportedly in its own tower room, which visitors describe as blue-painted. The museum does not publish the floor. One 2020 visit account puts it after the Valdemar Room and before the Angels' Hall, on the way up to the third floor. The museum says the clockwork was repaired in October 2025 and the globe 'works again', but not whether it is turning for visitors, and it moves too slowly to see anyway. Sources differ on the date: 1654 to 1657 is used here, while the museum's Danish material gives 1654 to 1667. The museum says it came as war booty and was bought by J. C. Jacobsen in 1879; German scholarship has it in the royal Kunstkammer in Copenhagen from 1750.",
+   "kids": [
+    {
+     "t": "Find the shiny brass Sun in the very middle.",
+     "photo": "sphaera-whole"
+    },
+    "Find the little silver figures that stand for the planets.",
+    "Spot the lion among the star pictures on the outer sphere."
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Sphaera Copernicana, a brass clockwork model of the solar system with the Sun fixed in the middle. The gunsmith Andreas Bösch built it at Gottorp Castle in 1654 to 1657.",
+     "imp": 5,
+     "tags": {
+      "space": 1,
+      "computing": 0.4,
+      "engineering": 0.4,
+      "history": 0.3
+     },
+     "src": [
+      "fb-podcast128",
+      "fb-1660",
+      "commons-globe"
+     ],
+     "photo": "sphaera-whole"
+    },
+    {
+     "id": 2,
+     "t": "In the middle the Sun is a still brass ball, circled by Earth and the five other known planets. The outer sphere carries star pictures, such as the Twins, the Crab and the Lion.",
+     "imp": 5,
+     "tags": {
+      "space": 1,
+      "physics": 0.4
+     },
+     "src": [
+      "fb-podcast128",
+      "dewiki-gottorf"
+     ],
+     "needs": 1
+    },
+    {
+     "id": 3,
+     "t": "One spring-driven clock in the base, running eight days, drives 24 movements at once through gear trains. The gearing is the calculation, so this is a mechanical computer for the planets.",
+     "imp": 5,
+     "tags": {
+      "computing": 0.9,
+      "engineering": 0.8,
+      "physics": 0.5
+     },
+     "src": [
+      "dewiki-gottorf",
+      "gk"
+     ],
+     "needs": 1,
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "Do not expect to see it move. At true pace the Moon needs 27 days round the Earth and Saturn nearly 30 years round the Sun, which is why a hand crank was built in.",
+     "imp": 4,
+     "tags": {
+      "physics": 0.7,
+      "space": 0.6
+     },
+     "src": [
+      "dewiki-gottorf",
+      "gk"
+     ],
+     "needs": 3,
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "The inner of the two outer spheres turns once in about 26,000 years. It models the slow wobble of Earth's axis, which changes the pole star. Sources give 25,000 to 26,700 years.",
+     "imp": 3,
+     "tags": {
+      "physics": 0.8,
+      "space": 0.7
+     },
+     "src": [
+      "dewiki-gottorf",
+      "schooner-globe",
+      "gk"
+     ],
+     "needs": 2,
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "It had a giant sibling at Gottorp: a walk-in globe 3.1 metres across, built 1650 to 1664, with Earth outside and stars inside. That showed the old Earth-centred sky; this one centres the Sun.",
+     "imp": 4,
+     "tags": {
+      "space": 0.8,
+      "history": 0.5,
+      "engineering": 0.3
+     },
+     "src": [
+      "kunstkamera-globe",
+      "gottorf-globe-site",
+      "dewiki-gottorf"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "The giant globe went to Peter the Great and has been in St Petersburg since 1717. This one came to Denmark as war booty, says the museum; brewer J. C. Jacobsen bought it in 1879.",
+     "imp": 3,
+     "tags": {
+      "history": 0.7,
+      "people": 0.3
+     },
+     "src": [
+      "kunstkamera-globe",
+      "fb-podcast128"
+     ],
+     "needs": 6
+    },
+    {
+     "id": 8,
+     "t": "Frederick II, who made this place Frederiksborg, funded the astronomer Tycho Brahe, giving him the island of Ven in 1576. Tycho's portrait, with an armillary sphere, is in the 1500 to 1660 gallery.",
+     "imp": 4,
+     "tags": {
+      "space": 0.8,
+      "history": 0.6,
+      "people": 0.5
+     },
+     "src": [
+      "lex-tycho",
+      "fb-1500"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "Tycho later served the Habsburg Emperor Rudolf II in Prague, from 1599, where Johannes Kepler became his assistant. Kepler used Tycho's data to show planets move in ellipses, which gears can only approximate.",
+     "imp": 3,
+     "tags": {
+      "habsburg": 0.9,
+      "space": 0.7,
+      "history": 0.5
+     },
+     "src": [
+      "lex-tycho",
+      "gk"
+     ],
+     "needs": 8,
+     "verify": true
+    }
+   ],
+   "photo": "sphaera-whole",
+   "popular": 2,
+   "mustSee": true
   },
   {
    "id": "modern",
@@ -8962,10 +11374,132 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The top-floor galleries of modern portraits: scientists, writers and the royal family, including Frederik X’s new portrait.",
-   "note": "Third floor, by lift.",
-   "kids": [],
-   "bullets": []
+   "look": "Start in Room 76, the bust gallery with its view over the Baroque Garden, then look for the portraits of scientists and Krøyer's Men of Industry, with its power station lit by electric light.",
+   "note": "Third floor, by lift (the lift serves every floor except the chapel and the last ten steps to the Great Hall). The museum says the exhibition for 1900 to today is on the third floor and names Room 76 and the portraits above. The new Frederik X portrait is in the Great Hall, not here. Which portraits of Bohr, Rømer and Mogensen hang on this floor is not confirmed: a 2024 news report says Bohr and Rømer are in the portrait gallery, and Mogensen's was shown in a special section until 16 September 2024. In December daylight fades by about 15:40, so use the Room 76 view early.",
+   "kids": [
+    "Find the heads without bodies in the bust gallery, Room 76.",
+    "Find the painting of a man with a shopping bag waving a flag.",
+    "Look out of the window in Room 76: can you see the garden?"
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "The third floor tells Denmark's story from 1900 to today through portraits: writers, artists, scientists, astronauts, politicians and sporting stars. The museum added its twentieth-century section in 1993.",
+     "imp": 4,
+     "tags": {
+      "history": 0.5,
+      "people": 0.6
+     },
+     "src": [
+      "fb-1900",
+      "lex-museum"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "Science has its place. Morten Meldal, who shared the 2022 Nobel Prize in Chemistry for click chemistry, was painted by John Kørner in 2025, and the newest bust is of the seismologist Inge Lehmann.",
+     "imp": 5,
+     "tags": {
+      "physics": 0.5,
+      "people": 0.6,
+      "space": 0.2
+     },
+     "src": [
+      "fb-1900",
+      "lex-meldal",
+      "fa-meldal",
+      "lex-lehmann"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Inge Lehmann found in 1936 that Earth has a solid inner core, by studying how earthquake waves cross the planet. Her bust is in Room 76, which has a fine view of the Baroque Garden.",
+     "imp": 4,
+     "tags": {
+      "physics": 0.8,
+      "views": 0.5,
+      "people": 0.5
+     },
+     "src": [
+      "lex-lehmann",
+      "fb-1900"
+     ],
+     "needs": 2
+    },
+    {
+     "id": 4,
+     "t": "Krøyer's Men of Industry, 1903 to 1904, shows 53 engineers and industrialists under electric light at a new power station. One sitter is Valdemar Poulsen, who invented a magnetic sound recorder in 1898.",
+     "imp": 5,
+     "tags": {
+      "engineering": 0.9,
+      "computing": 0.6,
+      "history": 0.4,
+      "art": 0.3
+     },
+     "src": [
+      "ing-industriens",
+      "lex-poulsen",
+      "fb-1900"
+     ],
+     "photo": "kroyer-men-of-industry"
+    },
+    {
+     "id": 5,
+     "t": "Space link: Niels Bohr's original Nobel medal was lent by this museum and flew to the International Space Station in 2023 with Danish astronaut Andreas Mogensen. I could not confirm whether it is on show.",
+     "imp": 4,
+     "tags": {
+      "space": 0.9,
+      "physics": 0.7,
+      "people": 0.4
+     },
+     "src": [
+      "esa-nobel-space",
+      "esa-huginn-landed"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "Mogensen's own portrait is a glass painting by Maria Wandel, 2.3 metres tall, painted on both sides and lit by LEDs, showing him floating weightless. Unveiled in 2024; I cannot confirm where it hangs.",
+     "imp": 3,
+     "tags": {
+      "space": 0.8,
+      "art": 0.4
+     },
+     "src": [
+      "ritzau-mogensen",
+      "esa-mogensen-portrait"
+     ],
+     "needs": 5
+    },
+    {
+     "id": 7,
+     "t": "Peter Carlsen's Denmark 2009 shows a pot-bellied shopper with a bag waving the flag through crisp packets and pizza boxes: a very different history painting from the heroic ones on the floors below.",
+     "imp": 2,
+     "tags": {
+      "art": 0.4,
+      "history": 0.3
+     },
+     "src": [
+      "fb-1900"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "The new official portrait of King Frederik X, unveiled on 25 September 2026, hangs in the Great Hall, not here. Up here are earlier portraits of him as Crown Prince, including Kasper Eistrup's of 2018.",
+     "imp": 2,
+     "tags": {
+      "people": 0.5,
+      "history": 0.3
+     },
+     "src": [
+      "fb-frederik-x",
+      "fb-1900"
+     ]
+    }
+   ],
+   "photo": "kroyer-men-of-industry",
+   "popular": 2
   },
   {
    "id": "snowqueen",
@@ -8973,8 +11507,8 @@
    "short": "Snow Queen",
    "kind": "sight",
    "pos": [
-    55.9353,
-    12.3012
+    55.93557,
+    12.30055
    ],
    "approx": true,
    "date": 2026,
@@ -8985,10 +11519,107 @@
    "building": "castle",
    "indoor": true,
    "facilities": [],
-   "look": "The Christmas exhibition built around Andersen’s Snow Queen, with the children’s activity Mirror Shards and Delicate Snowflakes.",
-   "note": "Temporary, until 3 January 2027. Where in the museum it is set up is not yet known.",
-   "kids": [],
-   "bullets": []
+   "look": "Step into the domed Audience Hall and find the giant eye at its heart; then go to Valdemar Hall for the costumes, the reading corner and the paper workshop.",
+   "note": "Temporary, until 3 January 2027. The installation fills the Audience Hall, the domed room with the king's lift chair, and the costumes and the workshop are in Valdemar Hall. The museum does not publish Valdemar Hall's floor; Trap Danmark places the old royal apartments there on the floor above the ground floor. The workshop comes with admission, with staff help only on the weekend dates in bullet 5. For a two-year-old the draw is the eye, the lights, the costumes and the paper; the theatre recommends its play from age eight. Nothing found says how the installation affects pushchair access.",
+   "kids": [
+    "Find the giant eye in the middle of the room.",
+    "Find the costumes from the theatre in Valdemar Hall.",
+    "Find the cosy reading corner by the fireplace."
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "In the domed Audience Hall, scenographer Benjamin la Cour has made the Snow Queen's realm: a monumental eye in the middle, with light, reflections and wintry mood around it. Open to 3 January 2027.",
+     "imp": 5,
+     "tags": {
+      "art": 0.5,
+      "history": 0.2
+     },
+     "src": [
+      "fb-icy",
+      "fb-icy-press"
+     ]
+    },
+    {
+     "id": 2,
+     "t": "The story: a splinter of a troll's mirror lodges in Kay's eye and heart, so everything good looks ugly. His friend Gerda sets out to find him. Hans Christian Andersen published it in December 1844.",
+     "imp": 4,
+     "tags": {
+      "history": 0.3,
+      "people": 0.4
+     },
+     "src": [
+      "fb-icy",
+      "hca-snowqueen"
+     ],
+     "needs": 1
+    },
+    {
+     "id": 3,
+     "t": "In Valdemar Hall are the original costumes from the Royal Danish Theatre's staging, the story told in words and pictures, and the museum's own portraits of Hans Christian Andersen.",
+     "imp": 3,
+     "tags": {
+      "people": 0.4,
+      "art": 0.3,
+      "interiors": 0.2
+     },
+     "src": [
+      "fb-icy-press",
+      "fb-icy"
+     ]
+    },
+    {
+     "id": 4,
+     "t": "At the workshop in Valdemar Hall you can etch patterns into a silver card mirror shard, or fold and cut paper snowflakes inspired by Andersen's own paper cuttings. It comes with museum admission.",
+     "imp": 4,
+     "tags": {
+      "art": 0.3
+     },
+     "src": [
+      "fb-mirror",
+      "lex-andersen"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Museum educators help on selected weekends: 5 and 6, 12 and 13, and 19 and 20 December, 10:30 to 12:30 and 14:00 to 15:00. Otherwise it is self-service. There is also a reading corner.",
+     "imp": 3,
+     "tags": {},
+     "src": [
+      "fb-mirror"
+     ],
+     "needs": 4
+    },
+    {
+     "id": 6,
+     "t": "The installation is inspired by the Royal Danish Theatre's staging of The Snow Queen, played outdoors at Moesgaard near Aarhus in 2026, whose promotional image is a ring of white lines forming an eye.",
+     "imp": 2,
+     "tags": {
+      "art": 0.3
+     },
+     "src": [
+      "kgl-snow-queen",
+      "fb-icy-press"
+     ],
+     "needs": 1
+    },
+    {
+     "id": 7,
+     "t": "Snowflakes have six sides because ice crystals are hexagonal. Johannes Kepler, Tycho Brahe's assistant, wrote a booklet on exactly that in 1611, so fold your paper in six.",
+     "imp": 3,
+     "tags": {
+      "physics": 0.7,
+      "space": 0.3,
+      "history": 0.2
+     },
+     "src": [
+      "gk"
+     ],
+     "verify": true
+    }
+   ],
+   "popular": 0,
+   "mustSee": true
   },
   {
    "id": "northview",
@@ -9006,10 +11637,122 @@
    "wow": 4,
    "photoSpot": true,
    "facilities": [],
-   "look": "Turn back towards the castle: the King’s Wing rises straight out of the water, with the chapel spire to the right.",
-   "note": "Paths are gravel. Leave the castle by the bridge towards the garden.",
-   "kids": [],
-   "bullets": []
+   "look": "Turn your back to the garden and look across the lake: the King's Wing rises straight out of the water between two octagonal corner towers, with the Chapel Wing's tall bell tower to the right. Expect scaffolding at the left, north-east, end.",
+   "note": "Gravel paths on the lowest level, with benches along the lake side. The castle is about 150 to 200 metres away across the water. The Baroque Garden closes at sunset, about 15:40 in December. Keep a toddler back from the lake edge, which may ice at the margin. The north face is in shade all day in December. Scaffolding on a tower and the north-east end was reported by visitors in August to October 2026; a Princess Wing roof and façade contract runs to December 2026, so it may be down by the visit but should not be relied on.",
+   "kids": [
+    {
+     "t": "Find the two tall pointed corner towers on the castle across the water.",
+     "photo": "north-front"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "Turn round and look across the water: the main castle rises straight out of the lake, its towers and façades mirrored in it. The garden's long axis points at exactly this view.",
+     "imp": 5,
+     "tags": {
+      "views": 0.9,
+      "architecture": 0.4
+     },
+     "src": [
+      "trap-slks",
+      "lex-krieger"
+     ],
+     "photo": "north-front"
+    },
+    {
+     "id": 2,
+     "t": "The wing facing you is the King's Wing, its middle marked by the square, jutting Krydshuset, the Cross House. Octagonal towers flank it: Jægerbakke Tower on the left, Mønttårnet, the Mint Tower, on the right.",
+     "imp": 4,
+     "tags": {
+      "architecture": 0.7,
+      "views": 0.4
+     },
+     "src": [
+      "trap-slks"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Further right, the tall bell tower belongs to the Chapel Wing, the castle's west wing. It holds the chapel, with the Great Hall above it.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.4,
+      "history": 0.3
+     },
+     "src": [
+      "trap-slks"
+     ],
+     "needs": 2
+    },
+    {
+     "id": 4,
+     "t": "Only this main castle burned, in December 1859. It was rebuilt between 1860 and 1884, so the red brick, sandstone bands and green copper roofs are Christian IV's Dutch Renaissance design, restored.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "architecture": 0.5
+     },
+     "src": [
+      "trap-slks",
+      "2"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "Scaffolding is likely. Visitors in August to October 2026 saw one tower wrapped and the north-east end covered, and a Princess Wing roof and façade contract runs from May to December 2026.",
+     "imp": 3,
+     "tags": {
+      "views": 0.5,
+      "engineering": 0.3
+     },
+     "src": [
+      "kjell-p",
+      "overbyen"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "In December the sun stays in the southern sky, so this north face never gets direct sun. Expect a shaded red-brick front against a brighter sky, which is normal here, not a fault.",
+     "imp": 3,
+     "tags": {
+      "physics": 0.7,
+      "views": 0.4
+     },
+     "src": [
+      "gk"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "Krieger's plan is strictly axial: the cascade behind you was built to run down to the lake directly opposite the castle. The whole garden is one long, straight sightline.",
+     "imp": 3,
+     "tags": {
+      "gardens": 0.7,
+      "engineering": 0.4,
+      "views": 0.4
+     },
+     "src": [
+      "lex-krieger",
+      "trap-slotshave"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "In the 1680s a fountain in this lake showed a stag chased by hounds, a hunting scene for a hunting castle. It has long gone.",
+     "imp": 2,
+     "tags": {
+      "history": 0.3,
+      "art": 0.3
+     },
+     "src": [
+      "trap-slotshave"
+     ]
+    }
+   ],
+   "photo": "north-front",
+   "popular": 0
   },
   {
    "id": "monograms",
@@ -9027,10 +11770,125 @@
    "dwell": 90,
    "wow": 3,
    "facilities": [],
-   "look": "The four royal monograms clipped in box on the lowest terraces: Frederik IV, Christian VI, Frederik V and Margrethe II.",
-   "note": "Baroque Garden: open 09:00 to sunset, so in December it closes about 15:40.",
-   "kids": [],
-   "bullets": []
+   "look": "Stand beside one of the four large box-and-gravel patterns on the lowest level. Look for the scrolls of clipped box and the cone-shaped yews; the castle stands across the lake behind them.",
+   "note": "Baroque Garden: open 09:00 to sunset, so in December it closes about 15:40. The box and yew are evergreen, but the flowers will be gone. The box was replanted from 2019 (due to finish 2021, not confirmed), so the beds may look young.",
+   "kids": [
+    {
+     "t": "Find the green cone-shaped yew trees, like party hats, standing beside the box patterns.",
+     "photo": "parterre-scrolls"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "These four big patterns of clipped box and gravel are royal monograms. They stand for Frederick IV, Christian VI, Frederick V and, the only modern one, Queen Margrethe II.",
+     "imp": 5,
+     "tags": {
+      "gardens": 0.8,
+      "history": 0.4
+     },
+     "src": [
+      "fa-monogrammer-2019",
+      "trap-slotshave",
+      "4"
+     ],
+     "photo": "parterre-scrolls"
+    },
+    {
+     "id": 2,
+     "t": "Frederick IV had the garden laid out in the 1720s, but this box was planted in 1996 when it was recreated. It was dug up and replanted from 2019 after root-eating worms killed it.",
+     "imp": 4,
+     "tags": {
+      "gardens": 0.6,
+      "history": 0.4
+     },
+     "src": [
+      "fa-monogrammer-2019",
+      "tv2-2019",
+      "cphpost-2019"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "About 70,000 box plants went in during 1996. Nematodes, microscopic worms that eat roots, defeated six years of soil changes and fertiliser, and the replanting was estimated at three to four million kroner.",
+     "imp": 3,
+     "tags": {
+      "gardens": 0.5,
+      "engineering": 0.2
+     },
+     "src": [
+      "fa-monogrammer-2019",
+      "tv2-2019"
+     ],
+     "needs": 2
+    },
+    {
+     "id": 4,
+     "t": "Replanting was due to finish in early summer 2021. I found no report confirming it did, so the box may look young or thin in places.",
+     "imp": 2,
+     "tags": {
+      "gardens": 0.4
+     },
+     "src": [
+      "fa-monogrammer-2019",
+      "ebts-2019"
+     ],
+     "needs": 3,
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "English link: Frederick V married George II's daughter, Louise of Great Britain, in 1743. She was queen of Denmark from 1746 and died in 1751, a day after her 27th birthday.",
+     "imp": 3,
+     "tags": {
+      "history": 0.6,
+      "people": 0.5
+     },
+     "src": [
+      "lex-louise"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "Between the beds stand cone-shaped yews. Box and yew are evergreen, so the patterns stay green against the gravel in December, though the summer flowers and bulbs are gone.",
+     "imp": 3,
+     "tags": {
+      "gardens": 0.6
+     },
+     "src": [
+      "ebts-2019",
+      "gk"
+     ],
+     "photo": "parterre-scrolls"
+    },
+    {
+     "id": 7,
+     "t": "Visit Denmark says each monogram is for a ruler who played a part in the garden's history. I found no source explaining why Christian VI and Frederick V were chosen.",
+     "imp": 2,
+     "tags": {
+      "history": 0.3,
+      "people": 0.3
+     },
+     "src": [
+      "visitdenmark-gardens"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "The idea behind clipped hedges, topiary and monograms was symmetry and human mastery over nature, in the museum's and Visit Denmark's words.",
+     "imp": 2,
+     "tags": {
+      "gardens": 0.5,
+      "history": 0.3
+     },
+     "src": [
+      "visitdenmark-gardens",
+      "fred-barokhaven"
+     ]
+    }
+   ],
+   "photo": "parterre-scrolls",
+   "popular": 1
   },
   {
    "id": "cascade",
@@ -9042,17 +11900,147 @@
     12.3047
    ],
    "approx": true,
-   "date": 1722,
+   "date": 1720,
    "dateLabel": "1720s; recreated 1990s",
    "era": "absolutism",
    "dwell": 120,
-   "wow": 4,
-   "mustSee": true,
+   "wow": 3,
    "facilities": [],
-   "look": "Stand at the foot of the cascade and look up the central axis of terraces and water steps.",
-   "note": "Steps on the terraces; ramped side paths to be confirmed. The water is probably turned off in winter (to confirm).",
-   "kids": [],
-   "bullets": []
+   "look": "Stand at the foot of the cascade and look up the central axis: channel, pools and terraces climb about 11 metres in 225. In December the channel is dry, so look for the stone edges and steps.",
+   "note": "Probably dry from mid-October. Trap Danmark says Krieger's terraces were linked by ramps; no source gives the recreated gradients or surfaces. Photographs show gravel side paths rising along the hedges and stone steps in the middle, and the avenue Rendelæggerbakken along the west side is a surfaced road, so a pushchair should manage by the side paths or the avenue, but this is inferred, not published. Benches along the cascade. Free garden toilets (24 hours, wheelchair accessible) at the north end by Café Havehuset.",
+   "kids": [
+    {
+     "t": "Walk beside the dry channel and count the pools, or basins, along it. There should be four.",
+     "photo": "cascade-axis"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is Krieger's cascade, a straight stepped water channel about 225 metres long, running down the slope from a basin at the top into the Castle Lake. In December it will be dry.",
+     "imp": 5,
+     "tags": {
+      "engineering": 0.8,
+      "gardens": 0.5,
+      "views": 0.4
+     },
+     "src": [
+      "trap-slotshave",
+      "aud-1994",
+      "visitdenmark-gardens"
+     ],
+     "photo": "cascade-axis"
+    },
+    {
+     "id": 2,
+     "t": "Archaeologists dug up half the original in 1994: 225 metres long, 7 wide, with a channel and four basins on terraces. The water fell nearly 11 metres. Another source says 14.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.8
+     },
+     "src": [
+      "aud-1994",
+      "hillerod-barokhaven"
+     ],
+     "needs": 1
+    },
+    {
+     "id": 3,
+     "t": "It was built to hold water: a base of packed clay and stones over a metre thick, a clay layer with brick in mortar above, and brick side walls backed with clay and stone.",
+     "imp": 4,
+     "tags": {
+      "engineering": 1
+     },
+     "src": [
+      "aud-1994"
+     ],
+     "needs": 2
+    },
+    {
+     "id": 4,
+     "t": "No pump was needed. Water ran downhill by gravity from higher ponds through a damming system. A local account says the Round Pond held 2,500 cubic metres, enough for about 30 minutes.",
+     "imp": 5,
+     "tags": {
+      "engineering": 1,
+      "physics": 0.7
+     },
+     "src": [
+      "trap-slotshave",
+      "fa-barokhaven-2011"
+     ],
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "That is about 1.4 cubic metres a second, roughly nine bathfuls every second. On OpenStreetMap the Round Pond covers about 4,100 square metres, so it would drop about 60 centimetres.",
+     "imp": 3,
+     "tags": {
+      "physics": 1,
+      "engineering": 0.6
+     },
+     "src": [
+      "fa-barokhaven-2011",
+      "10",
+      "gk"
+     ],
+     "needs": 4,
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "So the show was brief. A rider was sent ahead when the king led guests out, and they went indoors before the water ran out: an absolute king's guests were not to see it stop.",
+     "imp": 4,
+     "tags": {
+      "history": 0.6,
+      "people": 0.5
+     },
+     "src": [
+      "fa-barokhaven-2011"
+     ],
+     "needs": 4,
+     "verify": true
+    },
+    {
+     "id": 7,
+     "t": "Taken out of use in 1771, the cascade lay dead for over two centuries. It was rebuilt on Krieger's plan from 1993 to 1996 and opened by Queen Margrethe II on 5 June 1996.",
+     "imp": 3,
+     "tags": {
+      "history": 0.6,
+      "engineering": 0.3
+     },
+     "src": [
+      "trap-slotshave",
+      "hillerod-barokhaven",
+      "billedbladet-2016"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "It runs from 1 May to the autumn holiday in week 42, which ended on 18 October in 2026. In December assume a dry channel; I found no source saying it runs in winter.",
+     "imp": 4,
+     "tags": {
+      "views": 0.4
+     },
+     "src": [
+      "visitdenmark-gardens"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "When it runs, it now runs non-stop, unlike Frederick IV's half hour. I found no source on how the modern water is supplied or recirculated.",
+     "imp": 2,
+     "tags": {
+      "engineering": 0.7,
+      "physics": 0.3
+     },
+     "src": [
+      "fa-barokhaven-2011"
+     ],
+     "needs": 4
+    }
+   ],
+   "photo": "cascade-axis",
+   "popular": 3
   },
   {
    "id": "gardentop",
@@ -9064,16 +12052,131 @@
     12.305517
    ],
    "approx": false,
-   "date": 1722,
+   "date": 1720,
    "era": "absolutism",
    "dwell": 90,
-   "wow": 5,
+   "wow": 4,
    "photoSpot": true,
    "facilities": [],
-   "look": "From the top terrace look straight down the cascade and terraces to the castle across the lake: the classic Frederiksborg view.",
-   "note": "Top of the Baroque Garden. Same opening times as the garden.",
-   "kids": [],
-   "bullets": []
+   "look": "From the top terrace look straight down the cascade and terraces to the castle across the lake: the classic Frederiksborg view. Expect a dry cascade and bare limes, and the low afternoon sun behind the castle.",
+   "note": "Top of the Baroque Garden, about half a kilometre from the castle. Open to sunset, about 15:40. The castle lies south-west of here, so after about 13:00 the low sun is behind it: photograph earlier in the day. The Round Pond just north-east may be frozen, so keep a toddler back. Café Havehuset (Rendelæggerbakken 2) is nearby, but its summer hours are Tuesday to Sunday 12:00 to 17:00 and no winter hours are published, so do not count on it. Free toilets (24 hours, wheelchair accessible) are at the north end.",
+   "kids": [
+    {
+     "t": "Find the knobbly lime trees with fat knuckles at the top of their trunks.",
+     "photo": "knobbly-limes"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "From the top terrace look straight down the central axis, over cascade, terraces and box patterns, to the castle across the lake, about half a kilometre away. This is the classic Frederiksborg view.",
+     "imp": 5,
+     "tags": {
+      "views": 1,
+      "gardens": 0.6
+     },
+     "src": [
+      "trap-slotshave",
+      "lex-krieger"
+     ],
+     "photo": "garden-top-winter"
+    },
+    {
+     "id": 2,
+     "t": "In winter the lime trees are bare and the cascade is dry. A winter photograph of this axis shows the pond frozen, the limes bare and the castle small at the far end.",
+     "imp": 3,
+     "tags": {
+      "views": 0.5
+     },
+     "src": [
+      "commons-winter-view"
+     ],
+     "needs": 1
+    },
+    {
+     "id": 3,
+     "t": "Scaffolding may spoil the view. Three visitors in August to October 2026 said it covered a tower and the north-east end of the castle, and a Princess Wing roof job runs to December 2026.",
+     "imp": 3,
+     "tags": {
+      "views": 0.5
+     },
+     "src": [
+      "kjell-p",
+      "overbyen"
+     ],
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "Frederick IV commissioned Krieger in 1720. Soldiers built the terraces and cascade by 1725 and the planting was finished about 1729. On this steep slope the whole garden had to be cut into terraces.",
+     "imp": 4,
+     "tags": {
+      "engineering": 0.6,
+      "history": 0.4,
+      "gardens": 0.4
+     },
+     "src": [
+      "lex-slotshave",
+      "hillerod-barokhaven"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "The terraces were inspired partly by Italian gardens. Frederick IV visited Italy twice, in 1692 to 1693 and 1708 to 1709, before commissioning this one.",
+     "imp": 3,
+     "tags": {
+      "history": 0.5,
+      "gardens": 0.5
+     },
+     "src": [
+      "trap-slotshave",
+      "lex-frederik-4"
+     ]
+    },
+    {
+     "id": 6,
+     "t": "Visit Denmark says the garden's makers used optical illusions to make it seem larger. The sources I found do not say how.",
+     "imp": 2,
+     "tags": {
+      "gardens": 0.4,
+      "physics": 0.2
+     },
+     "src": [
+      "visitdenmark-gardens"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "Beside the garden runs Rendelæggerbakken, a double avenue of lime trees from Krieger's plan, replanted in 2016. On the map it is a surfaced road, a sensible route back down with a pushchair.",
+     "imp": 2,
+     "tags": {
+      "views": 0.5,
+      "gardens": 0.4
+     },
+     "src": [
+      "trap-slotshave",
+      "billedbladet-2016",
+      "10"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "A white statue of Diana, Roman goddess of hunting, stands in the garden, with a little deer at her feet in the 2015 photograph. A fitting goddess for a hunting castle.",
+     "imp": 2,
+     "tags": {
+      "art": 0.4,
+      "history": 0.2
+     },
+     "src": [
+      "commons-diana"
+     ],
+     "verify": true,
+     "photo": "diana-statue"
+    }
+   ],
+   "photo": "garden-top-winter",
+   "popular": 2,
+   "mustSee": true
   },
   {
    "id": "havehuset",
@@ -9108,16 +12211,150 @@
     12.301184
    ],
    "approx": false,
-   "date": 1581,
-   "dateLabel": "completed 1581",
+   "date": 1580,
+   "dateLabel": "first mentioned 1580",
    "era": "frederick2",
    "dwell": 60,
    "wow": 3,
    "facilities": [],
-   "look": "The little white hunting lodge in the landscape garden west of the Baroque Garden.",
-   "note": "Outside only: still used by the royal family for hunts, and open only on occasional guided tours.",
-   "kids": [],
-   "bullets": []
+   "look": "The small hunting lodge in the landscape garden west of the Baroque Garden. Look at the outside and its setting, since it is normally shut.",
+   "note": "Outside only: normally closed, used by the royal family for hunting lunches, and open to the public only on special occasions. The landscape garden is open at all hours. Path surfaces for a pushchair are not confirmed, and may be soft in December.",
+   "kids": [
+    {
+     "t": "Find the tiny castle among the trees and give it a wave. It is where the king went to have a bath after hunting.",
+     "photo": "bath-house"
+    }
+   ],
+   "bullets": [
+    {
+     "id": 1,
+     "t": "This is the Bath House Castle (Badstueslottet), a small lodge first mentioned in 1580. It is one of the few buildings left from Frederick II's castle. It is normally closed, so we look from outside.",
+     "imp": 5,
+     "tags": {
+      "history": 0.5,
+      "architecture": 0.4,
+      "views": 0.3
+     },
+     "src": [
+      "trap-slks",
+      "kh-frederiksborg",
+      "vd-bathhouse"
+     ],
+     "photo": "bath-house"
+    },
+    {
+     "id": 2,
+     "t": "Frederick II built it as a summer house and bathhouse. After a day's hunting the king and his men could bathe and have lunch here. It had a bathroom, a kitchen and sleeping places.",
+     "imp": 4,
+     "tags": {
+      "history": 0.5,
+      "people": 0.3
+     },
+     "src": [
+      "trap-slks",
+      "vd-bathhouse"
+     ]
+    },
+    {
+     "id": 3,
+     "t": "Trap Danmark names its builder as Hans Floris, who had come from Antwerp to work on Kronborg. Like the Steenwinckels who later built the main castle, he came from the Low Countries.",
+     "imp": 3,
+     "tags": {
+      "architecture": 0.5,
+      "history": 0.3
+     },
+     "src": [
+      "trap-slks",
+      "gk"
+     ],
+     "verify": true
+    },
+    {
+     "id": 4,
+     "t": "When Christian IV pulled down his father's castle in the early 1600s, this lodge was left standing. It is a rare survivor of the first Frederiksborg.",
+     "imp": 4,
+     "tags": {
+      "history": 0.5,
+      "architecture": 0.3
+     },
+     "src": [
+      "kh-frederiksborg",
+      "wiki-badstue-da"
+     ],
+     "verify": true
+    },
+    {
+     "id": 5,
+     "t": "The bath room was lined with tin, presumably to keep water off the walls, and the lining was taken out in 1794. Warm baths in a timber and plaster lodge needed careful waterproofing.",
+     "imp": 2,
+     "tags": {
+      "engineering": 0.5,
+      "physics": 0.2
+     },
+     "src": [
+      "trap-slks"
+     ],
+     "verify": true
+    },
+    {
+     "id": 6,
+     "t": "Frederick VII ordered a restoration in the 1850s and insisted on the old style. The interior was finished in 1866, three years after his death, under the architect Ferdinand Meldahl.",
+     "imp": 3,
+     "tags": {
+      "history": 0.4,
+      "interiors": 0.3,
+      "people": 0.4
+     },
+     "src": [
+      "trap-slks",
+      "lex-frederik7"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "The lodge is the centrepiece of a romantic landscape garden with winding paths and small lakes, west of the Baroque Garden. This part of the garden is open at all hours.",
+     "imp": 4,
+     "tags": {
+      "views": 0.8,
+      "gardens": 0.6
+     },
+     "src": [
+      "trap-slks",
+      "trap-slotshave",
+      "4"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "On an island in a pond called Ødammen stands a miniature Norwegian manor, Frederick VII's retreat with Countess Danner. There is no public access, but the island can be seen from the garden.",
+     "imp": 3,
+     "tags": {
+      "people": 0.6,
+      "history": 0.4,
+      "views": 0.3
+     },
+     "src": [
+      "vd-louise",
+      "vd-gardens"
+     ],
+     "verify": true
+    },
+    {
+     "id": 9,
+     "t": "The royal family still uses the Bath House for hunting lunches. It opens to the public only on special occasions, such as the museum's guided series Fantastiske Frederiksborg.",
+     "imp": 2,
+     "tags": {
+      "history": 0.3,
+      "people": 0.3
+     },
+     "src": [
+      "vd-bathhouse",
+      "kh-frederiksborg"
+     ],
+     "verify": true
+    }
+   ],
+   "popular": 1
   }
  ],
  "sources": {
