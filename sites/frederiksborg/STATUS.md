@@ -17,15 +17,15 @@ Updated: 2026-12-02
 ## Research batches
 | Batch | Stops | State |
 |---|---|---|
-| 1. The walk in: the lake and the outer island | torvet, lakeview, trolle | to do |
-| 2. The middle island and the main castle outside | neptune, chancellery, courtyard | to do |
-| 3. The chapel, the oratory and the orders | chapel, oratory, orders | to do |
+| 1. The walk in: the lake and the outer island | torvet, lakeview, trolle | dispatched 2026-12-04 |
+| 2. The middle island and the main castle outside | neptune, chancellery, courtyard | dispatched 2026-12-04 |
+| 3. The chapel, the oratory and the orders | chapel, oratory, orders | dispatched 2026-12-04 |
 | 4. The Great Hall and the gods | greathall, rose, cellar | to do |
 | 5. The Audience House and the Renaissance kings | passage, audience, renaissance | to do |
 | 6. Science, splendour and the modern rooms | pink, sphere, modern, snowqueen | to do |
 | 7. The Baroque Garden | northview, monograms, cascade, gardentop | to do |
 | 8. The story of Frederiksborg and who owned it | intro (notes and owners), bathhouse | to do |
-| Visitors | all sights | to do |
+| Visitors | all sights | dispatched 2026-12-04 |
 
 ## Flags for Eliot
 - **Branch.** Work is on the `copenhagen` branch. GitHub Pages publishes `main`, so the site won't reach the phone until the branch is merged into `main`. The map and photo workflows only start by themselves on `main`; on this branch they were started by hand (workflow_dispatch with `ref=copenhagen`).
@@ -37,5 +37,6 @@ Updated: 2026-12-02
 - **Sources disagree** on the 1859 fire date (three versions), 1693 or 1694 for the orders chapel, the museum's opening date and the globe's dates (see `sources.md`).
 
 ## Log
+- 2026-12-04: research batches 1, 2, 3 and visitors dispatched (batches 4 to 8 next)
 - 2026-12-02: started; brief written; `copenhagen` branch created
 - 2026-12-02: survey done. OpenStreetMap layer and photo list fetched; 31 stops (24 sights, 6 facilities, intro); 32 timeline events; draft dates and owners; research plan in 8 batches plus visitors
