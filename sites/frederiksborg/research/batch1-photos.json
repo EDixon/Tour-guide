@@ -1,0 +1,10 @@
+[
+{"id": "torvet-statue-lake", "file": "File:Statue af Frederik 7. i Hillerød 02.jpg", "width": 900, "for": "torvet.look"},
+{"id": "frederik-vii-statue-close", "file": "File:Statue af Frederik 7. i Hillerød 01.jpg", "width": 900, "for": "torvet.kids"},
+{"id": "torvet-gulls", "file": "File:Zealand 2015-11-01 (23401595925).jpg", "width": 900, "for": "torvet.kids"},
+{"id": "lake-first-island", "file": "File:Frederiksborg Slot (Hillerød Kommune).1.219-16514-1.ajb.jpg", "width": 900, "for": "lakeview.look"},
+{"id": "lake-towers-close", "file": "File:Frederiksborg Castle 01.jpg", "width": 900, "for": "lakeview.3"},
+{"id": "staldgade-street", "file": "File:Frederiksborg castle - panoramio (2).jpg", "width": 900, "for": "trolle.look"},
+{"id": "herluf-trolles-tower", "file": "File:Herluf Trolles Tårn 02.jpg", "width": 900, "for": "trolle.2"},
+{"id": "outer-island-gateway", "file": "File:Frederiksborg castle - panoramio (4).jpg", "width": 900, "for": "trolle.5"}
+]

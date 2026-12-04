@@ -1,0 +1,357 @@
+{
+ "torvet": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "Stand by the statue and look north across the Castle Lake. Frederiksborg sits on three small islands, its red brick, pale stone and green copper spires doubled in the water on a still day.",
+    "imp": 5,
+    "tags": {
+     "views": 1,
+     "architecture": 0.3
+    },
+    "src": [
+     "trap-slks",
+     "2"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The bronze king is Frederick VII, in everyday coat, fez and pipe. Hillerød's branch of the Danish Brothers in Arms, a society of war veterans, commissioned it, and it was unveiled in 1880.",
+    "imp": 4,
+    "tags": {
+     "people": 0.5,
+     "history": 0.5,
+     "art": 0.3
+    },
+    "src": [
+     "trap-statue",
+     "dbl-hv-bissen"
+    ],
+    "verify": true
+   },
+   {
+    "id": 3,
+    "t": "Sculptor H. W. Bissen began it and died in 1868, so his son Vilhelm finished it. The king stands with his back to the castle, facing the town.",
+    "imp": 3,
+    "tags": {
+     "art": 0.5,
+     "people": 0.3
+    },
+    "src": [
+     "trap-statue",
+     "dbl-hv-bissen"
+    ]
+   },
+   {
+    "id": 4,
+    "t": "Frederick VII became king in January 1848 as an absolute monarch and signed Denmark's first free constitution in 1849. The same revolutions of 1848 toppled Metternich in Habsburg Vienna.",
+    "imp": 3,
+    "tags": {
+     "history": 0.8,
+     "habsburg": 0.6
+    },
+    "src": [
+     "lex-frederik7",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "He knew this castle well. He married Louise Rasmussen, later Countess Danner, in its chapel in 1850, and he had moved in for the winter of 1859 when the great fire broke out.",
+    "imp": 3,
+    "tags": {
+     "people": 0.7,
+     "history": 0.3
+    },
+    "src": [
+     "lex-frederik7",
+     "mns-fire-1859"
+    ]
+   },
+   {
+    "id": 6,
+    "t": "In summer a small ferry sails to the castle gardens from the jetty below this statue, but only from 15 May to 15 September, and it cannot carry pushchairs. In December we walk.",
+    "imp": 2,
+    "tags": {
+     "views": 0.3
+    },
+    "src": [
+     "vd-ferry"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "The lake path, Søstien, runs about two and a half kilometres round the water. It is open all year and suits prams, and it gives the best views of the castle.",
+    "imp": 3,
+    "tags": {
+     "views": 0.7
+    },
+    "src": [
+     "vd-lakepath",
+     "vd-stationwalk"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the king standing high on his stone block. He wears a little round hat called a fez.",
+    "photo": "frederik-vii-statue-close"
+   },
+   {
+    "t": "Find the gulls that sit on the jetty and on the water by the square.",
+    "photo": "torvet-gulls"
+   }
+  ],
+  "look": "Stand beside the statue of Frederik VII and look north across the Castle Lake: the castle's green spires rise from three small islands in the water.",
+  "note": "Torvet is flat but cobbled. The little ferry from the jetty below the statue runs only from 15 May to 15 September and takes no pushchairs, so in December you walk. The lake path is open all year and described as suitable for prams; I found no information on lighting, and the light fades by about 15:40, so keep the lakeside walk to daylight.",
+  "photo": "torvet-statue-lake"
+ },
+ "lakeview": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "Across the water is Frederiksborg on its three islands. Nearest is Frederick II's first castle from the 1560s, then Christian IV's gatehouse and chancellery, and behind them his red-brick main castle, begun in 1602.",
+    "imp": 5,
+    "tags": {
+     "views": 0.8,
+     "architecture": 0.6,
+     "history": 0.4
+    },
+    "src": [
+     "trap-slks",
+     "trap5-slotssogn",
+     "2"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "Only the main castle on the third island burned, in 1859. The two islands in front escaped the fire, so what you see there is still the castle of Christian IV's day.",
+    "imp": 4,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.3
+    },
+    "src": [
+     "2"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "The squat round tower with the dark onion cap is Frederick II's, from 1562. The green needle is the Prison Tower of 1618 to 1621, its spire nearly twice the tower's height.",
+    "imp": 4,
+    "tags": {
+     "architecture": 0.6,
+     "engineering": 0.4,
+     "views": 0.5
+    },
+    "src": [
+     "trap-slks",
+     "trap5-slotssogn"
+    ],
+    "photo": "lake-towers-close"
+   },
+   {
+    "id": 4,
+    "t": "The slimmer tower with a clock belongs to the Chapel Wing, the west wing of the main castle. In the fire of 1859 its great copper spire fell into the burning hall below.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.5,
+     "history": 0.4
+    },
+    "needs": 3,
+    "src": [
+     "trap-slks"
+    ],
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "The lake began as a dead-ice hole, a hollow left when a buried block of glacier ice melted after the Ice Age. It covers about 22 hectares and is up to about 9 metres deep.",
+    "imp": 3,
+    "tags": {
+     "physics": 0.5,
+     "engineering": 0.3
+    },
+    "src": [
+     "trap-hillerod",
+     "trap-slotssoe"
+    ]
+   },
+   {
+    "id": 6,
+    "t": "Frederick II then raised and fed it: a dam and watermill to the south-west, and in 1572 long canals, dug by Zealand peasants, from Allerød Lake and Gribsø. Trap calls it a dammed mill pond.",
+    "imp": 4,
+    "tags": {
+     "engineering": 0.9,
+     "physics": 0.3
+    },
+    "needs": 5,
+    "src": [
+     "trap5-slotssogn"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "The look is Dutch: red brick, pale sandstone bands, ornate gables. Hans van Steenwinckel the Elder, credited with the plan, came from Antwerp in 1578, while the Netherlands were fighting Habsburg Spain.",
+    "imp": 3,
+    "tags": {
+     "habsburg": 0.6,
+     "architecture": 0.7,
+     "history": 0.4
+    },
+    "src": [
+     "slks-renaissance06",
+     "gk"
+    ],
+    "verify": true
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the round tower with the dark, onion-shaped hat on the nearest island.",
+    "photo": "lake-towers-close"
+   },
+   {
+    "t": "Find the tallest, thinnest green spire. It looks like a giant pencil.",
+    "photo": "lake-towers-close"
+   }
+  ],
+  "look": "Look north across the water: the nearest island has the dark-capped round tower and the long stables; behind rise the tall green spire of the Prison Tower, the clock tower and the main castle.",
+  "note": "On the lakeside path just south of the first island. The path is open all year and described as suitable for prams, with asphalt and gravel stretches; I found nothing on lighting, so keep to daylight (sunset about 15:40). In a cold spell the edge of the lake may freeze, so keep the pushchair on the path.",
+  "photo": "lake-first-island"
+ },
+ "trolle": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "You are on the first island, the oldest part of Frederiksborg. Frederick II built these walls and towers in 1560 to 1562, after swapping estates with Herluf Trolle, and Christian IV kept them.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.4,
+     "people": 0.3
+    },
+    "src": [
+     "trap5-slotssogn",
+     "slks-renaissance06",
+     "2"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The steep-gabled brick house is Herluf Trolle's Tower, though it is no fortress. The Danish listing dates it 1561, Trap 1562. From 1568 it housed Frederick II's Latin school, and today it is a home.",
+    "imp": 4,
+    "tags": {
+     "architecture": 0.5,
+     "history": 0.5
+    },
+    "src": [
+     "trap-slks",
+     "trap5-slotssogn",
+     "kulturarv-fbb"
+    ],
+    "photo": "herluf-trolles-tower"
+   },
+   {
+    "id": 3,
+    "t": "It bears Trolle's name as he oversaw the works for the king. On 28 November 1561 he wrote from here that bridge and moat would be nearly done by Christmas, a bigger job than thought.",
+    "imp": 4,
+    "tags": {
+     "people": 0.6,
+     "engineering": 0.4
+    },
+    "needs": 2,
+    "src": [
+     "trolle-letters",
+     "trap-slks"
+    ]
+   },
+   {
+    "id": 4,
+    "t": "Two heavy round towers with onion caps close the island's north end. Iron wall anchors spell out 1562 and Frederick II's German motto, 'Mein Hoffnung zu Gott allein': my hope is in God alone.",
+    "imp": 4,
+    "tags": {
+     "architecture": 0.6,
+     "history": 0.4
+    },
+    "src": [
+     "trap5-slotssogn",
+     "trap-slks"
+    ],
+    "photo": "lake-towers-close"
+   },
+   {
+    "id": 5,
+    "t": "Staldgade, the paved street ahead, runs between two long, low stable ranges, entered through a sandstone gateway with two stone figures. The museum says the stables go back to Frederick II's first castle.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.4,
+     "history": 0.3
+    },
+    "src": [
+     "trap-slks",
+     "2",
+     "lex-hillerodsholm"
+    ],
+    "photo": "outer-island-gateway"
+   },
+   {
+    "id": 6,
+    "t": "Look at the bridges. The town bridge has one granite-clad brick arch, and the curved S-bridge ahead has four. The bend joins the old stable street to the new castle, which did not line up.",
+    "imp": 4,
+    "tags": {
+     "engineering": 0.9,
+     "architecture": 0.3
+    },
+    "src": [
+     "trap-slks",
+     "slks-renaissance06"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "Frederick II, who built these walls, backed Tycho Brahe's observatory Uraniborg on Hven, built 1576 to 1580. His daughter Anne of Denmark became queen of Scotland, then England, as wife of James VI and I.",
+    "imp": 4,
+    "tags": {
+     "space": 0.7,
+     "history": 0.5,
+     "people": 0.4
+    },
+    "src": [
+     "lex-frederik2",
+     "slks-renaissance06",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 8,
+    "t": "In 1560 Frederick II, wanting a big hunting estate in North Zealand, swapped Skovkloster, a former monastery near Næstved, for Hillerødsholm. Trolle made it the school Herlufsholm, then died of sea-battle wounds in 1565.",
+    "imp": 3,
+    "tags": {
+     "people": 0.7,
+     "history": 0.4
+    },
+    "src": [
+     "lex-hillerodsholm",
+     "dbl-trolle",
+     "trap5-slotssogn"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the two stone figures standing guard on either side of the gateway.",
+    "photo": "outer-island-gateway"
+   },
+   {
+    "t": "Find the tall brick house with the very steep roof.",
+    "photo": "herluf-trolles-tower"
+   }
+  ],
+  "look": "Cross the town bridge and walk up Staldgade, the paved street between two long stable ranges. The steep-gabled brick house is Herluf Trolle's Tower; two round towers stand at the island's north end.",
+  "note": "Outer island, free to walk through. The bridge and street are cobbled, so the pushchair will rattle. People live in Herluf Trolle's Tower and the round towers, so look from the street. This is the route on to the S-bridge and the museum.",
+  "photo": "staldgade-street"
+ }
+}
