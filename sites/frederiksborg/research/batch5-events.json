@@ -1,0 +1,69 @@
+[
+{
+"year": 1590,
+"label": "James VI of Scotland visits with his bride Anne of Denmark",
+"more": "On 13 March 1590, during James and Anne's winter in Denmark, James VI's accounts record him giving money at Frederiksborg, including 100 daler to the captain of the castle. This comes from his accounts, edited by Kerr-Peterson and Pearce (2020); no Danish source confirms it. The castle was Frederick II's, not today's.",
+"src": [
+"kerr-peterson-2020",
+"7",
+"ross-sojourn",
+"dnb-anne"
+]
+},
+{
+"year": 1606,
+"label": "Christian IV visits his sister Anne and James I in England",
+"more": "Christian IV made a state visit in July and August 1606, met by James I and Prince Henry and entertained at Greenwich and Theobalds. He gave Prince Henry a warship. He came again, incognito, in July 1614. Both visits were to his sister Anne, queen of England since 1603.",
+"src": [
+"ssne-christian4",
+"jonson-twokings",
+"dnb-anne"
+],
+"stop": "renaissance"
+},
+{
+"year": 1665,
+"label": "Fire destroys the Audience House and its passage",
+"more": "On 9 December 1665 fire destroyed the Audience House and its passage, which Christian IV had built in 1612 to 1616, and burned all their woodwork. They were rebuilt by 1669 under Frederick III and roofed in copper. Christian V had them fitted out in the 1680s.",
+"src": [
+"trap-slot",
+"museum-guide-1957"
+],
+"stop": "audience"
+},
+{
+"year": 1686,
+"was": "Audience House decorated for Christian V",
+"label": "Audience House decorated for Christian V",
+"more": "Christian V's chief builder, Lambert van Haven, fitted out the Audience Chamber and passage between 1680 and 1687, for receiving guests and ambassadors. Jacob d'Agar painted the royal portraits in 1686, and the passage stucco is about 1683. Christian IV had built the house in 1612 to 1616, and it survived the fire of 1859.",
+"src": [
+"lex-haven",
+"lex-dagar",
+"trap-slot",
+"artmatter-2016"
+],
+"stop": "audience"
+},
+{
+"year": 1692,
+"label": "King’s lift chair installed in the Audience Chamber",
+"more": "A lift chair in a shaft from the ground floor was installed for Christian V, so that the king could be raised to the hall. Trap Danmark, VisitDenmark and the historian Thomas Lyngby say 1692; the museum’s page says 1693. It survives and is said to be fully working.",
+"src": [
+"trap-slot",
+"lyngby-chair",
+"visitdk-frederiksborg",
+"3"
+],
+"stop": "audience"
+},
+{
+"year": 2016,
+"label": "Audience Chamber reopens after four years’ restoration",
+"more": "On 11 May 2016 the restored Audience Chamber and passage reopened. The Danish Palaces and Culture Agency and the museum did the work, paid for by a 23.5 million kroner gift from the A.P. Møller Foundation. Paintings were cleaned and the crumbling stucco was repaired.",
+"src": [
+"kh-audience-2016",
+"apm-audience"
+],
+"stop": "audience"
+}
+]

@@ -1,0 +1,340 @@
+{
+ "greathall": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Great Hall (Riddersalen), about 600 square metres, filling the top floor of the Chapel Wing. It looks 400 years old, but the 1859 fire destroyed it and it was recreated by 1884.",
+    "imp": 5,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.5,
+     "engineering": 0.3
+    },
+    "src": [
+     "trap-slot",
+     "beretning-1887"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "Look up at the timber ceiling, carved, painted and divided into coffers. Tradition says 26 carvers spent seven years on the original. When rebuilt, the ceiling was raised by half a metre.",
+    "imp": 5,
+    "tags": {
+     "engineering": 0.7,
+     "art": 0.5
+    },
+    "src": [
+     "trap-slot",
+     "trap5-sogn"
+    ],
+    "verify": true,
+    "photo": "great-hall-ceiling"
+   },
+   {
+    "id": 3,
+    "t": "How do you rebuild a burned room? From pictures. Heinrich Hansen painted this hall in 1859, just before the fire, and F. C. Lund drew its tapestries in 1858. Architect Ferdinand Meldahl worked from them.",
+    "imp": 5,
+    "tags": {
+     "engineering": 0.7,
+     "history": 0.5,
+     "art": 0.3
+    },
+    "needs": 1,
+    "src": [
+     "nivaagaard-hansen",
+     "rkd-gerson",
+     "beretning-1887"
+    ],
+    "photo": "hansen-riddersalen"
+   },
+   {
+    "id": 4,
+    "t": "The tapestries show Christian IV's coronation and his Kalmar War against Sweden, 1611 to 1613. Karel van Mander II's originals burned in 1859; these were woven in the museum's workshop, 1900 to 1928.",
+    "imp": 4,
+    "tags": {
+     "history": 0.6,
+     "interiors": 0.3
+    },
+    "needs": 3,
+    "src": [
+     "rkd-gerson",
+     "trap-slot",
+     "godadgang"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "Find the tapestry of people playing cards. A card-playing company was one of the scenes in the lost set, which Lund drew in 1858.",
+    "imp": 2,
+    "tags": {
+     "history": 0.3,
+     "interiors": 0.2
+    },
+    "needs": 4,
+    "src": [
+     "rkd-gerson"
+    ],
+    "verify": true,
+    "photo": "great-hall-card-tapestry"
+   },
+   {
+    "id": 6,
+    "t": "Near the entrance is the trumpeters' and musicians' stall in ebony and silver. Sources differ on whether it is a raised gallery or a chair. The present one was remade in 1890.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.3,
+     "interiors": 0.3
+    },
+    "src": [
+     "trap-slot",
+     "8"
+    ],
+    "verify": true
+   },
+   {
+    "id": 7,
+    "t": "At the end is a very large black marble fireplace with silvered decoration. Brewer J. C. Jacobsen of Carlsberg paid for the silvered ornaments, and in 1874 offered to fund the hall's rebuilding.",
+    "imp": 3,
+    "tags": {
+     "people": 0.5,
+     "history": 0.4
+    },
+    "needs": 3,
+    "src": [
+     "trap-slot",
+     "beretning-1887",
+     "carlsberg-archive"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "Portraits of the Glücksburg royal family hang here. Its first king, Christian IX, reigned 1863 to 1906 and was called the father-in-law of Europe: his daughter Alexandra became Edward VII's queen.",
+    "imp": 3,
+    "tags": {
+     "history": 0.7,
+     "people": 0.5
+    },
+    "src": [
+     "visitdenmark-castle",
+     "gk"
+    ],
+    "verify": true
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the tapestry with people playing cards.",
+    "photo": "great-hall-card-tapestry"
+   },
+   "Find the big black fireplace with silver decoration.",
+   "Look up: how many shiny brass chandeliers can you count?"
+  ],
+  "look": "Walk to the middle of the hall and look up at the carved and painted ceiling, then along the tapestries to the big black fireplace at the end.",
+  "photo": "great-hall-whole",
+  "note": "Reached by steps only (no pushchair): the lift stops short and the last ten steps must be walked, so leave the pushchair below and carry the toddler. It is mostly lit by daylight, so in December see it before about 14:00. The 1859 fire date varies by source (17 December, early hours, is best supported); rebuilding finished in 1884, not 1880 as the timeline said. Not every portrait here could be confirmed."
+ },
+ "rose": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Rose (Rosen), once the Ridderstuen, the dining room for the noblemen at Christian IV's court. The fire of 1859 destroyed it, and it was recreated as he knew it.",
+    "imp": 5,
+    "tags": {
+     "history": 0.5,
+     "architecture": 0.4
+    },
+    "src": [
+     "trap5-sogn",
+     "trap-slot"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "Look for the five marble columns and the black marble fireplace. Trap Danmark says four columns are red and one black; Danish Wikipedia says all five are black. Decide for yourselves.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.4,
+     "interiors": 0.2
+    },
+    "src": [
+     "trap-slot",
+     "8"
+    ],
+    "verify": true
+   },
+   {
+    "id": 3,
+    "t": "On the panelling are stucco deer with real antlers, a hint of the royal hunt. Christian IV's walls once carried hunting reliefs above Spanish leather.",
+    "imp": 3,
+    "tags": {
+     "art": 0.3,
+     "history": 0.3
+    },
+    "src": [
+     "trap5-sogn",
+     "8"
+    ],
+    "verify": true,
+    "photo": "rose-stucco-deer"
+   },
+   {
+    "id": 4,
+    "t": "J. C. Jacobsen of Carlsberg offered 20,000 kroner for this room at the end of 1876. The King's Wing rooms, including the Rose, were substantially complete by August 1881.",
+    "imp": 2,
+    "tags": {
+     "people": 0.4,
+     "history": 0.3
+    },
+    "src": [
+     "beretning-1887",
+     "carlsberg-archive"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "Gods Recreated starts here, in the tower room off the Rose. It is about the 19 stone gods of the Marble Gallery, being carved anew since 2017 and due back on the façade in 2028.",
+    "imp": 4,
+    "tags": {
+     "art": 0.6,
+     "engineering": 0.4
+    },
+    "src": [
+     "dnm-gods",
+     "dnm-podcast46"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the white stucco deer with real antlers.",
+    "photo": "rose-stucco-deer"
+   },
+   "Count the big marble columns: how many are there?"
+  ],
+  "look": "The old dining hall on the ground floor: look at the marble columns, the dark fireplace and the deer on the panelling, then find the door to the tower room where Gods Recreated begins.",
+  "note": "Ground floor, so it is on the pushchair route. The tower room that introduces Gods Recreated is reached through it. The rest of the exhibition is down steep spiral stairs (no lift)."
+ },
+ "cellar": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "Christian IV's old wine cellar now holds Gods Recreated: original statues, later repairs and brand new copies of the 19 stone gods of the Marble Gallery, due back on the façade in 2028.",
+    "imp": 5,
+    "tags": {
+     "art": 0.7,
+     "engineering": 0.5
+    },
+    "src": [
+     "dnm-gods",
+     "dnm-podcast46"
+    ]
+   },
+   {
+    "id": 2,
+    "t": "The gods normally stand in the Marble Gallery in the inner courtyard, in three rows above the museum entrance. In December 2026 it is under restoration, so expect empty niches or scaffolding.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.4,
+     "views": 0.2
+    },
+    "needs": 1,
+    "src": [
+     "dnm-gods",
+     "2"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Hendrick de Keyser's Amsterdam workshop made the 19 gods and 13 reliefs in 1619 to 1621, attributed to Geeraert Lambertsz. Christian IV wanted to look a learned king, in step with Europe's taste for antiquity.",
+    "imp": 4,
+    "tags": {
+     "art": 0.6,
+     "history": 0.5
+    },
+    "src": [
+     "encounter-marble",
+     "dnm-gods"
+    ]
+   },
+   {
+    "id": 4,
+    "t": "The 1859 fire badly damaged them. After it, many were replaced with zinc casts and some carved afresh in sandstone, then repaired again in the 1870s and 1940s. The result was a mismatched mix.",
+    "imp": 4,
+    "tags": {
+     "engineering": 0.7,
+     "history": 0.4
+    },
+    "needs": 3,
+    "src": [
+     "encounter-marble",
+     "beretning-1887",
+     "dnm-podcast46"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "Why recarve? Water in sandstone expands by about nine per cent when it freezes, flaking the surface. After four hundred Danish winters the figures needed replacing; the arcade-top ones came down in 2009 to 2011.",
+    "imp": 5,
+    "tags": {
+     "physics": 0.8,
+     "engineering": 0.8
+    },
+    "needs": 4,
+    "src": [
+     "encounter-marble",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "Space link: lex.dk calls these the ancient planet gods. Saturn is the first new one finished: the Roman god of the planet we call Saturn, shown eating a child, so perhaps not for a toddler.",
+    "imp": 4,
+    "tags": {
+     "space": 0.7,
+     "art": 0.4
+    },
+    "needs": 1,
+    "src": [
+     "lex-slot",
+     "dnm-gods",
+     "gk"
+    ],
+    "verify": true
+   },
+   {
+    "id": 7,
+    "t": "Compare originals from the 1600s with the 1870s, 1940s and 2020s versions, and see how today's sculptors work in the Danish Agency for Culture and Palaces' workshop.",
+    "imp": 3,
+    "tags": {
+     "engineering": 0.6,
+     "art": 0.4
+    },
+    "needs": 1,
+    "src": [
+     "dnm-gods",
+     "dnm-podcast46"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "The gallery's design was published in Amsterdam in 1631, in a book on de Keyser's work. That made this Danish courtyard unusually well known across Europe.",
+    "imp": 2,
+    "tags": {
+     "history": 0.5,
+     "architecture": 0.4
+    },
+    "needs": 3,
+    "src": [
+     "encounter-marble"
+    ]
+   }
+  ],
+  "kids": [
+   "Find a stone god with a long beard and tell Mummy what he is holding.",
+   "How many stone gods can you count down here?"
+  ],
+  "look": "Down in the cellar, original and newly carved gods stand side by side: compare the weathered old stone with the crisp new carving.",
+  "note": "Steep spiral stairs only, no lift: carry the toddler and leave the pushchair above. Runs to 3 July 2028. The museum's hands-on activities (draw a god, make a rubbing) are listed for the whole run, but whether they are set up in December is not stated; the children's room in the cellar runs only from Easter to mid-October."
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "passage": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Audience Passage, the grand approach to the king. It was designed so that even the walk to an audience showed the near divine power of an absolute monarch.",
+    "imp": 5,
+    "tags": { "architecture": 0.6, "history": 0.6, "art": 0.4 },
+    "src": ["3", "trap-slot"]
+   },
+   {
+    "id": 2,
+    "t": "The 1859 fire spared this passage, so it is one of the few places in the castle with decoration older than the fire. It was restored in the 2010s.",
+    "imp": 4,
+    "tags": { "history": 0.6, "engineering": 0.2 },
+    "src": ["3", "lex-slot", "museum-guide-1957"]
+   },
+   {
+    "id": 3,
+    "t": "Underneath you, five masonry barrel vaults on granite blocks carry the passage across the water from the castle's Mint Tower to the Audience House. You are on its upper floor.",
+    "imp": 4,
+    "tags": { "engineering": 1, "architecture": 0.5 },
+    "src": ["trap-slot", "museum-guide-1957"]
+   },
+   {
+    "id": 4,
+    "t": "Look up at the white stucco ceiling of leaves, fruit garlands and wreaths, made about 1683 by the Dutchman Jan Wilckens van Verelt, working with Christian Nerger. Painted panels are set into it.",
+    "imp": 4,
+    "tags": { "art": 0.7, "architecture": 0.5, "interiors": 0.3 },
+    "src": ["trap-slot", "museum-guide-1957"]
+   },
+   {
+    "id": 5,
+    "t": "At each end, paintings by Peder Andersen Nordmand show the four elements: earth, fire, water and air. Above the doors, look for stucco drapery with flying figures.",
+    "imp": 3,
+    "tags": { "art": 0.7, "interiors": 0.2 },
+    "src": ["trap-slot", "museum-guide-1957", "3"]
+   },
+   {
+    "id": 6,
+    "t": "The small portraits of Christian V's four sons on the walls were added later by Jacob d'Agar. They were not part of the original decoration.",
+    "imp": 2,
+    "tags": { "history": 0.5, "people": 0.5, "art": 0.3 },
+    "src": ["3", "trap-slot", "museum-guide-1957"]
+   },
+   {
+    "id": 7,
+    "t": "Large windows line both sides. The museum says that when daylight reflects off the water beneath, the passage looks magical, even in midwinter. Come while there is light, before about 15:30.",
+    "imp": 3,
+    "tags": { "views": 0.8, "physics": 0.3 },
+    "src": ["3", "trap-slot"]
+   },
+   {
+    "id": 8,
+    "t": "An English link: in 1683, about when this stucco was made, Christian V's younger brother Prince George of Denmark married Princess Anne of England, who became Queen Anne in 1702.",
+    "imp": 2,
+    "tags": { "history": 0.9, "people": 0.5 },
+    "src": ["ency-george", "trap-slot", "gk"],
+    "verify": true
+   }
+  ],
+  "kids": [
+   "Look up at the white plaster ceiling and find the stone curtains over the doors, with little flying angels. How many angels can you find?"
+  ],
+  "look": "Walk along the white stucco gallery with the water glittering below the windows, and look up at the garlands on the ceiling and the four painted elements at the ends.",
+  "note": "Spared by the 1859 fire, with decoration of the 1680s, restored in the 2010s. It is a narrow gallery on two narrow floors over arches and its width is not published, so a pushchair may have to be left where the custodians say. The windows give daylight on both sides, so it is best in daylight, before about 15:00 in December. In the 1957 route you came through the Mint Tower round room (room 23) to reach it, and it ends in the Audience Chamber."
+ },
+ "audience": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is the Audience Chamber, where the absolute king Christian V received ambassadors and guests. Fitted out in the 1680s, it is the best preserved Baroque state room in Denmark.",
+    "imp": 5,
+    "tags": { "history": 0.8, "architecture": 0.5, "interiors": 0.3 },
+    "src": ["3", "trap-slot", "museum-guide-1957", "artmatter-2016"],
+    "photo": "audience-chamber"
+   },
+   {
+    "id": 2,
+    "t": "In the south-east corner is the king's lift chair, which can hide under a floor hatch. It runs in a shaft from the ground floor to this hall and was installed in 1692.",
+    "imp": 5,
+    "tags": { "engineering": 1, "physics": 0.4, "computing": 0.2 },
+    "src": ["trap-slot", "lyngby-chair", "visitdk-frederiksborg"]
+   },
+   {
+    "id": 3,
+    "t": "The museum dates the chair 1693; Trap Danmark, a historian's paper and VisitDenmark say 1692. VisitDenmark mentions a pulley system and says the king could be lowered to the Mint Gate below.",
+    "imp": 4,
+    "tags": { "engineering": 0.8, "physics": 0.5 },
+    "needs": 2,
+    "src": ["3", "trap-slot", "lyngby-chair", "visitdk-frederiksborg"],
+    "verify": true
+   },
+   {
+    "id": 4,
+    "t": "Nine paintings by Jacob d'Agar, a French painter who had worked at Charles II's English court, show Christian V and his family as Roman heroes. Earlier Oldenburg kings hang on the window piers.",
+    "imp": 4,
+    "tags": { "history": 0.8, "art": 0.5, "people": 0.4 },
+    "src": ["trap-slot", "lex-dagar", "museum-guide-1957"]
+   },
+   {
+    "id": 5,
+    "t": "Ten battle scenes high on the walls show Christian V's victories in the Scanian War of 1675 to 1679. The peace, dictated by France, gave Sweden back what Denmark had won.",
+    "imp": 4,
+    "tags": { "history": 0.9 },
+    "src": ["trap-slot", "lex-skanske"]
+   },
+   {
+    "id": 6,
+    "t": "Look at the panels: the red and grey marble on the walls is painted, so skilfully that it passes for real stone. The floor, by contrast, is real marble.",
+    "imp": 4,
+    "tags": { "engineering": 0.7, "art": 0.5, "architecture": 0.4 },
+    "src": ["museum-guide-1957", "apm-audience"],
+    "verify": true
+   },
+   {
+    "id": 7,
+    "t": "In the dome, stucco angels seem to float down bearing Christian V's crown and monogram. Under the dome hangs a gilded stag chandelier with twelve arms of wood and brass.",
+    "imp": 4,
+    "tags": { "art": 0.6, "architecture": 0.5, "interiors": 0.3 },
+    "src": ["kh-audience-2016", "trap-slot", "gads-audience"],
+    "photo": "stag-chandelier"
+   },
+   {
+    "id": 8,
+    "t": "Christian V's chief builder, Lambert van Haven, fitted a southern European domed hall into a northern gabled house. Danish sources date his work here 1680 to 1687, with the portraits painted in 1686.",
+    "imp": 3,
+    "tags": { "architecture": 0.8, "engineering": 0.4, "people": 0.3 },
+    "src": ["lex-haven", "lex-dagar", "museum-guide-1957"]
+   },
+   {
+    "id": 9,
+    "t": "Four years of restoration, paid for by the A.P. Møller Foundation with 23.5 million kroner, ended in May 2016. Paintings were taken down and cleaned, and the crumbling stucco was repaired.",
+    "imp": 3,
+    "tags": { "engineering": 0.5, "art": 0.4 },
+    "src": ["apm-audience", "kh-audience-2016"]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the golden stag standing on the big chandelier in the middle of the room. Can you see its antlers?",
+    "photo": "stag-chandelier"
+   },
+   {
+    "t": "Look up near the ceiling for the little white stucco angels. They are holding the king's crown."
+   }
+  ],
+  "look": "Stand in the doorway and take in the white marble floor, the painted marble panels, the battle scenes under the ceiling and the dome with its angels and gilded stag chandelier. The lift chair is in the south-east corner.",
+  "note": "Spared by the 1859 fire and restored from 2012 to 2016. The museum's portrait collection begins here. Lit mostly by daylight from its windows, so see it before about 14:00 in December. Whether the lift chair is shown out or hidden under its floor hatch is not published, so if the corner floor looks plain, the chair is under the hatch. Visitor accounts reported a one-off closure of the room in October 2026 and nothing for December. The museum lift serves this floor, but the custodians say where to leave a pushchair.",
+  "photo": "audience-chamber"
+ },
+ "renaissance": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "These are the early portrait rooms, rooms 25 to 32, from Christian I to Christian IV. The museum sums up 1500 to 1660 as wars, power struggles and religious upheaval.",
+    "imp": 5,
+    "tags": { "history": 0.7, "people": 0.5, "art": 0.3 },
+    "src": ["museum-guide-1957", "european-traveler", "visit-page"],
+    "verify": true
+   },
+   {
+    "id": 2,
+    "t": "Christian II, king from 1513 to 1523, married Elisabeth of Habsburg, the sister of Emperor Charles V. His portraits in room 25 were painted abroad, in the Netherlands.",
+    "imp": 2,
+    "tags": { "habsburg": 0.9, "history": 0.5 },
+    "src": ["lex-christian2", "museum-guide-1957"],
+    "verify": true
+   },
+   {
+    "id": 3,
+    "t": "Look for Frederick II in black armour with a red and yellow sash, painted full-length in 1581 by Hans Knieper. Den Store Danske says it introduced the princely full-length portrait to Denmark.",
+    "imp": 5,
+    "tags": { "art": 0.6, "history": 0.6, "people": 0.5 },
+    "src": ["lex-knieper", "museum-guide-1957", "commons-knieper"],
+    "verify": true,
+    "photo": "frederick-ii-knieper"
+   },
+   {
+    "id": 4,
+    "t": "Den Store Danske says the portrait shows knowledge of Titian's Habsburg portraits, so the imperial style of showing a ruler had reached the Danish court.",
+    "imp": 3,
+    "tags": { "habsburg": 0.9, "art": 0.5 },
+    "needs": 3,
+    "src": ["lex-knieper"]
+   },
+   {
+    "id": 5,
+    "t": "Look for the astronomer Tycho Brahe. Frederick II gave him the island of Hven, where Uraniborg began in 1576. The 1957 guide lists a cast of his Prague tombstone in this room.",
+    "imp": 4,
+    "tags": { "space": 0.9, "history": 0.4, "habsburg": 0.3 },
+    "src": ["lex-tycho", "museum-guide-1957"],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "Frederick II's daughter Anne married James VI of Scotland in 1589. His accounts record him at Frederiksborg on 13 March 1590, giving 100 daler to the captain of the castle.",
+    "imp": 4,
+    "tags": { "history": 0.9, "people": 0.6 },
+    "src": ["kerr-peterson-2020", "7", "dnb-anne"],
+    "verify": true
+   },
+   {
+    "id": 7,
+    "t": "Look in room 30 for a small miniature of Christian IV's sister Anne, Queen of England, by Isaac Oliver, in an enamelled gold case. The 1957 guide placed it there, and it may have moved.",
+    "imp": 3,
+    "tags": { "history": 0.8, "people": 0.6, "art": 0.4 },
+    "src": ["museum-guide-1957"],
+    "verify": true
+   },
+   {
+    "id": 8,
+    "t": "Christian IV, born at Frederiksborg in 1577, is shown from youth to old age. In 1606 he visited his sister Anne and James I in England, the year work began on the chapel.",
+    "imp": 4,
+    "tags": { "history": 0.8, "people": 0.6 },
+    "src": ["lex-christian4", "museum-guide-1957", "ssne-christian4", "jonson-twokings"]
+   },
+   {
+    "id": 9,
+    "t": "Room 30, the Winter Room, is where Frederick III gave a famous banquet in 1658 for his enemy, King Charles X Gustav of Sweden. Look up for the ceiling painting of Gefion ploughing.",
+    "imp": 3,
+    "tags": { "history": 0.8, "art": 0.3 },
+    "src": ["trap-slot", "museum-guide-1957", "european-traveler"]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the king in black armour with a red and yellow sash. His helmet and metal gloves are on the floor beside him.",
+    "photo": "frederick-ii-knieper"
+   },
+   {
+    "t": "In room 30, look up at the painted ceiling for the goddess Gefion ploughing."
+   }
+  ],
+  "look": "Follow the numbered rooms 25 to 32 along the King's Wing, from Christian I to Christian IV: look for Frederick II in black armour, the portraits of Christian IV and, in room 30, the painted ceiling of Gefion.",
+  "note": "The museum's pages do not list the rooms. Room numbers and contents come from the museum's own 1957 guide (rooms 25 to 32 on the King's Wing) and are confirmed for room 26 (the 1550 Bible) and room 30 (Christian IV paintings, Gefion ceiling) by a 2025 blog, so the layout is probably unchanged but any picture may have been re-hung. Frederick II's portrait may hang in room 27 or in the ticket lobby. Anne's miniature and Tycho Brahe's items are recorded in 1957 only. Two-year-olds tire of portraits fast: Frederick II, room 30 and the ceilings are the best short visit.",
+  "photo": "frederick-ii-knieper"
+ }
+}
