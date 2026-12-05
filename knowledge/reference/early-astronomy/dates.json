@@ -1,0 +1,9 @@
+{
+  "note": "Reference pack: early modern astronomy, planetary models and celestial globes.",
+  "things": [
+    {"id":"kepler-laws-1609","name":"Johannes Kepler's laws of planetary motion","names":["kepler's laws","keplers laws","elliptical orbits","astronomia nova"],"from":1609,"to":1619,"verb":"published","who":"formulated by Johannes Kepler using Tycho Brahe's naked-eye observations of Mars, proving that planets move in ellipses rather than circles"},
+    {"id":"armillary-and-orrery","name":"armillary spheres, celestial globes and planetary models","names":["armillary sphere","celestial globe","orrery","planetary model","heliocentric globe"],"from":1550,"to":1720,"approx":true,"verb":"built","plural":true,"who":"brass and clockwork instruments made in Renaissance and Baroque workshops to demonstrate the positions of the stars and the motions of the planets"},
+    {"id":"gottorp-astronomy-tradition","name":"the Gottorp court workshop of globes and instruments","names":["gottorp workshop","gottorp court","duke of gottorp globes"],"from":1650,"to":1664,"verb":"flourished","who":"sponsored by Duke Frederick III of Holstein-Gottorp under scholar Adam Olearius and instrument-maker Andreas Bösch, producing both the giant Gottorp Globe and the clockwork Sphaera Copernicana"}
+  ],
+  "people": []
+}

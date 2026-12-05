@@ -1,0 +1,494 @@
+{
+ "northview": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "Turn round and look across the water: the main castle rises straight out of the lake, its towers and façades mirrored in it. The garden's long axis points at exactly this view.",
+    "imp": 5,
+    "tags": {
+     "views": 0.9,
+     "architecture": 0.4
+    },
+    "src": [
+     "trap-slks",
+     "lex-krieger"
+    ],
+    "photo": "north-front"
+   },
+   {
+    "id": 2,
+    "t": "The wing facing you is the King's Wing, its middle marked by the square, jutting Krydshuset, the Cross House. Octagonal towers flank it: Jægerbakke Tower on the left, Mønttårnet, the Mint Tower, on the right.",
+    "imp": 4,
+    "tags": {
+     "architecture": 0.7,
+     "views": 0.4
+    },
+    "src": [
+     "trap-slks"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "Further right, the tall bell tower belongs to the Chapel Wing, the castle's west wing. It holds the chapel, with the Great Hall above it.",
+    "imp": 3,
+    "tags": {
+     "architecture": 0.4,
+     "history": 0.3
+    },
+    "src": [
+     "trap-slks"
+    ],
+    "needs": 2
+   },
+   {
+    "id": 4,
+    "t": "Only this main castle burned, in December 1859. It was rebuilt between 1860 and 1884, so the red brick, sandstone bands and green copper roofs are Christian IV's Dutch Renaissance design, restored.",
+    "imp": 4,
+    "tags": {
+     "history": 0.6,
+     "architecture": 0.5
+    },
+    "src": [
+     "trap-slks",
+     "2"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "Scaffolding is likely. Visitors in August to October 2026 saw one tower wrapped and the north-east end covered, and a Princess Wing roof and façade contract runs from May to December 2026.",
+    "imp": 3,
+    "tags": {
+     "views": 0.5,
+     "engineering": 0.3
+    },
+    "src": [
+     "kjell-p",
+     "overbyen"
+    ],
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "In December the sun stays in the southern sky, so this north face never gets direct sun. Expect a shaded red-brick front against a brighter sky, which is normal here, not a fault.",
+    "imp": 3,
+    "tags": {
+     "physics": 0.7,
+     "views": 0.4
+    },
+    "src": [
+     "gk"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "Krieger's plan is strictly axial: the cascade behind you was built to run down to the lake directly opposite the castle. The whole garden is one long, straight sightline.",
+    "imp": 3,
+    "tags": {
+     "gardens": 0.7,
+     "engineering": 0.4,
+     "views": 0.4
+    },
+    "src": [
+     "lex-krieger",
+     "trap-slotshave"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "In the 1680s a fountain in this lake showed a stag chased by hounds, a hunting scene for a hunting castle. It has long gone.",
+    "imp": 2,
+    "tags": {
+     "history": 0.3,
+     "art": 0.3
+    },
+    "src": [
+     "trap-slotshave"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the two tall pointed corner towers on the castle across the water.",
+    "photo": "north-front"
+   }
+  ],
+  "look": "Turn your back to the garden and look across the lake: the King's Wing rises straight out of the water between two octagonal corner towers, with the Chapel Wing's tall bell tower to the right. Expect scaffolding at the left, north-east, end.",
+  "photo": "north-front",
+  "note": "Gravel paths on the lowest level, with benches along the lake side. The castle is about 150 to 200 metres away across the water. The Baroque Garden closes at sunset, about 15:40 in December. Keep a toddler back from the lake edge, which may ice at the margin. The north face is in shade all day in December. Scaffolding on a tower and the north-east end was reported by visitors in August to October 2026; a Princess Wing roof and façade contract runs to December 2026, so it may be down by the visit but should not be relied on."
+ },
+ "monograms": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "These four big patterns of clipped box and gravel are royal monograms. They stand for Frederick IV, Christian VI, Frederick V and, the only modern one, Queen Margrethe II.",
+    "imp": 5,
+    "tags": {
+     "gardens": 0.8,
+     "history": 0.4
+    },
+    "src": [
+     "fa-monogrammer-2019",
+     "trap-slotshave",
+     "4"
+    ],
+    "photo": "parterre-scrolls"
+   },
+   {
+    "id": 2,
+    "t": "Frederick IV had the garden laid out in the 1720s, but this box was planted in 1996 when it was recreated. It was dug up and replanted from 2019 after root-eating worms killed it.",
+    "imp": 4,
+    "tags": {
+     "gardens": 0.6,
+     "history": 0.4
+    },
+    "src": [
+     "fa-monogrammer-2019",
+     "tv2-2019",
+     "cphpost-2019"
+    ]
+   },
+   {
+    "id": 3,
+    "t": "About 70,000 box plants went in during 1996. Nematodes, microscopic worms that eat roots, defeated six years of soil changes and fertiliser, and the replanting was estimated at three to four million kroner.",
+    "imp": 3,
+    "tags": {
+     "gardens": 0.5,
+     "engineering": 0.2
+    },
+    "src": [
+     "fa-monogrammer-2019",
+     "tv2-2019"
+    ],
+    "needs": 2
+   },
+   {
+    "id": 4,
+    "t": "Replanting was due to finish in early summer 2021. I found no report confirming it did, so the box may look young or thin in places.",
+    "imp": 2,
+    "tags": {
+     "gardens": 0.4
+    },
+    "src": [
+     "fa-monogrammer-2019",
+     "ebts-2019"
+    ],
+    "needs": 3,
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "English link: Frederick V married George II's daughter, Louise of Great Britain, in 1743. She was queen of Denmark from 1746 and died in 1751, a day after her 27th birthday.",
+    "imp": 3,
+    "tags": {
+     "history": 0.6,
+     "people": 0.5
+    },
+    "src": [
+     "lex-louise"
+    ]
+   },
+   {
+    "id": 6,
+    "t": "Between the beds stand cone-shaped yews. Box and yew are evergreen, so the patterns stay green against the gravel in December, though the summer flowers and bulbs are gone.",
+    "imp": 3,
+    "tags": {
+     "gardens": 0.6
+    },
+    "src": [
+     "ebts-2019",
+     "gk"
+    ],
+    "photo": "parterre-scrolls"
+   },
+   {
+    "id": 7,
+    "t": "Visit Denmark says each monogram is for a ruler who played a part in the garden's history. I found no source explaining why Christian VI and Frederick V were chosen.",
+    "imp": 2,
+    "tags": {
+     "history": 0.3,
+     "people": 0.3
+    },
+    "src": [
+     "visitdenmark-gardens"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "The idea behind clipped hedges, topiary and monograms was symmetry and human mastery over nature, in the museum's and Visit Denmark's words.",
+    "imp": 2,
+    "tags": {
+     "gardens": 0.5,
+     "history": 0.3
+    },
+    "src": [
+     "visitdenmark-gardens",
+     "fred-barokhaven"
+    ]
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the green cone-shaped yew trees, like party hats, standing beside the box patterns.",
+    "photo": "parterre-scrolls"
+   }
+  ],
+  "look": "Stand beside one of the four large box-and-gravel patterns on the lowest level. Look for the scrolls of clipped box and the cone-shaped yews; the castle stands across the lake behind them.",
+  "photo": "parterre-scrolls",
+  "note": "Baroque Garden: open 09:00 to sunset, so in December it closes about 15:40. The box and yew are evergreen, but the flowers will be gone. The box was replanted from 2019 (due to finish 2021, not confirmed), so the beds may look young."
+ },
+ "cascade": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "This is Krieger's cascade, a straight stepped water channel about 225 metres long, running down the slope from a basin at the top into the Castle Lake. In December it will be dry.",
+    "imp": 5,
+    "tags": {
+     "engineering": 0.8,
+     "gardens": 0.5,
+     "views": 0.4
+    },
+    "src": [
+     "trap-slotshave",
+     "aud-1994",
+     "visitdenmark-gardens"
+    ],
+    "photo": "cascade-axis"
+   },
+   {
+    "id": 2,
+    "t": "Archaeologists dug up half the original in 1994: 225 metres long, 7 wide, with a channel and four basins on terraces. The water fell nearly 11 metres. Another source says 14.",
+    "imp": 4,
+    "tags": {
+     "engineering": 0.8
+    },
+    "src": [
+     "aud-1994",
+     "hillerod-barokhaven"
+    ],
+    "needs": 1
+   },
+   {
+    "id": 3,
+    "t": "It was built to hold water: a base of packed clay and stones over a metre thick, a clay layer with brick in mortar above, and brick side walls backed with clay and stone.",
+    "imp": 4,
+    "tags": {
+     "engineering": 1.0
+    },
+    "src": [
+     "aud-1994"
+    ],
+    "needs": 2
+   },
+   {
+    "id": 4,
+    "t": "No pump was needed. Water ran downhill by gravity from higher ponds through a damming system. A local account says the Round Pond held 2,500 cubic metres, enough for about 30 minutes.",
+    "imp": 5,
+    "tags": {
+     "engineering": 1.0,
+     "physics": 0.7
+    },
+    "src": [
+     "trap-slotshave",
+     "fa-barokhaven-2011"
+    ],
+    "verify": true
+   },
+   {
+    "id": 5,
+    "t": "That is about 1.4 cubic metres a second, roughly nine bathfuls every second. On OpenStreetMap the Round Pond covers about 4,100 square metres, so it would drop about 60 centimetres.",
+    "imp": 3,
+    "tags": {
+     "physics": 1.0,
+     "engineering": 0.6
+    },
+    "src": [
+     "fa-barokhaven-2011",
+     "10",
+     "gk"
+    ],
+    "needs": 4,
+    "verify": true
+   },
+   {
+    "id": 6,
+    "t": "So the show was brief. A rider was sent ahead when the king led guests out, and they went indoors before the water ran out: an absolute king's guests were not to see it stop.",
+    "imp": 4,
+    "tags": {
+     "history": 0.6,
+     "people": 0.5
+    },
+    "src": [
+     "fa-barokhaven-2011"
+    ],
+    "needs": 4,
+    "verify": true
+   },
+   {
+    "id": 7,
+    "t": "Taken out of use in 1771, the cascade lay dead for over two centuries. It was rebuilt on Krieger's plan from 1993 to 1996 and opened by Queen Margrethe II on 5 June 1996.",
+    "imp": 3,
+    "tags": {
+     "history": 0.6,
+     "engineering": 0.3
+    },
+    "src": [
+     "trap-slotshave",
+     "hillerod-barokhaven",
+     "billedbladet-2016"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "It runs from 1 May to the autumn holiday in week 42, which ended on 18 October in 2026. In December assume a dry channel; I found no source saying it runs in winter.",
+    "imp": 4,
+    "tags": {
+     "views": 0.4
+    },
+    "src": [
+     "visitdenmark-gardens"
+    ]
+   },
+   {
+    "id": 9,
+    "t": "When it runs, it now runs non-stop, unlike Frederick IV's half hour. I found no source on how the modern water is supplied or recirculated.",
+    "imp": 2,
+    "tags": {
+     "engineering": 0.7,
+     "physics": 0.3
+    },
+    "src": [
+     "fa-barokhaven-2011"
+    ],
+    "needs": 4
+   }
+  ],
+  "kids": [
+   {
+    "t": "Walk beside the dry channel and count the pools, or basins, along it. There should be four.",
+    "photo": "cascade-axis"
+   }
+  ],
+  "look": "Stand at the foot of the cascade and look up the central axis: channel, pools and terraces climb about 11 metres in 225. In December the channel is dry, so look for the stone edges and steps.",
+  "photo": "cascade-axis",
+  "note": "Probably dry from mid-October. Trap Danmark says Krieger's terraces were linked by ramps; no source gives the recreated gradients or surfaces. Photographs show gravel side paths rising along the hedges and stone steps in the middle, and the avenue Rendelæggerbakken along the west side is a surfaced road, so a pushchair should manage by the side paths or the avenue, but this is inferred, not published. Benches along the cascade. Free garden toilets (24 hours, wheelchair accessible) at the north end by Café Havehuset."
+ },
+ "gardentop": {
+  "bullets": [
+   {
+    "id": 1,
+    "t": "From the top terrace look straight down the central axis, over cascade, terraces and box patterns, to the castle across the lake, about half a kilometre away. This is the classic Frederiksborg view.",
+    "imp": 5,
+    "tags": {
+     "views": 1.0,
+     "gardens": 0.6
+    },
+    "src": [
+     "trap-slotshave",
+     "lex-krieger"
+    ],
+    "photo": "garden-top-winter"
+   },
+   {
+    "id": 2,
+    "t": "In winter the lime trees are bare and the cascade is dry. A winter photograph of this axis shows the pond frozen, the limes bare and the castle small at the far end.",
+    "imp": 3,
+    "tags": {
+     "views": 0.5
+    },
+    "src": [
+     "commons-winter-view"
+    ],
+    "needs": 1
+   },
+   {
+    "id": 3,
+    "t": "Scaffolding may spoil the view. Three visitors in August to October 2026 said it covered a tower and the north-east end of the castle, and a Princess Wing roof job runs to December 2026.",
+    "imp": 3,
+    "tags": {
+     "views": 0.5
+    },
+    "src": [
+     "kjell-p",
+     "overbyen"
+    ],
+    "verify": true
+   },
+   {
+    "id": 4,
+    "t": "Frederick IV commissioned Krieger in 1720. Soldiers built the terraces and cascade by 1725 and the planting was finished about 1729. On this steep slope the whole garden had to be cut into terraces.",
+    "imp": 4,
+    "tags": {
+     "engineering": 0.6,
+     "history": 0.4,
+     "gardens": 0.4
+    },
+    "src": [
+     "lex-slotshave",
+     "hillerod-barokhaven"
+    ]
+   },
+   {
+    "id": 5,
+    "t": "The terraces were inspired partly by Italian gardens. Frederick IV visited Italy twice, in 1692 to 1693 and 1708 to 1709, before commissioning this one.",
+    "imp": 3,
+    "tags": {
+     "history": 0.5,
+     "gardens": 0.5
+    },
+    "src": [
+     "trap-slotshave",
+     "lex-frederik-4"
+    ]
+   },
+   {
+    "id": 6,
+    "t": "Visit Denmark says the garden's makers used optical illusions to make it seem larger. The sources I found do not say how.",
+    "imp": 2,
+    "tags": {
+     "gardens": 0.4,
+     "physics": 0.2
+    },
+    "src": [
+     "visitdenmark-gardens"
+    ]
+   },
+   {
+    "id": 7,
+    "t": "Beside the garden runs Rendelæggerbakken, a double avenue of lime trees from Krieger's plan, replanted in 2016. On the map it is a surfaced road, a sensible route back down with a pushchair.",
+    "imp": 2,
+    "tags": {
+     "views": 0.5,
+     "gardens": 0.4
+    },
+    "src": [
+     "trap-slotshave",
+     "billedbladet-2016",
+     "10"
+    ]
+   },
+   {
+    "id": 8,
+    "t": "A white statue of Diana, Roman goddess of hunting, stands in the garden, with a little deer at her feet in the 2015 photograph. A fitting goddess for a hunting castle.",
+    "imp": 2,
+    "tags": {
+     "art": 0.4,
+     "history": 0.2
+    },
+    "src": [
+     "commons-diana"
+    ],
+    "verify": true,
+    "photo": "diana-statue"
+   }
+  ],
+  "kids": [
+   {
+    "t": "Find the knobbly lime trees with fat knuckles at the top of their trunks.",
+    "photo": "knobbly-limes"
+   }
+  ],
+  "look": "From the top terrace look straight down the cascade and terraces to the castle across the lake: the classic Frederiksborg view. Expect a dry cascade and bare limes, and the low afternoon sun behind the castle.",
+  "photo": "garden-top-winter",
+  "note": "Top of the Baroque Garden, about half a kilometre from the castle. Open to sunset, about 15:40. The castle lies south-west of here, so after about 13:00 the low sun is behind it: photograph earlier in the day. The Round Pond just north-east may be frozen, so keep a toddler back. Café Havehuset (Rendelæggerbakken 2) is nearby, but its summer hours are Tuesday to Sunday 12:00 to 17:00 and no winter hours are published, so do not count on it. Free toilets (24 hours, wheelchair accessible) are at the north end."
+ }
+}

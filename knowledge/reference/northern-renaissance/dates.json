@@ -1,0 +1,9 @@
+{
+  "note": "Reference pack: Dutch and Flemish Renaissance architecture and engineering in northern Europe.",
+  "things": [
+    {"id":"netherlandish-renaissance","name":"Dutch and Flemish Renaissance architecture (Christian IV style)","names":["dutch renaissance","flemish renaissance","netherlandish renaissance","christian iv style","christian 4 style","dutch gables"],"from":1560,"to":1650,"approx":true,"verb":"built","who":"a northern European architectural style brought by Flemish and Dutch master builders such as the Steenwinckel family, combining red brick walls with pale sandstone ornament, stepped gables and green copper roofs"},
+    {"id":"timber-pile-foundations","name":"timber-pile foundations in water and reclaimed ground","names":["timber piles","oak piles","piles in water","building on water","lake foundations"],"from":1550,"to":1800,"approx":true,"verb":"used","who":"a northern European engineering method driving dense rows of oak or pine piles into soft lakebed or harbour mud to carry heavy brick buildings"},
+    {"id":"sandstone-dressings","name":"sandstone dressings and carved ornament on brick buildings","names":["sandstone dressings","gotland sandstone","sandstone weathering","brick and sandstone"],"from":1560,"to":1650,"approx":true,"verb":"used","who":"pale Gotland or Bremen sandstone carved into window surrounds, portals, gables and sculptures to contrast with red brick"}
+  ],
+  "people": []
+}

@@ -1,0 +1,59 @@
+{
+ "neptune": {
+  "bullets": [
+   {"id": 1, "t": "This Neptune is a copy, put up in 1888. Christian IV's original bronze fountain, made by Adriaen de Vries in Prague, was finished here in 1622 and carried off by the Swedes in 1659.", "imp": 5, "tags": {"art": 0.6, "history": 0.6, "habsburg": 0.3}, "src": ["lex-devries", "rijks-triton", "beretning-1887", "trap-slot"]},
+   {"id": 2, "t": "Christian IV ordered it in 1615, after his war with Sweden ended in 1613. Neptune on top stands for the king as lord of the seas. Sources date its completion anywhere from 1620 to 1624.", "imp": 4, "needs": 1, "tags": {"history": 0.6, "art": 0.4, "people": 0.3}, "src": ["rijks-triton", "lex-devries", "snl-devries", "trap-slot"]},
+   {"id": 3, "t": "De Vries had been court sculptor to the Habsburg Emperor Rudolf II in Prague from 1601 and still worked there, so the bronzes were cast in Prague, not in Denmark.", "imp": 4, "needs": 1, "tags": {"habsburg": 1, "history": 0.4, "art": 0.4}, "src": ["lex-devries", "rijks-triton"]},
+   {"id": 4, "t": "By October 1616 the four biggest figures, Neptune and three tritons, were cast. One surviving triton is 157 centimetres tall, cast in a single pour of high-tin bronze, with a water pipe inside.", "imp": 3, "needs": 1, "tags": {"engineering": 1, "physics": 0.3, "art": 0.3}, "src": ["rijks-triton"]},
+   {"id": 5, "t": "Water spouted from the tritons' shells into a six-sided basin of dark marble. There were sixteen bronzes: Neptune, river gods, water nymphs, tritons, cherubs, and figures of Victory, Fame and Mercury.", "imp": 3, "needs": 1, "tags": {"art": 0.7, "engineering": 0.3}, "src": ["rijks-triton", "beretning-1887"]},
+   {"id": 6, "t": "In 1659 Charles X Gustav's Swedish troops took the bronzes home. They stood in the Drottningholm garden from about 1690 and are now in a museum there. One triton is on loan in Amsterdam.", "imp": 4, "needs": 1, "tags": {"history": 0.8, "art": 0.3}, "src": ["rijks-triton", "lex-slot", "beretning-1887", "snl-devries"], "verify": true},
+   {"id": 7, "t": "Swedish troops looted Prague in 1648, near the end of the Thirty Years' War, taking Rudolf II's collections and the garden bronzes de Vries made for Wallenstein. His work reached Sweden by two routes.", "imp": 3, "needs": 6, "tags": {"habsburg": 1, "history": 0.6}, "src": ["nyrb-devries"], "verify": true},
+   {"id": 8, "t": "The 1888 fountain was paid for by the brewer J. C. Jacobsen, who died in 1887. Bronzes were cast in Stockholm from the Drottningholm figures, and John Börjeson modelled one that was missing.", "imp": 4, "needs": 1, "tags": {"history": 0.5, "people": 0.5, "art": 0.4}, "src": ["beretning-1887", "trap-slot", "rijks-triton", "jjarchive-1885", "lex-jacobsen"]},
+   {"id": 9, "t": "The new basin sits on the old foundations, found under this courtyard, and follows a description of 1646. The 1887 plan was to pump water up from the castle lake through 57 jets.", "imp": 3, "needs": 8, "tags": {"engineering": 1, "physics": 0.5}, "src": ["beretning-1887"], "verify": true}
+  ],
+  "kids": [
+   {"t": "Find Neptune standing on the very top of the fountain!", "photo": "neptune-fountain"},
+   {"t": "Find the sea-men, the tritons, blowing their shells round the rim.", "photo": "neptune-fountain"}
+  ],
+  "look": "Walk once round the fountain: Neptune on top, tritons round the rim, and the main castle rising beyond the bridge to the north.",
+  "photo": "neptune-fountain",
+  "note": "Middle island, free; cobbles throughout. The fountain is probably switched off in winter (no published winter schedule was found), but the bronze figures can be seen dry. These are 1888 copies, not the originals."
+ },
+ "chancellery": {
+  "bullets": [
+   {"id": 1, "t": "Two matching buildings flank the fountain courtyard: the Governor's House (Slotsherrens Hus) on the west, from 1611, and the Chancellery (Kancellihuset) on the east, built 1614 to 1616 according to Trap Danmark.", "imp": 4, "tags": {"architecture": 0.6, "history": 0.4}, "src": ["trap-slot", 8, 10], "verify": true},
+   {"id": 2, "t": "The castle governor lived in the Governor's House, and the Chancellery held government offices. The Governor's House later became the county governor's residence.", "imp": 3, "needs": 1, "tags": {"history": 0.6, "people": 0.3}, "src": ["dac-frederiksborg", 8]},
+   {"id": 3, "t": "Only the main castle burned in 1859. The buildings on this island and the outer one stood untouched, so this courtyard is the part of Christian IV's castle that never burned.", "imp": 4, "tags": {"history": 0.6, "engineering": 0.3}, "src": ["beretning-1887", 2]},
+   {"id": 4, "t": "The Chancellery was restored about 2012 to 2013: the whole roof came off, rotten beams were replaced and sandstone renewed, and a black tile roof went on. A forgotten loft with original rosettes turned up.", "imp": 2, "needs": 1, "tags": {"engineering": 0.8, "architecture": 0.4}, "src": ["kancellihus-2013"], "verify": true},
+   {"id": 5, "t": "When the fountain was rebuilt in the 1880s, the plan was to pump lake water to it from engines in the Chancellery, so the plan made this office building Neptune's machine room.", "imp": 3, "needs": 1, "tags": {"engineering": 1, "physics": 0.3}, "src": ["beretning-1887"], "verify": true},
+   {"id": 6, "t": "Turn south to the gate tower with its tall spire, built 1618 to 1621 to a drawing by Hans van Steenwinckel the Younger. Maps call it the Prison Tower; no source found confirms a prison.", "imp": 3, "tags": {"architecture": 0.7, "views": 0.3, "history": 0.3}, "src": [8, "trap-slot", 10], "verify": true}
+  ],
+  "kids": [
+   {"t": "Find the tall tower with the pointy spire!", "photo": "gate-tower-spire"},
+   {"t": "Find the two twin houses, one on each side of the fountain.", "photo": "chancellery-building"}
+  ],
+  "look": "The two low gabled buildings either side of the fountain courtyard, and the gate tower with its tall spire to the south.",
+  "photo": "chancellery-building",
+  "note": "Outside only; cobbles. The former carriage gateway beside the tower is now the Rabarbergaarden Slottet restaurant. Dates differ: Trap gives 1611 and 1614 to 1616, OpenStreetMap 1613 to 1614."
+ },
+ "courtyard": {
+  "bullets": [
+   {"id": 1, "t": "This is Christian IV's castle, built about 1602 to 1625 in red brick with sandstone trim and copper roofs. The 1859 fire spared its walls, and Meldahl rebuilt the roofs, spires and rooms.", "imp": 5, "tags": {"architecture": 0.8, "history": 0.5, "engineering": 0.4}, "src": ["lex-slot", "dac-frederiksborg", "beretning-1887", "trap-slot"]},
+   {"id": 2, "t": "Christian IV signed the demolition contract on 15 January 1602, foundations followed in 1603 and three wings were roofed by 1606 to 1608. The walls rise from the lake on cut-stone foundations.", "imp": 4, "needs": 1, "tags": {"engineering": 1}, "src": [8, "trap-slot"], "verify": true},
+   {"id": 3, "t": "Hans van Steenwinckel the Elder, a Flemish architect, probably planned it but died in 1601. His sons Hans the Younger and Lorenz carried on, with Hans the Younger as the last architect.", "imp": 3, "needs": 1, "tags": {"people": 0.6, "architecture": 0.6}, "src": ["lex-slot", "dac-frederiksborg", "gk"], "verify": true},
+   {"id": 4, "t": "Face north: the King's Wing is ahead, the Chapel Wing to your left and the Princess Wing to your right. A low terrace building closes the courtyard behind you.", "imp": 3, "tags": {"architecture": 0.8, "views": 0.3}, "src": ["dac-frederiksborg", 2, 8]},
+   {"id": 5, "t": "The Marble Gallery, a columned open arcade, ties the King's Wing's two stair towers together; built 1619 to 1621. It is being restored until about 2029, so part of it may be under scaffolding.", "imp": 4, "needs": 4, "tags": {"architecture": 1, "engineering": 0.6, "art": 0.4}, "src": ["slks-udbud-marmorgalleriet", "slks-aarsrapport-2025", "lex-slot", 2]},
+   {"id": 6, "t": "The gallery carries 19 statues of ancient gods in three rows. Historian Patrick Kragelund argues its core theme was the seven planet gods: Mercury, Saturn, the Moon, Jupiter, Venus, the Sun and Mars.", "imp": 3, "needs": 5, "tags": {"space": 0.8, "art": 0.6, "history": 0.3}, "src": ["kragelund-2019", "gk"], "verify": true},
+   {"id": 7, "t": "Early on 17 December 1859, about 03:30 by Trap Danmark, fire broke out in a room being fitted for King Frederick VII's antiquities. Some sources date it a night earlier or later.", "imp": 5, "tags": {"history": 0.7, "people": 0.5}, "src": [8, "trap-slot", "mns-fire-1859", "beretning-1887"], "verify": true},
+   {"id": 8, "t": "The lake was frozen, and the engines' too-short pipes froze too, so they could not at first be worked. English writer Horace Marryat rode over that day and saw the roofless castle still burning.", "imp": 4, "needs": 7, "tags": {"physics": 0.6, "engineering": 0.6, "history": 0.5}, "src": ["marryat-1860"]},
+   {"id": 9, "t": "Ferdinand Meldahl, appointed in 1860, was told to follow the original design as closely as possible, and surviving dormers lying in the ruins served as patterns. The exterior was finished by 1875.", "imp": 4, "needs": 7, "tags": {"engineering": 1, "architecture": 0.5, "history": 0.4}, "src": ["beretning-1887", 8]}
+  ],
+  "kids": [
+   {"t": "Find the stone lion beside the bridge into the courtyard!", "photo": "bridge-lion"},
+   {"t": "Look up high for a gargoyle, a stone spout that poured rain off the roof.", "photo": "courtyard-gargoyle"}
+  ],
+  "look": "Stand in the middle of the inner courtyard and turn slowly: the King's Wing with the Marble Gallery ahead, the Chapel Wing to the left, the Princess Wing to the right.",
+  "photo": "inner-courtyard",
+  "note": "Free to enter; cobbles, bumpy with a pushchair. The Marble Gallery restoration runs to about 2029, so part of the King's Wing is probably under scaffolding or hoardings; if so, the other three sides still show the brick and sandstone style, and the courtyard stays open."
+ }
+}

@@ -1,0 +1,14 @@
+[
+ {
+  "id": "sphaera-whole",
+  "file": "File:Frederiksborg slot - Museum 20090818 23.jpg",
+  "width": 900,
+  "for": "sphere.look (also sphere.1 and sphere.kids)"
+ },
+ {
+  "id": "kroyer-men-of-industry",
+  "file": "File:P.S. Krøyer, Industriens Mænd, 1903-1904, Det Nationalhistoriske Museum på Frederiksborg.jpg",
+  "width": 900,
+  "for": "modern.4 (also modern.look)"
+ }
+]

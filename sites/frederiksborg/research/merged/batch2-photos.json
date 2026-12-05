@@ -1,0 +1,8 @@
+[
+{"id": "neptune-fountain", "file": "File:Frederiksborg Castle - fountain.jpg", "width": 900, "for": "neptune.look|kids"},
+{"id": "gate-tower-spire", "file": "File:Frederiksborg Slot (Hillerød Kommune).Porttårn.Spir.1.219-16514-1.ajb.jpg", "width": 900, "for": "chancellery.kids"},
+{"id": "chancellery-building", "file": "File:Frederiksborg Slot - Kancellibygning.jpg", "width": 900, "for": "chancellery.look|kids"},
+{"id": "bridge-lion", "file": "File:Frederiksborg slot - Brücke - Löwe.jpg", "width": 900, "for": "courtyard.kids"},
+{"id": "courtyard-gargoyle", "file": "File:Frederiksborg Slot (Hillerød Kommune).Indre Slotgård.Vandspyer.219-16514-1.ajb.jpg", "width": 900, "for": "courtyard.kids"},
+{"id": "inner-courtyard", "file": "File:Frederiksborg Slot (Hillerød Kommune).Indre Slotgård.219-16514-1.ajb.jpg", "width": 900, "for": "courtyard.look"}
+]

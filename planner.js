@@ -55,6 +55,9 @@ export function energyAt(energy, nowMs, settings) {
   const mins = Math.max(0, (nowMs - energy.at) / 60000);
   return Math.max(ENERGY_MIN, Math.min(1, energy.E - drainPerMin(settings, energy.drainMult || 1) * mins));
 }
+export function pauseEnergy(energy, nowMs, settings) {
+  return { E: energyAt(energy, nowMs, settings), at: nowMs, drainMult: energy.drainMult || 1 };
+}
 
 // ---------- geometry ----------
 export function haversine(a, b) {
@@ -252,29 +255,55 @@ function cacheDj(model, key, a, settings) {
   return r;
 }
 
-// "We're here": a temporary node at an arbitrary position, joined to the nearest outdoor nodes,
-// so the planner can route from wherever the family has wandered to.
+// Temporary nodes for arbitrary positions: "We're here" (`__here__`) and a custom end destination
+// (`__exit__`), each joined to the 3 nearest outdoor path nodes so Dijkstra can route cleanly.
 export const HERE_ID = '__here__';
-export function setHere(model, pos) {
-  if (model.nodes.has(HERE_ID)) {
-    for (const { to } of model.adj.get(HERE_ID)) model.adj.set(to, model.adj.get(to).filter(x => x.to !== HERE_ID));
-    model.edges = model.edges.filter(e => e.a !== HERE_ID && e.b !== HERE_ID);
-    model.nodes.delete(HERE_ID); model.adj.delete(HERE_ID);
+export const EXIT_ID = '__exit__';
+function setTempNode(model, id, pos, name, edgeName) {
+  if (model.nodes.has(id)) {
+    for (const { to } of model.adj.get(id)) model.adj.set(to, model.adj.get(to).filter(x => x.to !== id));
+    model.edges = model.edges.filter(e => e.a !== id && e.b !== id);
+    model.nodes.delete(id); model.adj.delete(id);
   }
   model._dj = {}; model.legCache = new Map(); model.legKey = '';
   if (!pos) return;
-  model.nodes.set(HERE_ID, { id: HERE_ID, pos, name: 'Where you are', waypoint: true });
-  model.adj.set(HERE_ID, []);
+  model.nodes.set(id, { id, pos, name, waypoint: true });
+  model.adj.set(id, []);
   const near = [...model.nodes.values()]
-    .filter(n => n.id !== HERE_ID && !n.building && n.stop?.kind !== 'intro')
+    .filter(n => n.id !== HERE_ID && n.id !== EXIT_ID && !n.building && n.stop?.kind !== 'intro')
     .map(n => ({ n, d: haversine(pos, n.pos) }))
     .sort((a, b) => a.d - b.d).slice(0, 3);
   for (const { n, d } of near) {
-    const e = { a: HERE_ID, b: n.id, scenic: 0.3, name: `Head for ${n.name}`, door: null, len: d, temp: true };
+    const e = { a: id, b: n.id, scenic: 0.3, name: edgeName(n), door: null, len: d, temp: true };
     model.edges.push(e);
-    model.adj.get(HERE_ID).push({ to: n.id, e });
-    model.adj.get(n.id).push({ to: HERE_ID, e });
+    model.adj.get(id).push({ to: n.id, e });
+    model.adj.get(n.id).push({ to: id, e });
   }
+}
+export function setHere(model, pos) {
+  setTempNode(model, HERE_ID, pos, 'Where you are', (n) => `Head for ${n.name}`);
+}
+export function setExit(model, pos, name = 'Destination') {
+  setTempNode(model, EXIT_ID, pos, name, () => `Walk to ${name}`);
+}
+
+// Child-friendly cafés (or the single tour break stop when a site only has one).
+export function cafeStops(model) {
+  const cafes = model.tour.stops.filter(s => (s.facilities || []).includes('cafe'));
+  if (cafes.length) return cafes;
+  const fallback = model.stopsById.get(model.tour.breaks?.cafe?.at || model.tour.exit);
+  return fallback ? [fallback] : [];
+}
+export function nearestCafes(model, fromId, settings) {
+  const L = legs(model, settings);
+  return cafeStops(model)
+    .filter(s => !(settings.avoidSteps && needsSteps(model, s)))
+    .map(stop => {
+      const leg = L(fromId, stop.id);
+      return { stop, time: leg.fast.time, leg: leg.fast, noStepFree: !!leg.noStepFree };
+    })
+    .filter(c => Number.isFinite(c.time))
+    .sort((a, b) => a.time - b.time);
 }
 
 // Distance (m) from a point to a path given as node ids: used to spot "we've wandered off".
@@ -317,7 +346,20 @@ export function evaluate(route, ctx, detail = false) {
   };
   for (let i = 0; i < route.length; i++) {
     const id = route[i];
-    const stopNode = id === BREAK_ID ? ctx.breakAt : id;
+    let stopNode = id;
+    if (id === BREAK_ID) {
+      if (ctx.cafeIds && ctx.cafeIds.length > 1) {
+        const nextNode = i + 1 < route.length && route[i + 1] !== BREAK_ID ? route[i + 1] : ctx.exit;
+        let best = ctx.cafeIds[0], bestT = Infinity;
+        for (const c of ctx.cafeIds) {
+          const tt = ctx.leg(at, c).fast.time + ctx.leg(c, nextNode).fast.time;
+          if (tt < bestT) { bestT = tt; best = c; }
+        }
+        stopNode = best;
+      } else {
+        stopNode = ctx.breakAt;
+      }
+    }
     const L = legAt(i, at, stopNode, t);
     const leaveFrom = t;
     t += L.fast.time; at = stopNode;
@@ -381,14 +423,16 @@ export function buildContext(model, state, settings, nowS) {
   let midnight = 0;
   if (nowS > 2 * 86400) { const d = new Date(nowS * 1000); midnight = nowS - (d.getHours() * 3600 + d.getMinutes() * 60 + d.getSeconds()); }
   const brk = tour.breaks?.cafe || { minutes: 20, restore: 1, at: tour.exit };
+  const cafes = cafeStops(model).filter(s => !(settings.avoidSteps && needsSteps(model, s))).map(s => s.id);
   const visitedDates = Object.keys(state.visited || {}).map(id => model.stopsById.get(id)?.date ?? 0);
+  const exitId = state.exit && model.nodes.has(state.exit) ? state.exit : tour.exit;
   return {
     t0: nowS,
     quiet, midnight,
     crowdMult: 1 - (tour.crowdPenalty ?? 0.3),
     from: state.from || tour.start,
     deadline: state.deadlineS,
-    exit: tour.exit,
+    exit: exitId,
     E0: state.E0 ?? 1,
     drain: drainPerMin(settings, state.drainMult || 1) / 60,
     hazard: (HAZARD[settings.volatility] ?? HAZARD.normal) / 60,
@@ -403,7 +447,8 @@ export function buildContext(model, state, settings, nowS) {
     chronoMax: visitedDates.length ? Math.max(...visitedDates) : 0,
     mustSee: new Set(tour.stops.filter(s => (state.pinned || {})[s.id] ?? s.mustSee).map(s => s.id)),
     breakSec: (brk.minutes ?? 20) * 60,
-    breakAt: brk.at || tour.exit,
+    breakAt: brk.at || cafes[0] || exitId,
+    cafeIds: cafes.length ? cafes : [brk.at || exitId],
     breakRestore: brk.restore ?? 1,
     breakValue: settings.breakValue ?? 9,
   };

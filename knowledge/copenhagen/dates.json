@@ -1,0 +1,401 @@
+{
+  "site": "Copenhagen",
+  "note": "Chronology and key historical figures for the Copenhagen Winter City Centre tour. Years written in full; rulers drawn from knowledge/reference/rulers/dates.json.",
+  "owners": [
+    [1167, 1416, "the Bishops of Roskilde (granted to Bishop Absalon by King Valdemar I)"],
+    [1416, 1660, "the Danish Crown as royal capital (elective monarchy)"],
+    [1660, 1849, "the Danish Crown under absolute monarchy (from Frederick III to Frederick VII)"],
+    [1849, null, "the Kingdom of Denmark under constitutional monarchy and the City of Copenhagen"]
+  ],
+  "things": [
+    {
+      "id": "langebro",
+      "name": "Langebro",
+      "names": ["langebro", "long bridge", "inderhavnen", "inner harbour"],
+      "from": 1954,
+      "to": 1954,
+      "verb": "opened",
+      "who": "built by the City of Copenhagen (replacing earlier bridges on this crossing since 1690)",
+      "stops": ["langebro"],
+      "people": [],
+      "related": ["black-diamond"]
+    },
+    {
+      "id": "black-diamond",
+      "name": "the Black Diamond",
+      "names": ["black diamond", "den sorte diamant", "royal library", "royal danish library"],
+      "from": 1995,
+      "to": 1999,
+      "verb": "built",
+      "who": "designed by architects Schmidt Hammer Lassen for the Royal Danish Library",
+      "stops": ["black-diamond", "diamond-cafe"],
+      "people": [],
+      "related": ["library-garden"]
+    },
+    {
+      "id": "library-garden",
+      "name": "the Royal Library Garden",
+      "names": ["royal library garden", "bibliotekshaven", "tøjhus harbour", "kierkegaard statue"],
+      "from": 1920,
+      "to": 1920,
+      "verb": "laid out",
+      "who": "created on the filled-in 1600s naval harbour basin of King Christian IV",
+      "stops": ["library-garden"],
+      "people": ["christian4", "kierkegaard"],
+      "related": ["black-diamond", "christiansborg", "borsen"]
+    },
+    {
+      "id": "borsen",
+      "name": "Børsen (the Old Stock Exchange)",
+      "names": ["børsen", "borsen", "old stock exchange", "stock exchange", "dragon spire"],
+      "from": 1619,
+      "to": 1640,
+      "verb": "built",
+      "who": "commissioned by King Christian IV (under heritage reconstruction after the April 2024 fire)",
+      "stops": ["borsen"],
+      "people": ["christian4"],
+      "related": ["christiansborg", "rosenborg", "rundetaarn"]
+    },
+    {
+      "id": "christiansborg",
+      "name": "Christiansborg Palace",
+      "names": ["christiansborg", "christiansborg palace", "slotsholmen", "folketing", "christiansborg tower", "tårnet"],
+      "from": 1907,
+      "to": 1928,
+      "verb": "built",
+      "who": "designed by architect Thorvald Jørgensen as the third Christiansborg on Bishop Absalon's 1167 island",
+      "stops": ["christiansborg"],
+      "people": ["absalon", "christian6"],
+      "related": ["marmorbroen", "amalienborg", "borsen"]
+    },
+    {
+      "id": "marmorbroen",
+      "name": "the Marble Bridge and Riding Grounds",
+      "names": ["marble bridge", "marmorbroen", "riding grounds", "royal stables"],
+      "from": 1739,
+      "to": 1745,
+      "verb": "built",
+      "who": "designed by architect Nicolai Eigtved for King Christian VI",
+      "stops": ["marmorbroen"],
+      "people": ["eigtved", "christian6"],
+      "related": ["christiansborg", "amalienborg"]
+    },
+    {
+      "id": "magstraede",
+      "name": "Magstræde",
+      "names": ["magstræde", "magstraede", "snaregade", "bevelled corners"],
+      "from": 1520,
+      "to": 1795,
+      "verb": "developed",
+      "who": "built by merchants and townspeople along the medieval shoreline",
+      "stops": ["magstraede"],
+      "people": [],
+      "related": ["stroget", "hojbro"]
+    },
+    {
+      "id": "radhus",
+      "name": "Copenhagen City Hall",
+      "names": ["city hall", "rådhuset", "radhuset", "rådhuspladsen", "city hall square", "world clock", "jens olsen"],
+      "from": 1892,
+      "to": 1905,
+      "verb": "built",
+      "who": "designed by architect Martin Nyrop for the City of Copenhagen",
+      "stops": ["radhus"],
+      "people": ["nyrop", "absalon"],
+      "related": ["christiansborg", "stroget"]
+    },
+    {
+      "id": "vor-frue",
+      "name": "Copenhagen Cathedral (Vor Frue Kirke)",
+      "names": ["copenhagen cathedral", "vor frue kirke", "church of our lady", "thorvaldsen christ"],
+      "from": 1817,
+      "to": 1829,
+      "verb": "rebuilt",
+      "who": "designed by architect C. F. Hansen with marble sculptures by Bertel Thorvaldsen",
+      "stops": ["vor-frue"],
+      "people": ["cf-hansen", "thorvaldsen"],
+      "related": ["marmorkirken"]
+    },
+    {
+      "id": "rundetaarn",
+      "name": "the Round Tower",
+      "names": ["round tower", "rundetårn", "rundetaarn", "trinitatis church", "spiral ramp"],
+      "from": 1637,
+      "to": 1642,
+      "verb": "built",
+      "who": "built for King Christian IV by master builder Hans van Steenwinckel the Younger",
+      "stops": ["rundetaarn"],
+      "people": ["christian4"],
+      "related": ["rosenborg", "borsen"]
+    },
+    {
+      "id": "rosenborg",
+      "name": "Rosenborg Castle and Kongens Have",
+      "names": ["rosenborg", "rosenborg castle", "kongens have", "king's garden", "crown jewels"],
+      "from": 1606,
+      "to": 1633,
+      "verb": "built",
+      "who": "built for King Christian IV as his summer pleasure palace outside the walls",
+      "stops": ["rosenborg"],
+      "people": ["christian4"],
+      "related": ["borsen", "rundetaarn", "amalienborg"]
+    },
+    {
+      "id": "stroget",
+      "name": "Strøget and the Stork Fountain",
+      "names": ["strøget", "stroget", "stork fountain", "storkespringvandet", "amagertorv"],
+      "from": 1894,
+      "to": 1962,
+      "verb": "shaped",
+      "who": "pedestrianised by the City of Copenhagen in 1962 around the 1894 bronze Stork Fountain",
+      "stops": ["stroget"],
+      "people": [],
+      "related": ["hojbro", "kongens-nytorv", "radhus"]
+    },
+    {
+      "id": "hojbro",
+      "name": "Højbro Plads",
+      "names": ["højbro plads", "hojbro plads", "højbro market", "absalon statue"],
+      "from": 1795,
+      "to": 1902,
+      "verb": "created",
+      "who": "cleared as a firebreak after the Great Fire of 1795, with Vilhelm Bissen's statue of Bishop Absalon added in 1902",
+      "stops": ["hojbro"],
+      "people": ["absalon"],
+      "related": ["christiansborg", "stroget", "kongens-nytorv"]
+    },
+    {
+      "id": "kongens-nytorv",
+      "name": "Kongens Nytorv",
+      "names": ["kongens nytorv", "king's new square", "winter wonderland", "hotel d'angleterre", "royal danish theatre"],
+      "from": 1670,
+      "to": 1688,
+      "verb": "laid out",
+      "who": "commissioned by King Christian V on the site of Copenhagen's demolished inner ramparts",
+      "stops": ["kongens-nytorv"],
+      "people": ["christian5"],
+      "related": ["nyhavn", "stroget", "hojbro"]
+    },
+    {
+      "id": "nyhavn",
+      "name": "Nyhavn",
+      "names": ["nyhavn", "new harbour", "nyhavn canal", "nyhavn christmas market"],
+      "from": 1671,
+      "to": 1673,
+      "verb": "dug",
+      "who": "excavated by Danish soldiers and Swedish prisoners of war under King Christian V",
+      "stops": ["nyhavn", "faergekro-cafe"],
+      "people": ["christian5", "hc-andersen"],
+      "related": ["kongens-nytorv", "amalienborg"]
+    },
+    {
+      "id": "marmorkirken",
+      "name": "Marmorkirken (Frederik's Church)",
+      "names": ["marmorkirken", "marble church", "frederik's church", "frederiks kirke"],
+      "from": 1749,
+      "to": 1894,
+      "verb": "built",
+      "who": "begun by King Frederick V and Nicolai Eigtved in 1749 and completed by Ferdinand Meldahl for C. F. Tietgen in 1894",
+      "stops": ["marmorkirken"],
+      "people": ["frederick5", "eigtved"],
+      "related": ["amalienborg", "vor-frue", "marmorkirken-completion"]
+    },
+    {
+      "id": "marmorkirken-completion",
+      "name": "the completion of Marmorkirken",
+      "names": ["marmorkirken dome", "tietgen"],
+      "from": 1874,
+      "to": 1894,
+      "verb": "carried out",
+      "who": "designed by Ferdinand Meldahl and financed by C. F. Tietgen using Danish limestone",
+      "stops": ["marmorkirken"],
+      "people": ["meldahl"],
+      "related": ["marmorkirken"]
+    },
+    {
+      "id": "amalienborg",
+      "name": "Amalienborg Palace",
+      "names": ["amalienborg", "amalienborg palace", "frederiksstaden", "changing of the guard", "royal life guards"],
+      "from": 1750,
+      "to": 1760,
+      "verb": "built",
+      "who": "designed by architect Nicolai Eigtved for four noble families under King Frederick V, becoming the royal residence in 1794",
+      "stops": ["amalienborg"],
+      "people": ["frederick5", "eigtved"],
+      "related": ["marmorkirken", "christiansborg", "rosenborg"]
+    },
+    {
+      "id": "gefion",
+      "name": "the Gefion Fountain and St. Alban's Church",
+      "names": ["gefion fountain", "gefionspringvandet", "st. alban's church", "st albans", "english church"],
+      "from": 1887,
+      "to": 1908,
+      "verb": "built",
+      "who": "created by architect Arthur Blomfield (St. Alban's Church, 1887) and sculptor Anders Bundgaard (Gefion Fountain, 1908)",
+      "stops": ["gefion"],
+      "people": [],
+      "related": ["kastellet", "mermaid"]
+    },
+    {
+      "id": "kastellet",
+      "name": "Kastellet",
+      "names": ["kastellet", "citadel", "star fortress", "kastellet windmill", "king's gate"],
+      "from": 1662,
+      "to": 1664,
+      "verb": "built",
+      "who": "designed by Dutch military engineer Henrik Ruse for King Frederick III after the 1659 Swedish siege",
+      "stops": ["kastellet"],
+      "people": ["frederick3", "ruse"],
+      "related": ["gefion", "mermaid"]
+    },
+    {
+      "id": "mermaid",
+      "name": "the Little Mermaid",
+      "names": ["little mermaid", "den lille havfrue", "langelinie"],
+      "from": 1913,
+      "to": 1913,
+      "verb": "unveiled",
+      "who": "sculpted by Edvard Eriksen and commissioned by Carlsberg brewer Carl Jacobsen",
+      "stops": ["mermaid"],
+      "people": ["hc-andersen", "eriksen"],
+      "related": ["kastellet", "gefion", "nyhavn"]
+    }
+  ],
+  "people": [
+    {
+      "id": "absalon",
+      "name": "Bishop Absalon",
+      "names": ["absalon", "bishop absalon"],
+      "born": [1128, false],
+      "died": [1201, false],
+      "who": "warrior-bishop of Roskilde, Archbishop of Lund, and founder of Copenhagen's 1167 Slotsholmen fortress",
+      "events": [[1167, "built the castle on Slotsholmen"]]
+    },
+    {
+      "id": "christian4",
+      "name": "King Christian IV",
+      "names": ["christian iv", "christian 4", "christian the fourth"],
+      "born": [1577, false],
+      "died": [1648, false],
+      "who": "King of Denmark and Norway from 1588 to 1648, Denmark's greatest Renaissance builder",
+      "events": [[1588, "became king"], [1606, "began Rosenborg Castle"], [1619, "started Børsen"], [1637, "founded the Round Tower"]]
+    },
+    {
+      "id": "frederick3",
+      "name": "King Frederick III",
+      "names": ["frederick iii", "frederik iii", "frederick 3"],
+      "born": [1609, false],
+      "died": [1670, false],
+      "who": "King of Denmark and Norway from 1648 to 1670 who defended Copenhagen in 1659 and built Kastellet",
+      "events": [[1659, "led the defence of Copenhagen against Sweden"], [1660, "established absolute monarchy"], [1662, "commissioned Kastellet"]]
+    },
+    {
+      "id": "ruse",
+      "name": "Henrik Ruse",
+      "names": ["henrik ruse", "ruse"],
+      "born": [1624, false],
+      "died": [1679, false],
+      "who": "Dutch military engineer hired by Frederick III to fortify Copenhagen with the pentagonal Kastellet",
+      "events": [[1662, "began building Kastellet"]]
+    },
+    {
+      "id": "christian5",
+      "name": "King Christian V",
+      "names": ["christian v", "christian 5"],
+      "born": [1646, false],
+      "died": [1699, false],
+      "who": "King of Denmark and Norway from 1670 to 1699 who created Kongens Nytorv and Nyhavn",
+      "events": [[1670, "laid out Kongens Nytorv"], [1671, "ordered the digging of Nyhavn"]]
+    },
+    {
+      "id": "christian6",
+      "name": "King Christian VI",
+      "names": ["christian vi", "christian 6"],
+      "born": [1699, false],
+      "died": [1746, false],
+      "who": "King of Denmark and Norway from 1730 to 1746 who demolished medieval Copenhagen Castle to build the first Christiansborg",
+      "events": [[1733, "commissioned the first Christiansborg Palace"]]
+    },
+    {
+      "id": "frederick5",
+      "name": "King Frederick V",
+      "names": ["frederick v", "frederik v", "frederick 5"],
+      "born": [1723, false],
+      "died": [1766, false],
+      "who": "King of Denmark and Norway from 1746 to 1766 who founded Frederiksstaden, Amalienborg and Marmorkirken",
+      "events": [[1749, "launched Frederiksstaden and laid Marmorkirken's foundation stone"]]
+    },
+    {
+      "id": "eigtved",
+      "name": "Nicolai Eigtved",
+      "names": ["nicolai eigtved", "eigtved"],
+      "born": [1701, false],
+      "died": [1754, false],
+      "who": "Denmark's leading Rococo architect, designer of the Marble Bridge, Frederiksstaden and Amalienborg's four palaces",
+      "events": [[1739, "began the Marble Bridge"], [1749, "planned Frederiksstaden and Amalienborg"]]
+    },
+    {
+      "id": "cf-hansen",
+      "name": "Christian Frederik Hansen",
+      "names": ["c. f. hansen", "cf hansen", "christian frederik hansen"],
+      "born": [1756, false],
+      "died": [1845, false],
+      "who": "Neoclassical chief architect who rebuilt Copenhagen Cathedral and the second Christiansborg after fire and bombardment",
+      "events": [[1817, "began rebuilding Vor Frue Kirke"]]
+    },
+    {
+      "id": "thorvaldsen",
+      "name": "Bertel Thorvaldsen",
+      "names": ["bertel thorvaldsen", "thorvaldsen"],
+      "born": [1770, false],
+      "died": [1844, false],
+      "who": "Internationally acclaimed Danish neoclassical sculptor who created the marble Christ and Twelve Apostles in Vor Frue Kirke",
+      "events": [[1821, "modelled the marble statue of Christ in Rome"]]
+    },
+    {
+      "id": "hc-andersen",
+      "name": "Hans Christian Andersen",
+      "names": ["hans christian andersen", "h. c. andersen", "andersen"],
+      "born": [1805, false],
+      "died": [1875, false],
+      "who": "Danish fairy-tale author who lived in three houses along Nyhavn and wrote The Little Mermaid in 1837",
+      "events": [[1835, "published his first fairy tales while living at Nyhavn 20"], [1837, "published The Little Mermaid"]]
+    },
+    {
+      "id": "kierkegaard",
+      "name": "Søren Kierkegaard",
+      "names": ["søren kierkegaard", "soren kierkegaard", "kierkegaard"],
+      "born": [1813, false],
+      "died": [1855, false],
+      "who": "Copenhagen-born philosopher commemorated in the Royal Library Garden and renowned for walking the city streets daily",
+      "events": [[1843, "published Either/Or in Copenhagen"]]
+    },
+    {
+      "id": "meldahl",
+      "name": "Ferdinand Meldahl",
+      "names": ["ferdinand meldahl", "meldahl"],
+      "born": [1827, false],
+      "died": [1908, false],
+      "who": "Historicist architect who completed Marmorkirken in 1894 after more than a century of abandonment",
+      "events": [[1874, "took over the completion of Marmorkirken"], [1894, "opened Marmorkirken"]]
+    },
+    {
+      "id": "nyrop",
+      "name": "Martin Nyrop",
+      "names": ["martin nyrop", "nyrop"],
+      "born": [1849, false],
+      "died": [1921, false],
+      "who": "Danish National Romantic architect who designed Copenhagen City Hall between 1892 and 1905",
+      "events": [[1892, "began building Copenhagen City Hall"], [1905, "completed City Hall"]]
+    },
+    {
+      "id": "eriksen",
+      "name": "Edvard Eriksen",
+      "names": ["edvard eriksen", "eriksen"],
+      "born": [1876, false],
+      "died": [1959, false],
+      "who": "Danish sculptor who created The Little Mermaid on Langelinie in 1913",
+      "events": [[1913, "unveiled The Little Mermaid on Langelinie"]]
+    }
+  ]
+}

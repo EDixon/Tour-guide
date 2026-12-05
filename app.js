@@ -22,6 +22,7 @@ function freshState(t) {
     visited: {}, skipped: {}, pinned: {},
     shown: [], extra: [],
     energy: { E: 1, at: Date.now(), drainMult: 1 }, depthMult: 1, herePos: null,
+    destination: null, paused: null,
     prefs: {
       weights: d.weights, siteInterest: d.siteInterest, chrono: false, volatility: 'normal',
       speed: d.speed, talkFactor: d.talkFactor, allowBreaks: true, recordTrack: true, useGps: true, detail: d.detail,
@@ -37,13 +38,37 @@ function settings() {
   const p = state.prefs;
   return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps };
 }
-const energyNow = () => P.energyAt(state.energy, now(), settings());
+const energyNow = () => (state.phase === 'paused' && state.paused ? state.paused.energy : P.energyAt(state.energy, now(), settings()));
 function setEnergy(E, drainMult = state.energy.drainMult) { state.energy = { E: clamp(E, P.ENERGY_MIN, 1), at: now(), drainMult: clamp(drainMult, 0.5, 3) }; }
 const stop = (id) => model.stopsById.get(id);
 const nodePos = (id) => model.nodes.get(id)?.pos;
 const era = (id) => tour.eras.find(e => e.id === id);
 const breakCfg = () => tour.breaks?.cafe || { minutes: 20, at: tour.exit, restore: 1, label: 'Café' };
 const logEv = (type, data = {}) => { state.log.push({ t: now(), type, ...data }); if (state.log.length > 400) state.log.shift(); };
+
+// End destination helpers: tours default to `tour.exit`, or a custom preset / map pin / coordinates.
+function syncExitNode() {
+  const d = state?.destination;
+  if (d?.mode === 'custom' && Array.isArray(d.pos)) P.setExit(model, d.pos, d.label || 'Destination');
+  else P.setExit(model, null);
+}
+function activeExitId() {
+  const d = state?.destination;
+  if (d?.mode === 'custom' && Array.isArray(d.pos) && model.nodes.has(P.EXIT_ID)) return P.EXIT_ID;
+  if (d?.mode === 'stop' && d.id && model.nodes.has(d.id)) return d.id;
+  return tour.exit;
+}
+function activeExitLabel() {
+  const d = state?.destination;
+  if (d?.label) return d.label;
+  const s = stop(activeExitId());
+  return s?.short || s?.name || tour.exitLabel || 'the car';
+}
+const hasCustomFinish = () => !!(state?.destination || tour?.exitLabel);
+const exitDeadlineLabel = () => hasCustomFinish() ? `Finish at ${activeExitLabel()} by` : 'Back at the car by';
+const exitShortLabel = () => hasCustomFinish() ? `${activeExitLabel()} by` : 'car by';
+const exitHeadingLabel = () => hasCustomFinish() ? `Head to ${activeExitLabel()}` : 'Head back to the car';
+const exitPlanLabel = () => hasCustomFinish() ? `Finish at ${activeExitLabel()}` : 'Back at the car';
 
 // ---------------------------------------------------------------- formatting
 const fmtClock = (ms) => new Date(ms).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
@@ -81,7 +106,7 @@ function replan({ keepTarget = true, quiet = false } = {}) {
   }
   const seeds = prev ? [prev.route] : [];
   plan = P.plan(model, {
-    from, deadlineS: state.deadline / 1000, E0, drainMult: state.energy.drainMult, depthMult: state.depthMult || 1,
+    from, exit: activeExitId(), deadlineS: state.deadline / 1000, E0, drainMult: state.energy.drainMult, depthMult: state.depthMult || 1,
     visited: state.visited, skipped: state.skipped, pinned: state.pinned, forceFirst, onBreak,
   }, st, nowS, { seeds });
   if (state.phase === 'walking' && !forceFirst && state.purpose !== 'cafe' && state.purpose !== 'loo') setTargetFromPlan();
@@ -91,7 +116,7 @@ function replan({ keepTarget = true, quiet = false } = {}) {
 
 function setTargetFromPlan() {
   const first = plan.steps[0];
-  if (!first) { state.target = tour.exit; state.purpose = 'exit'; return; }
+  if (!first) { state.target = activeExitId(); state.purpose = 'exit'; return; }
   if (first.type === 'break') { state.target = first.node; state.purpose = 'cafe'; return; }
   state.target = first.id; state.purpose = 'stop';
 }
@@ -113,11 +138,13 @@ function startTour(deadlineMs) {
   state.deadline = deadlineMs;
   state.from = tour.start;
   state.leftAt = now();
+  state.paused = null;
+  syncExitNode();
   setEnergy(1, 1); state.depthMult = 1;
-  logEv('start', { deadline: deadlineMs });
-  const intro = tour.introStop && stop(tour.introStop);
+  logEv('start', { deadline: deadlineMs, exit: activeExitId() });
+  const intro = tour.introStop && !state.visited[tour.introStop] && stop(tour.introStop);
   if (intro) {
-    // Always open with the story in brief; its points are trimmed like any other stop's.
+    // Always open with the story in brief on the first session; its points are trimmed like any other stop's.
     state.phase = 'stop'; state.at = intro.id; state.arrivedAt = now();
     replan({ quiet: true });
     const step = plan.steps.find(s => s.type === 'stop' && s.id === intro.id);
@@ -129,6 +156,157 @@ function startTour(deadlineMs) {
   requestWake();
   startGps();
   render();
+}
+
+function pauseTour() {
+  if (state.phase === 'setup' || state.phase === 'paused' || state.phase === 'done') return;
+  const frozen = P.pauseEnergy(state.energy, now(), settings());
+  state.energy = frozen;
+  state.paused = {
+    at: now(), energy: frozen.E,
+    prevPhase: state.phase, prevAt: state.at, prevTarget: state.target, prevPurpose: state.purpose,
+  };
+  state.phase = 'paused';
+  wakeLock?.release?.().catch(() => {}); wakeLock = null;
+  logEv('pause', { energy: frozen.E });
+  save();
+  toast('Tour paused. Visited stops and energy are saved.');
+  render();
+}
+
+function openResumeSheet() {
+  const pausedMins = state.paused ? Math.max(0, Math.round((now() - state.paused.at) / 60000)) : 0;
+  const g = gpsFresh();
+  const dlDefault = state.deadline && state.deadline > now() + 20 * 60e3 ? new Date(state.deadline) : defaultDeadline();
+  const startOpts = [
+    ...(g ? [['gps', 'Current GPS position']] : []),
+    ['keep', `Where we paused (${model.nodes.get(state.paused?.prevAt || state.from)?.name || 'current spot'})`],
+    ['start', `${stop(tour.start)?.name || 'Tour start'}`],
+    ['map', 'Pick start on map'],
+  ];
+  openSheet(`<h2>▶ Resume tour</h2>
+    <p class="small muted">${Object.keys(state.visited).length} stops already visited and kept checked off.${pausedMins >= 1 ? ` Paused ${pausedMins < 60 ? pausedMins + ' min' : Math.round(pausedMins / 60) + ' h'} ago.` : ''}</p>
+    <div class="field"><label for="res-from">Starting from</label>
+      <select id="res-from">${startOpts.map(([v, l]) => `<option value="${v}">${esc(l)}</option>`).join('')}</select></div>
+    <div class="field"><label for="res-dl">${esc(exitDeadlineLabel())}</label>
+      <input type="time" id="res-dl" value="${timeInputValue(dlDefault)}"></div>
+    <div class="field"><label>Finish destination</label>
+      <div class="dest-row"><span class="dest-val">${esc(activeExitLabel())}</span><button class="btn ghost" data-do="dest-open" data-back="resume">Change…</button></div></div>
+    <div class="field switch"><label for="res-fresh">Fresh legs (reset energy to 100%)</label><input type="checkbox" id="res-fresh" ${pausedMins >= 30 ? 'checked' : ''}></div>
+    <button class="btn block" data-do="resume-go">Resume tour</button>
+    <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
+}
+
+function resumeTour() {
+  const sheet = $('#sheet-body');
+  const fromChoice = $('#res-from', sheet)?.value || 'keep';
+  const dlVal = $('#res-dl', sheet)?.value;
+  const fresh = $('#res-fresh', sheet)?.checked;
+  if (dlVal) state.deadline = timeFromInput(dlVal);
+  const frozenE = state.paused?.energy ?? energyNow();
+  state.energy = { E: fresh ? 1 : frozenE, at: now(), drainMult: fresh ? 1 : (state.energy.drainMult || 1) };
+  if (fresh) state.depthMult = 1;
+  const prev = state.paused;
+  state.paused = null;
+  syncExitNode();
+  closeSheet();
+  if (fromChoice === 'gps' && gpsFresh()) {
+    const g = gpsFresh();
+    state.herePos = [g.lat, g.lon]; P.setHere(model, state.herePos);
+    state.from = P.HERE_ID; state.at = null; state.phase = 'walking'; state.purpose = null; state.leftAt = now();
+    replan({ keepTarget: false, quiet: true });
+  } else if (fromChoice === 'start') {
+    state.from = tour.start; state.at = null; state.phase = 'walking'; state.purpose = null; state.leftAt = now();
+    replan({ keepTarget: false, quiet: true });
+  } else if (fromChoice === 'map') {
+    state.at = null; state.phase = 'walking'; state.purpose = null; state.leftAt = now();
+    mapPick = 'here'; tab = 'map'; save(); render();
+    toast('Tap the map where you are starting from.');
+    return;
+  } else if (prev?.prevPhase === 'stop' && prev.prevAt && !state.visited[prev.prevAt]) {
+    state.phase = 'stop'; state.at = prev.prevAt; state.arrivedAt = now();
+    replan({ quiet: true });
+  } else {
+    state.phase = 'walking'; state.at = null; state.purpose = null; state.leftAt = now();
+    replan({ keepTarget: false, quiet: true });
+  }
+  logEv('resume', { from: state.from, exit: activeExitId(), fresh });
+  requestWake(); startGps(); save(); tab = 'now'; render();
+  toast('Back on tour.');
+}
+
+function toggleVisited(id) {
+  const s = stop(id); if (!s) return;
+  if (state.visited[id]) {
+    delete state.visited[id];
+    logEv('unvisit', { id });
+    toast(`Removed ${s.name} from visited stops.`);
+  } else {
+    state.visited[id] = { arrived: now(), left: now(), shown: [], extra: [], manual: true };
+    delete state.skipped[id];
+    if (state.phase === 'stop' && state.at === id) {
+      state.from = state.at; state.at = null; state.phase = 'walking'; state.shown = []; state.extra = []; state.purpose = null;
+    }
+    logEv('visit-manual', { id });
+    toast(`Marked ${s.name} as visited.`);
+  }
+  if (state.phase !== 'setup' && state.phase !== 'paused') {
+    replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop' && state.target !== id, quiet: true });
+  }
+  save(); stopSheet(id); render();
+}
+
+function setDestination(dest, { quiet = false } = {}) {
+  state.destination = dest;
+  syncExitNode();
+  logEv('destination', { dest });
+  if (state.purpose === 'exit') state.target = activeExitId();
+  if (state.phase !== 'setup' && state.phase !== 'paused' && state.phase !== 'done') {
+    replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop', quiet: true });
+  }
+  save();
+  if (!quiet) toast(`Finish destination set to ${activeExitLabel()}.`);
+  render();
+}
+
+function parseCoords(raw) {
+  const m = String(raw || '').trim().match(/^(-?\d+(?:\.\d+)?)\s*[,;\s]\s*(-?\d+(?:\.\d+)?)$/);
+  if (!m) return null;
+  const lat = Number(m[1]), lon = Number(m[2]);
+  if (!Number.isFinite(lat) || !Number.isFinite(lon) || lat < -90 || lat > 90 || lon < -180 || lon > 180) return null;
+  return [lat, lon];
+}
+
+let destReturnTo = null;
+function openDestinationSheet(back = null) {
+  destReturnTo = back;
+  const presets = (tour.destinations && tour.destinations.length)
+    ? tour.destinations
+    : [{ id: tour.exit, label: stop(tour.exit)?.name || 'Default exit' }];
+  const curId = state.destination?.mode === 'stop' ? state.destination.id : (!state.destination ? tour.exit : null);
+  const customPos = state.destination?.mode === 'custom' ? state.destination.pos : null;
+  const customVal = customPos ? `${customPos[0].toFixed(5)}, ${customPos[1].toFixed(5)}` : '';
+  const customLbl = state.destination?.mode === 'custom' ? (state.destination.label || '') : '';
+  const rows = presets.map(p => {
+    const active = curId === p.id;
+    const lbl = p.label || p.name || stop(p.id)?.name || p.id;
+    return `<li><button class="site-row${active ? ' current' : ''}" data-do="dest-preset" data-id="${esc(p.id)}" data-label="${esc(lbl)}">
+      <span class="site-name">${esc(lbl)}</span>
+      <span class="small muted">${active ? 'Current finish destination' : (p.note || '')}</span></button></li>`;
+  }).join('');
+  openSheet(`<h2>🏁 Finish destination</h2>
+    <p class="small muted">Choose where this walking session should end. The planner routes your last stop towards it.</p>
+    <ul class="site-list">${rows}</ul>
+    <button class="btn secondary block" style="margin-top:10px" data-do="dest-map">📍 Pick destination on map</button>
+    <h3>Or enter coordinates</h3>
+    <div class="field"><label for="dest-coords">Latitude, Longitude</label>
+      <input type="text" id="dest-coords" placeholder="e.g. 55.6794, 12.5877" value="${esc(customVal)}">
+      <div class="hint">Paste coordinates from Google Maps or Apple Maps.</div></div>
+    <div class="field"><label for="dest-label">Name (optional)</label>
+      <input type="text" id="dest-label" placeholder="e.g. Dinner, Metro, Hotel" value="${esc(customLbl)}"></div>
+    <div id="dest-err" class="small" style="color:var(--warn);margin-bottom:8px"></div>
+    <button class="btn block" data-do="dest-coords">Use these coordinates</button>
+    <button class="btn ghost block" style="margin-top:10px" data-do="${back === 'resume' ? 'open-resume' : 'close'}">${back === 'resume' ? 'Back' : 'Cancel'}</button>`);
 }
 
 function arrive() {
@@ -244,8 +422,8 @@ function loving() {
   render();
 }
 
-// Re-route from an arbitrary spot (GPS fix or a tap on the map).
-let mapPick = false;
+// Re-route from an arbitrary spot (GPS fix or a tap on the map), or pick custom destination on map.
+let mapPick = null; // null | 'here' | 'dest'
 function rerouteFrom(pos, how) {
   if (state.phase === 'stop') finishStopSilently();
   if (state.phase === 'break') { state.from = state.at; state.at = null; state.breakKind = null; }
@@ -254,7 +432,7 @@ function rerouteFrom(pos, how) {
   state.from = P.HERE_ID; state.phase = 'walking'; state.purpose = null; state.leftAt = now();
   logEv('reroute', { pos, how });
   replan({ keepTarget: false, quiet: true });
-  mapPick = false; tab = 'now';
+  mapPick = null; tab = 'now';
   const t = state.target && stop(state.target);
   toast(`Re-routed from where you are.${t ? ' Next: ' + t.name + '.' : ''}`);
   render();
@@ -262,7 +440,7 @@ function rerouteFrom(pos, how) {
 function offRoute() {
   const g = gpsFresh();
   if (g) return rerouteFrom([g.lat, g.lon], 'gps');
-  mapPick = true; tab = 'map'; render();
+  mapPick = 'here'; tab = 'map'; render();
   toast('Tap the map where you are.');
 }
 function readHere(id) {
@@ -370,7 +548,7 @@ function render() {
   document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
   const v = $('#view');
   v.classList.toggle('map-mode', tab === 'map');
-  const actionsOn = state.phase !== 'setup';
+  const actionsOn = state.phase !== 'setup' && state.phase !== 'paused';
   $('#actions').style.display = actionsOn ? 'flex' : 'none';
   if (tab === 'now') v.innerHTML = renderNow();
   else if (tab === 'map') { v.innerHTML = '<div class="map-wrap" id="mapwrap"></div>'; renderMap(true); }
@@ -381,14 +559,27 @@ function render() {
 function renderStatus() {
   const el = $('#status');
   if (state.phase === 'setup') { el.innerHTML = `<span>${esc(tour.subtitle || '')}</span>`; return; }
+  if (state.phase === 'paused') {
+    const nV = tour.stops.filter(s => s.kind === 'sight' && state.visited[s.id]).length;
+    el.innerHTML = `
+      <span class="pill">⏸ Paused · ${nV} visited</span>
+      <span>${esc(activeExitLabel())}</span>
+      <button class="pill pause-btn on" data-do="open-resume" style="margin-left:auto">▶ Resume</button>`;
+    el.classList.remove('tight');
+    return;
+  }
   const left = (state.deadline - now()) / 1000;
   const E = energyNow();
+  const exitTxt = hasCustomFinish()
+    ? `${activeExitLabel().length > 13 ? activeExitLabel().slice(0, 12) + '…' : activeExitLabel()} ${fmtClock(state.deadline)}`
+    : `${exitShortLabel()} ${fmtClock(state.deadline)}`;
   el.innerHTML = `
     <span class="pill">⏱ ${left > 0 ? fmtDur(left) + ' left' : 'past time!'}</span>
-    <span>car by ${fmtClock(state.deadline)}</span>
+    <span>${esc(exitTxt)}</span>
     <span class="energy" title="Family energy (model)">⚡<span class="bar"><i style="width:${Math.round(E * 100)}%"></i></span></span>
-    <button class="pill pram${state.prefs.avoidSteps ? ' on' : ''}" data-do="pram" aria-pressed="${!!state.prefs.avoidSteps}" title="Avoid steps (pushchair)">${state.prefs.avoidSteps ? '👶 no steps' : '👶'}</button>`;
-  el.classList.toggle('tight', !!state.prefs.avoidSteps);
+    <button class="pill pram${state.prefs.avoidSteps ? ' on' : ''}" data-do="pram" aria-pressed="${!!state.prefs.avoidSteps}" title="Avoid steps (pushchair)">${state.prefs.avoidSteps ? '👶 no steps' : '👶'}</button>
+    <button class="pill pause-btn" data-do="pause" title="Pause tour">⏸</button>`;
+  el.classList.toggle('tight', !!state.prefs.avoidSteps || hasCustomFinish());
 }
 
 // Pushchair mode: a quick toggle for when the baby is asleep in the pram. The plan avoids stepped
@@ -396,7 +587,7 @@ function renderStatus() {
 function togglePram() {
   state.prefs.avoidSteps = !state.prefs.avoidSteps;
   logEv('pram', { on: state.prefs.avoidSteps });
-  if (state.phase !== 'setup') {
+  if (state.phase !== 'setup' && state.phase !== 'paused') {
     const t = state.target && stop(state.target);
     const keep = state.phase === 'walking' && state.purpose === 'stop' && !(state.prefs.avoidSteps && t && P.needsSteps(model, t));
     replan({ keepTarget: keep, quiet: true });
@@ -409,6 +600,7 @@ function togglePram() {
 function renderNow() {
   switch (state.phase) {
     case 'setup': return renderSetup();
+    case 'paused': return renderPaused();
     case 'walking': return renderWalking();
     case 'stop': return renderStop();
     case 'break': return renderBreak();
@@ -440,26 +632,51 @@ function renderSetup() {
   const p = state.prefs;
   const nStops = tour.stops.filter(s => s.kind !== 'facility').length;
   const nBul = tour.stops.reduce((n, s) => n + s.bullets.length, 0);
+  const nVisited = tour.stops.filter(s => s.kind === 'sight' && state.visited[s.id]).length;
+  const startName = stop(tour.start)?.name || 'start';
+  const showDest = !!(tour.destinations?.length || tour.exitLabel || state.destination);
   return `
   <div class="card">
     <h1>${esc(tour.name)}</h1>
     <p class="muted">${esc(tour.subtitle || '')}. ${nStops} stops, ${nBul} points, re-planned live as the day changes.</p>
     ${tour.hours?.note ? `<p class="note">${esc(tour.hours.note)}</p>` : ''}
+    ${nVisited ? `<div class="note">✓ ${nVisited} stop${nVisited === 1 ? '' : 's'} already marked visited — kept checked off when you start.</div>` : ''}
     <div class="field">
-      <label for="dl">Back at the car by</label>
+      <label for="dl">${esc(exitDeadlineLabel())}</label>
       <input type="time" id="dl" value="${timeInputValue(defaultDeadline())}">
     </div>
+    ${showDest ? `<div class="field">
+      <label>Finish destination</label>
+      <div class="dest-row"><span class="dest-val">${esc(activeExitLabel())}</span><button class="btn ghost" data-do="dest-open">Change…</button></div>
+    </div>` : ''}
     <div class="field">
       <label for="si">How gripping is this place for us today?</label>
       <div class="slider-row"><input type="range" id="si" min="0" max="1" step="0.05" value="${p.siteInterest}"><output>${Math.round(p.siteInterest * 100)}</output></div>
       <div class="hint">Low = happy to skim and leave early. High = willing to linger and hear more.</div>
     </div>
     <div class="field switch"><label for="chrono">Follow the story in time order where it's not much further</label><input type="checkbox" id="chrono" ${p.chrono ? 'checked' : ''}></div>
-    <button class="btn block" id="go">Start at the ${esc(stop(tour.start)?.name || 'start')}</button>
+    <button class="btn block" id="go">Start at ${esc(startName)}</button>
   </div>
   <div class="card small muted">
     Tip: try it at home first. Settings has a simulated clock (+5 / +15 min) so you can walk through a day on the sofa.
     Interests (engineering, space, Habsburgs, views…) are in Settings too.
+  </div>`;
+}
+
+function renderPaused() {
+  const nSights = tour.stops.filter(s => s.kind === 'sight').length;
+  const nVisited = Object.keys(state.visited).filter(id => stop(id)?.kind === 'sight').length;
+  return `
+  <div class="card">
+    <div class="small muted">Tour paused</div>
+    <h1>Taking a break from ${esc(tour.name)}</h1>
+    <p><b>${nVisited} of ${nSights}</b> sights visited so far. Your progress and energy (${Math.round(energyNow() * 100)}%) are saved until you’re ready to pick up again — later today or another day.</p>
+    <p class="small muted">Current finish destination: <b>${esc(activeExitLabel())}</b></p>
+    <button class="btn block" data-do="open-resume">▶ Resume tour</button>
+    <div class="btn-row">
+      <button class="btn secondary" data-do="dest-open">🏁 Destination</button>
+      <button class="btn ghost" data-do="tab-plan">Visited list</button>
+    </div>
   </div>`;
 }
 
@@ -468,7 +685,7 @@ function upNext(skipFirst = true) {
   const steps = plan.steps.slice(skipFirst ? 1 : 0, (skipFirst ? 1 : 0) + 4);
   if (!steps.length) return '';
   return `<div class="upnext">${steps.map(s => s.type === 'break'
-    ? '<span class="chip outline">☕ café</span>'
+    ? `<span class="chip outline">☕ ${esc(stop(s.node)?.short || 'café')}</span>`
     : `<span class="chip outline">${esc(stop(s.id).name)}</span>`).join('')}</div>`;
 }
 
@@ -530,13 +747,14 @@ function renderWalking() {
   const purpose = state.purpose;
   const s = stop(tgt);
   const nav = navInfo();
-  const title = purpose === 'cafe' ? `☕ ${breakCfg().label || 'Café'}` : purpose === 'loo' ? `🚻 Loo: ${s.name}` : purpose === 'exit' ? 'Head back to the car' : s.name;
+  const title = purpose === 'cafe' ? `☕ ${s?.name || breakCfg().label || 'Café'}` : purpose === 'loo' ? `🚻 Loo: ${s?.name || 'Toilets'}` : purpose === 'exit' ? exitHeadingLabel() : s.name;
   const step0 = plan?.steps[0];
   const scenicNote = purpose === 'stop' && step0?.leg?.scenic ? '<div class="small scenic-tag">🌿 Taking the scenic way: worth the extra minutes today.</div>' : '';
   const indoor = s?.indoor ? `<div class="note">${esc(tour.buildings?.[s.building]?.note || 'Indoors: GPS won’t help here; tap “We’re here” when you arrive.')}</div>` : '';
+  const cafeNote = purpose === 'cafe' && s?.note ? `<div class="note">ⓘ ${esc(s.note)}</div>` : '';
   const bullets = purpose === 'stop' && step0 ? `<div class="small muted">${step0.bullets.length} of ${step0.total} points planned here · arrive ~${fmtClock(step0.arrive * 1000)}</div>` : '';
   return `
-  <div id="bannerslot">${bannerHtml(nav, s)}</div>
+  <div id="bannerslot">${bannerHtml(nav, s || { name: activeExitLabel() })}</div>
   <div class="card">
     <div class="small muted">${purpose === 'exit' ? 'Tour complete' : 'Next'}</div>
     <h1>${esc(title)}</h1>
@@ -552,9 +770,10 @@ function renderWalking() {
     ${scenicNote}
     ${legDirections(nav.leg)}
     ${indoor}
+    ${cafeNote}
     ${bullets}
     <div class="btn-row">
-      <button class="btn" data-do="arrive">${purpose === 'exit' ? 'We’re back' : 'We’re here'}</button>
+      <button class="btn" data-do="arrive">${purpose === 'exit' ? 'We’re there' : 'We’re here'}</button>
       ${purpose === 'stop' ? '<button class="btn ghost" data-do="skip">Skip it</button>' : ''}
       ${purpose === 'cafe' || purpose === 'loo' ? '<button class="btn ghost" data-do="cancel-detour">Cancel</button>' : ''}
     </div>
@@ -572,7 +791,7 @@ function renderNowLight() {
   const w = $('#dirword'); if (w) w.innerHTML = `head ${P.compassWord(nav.brg)}${heading == null ? ' <span class="small">(compass off; arrow is north-up)</span>' : ''}`;
   const g = $('#gpsline'); if (g) g.textContent = nav.me.kind === 'gps' ? `GPS ±${Math.round(nav.me.acc)} m` : 'Position estimated from walking time';
   const slot = $('#bannerslot');
-  if (slot) { const h = bannerHtml(nav, stop(state.target)); if (slot.innerHTML !== h) slot.innerHTML = h; }
+  if (slot) { const h = bannerHtml(nav, stop(state.target) || { name: activeExitLabel() }); if (slot.innerHTML !== h) slot.innerHTML = h; }
 }
 
 // ---------------------------------------------------------------- photos
@@ -618,7 +837,7 @@ function renderStop() {
   const ordered = s.bullets.filter(b => shownSet.has(b.id));
   const remaining = s.bullets.filter(b => !shownSet.has(b.id)).length;
   const nextStep = plan?.steps[1];
-  const nextTxt = nextStep ? (nextStep.type === 'break' ? '☕ café break' : stop(nextStep.id).name) : 'back to the car';
+  const nextTxt = nextStep ? (nextStep.type === 'break' ? `☕ ${stop(nextStep.node)?.short || 'café break'}` : stop(nextStep.id).name) : (hasCustomFinish() ? activeExitLabel() : 'back to the car');
   const leaveBy = plan?.steps[0]?.leave ? fmtClock(plan.steps[0].leave * 1000) : null;
   return `
   <div class="card">
@@ -636,17 +855,18 @@ function renderStop() {
 }
 
 function renderBreak() {
-  const label = state.breakKind === 'cafe' ? (breakCfg().label || 'Café break') : 'Loo stop';
   const s = stop(state.at);
+  const label = state.breakKind === 'cafe' ? (s?.name || breakCfg().label || 'Café break') : 'Loo stop';
   const nextStep = plan?.steps[0];
   return `
   <div class="card">
-    <div class="small muted">${esc(s?.name || '')}</div>
+    <div class="small muted">${state.breakKind === 'cafe' ? 'Warm-up & coffee break' : esc(s?.name || '')}</div>
     <h1>${state.breakKind === 'cafe' ? '☕' : '🚻'} ${esc(label)}</h1>
+    ${s?.note && state.breakKind === 'cafe' ? `<div class="note">ⓘ ${esc(s.note)}</div>` : ''}
     <p>Planned back on tour by <b>${fmtClock(state.breakEnds)}</b>. Take longer if you need to: the plan adapts when you tap the button.</p>
     ${s?.facilities?.includes('play') && state.breakKind === 'cafe' ? '<div class="kid"><b>For the little one</b>Play area time!</div>' : ''}
     <button class="btn block" data-do="endbreak">Back on tour</button>
-    ${nextStep ? `<div class="small muted center" style="margin-top:8px">Then: ${esc(nextStep.type === 'break' ? 'café' : stop(nextStep.id).name)}</div>` : ''}
+    ${nextStep ? `<div class="small muted center" style="margin-top:8px">Then: ${esc(nextStep.type === 'break' ? (stop(nextStep.node)?.name || 'café') : stop(nextStep.id).name)}</div>` : ''}
   </div>`;
 }
 
@@ -664,28 +884,32 @@ function renderDone() {
 
 // ---------------------------------------------------------------- Plan tab
 function renderPlan() {
-  if (state.phase === 'setup' || !plan) return `<div class="card">Start the tour to see the plan.</div>`;
+  const visited = Object.keys(state.visited).map(id => `<li class="visited"><span class="t">${fmtClock(state.visited[id].arrived)}</span><span><span class="n">${esc(stop(id)?.name || id)}</span>${state.visited[id].manual ? '<div class="meta">Marked visited</div>' : ''}</span><button data-sheet="${id}">⋯</button></li>`);
+  if (state.phase === 'setup' || !plan) {
+    return `<div class="card">Start the tour to see the plan.</div>${visited.length ? `<h3>Already visited</h3><div class="card"><ul class="plan-list">${visited.join('')}</ul></div>` : ''}`;
+  }
   const rows = [];
   if (state.phase === 'stop') rows.push(`<li><span class="t">now</span><span><span class="n">${esc(stop(state.at).name)}</span><div class="meta">you are here</div></span><span></span></li>`);
   plan.steps.forEach((s, i) => {
     if (state.phase === 'stop' && i === 0) return;
     if (s.type === 'break') {
-      rows.push(`<li class="break"><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">☕ Café & play break</span><div class="meta">${Math.round((s.leave - s.arrive) / 60)} min · restores energy</div></span><span></span></li>`);
+      const cafeName = stop(s.node)?.name || breakCfg().label || 'Café break';
+      rows.push(`<li class="break"><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">☕ ${esc(cafeName)}</span><div class="meta">${Math.round((s.leave - s.arrive) / 60)} min · restores energy</div></span><span></span></li>`);
       return;
     }
     const st = stop(s.id);
     rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">${esc(st.name)}</span><div class="meta">${chip(st.era, stopDate(st))} ${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min walk${s.leg.scenic ? ' 🌿' : ''}${state.pinned[s.id] ?? st.mustSee ? ' · ★' : ''}</div></span><button data-sheet="${s.id}">⋯</button></li>`);
   });
-  if (plan.back?.leg) rows.push(`<li><span class="t">${fmtClock(plan.finish * 1000)}</span><span><span class="n">Back at the car</span><div class="meta">${Math.max(1, Math.round(plan.back.leg.time / 60))} min walk${plan.back.leg.scenic ? ' 🌿' : ''}</div></span><span></span></li>`);
+  if (plan.back?.leg) rows.push(`<li><span class="t">${fmtClock(plan.finish * 1000)}</span><span><span class="n">${esc(exitPlanLabel())}</span><div class="meta">${Math.max(1, Math.round(plan.back.leg.time / 60))} min walk${plan.back.leg.scenic ? ' 🌿' : ''}</div></span><button data-do="dest-open">🏁</button></li>`);
   const dropped = plan.dropped.map(d => `<li class="dropped"><span class="t">–</span><span><span class="n">${esc(stop(d.id).name)}</span><div class="meta">${esc(d.reason)}</div></span><button data-sheet="${d.id}">⋯</button></li>`);
   const skipped = Object.keys(state.skipped).map(id => `<li class="dropped"><span class="t">–</span><span><span class="n">${esc(stop(id).name)}</span><div class="meta">Skipped by you</div></span><button data-sheet="${id}">⋯</button></li>`);
-  const visited = Object.keys(state.visited).map(id => `<li class="visited"><span class="t">${fmtClock(state.visited[id].arrived)}</span><span><span class="n">${esc(stop(id).name)}</span></span><span>✓</span></li>`);
   const slack = plan.slack;
   return `
   <div class="card">
     <div class="kv">
       <span class="muted">Plan finishes</span><span><b>${fmtClock(plan.finish * 1000)}</b> (${slack >= 60 ? fmtDur(slack) + ' spare' : slack < -60 ? 'over by ' + fmtDur(-slack) : 'right on time'})</span>
-      <span class="muted">Energy now</span><span>${Math.round(energyNow() * 100)}%</span>
+      <span class="muted">Destination</span><span>${esc(activeExitLabel())}</span>
+      <span class="muted">Energy now</span><span>${Math.round(energyNow() * 100)}%${state.phase === 'paused' ? ' (paused)' : ''}</span>
       <span class="muted">Order</span><span>${state.prefs.chrono ? 'following the timeline where sensible' : 'shortest sensible route'}</span>
     </div>
     ${plan.slack > 15 * 60 ? '<p class="small muted">Finishing early on purpose: at your current interest and energy, the remaining stops aren’t worth the time. Tap “Loving it” or raise interest in Settings to stretch it.</p>' : ''}
@@ -698,16 +922,21 @@ function renderPlan() {
 function stopSheet(id) {
   const s = stop(id);
   const pinned = state.pinned[id] ?? s.mustSee;
-  const statusTxt = state.visited[id] ? 'Visited' : state.skipped[id] ? 'Skipped' : plan?.route.includes(id) ? 'In the plan' : 'Not in the plan';
+  const isVisited = !!state.visited[id];
+  const statusTxt = isVisited ? 'Visited' : state.skipped[id] ? 'Skipped' : plan?.route.includes(id) ? 'In the plan' : 'Not in the plan';
   openSheet(`
     <div>${chip(s.era, stopDate(s))}<span class="chip outline">${statusTxt}</span></div>
     <h2 style="margin-top:8px">${esc(s.name)}</h2>
     ${s.look ? `<p class="look">${thumbHtml(s.photo)}${esc(s.look)}</p>` : ''}
+    ${s.note ? `<div class="note">ⓘ ${esc(s.note)}</div>` : ''}
     ${P.needsSteps(model, s) ? `<div class="note">Steps here${state.prefs.avoidSteps ? ': left out while avoiding steps (👶).' : '.'}</div>` : ''}
     <p class="small muted">${s.bullets.length} points · about ${Math.round((s.dwell + s.bullets.reduce((n, b) => n + P.bulletSeconds(b, settings()), 0)) / 60)} min for everything</p>
-    ${state.phase !== 'setup' && !state.visited[id] ? `<button class="btn block" data-do="goto" data-id="${id}">Go here next</button>` : ''}
+    ${state.phase !== 'setup' && state.phase !== 'paused' && !isVisited ? `<button class="btn block" data-do="goto" data-id="${id}">Go here next</button>` : ''}
     <div class="btn-row">
       <button class="btn secondary" data-do="pin" data-id="${id}">${pinned ? '★ Must-see (on)' : '☆ Make must-see'}</button>
+      <button class="btn ghost" data-do="toggle-visit" data-id="${id}">${isVisited ? 'Undo visited' : '✓ Mark visited'}</button>
+    </div>
+    <div class="btn-row">
       ${state.skipped[id] ? `<button class="btn ghost" data-do="unskip" data-id="${id}">Un-skip</button>` : `<button class="btn ghost" data-do="skipid" data-id="${id}">Skip</button>`}
     </div>
     <details style="margin-top:12px"><summary>Preview the points</summary><ul class="bullets">${s.bullets.map(b => bulletHtml(s, b.id)).join('')}</ul></details>
@@ -794,9 +1023,12 @@ function osmBase() {
   }
   return (osmSvg = out.join(''));
 }
-// Facility markers: car parks and the main entrance get their own symbol, everything else "i".
+// Facility markers: car parks, hotels, stations, cafés and entrances get distinct symbols, else "i".
 function facilityMark(s) {
   const f = s.facilities || [];
+  if (f.includes('hotel')) return { glyph: 'H', fill: '#2f5d9e' };
+  if (f.includes('station')) return { glyph: 'M', fill: '#2f5d9e' };
+  if (f.includes('cafe')) return { glyph: '☕', fill: '#7c4d2b' };
   if (f.includes('parking')) return { glyph: 'P', fill: '#2f5d9e' };
   if (f.includes('entrance')) return { glyph: '⇥', fill: '#555' };
   return { glyph: 'i', fill: '#555' };
@@ -913,6 +1145,11 @@ function renderMap(fresh = false) {
     if (showLbl) parts.push(`<text class="lbl" x="${x + rr + 3 * k}" y="${y + 4 * k}" font-size="${12 * k}" stroke-width="${3 * k}">${s.photoSpot ? '📷 ' : ''}${esc(k < 0.6 ? s.name : (s.short || s.name))}</text>`);
     parts.push('</g>');
   }
+  // custom finish destination pin
+  if (state.destination?.mode === 'custom' && Array.isArray(state.destination.pos)) {
+    const [dx, dy] = proj(state.destination.pos);
+    parts.push(`<g><circle cx="${dx}" cy="${dy}" r="${r}" fill="#1d2320" stroke="#fff" stroke-width="${2 * k}"/><text class="num" x="${dx}" y="${dy}" font-size="${10 * k}">🏁</text><text class="lbl" x="${dx + r + 3 * k}" y="${dy + 4 * k}" font-size="${12 * k}" stroke-width="${3 * k}">${esc(state.destination.label || 'Finish')}</text></g>`);
+  }
   // me
   if (state.phase !== 'setup') {
     const me = whereAmI();
@@ -923,18 +1160,20 @@ function renderMap(fresh = false) {
   const vbs = `${vb.x} ${vb.y} ${vb.w} ${vb.h}`;
   const svg = `<svg id="map" viewBox="${vbs}" xmlns="http://www.w3.org/2000/svg">${parts.join('')}</svg>`;
   const legend = osmLayer ? '● planned &nbsp;✓ seen &nbsp;<span style="color:var(--route)">━</span> route &nbsp;<span style="color:#1a73e8">◉</span> you'
-    : '● planned &nbsp;✓ seen &nbsp;<span style="color:#5a9e7a">━</span> waterside &nbsp;<span style="color:#1a73e8">◉</span> you';
+    : '● planned &nbsp;✓ seen &nbsp;<span style="color:#5a9e7a">━</span> scenic &nbsp;<span style="color:#1a73e8">◉</span> you';
   const note = osmLayer ? `Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors. ${tour.map?.osmNote || ''}` : esc(tour.map?.note || '');
+  const pickTxt = mapPick === 'dest' ? 'Tap the map where you want to finish' : 'Tap where you are to re-route';
   if (fresh || !$('#map')) {
     wrap.classList.toggle('has-osm', !!osmLayer);
     wrap.innerHTML = (osmLayer ? `<svg id="basemap" viewBox="${vbs}" xmlns="http://www.w3.org/2000/svg">${osmBase()}</svg>` : '') + svg + `<div class="map-ctrl"><button data-map="in">＋</button><button data-map="out">－</button><button data-map="fit">⤢</button><button data-map="me">◎</button><button data-map="pick" title="We're here">📍</button></div>
-      <div class="map-legend" id="pickhint" style="top:auto;bottom:44px;background:var(--accent);color:#fff;${mapPick ? '' : 'display:none'}">Tap where you are to re-route</div>
+      <div class="map-legend" id="pickhint" style="top:auto;bottom:44px;background:var(--accent);color:#fff;${mapPick ? '' : 'display:none'}">${pickTxt}</div>
       <div class="map-legend">${legend}</div>
       <div class="map-note">${note}</div>`;
     bindMap(wrap);
   } else {
     $('#map').outerHTML = svg;
     $('#basemap')?.setAttribute('viewBox', vbs);
+    const h = $('#pickhint'); if (h) { h.style.display = mapPick ? '' : 'none'; h.textContent = pickTxt; }
   }
 }
 function viewBoxNow() {
@@ -981,7 +1220,16 @@ function bindMap(wrap) {
     if (was && st && Math.hypot(was[0] - st[0], was[1] - st[1]) < 6 && mapPick) {
       const [wx, wy] = toWorld(e.clientX, e.clientY, viewBoxNow());
       const lat0 = LAT0(), lon0 = model.nodes.get(tour.start).pos[1];
-      rerouteFrom([lat0 - wy / 110574, lon0 + wx / (Math.cos(lat0 * Math.PI / 180) * 111320)], 'map');
+      const pos = [lat0 - wy / 110574, lon0 + wx / (Math.cos(lat0 * Math.PI / 180) * 111320)];
+      if (mapPick === 'dest') {
+        mapPick = null;
+        setDestination({ mode: 'custom', pos, label: 'Pinned destination' });
+        tab = 'now'; render();
+        if (destReturnTo === 'resume') openResumeSheet();
+        destReturnTo = null;
+      } else {
+        rerouteFrom(pos, 'map');
+      }
       return;
     }
     if (was && st && Math.hypot(was[0] - st[0], was[1] - st[1]) < 10) {
@@ -1016,7 +1264,8 @@ function bindMap(wrap) {
     if (b.dataset.map === 'fit') mapView = fitView();
     if (b.dataset.map === 'pick') {
       if (state.phase === 'setup') return;
-      mapPick = !mapPick; const h = $('#pickhint'); if (h) h.style.display = mapPick ? '' : 'none';
+      mapPick = mapPick === 'here' ? null : 'here';
+      renderMap();
       if (mapPick) toast('Tap the map where you are.');
       return;
     }
@@ -1162,7 +1411,10 @@ function openSettings() {
   const p = state.prefs;
   openSheet(`
     <h2>Settings</h2>
-    ${state.phase !== 'setup' ? `<div class="field"><label for="s-dl">Back at the car by</label><input type="time" id="s-dl" value="${timeInputValue(new Date(state.deadline))}"></div>` : ''}
+    ${state.phase !== 'setup' ? `<div class="field"><label for="s-dl">${esc(exitDeadlineLabel())}</label><input type="time" id="s-dl" value="${timeInputValue(new Date(state.deadline))}"></div>` : ''}
+    <div class="field"><label>Finish destination</label>
+      <div class="dest-row"><span class="dest-val">${esc(activeExitLabel())}</span><button class="btn ghost" data-do="dest-open">Change…</button></div></div>
+    ${state.phase !== 'setup' && state.phase !== 'done' ? `<div class="btn-row" style="margin-top:0;margin-bottom:10px">${state.phase === 'paused' ? '<button class="btn secondary" data-do="open-resume">▶ Resume tour</button>' : '<button class="btn secondary" data-do="pause">⏸ Pause tour (save progress)</button>'}</div>` : ''}
     <div class="field"><label>Facts per stop</label>${seg('detail', [['light', 'Few'], ['normal', 'Some'], ['full', 'Lots']], p.detail || 'light')}
       <div class="hint">Which facts are chosen still follows your interests; “More” at a stop always shows the next one.</div></div>
     <div class="field switch"><label for="s-chrono">Follow the story in time order</label><input type="checkbox" id="s-chrono" ${p.chrono ? 'checked' : ''}></div>
@@ -1266,19 +1518,45 @@ function looSheet() {
     <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
 }
 function coffeeSheet() {
-  const L = P.legs(model, settings());
-  const at = breakCfg().at;
-  const t = L(state.at || state.from, at).fast.time;
-  openSheet(`<h2>☕ ${esc(breakCfg().label || 'Café')}</h2>
-    <p>${Math.max(1, Math.round(t / 60))} min walk, planned ${breakCfg().minutes} min break. The rest of the plan re-fits around it.</p>
-    <button class="btn block" data-do="coffee-go">Head there now</button>
+  const from = state.at || state.from;
+  const cafes = P.nearestCafes(model, from, settings());
+  if (!cafes.length) {
+    openSheet(`<h2>☕ ${esc(breakCfg().label || 'Café')}</h2><p class="muted">No step-free cafés available right now.</p><button class="btn ghost block" data-do="close">Close</button>`);
+    return;
+  }
+  const best = cafes[0];
+  const mins = Math.max(1, Math.round(best.time / 60));
+  if (cafes.length === 1) {
+    openSheet(`<h2>☕ ${esc(best.stop.name || breakCfg().label || 'Café')}</h2>
+      ${best.stop.note ? `<div class="note">ⓘ ${esc(best.stop.note)}</div>` : ''}
+      <p>${mins} min walk, planned ${breakCfg().minutes} min break. The rest of the plan re-fits around it.</p>
+      <button class="btn block" data-do="coffee-go" data-id="${esc(best.stop.id)}">Head there now</button>
+      <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
+    return;
+  }
+  const others = cafes.slice(1, 6).map(c => {
+    const cm = Math.max(1, Math.round(c.time / 60));
+    return `<li><button class="site-row" data-do="coffee-go" data-id="${esc(c.stop.id)}">
+      <span class="site-name">${esc(c.stop.name)} · ${cm} min</span>
+      ${c.stop.note ? `<span class="small muted">${esc(c.stop.note)}</span>` : ''}</button></li>`;
+  }).join('');
+  openSheet(`<h2>☕ Nearest warm café</h2>
+    <div class="cafe-pick">
+      <div class="small muted">Closest child-friendly refuge (${mins} min walk)</div>
+      <h3 style="margin:4px 0 6px;text-transform:none;letter-spacing:0;color:var(--ink)">${esc(best.stop.name)}</h3>
+      ${best.stop.note ? `<p class="small muted" style="margin:0 0 10px">${esc(best.stop.note)}</p>` : ''}
+      <button class="btn block" data-do="coffee-go" data-id="${esc(best.stop.id)}">Head to nearest (${mins} min)</button>
+    </div>
+    ${others ? `<h3>Other nearby cafés</h3><ul class="cafe-list">${others}</ul>` : ''}
     <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
 }
 function leaveSheet() {
   const quick = [30, 60, 90, 120].map(m => `<button class="btn ghost" data-do="leave-in" data-min="${m}">in ${m < 60 ? m + ' min' : m / 60 + ' h'}</button>`).join('');
-  openSheet(`<h2>🕒 Need to be back at the car by…</h2>
+  openSheet(`<h2>🕒 ${esc(exitDeadlineLabel())}…</h2>
     <div class="field"><input type="time" id="lv" value="${timeInputValue(new Date(state.deadline))}"></div>
     <div class="btn-row" style="flex-wrap:wrap">${quick}</div>
+    <div class="field" style="margin-top:16px"><label>Finish destination</label>
+      <div class="dest-row"><span class="dest-val">${esc(activeExitLabel())}</span><button class="btn ghost" data-do="dest-open">Change…</button></div></div>
     <button class="btn block" style="margin-top:12px" data-do="leave-set">Set</button>
     <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
 }
@@ -1343,9 +1621,51 @@ function handleDo(el) {
     case 'clock5': case 'clock15': state.clockOffset += (d === 'clock5' ? 5 : 15) * 60000; save(); renderStatus(); toast(`Clock is now ${fmtClock(now())}`); if (state.phase !== 'setup') { replan({ keepTarget: true, quiet: true }); } render(); return;
     case 'clock0': state.clockOffset = 0; save(); render(); return;
     case 'loo-go': closeSheet(); if (state.phase === 'stop') finishStopSilently(); if (state.phase === 'break') { state.from = state.at; state.at = null; } state.phase = 'walking'; state.target = id; state.purpose = 'loo'; state.leftAt = now(); replan({ keepTarget: true }); tab = 'now'; return render();
-    case 'coffee-go': closeSheet(); if (state.phase === 'stop') finishStopSilently(); state.phase = 'walking'; state.target = breakCfg().at; state.purpose = 'cafe'; state.leftAt = now(); replan({ keepTarget: true }); tab = 'now'; return render();
+    case 'coffee-go': {
+      closeSheet();
+      const targetCafe = id || P.nearestCafes(model, state.at || state.from, settings())[0]?.stop.id || breakCfg().at;
+      if (state.phase === 'stop') finishStopSilently();
+      if (state.phase === 'break') { state.from = state.at; state.at = null; }
+      state.phase = 'walking'; state.target = targetCafe; state.purpose = 'cafe'; state.leftAt = now();
+      replan({ keepTarget: true }); tab = 'now'; return render();
+    }
     case 'leave-in': closeSheet(); return setDeadline(now() + (+el.dataset.min) * 60000);
     case 'leave-set': { const v = $('#lv').value; closeSheet(); if (v) setDeadline(timeFromInput(v)); return; }
+    case 'pause': closeSheet(); return pauseTour();
+    case 'open-resume': return openResumeSheet();
+    case 'resume-go': return resumeTour();
+    case 'tab-plan': tab = 'plan'; return render();
+    case 'toggle-visit': return toggleVisited(id);
+    case 'dest-open': return openDestinationSheet(el.dataset.back || null);
+    case 'dest-preset': {
+      const lbl = el.dataset.label || stop(id)?.name || 'Destination';
+      const back = destReturnTo; destReturnTo = null;
+      closeSheet();
+      setDestination(id === tour.exit && !tour.destinations?.length ? null : { mode: 'stop', id, label: lbl });
+      if (back === 'resume') openResumeSheet();
+      return;
+    }
+    case 'dest-map': {
+      closeSheet();
+      mapPick = 'dest'; tab = 'map'; render();
+      toast('Tap the map where you want to finish.');
+      return;
+    }
+    case 'dest-coords': {
+      const sheet = $('#sheet-body');
+      const raw = $('#dest-coords', sheet)?.value || '';
+      const pos = parseCoords(raw);
+      const errEl = $('#dest-err', sheet);
+      if (!pos) { if (errEl) errEl.textContent = 'Enter valid coordinates like 55.6794, 12.5877.'; return; }
+      const dist = P.haversine(pos, nodePos(tour.start));
+      if (dist > 50000) { if (errEl) errEl.textContent = `Those coordinates are ${Math.round(dist / 1000)} km from ${tour.name}. Check latitude and longitude order.`; return; }
+      const lbl = ($('#dest-label', sheet)?.value || '').trim() || `Destination (${pos[0].toFixed(4)}, ${pos[1].toFixed(4)})`;
+      const back = destReturnTo; destReturnTo = null;
+      closeSheet();
+      setDestination({ mode: 'custom', pos, label: lbl });
+      if (back === 'resume') openResumeSheet();
+      return;
+    }
   }
 }
 
@@ -1384,7 +1704,7 @@ document.addEventListener('input', (e) => {
 // ---------------------------------------------------------------- tick
 let lastReplan = 0;
 setInterval(() => {
-  if (!state || state.phase === 'setup') return;
+  if (!state || state.phase === 'setup' || state.phase === 'paused') return;
   renderStatus();
   if (tab === 'now' && state.phase === 'walking') renderNowLight();
   if (state.phase === 'walking' && Date.now() - lastReplan > 120000) {
@@ -1449,8 +1769,14 @@ function switchSite(id) {
 
 // ---------------------------------------------------------------- boot
 async function boot() {
-  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
-  const idx = siteIndex = await (await fetch('tours/index.json')).json();
+  if ('serviceWorker' in navigator) {
+    const hadCtrl = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (hadCtrl) location.reload();
+    });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => r.update()).catch(() => {});
+  }
+  const idx = siteIndex = await (await fetch('tours/index.json', { cache: 'no-cache' }).catch(() => fetch('tours/index.json'))).json();
   const params = new URLSearchParams(location.search);
   const lastSite = localStorage.getItem(LS + ':last');
   const id = params.get('tour') || lastSite || idx.tours[0].id;
@@ -1465,7 +1791,9 @@ async function boot() {
   state.prefs.weights = { ...P.defaultSettings(tour).weights, ...state.prefs.weights };
   if (state.depthMult == null) state.depthMult = 1;
   if (state.herePos) P.setHere(model, state.herePos);
-  if (state.phase !== 'setup') { replan({ keepTarget: true, quiet: true }); startGps(); requestWake(); }
+  syncExitNode();
+  if (state.phase !== 'setup' && state.phase !== 'paused') { replan({ keepTarget: true, quiet: true }); startGps(); requestWake(); }
+  else if (state.phase === 'paused') { replan({ keepTarget: true, quiet: true }); }
   render();
   // First time on a phone with more than one site: ask which one, instead of opening the first listed.
   if (!params.get('tour') && !lastSite && idx.tours.length > 1) openSites(true);

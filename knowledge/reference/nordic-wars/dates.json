@@ -1,0 +1,11 @@
+{
+  "note": "Reference pack: the Dano-Swedish wars from 1563 to 1720.",
+  "things": [
+    {"id":"northern-seven-years-war","name":"the Northern Seven Years' War","names":["northern seven years war","northern seven years' war"],"from":1563,"to":1570,"verb":"fought","who":"fought between Denmark-Norway under Frederick II and Sweden under Eric XIV and John III, ending in stalemate at the Peace of Stettin in 1570"},
+    {"id":"torstensson-war","name":"the Torstensson War","names":["torstensson war","torstenson war"],"from":1643,"to":1645,"verb":"fought","who":"a sudden Swedish invasion of Jutland and Scania under Lennart Torstensson, ending with Danish territorial losses at the Peace of Brömsebro in 1645"},
+    {"id":"march-across-belts-1658","name":"Charles X Gustav's march across the frozen Belts","names":["march across the belts","march across the ice","frozen sea 1658"],"from":1658,"to":1658,"verb":"happened","who":"when King Charles X Gustav of Sweden led his army over the frozen Little and Great Belts in January and February 1658 to reach Zealand and force Denmark to surrender"},
+    {"id":"treaty-of-roskilde","name":"the Treaty of Roskilde","names":["treaty of roskilde","peace of roskilde","roskilde 1658"],"from":1658,"to":1658,"verb":"signed","who":"signed on 26 February 1658, forcing Denmark to cede Scania, Halland, Blekinge, Bohuslän and Bornholm to Sweden"},
+    {"id":"siege-of-copenhagen-1659","name":"the Siege of Copenhagen and Storm of 1659","names":["siege of copenhagen","storm of copenhagen","assault on copenhagen"],"from":1658,"to":1660,"verb":"fought","who":"when Charles X Gustav broke the Peace of Roskilde and besieged Copenhagen; citizens and soldiers repelled the Swedish night assault on 11 February 1659, and the Peace of Copenhagen in 1660 returned Bornholm and Trondheim to Denmark"}
+  ],
+  "people": []
+}

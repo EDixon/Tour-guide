@@ -61,8 +61,9 @@ header#top { background: var(--brand); color: var(--brand-ink); padding: 10px 16
 .status.tight .pill:first-child { padding: 2px 8px; }
 .status { display: flex; gap: 12px; align-items: center; font-size: 0.85rem; flex-wrap: wrap; opacity: 0.95; }
 .status .pill { background: rgba(255,255,255,0.16); border-radius: 999px; padding: 2px 10px; }
-.status button.pram { border: 0; color: inherit; font: inherit; font-size: 0.8rem; padding: 2px 8px; margin-left: auto; cursor: pointer; white-space: nowrap; }
-.status button.pram.on { background: var(--accent); color: #fff; }
+.status button.pram, .status button.pause-btn { border: 0; color: inherit; font: inherit; font-size: 0.8rem; padding: 2px 8px; cursor: pointer; white-space: nowrap; }
+.status button.pram { margin-left: auto; }
+.status button.pram.on, .status button.pause-btn.on { background: var(--accent); color: #fff; }
 .energy { display: inline-flex; align-items: center; gap: 6px; }
 .energy .bar { width: 56px; height: 8px; border-radius: 4px; background: rgba(255,255,255,0.25); overflow: hidden; }
 .energy .bar i { display: block; height: 100%; background: #f2c14e; }
@@ -116,6 +117,7 @@ ul.bullets li .src { display: block; font-size: 0.75rem; color: var(--muted); ma
 .arrow-wrap { width: 92px; height: 92px; flex: none; border-radius: 50%; background: var(--bg); border: 1px solid var(--line); display: grid; place-items: center; }
 .arrow { width: 56px; height: 56px; transition: transform 0.25s ease-out; }
 .dist { font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
+.map-wrap svg text { paint-order: stroke; stroke: rgba(255, 255, 255, 0.9); stroke-width: 3px; stroke-linejoin: round; }
 ol.dirs { margin: 8px 0 0; padding-left: 20px; color: var(--muted); font-size: 0.95rem; }
 .scenic-tag { color: var(--good); font-weight: 600; }
 .banner { background: var(--good); color: #fff; border-radius: 12px; padding: 12px 14px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
@@ -156,7 +158,13 @@ details.tl-more { display: block; padding: 0; }
 .field { margin: 14px 0; }
 .field label { display: block; font-weight: 600; margin-bottom: 6px; }
 .field .hint { font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
-input[type=time], select { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); min-height: 48px; }
+input[type=time], input[type=text], select { font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); min-height: 48px; }
+.field input[type=text], .field select { width: 100%; }
+.dest-row { display: flex; gap: 8px; align-items: center; }
+.dest-row .dest-val { flex: 1; font-weight: 500; }
+.cafe-pick { border: 2px solid var(--brand); border-radius: 12px; padding: 12px; margin: 10px 0; background: var(--bg); }
+.cafe-list { list-style: none; margin: 8px 0; padding: 0; }
+.cafe-list li + li { margin-top: 8px; }
 input[type=range] { width: 100%; accent-color: var(--brand); min-height: 32px; }
 .slider-row { display: grid; grid-template-columns: 1fr 44px; gap: 8px; align-items: center; }
 .slider-row output { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }

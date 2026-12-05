@@ -1,7 +1,7 @@
 // Run with: node tests/planner.test.mjs
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID } from '../planner.js';
+import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes } from '../planner.js';
 
 const tour = JSON.parse(readFileSync(new URL('../tours/wrest-park.json', import.meta.url)));
 const model = buildModel(tour);
@@ -259,6 +259,65 @@ test('performance: worst-case plan under 1.5 s', () => {
   plan(model, mk(240, { E0: 0.6 }), S(), NOW);
   const ms = Date.now() - t;
   assert.ok(ms < 1500, `${ms} ms`);
+});
+
+// ---- City-tour extensions & Copenhagen (Winter) tests ----
+const cphTour = JSON.parse(readFileSync(new URL('../tours/copenhagen.json', import.meta.url), 'utf8'));
+const cphModel = buildModel(cphTour);
+const cphBase = defaultSettings(cphTour);
+const cphS = (o = {}) => ({ ...cphBase, ...o, weights: { ...cphBase.weights, ...(o.weights || {}) } });
+
+test('Copenhagen winter tour: every sight reachable step-free from Radisson Blu', () => {
+  const L = legs(cphModel, cphS({ avoidSteps: true }));
+  for (const s of cphTour.stops) {
+    if (s.id === cphTour.start) continue;
+    const leg = L(cphTour.start, s.id).fast;
+    assert.ok(Number.isFinite(leg.time) && leg.path.length > 1, `${s.id} not reachable step-free`);
+  }
+  const cafes = cafeStops(cphModel);
+  assert.ok(cafes.length >= 8, `expected >=8 child-friendly cafes, got ${cafes.length}`);
+});
+
+test('dynamic exit: preset station and custom coordinates route cleanly to chosen finish', () => {
+  const toNorreport = plan(cphModel, { from: 'radisson', exit: 'norreport', deadlineS: NOW + 150 * 60, E0: 1, visited: {}, skipped: {}, pinned: {} }, cphS(), NOW);
+  assert.equal(toNorreport.back.leg.path.at(-1), 'norreport');
+  assert.ok(toNorreport.feasible);
+  assert.ok(toNorreport.finish <= NOW + 150 * 60);
+
+  // Custom destination near Torvehallerne (55.6838, 12.5718)
+  const mCustom = buildModel(cphTour);
+  setExit(mCustom, [55.6838, 12.5718], 'Torvehallerne');
+  const toCustom = plan(mCustom, { from: 'nyhavn', exit: EXIT_ID, deadlineS: NOW + 90 * 60, E0: 1, visited: {}, skipped: {}, pinned: {} }, cphS(), NOW);
+  assert.equal(toCustom.back.leg.path.at(-1), EXIT_ID);
+  assert.ok(toCustom.feasible);
+  assert.ok(toCustom.finish <= NOW + 90 * 60);
+});
+
+test('multi-cafe selection: nearestCafes ranks closest refuge first and planner picks lowest-detour cafe', () => {
+  const nearMermaid = nearestCafes(cphModel, 'mermaid', cphS());
+  assert.ok(nearMermaid.length >= 8);
+  assert.ok(['osterport-cafe', 'format-cafe'].includes(nearMermaid[0].stop.id), `expected northern cafe near Mermaid, got ${nearMermaid[0].stop.id}`);
+  for (let i = 1; i < nearMermaid.length; i++) assert.ok(nearMermaid[i].time >= nearMermaid[i - 1].time);
+
+  const nearStr = nearestCafes(cphModel, 'rundetaarn', cphS());
+  assert.ok(['hovedbib-cafe', 'arket-cafe'].includes(nearStr[0].stop.id), `expected central cafe near Round Tower, got ${nearStr[0].stop.id}`);
+
+  const tired = plan(cphModel, { from: 'kastellet', exit: 'kongens-nytorv', deadlineS: NOW + 240 * 60, E0: 0.35, drainMult: 1.4, visited: {}, skipped: {}, pinned: {} }, cphS(), NOW);
+  const brk = tired.steps.find(s => s.type === 'break');
+  assert.ok(brk, 'expected a warm-up cafe break when starting tired');
+  assert.notEqual(brk.node, 'blox-cafe', 'planner should pick a closer cafe than the far-away default');
+});
+
+test('pauseEnergy freezes energy and resume keeps visited stops out of the route', () => {
+  const t0 = 1_700_000_000_000;
+  const snap = pauseEnergy({ E: 0.9, at: t0, drainMult: 1 }, t0 + 30 * 60_000, cphS());
+  assert.ok(snap.E < 0.9 && snap.E > 0.25);
+  assert.equal(snap.at, t0 + 30 * 60_000);
+
+  const visited = { nyhavn: { t: 100 }, amalienborg: { t: 200 }, christiansborg: { t: 300 } };
+  const resumed = plan(cphModel, { from: 'kongens-nytorv', exit: 'norreport', deadlineS: NOW + 120 * 60, E0: snap.E, visited, skipped: {}, pinned: {} }, cphS(), NOW);
+  assert.ok(resumed.feasible);
+  for (const id of Object.keys(visited)) assert.ok(!resumed.route.includes(id), `visited ${id} must stay excluded on resume`);
 });
 
 console.log(`\n${passed} passed`);

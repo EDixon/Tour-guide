@@ -1,0 +1,11 @@
+{
+  "note": "Reference pack: House of Oldenburg, Danish absolutism and Anglo-Danish royal marriages.",
+  "things": [
+    {"id":"oldenburg-dynasty","name":"the House of Oldenburg in Denmark","names":["house of oldenburg","oldenburg dynasty","oldenburgs"],"from":1448,"to":1863,"verb":"reigned","who":"the royal dynasty that ruled Denmark from Christian I in 1448 until the death of Frederick VII in 1863"},
+    {"id":"danish-absolutism","name":"Danish absolute monarchy (Enevælden)","names":["danish absolutism","enevaelden","enevælden","absolute monarchy in denmark"],"from":1660,"to":1849,"verb":"lasted","who":"established under Frederick III after the Siege of Copenhagen and ended by the Constitution of 5 June 1849"},
+    {"id":"royal-law-1665","name":"the Royal Law (Kongeloven)","names":["kongeloven","royal law","lex regia"],"from":1665,"to":1665,"verb":"signed","who":"signed by Frederick III on 14 November 1665 as the written constitution of Danish absolutism, published in 1709"},
+    {"id":"glucksburg-dynasty","name":"the House of Glücksburg in Denmark","names":["house of glucksburg","house of glücksburg","glucksburg dynasty","glücksburg"],"from":1863,"to":2026,"verb":"reigned","who":"the cadet branch of the Oldenburgs that succeeded to the Danish throne with Christian IX in 1863"},
+    {"id":"anglo-danish-marriages","name":"the Anglo-Danish royal marriages","names":["anglo-danish marriages","english royal links","british royal links","father-in-law of europe"],"from":1589,"to":1910,"verb":"linked","who":"dynastic marriages linking the Danish and British royal families, from Anne of Denmark (1589) to Queen Alexandra (married 1863, Queen 1901–1910)"}
+  ],
+  "people": []
+}
