@@ -7893,7 +7893,7 @@
     },
     {
      "id": 8,
-     "t": "Jacobsen proposed in 1877 that the castle become a national history museum; it was founded in 1878. The Carlsberg Foundation runs it, while the Danish state owns the building and gardens.",
+     "t": "Jacobsen proposed in 1877 that the castle become a national history museum; it was founded in 1878. It is an independent museum within the Carlsberg Foundation, while the Danish state owns the building and gardens.",
      "imp": 5,
      "tags": {
       "history": 0.6,
@@ -9119,7 +9119,7 @@
     },
     {
      "id": 5,
-     "t": "The museum lists Christian IV's silver altar in this room. Its maker is uncertain: one source names Matthäus Wallbaum of Augsburg, about 1600. It is not the big altarpiece by Mores in the chapel.",
+     "t": "The museum lists Christian IV's silver altar in this room. The British Museum's catalogue of Augsburg silver names the goldsmith Matthäus Wallbaum as its maker; its date is not known. It is not the big altarpiece by Mores in the chapel.",
      "imp": 2,
      "tags": {
       "art": 0.4
@@ -10958,7 +10958,7 @@
     },
     {
      "id": 7,
-     "t": "Visit Denmark says each monogram is for a ruler who played a part in the garden's history. I found no source explaining why Christian VI and Frederick V were chosen.",
+     "t": "The museum says the four monograms stand for the monarchs under whom the garden existed, from Frederick IV, who created it, to Margrethe II, in whose reign it was recreated.",
      "imp": 2,
      "tags": {
       "history": 0.3,
