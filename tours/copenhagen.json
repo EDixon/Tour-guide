@@ -7,12 +7,7 @@
  "significance": 0.85,
  "knowledge": {
   "site": "knowledge/copenhagen",
-  "reference": [
-   "rulers",
-   "oldenburgs",
-   "nordic-wars",
-   "northern-renaissance"
-  ]
+  "reference": ["rulers", "oldenburgs", "nordic-wars", "northern-renaissance", "denmark-history", "world-context"], "timeline": ["denmark-history", "world-context"]
  },
  "hours": {
   "open": "09:00",

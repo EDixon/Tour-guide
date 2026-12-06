@@ -17,7 +17,7 @@ const dry = flag === '--dry';
 if (!id) { console.error('Usage: node tools/merge-research.mjs <site-id> [--dry]'); process.exit(2); }
 const dir = root + `sites/${id}/research/`;
 if (!fs.existsSync(dir)) { console.error(`No ${dir}`); process.exit(2); }
-const files = fs.readdirSync(dir).filter(f => /-(notes\.md|dates\.json|stops\.json|events\.json|photos\.json)$/.test(f)).sort();
+const files = fs.readdirSync(dir).filter(f => /-(notes\.md|dates\.json|timeline\.json|stops\.json|events\.json|photos\.json)$/.test(f)).sort();
 const report = [];
 
 function mergeNotes(target, mdFiles) {
@@ -116,10 +116,25 @@ mergeDates(root + `knowledge/${id}/dates.json`, site.filter(f => f.endsWith('-da
 if (site.some(f => f.endsWith('-stops.json'))) mergeStops(site.filter(f => f.endsWith('-stops.json')));
 if (site.some(f => f.endsWith('-events.json'))) mergeEvents(site.filter(f => f.endsWith('-events.json')));
 if (site.some(f => f.endsWith('-photos.json'))) mergePhotos(site.filter(f => f.endsWith('-photos.json')));
-const packs = [...new Set(refs.map(f => f.match(/^ref-(.+)-(notes\.md|dates\.json)$/)?.[1]).filter(Boolean))];
+const packs = [...new Set(refs.map(f => f.match(/^ref-(.+)-(notes\.md|dates\.json|timeline\.json)$/)?.[1]).filter(Boolean))];
 for (const p of packs) {
   mergeNotes(root + `knowledge/reference/${p}/notes.md`, refs.filter(f => f === `ref-${p}-notes.md`));
   mergeDates(root + `knowledge/reference/${p}/dates.json`, refs.filter(f => f === `ref-${p}-dates.json`));
+  // Timeline events: merged by year and label, sources combined.
+  for (const f of refs.filter(f => f === `ref-${p}-timeline.json`)) {
+    const tf = root + `knowledge/reference/${p}/timeline.json`;
+    const add = JSON.parse(fs.readFileSync(dir + f, 'utf8'));
+    const cur = fs.existsSync(tf) ? JSON.parse(fs.readFileSync(tf, 'utf8')) : { note: add.note, region: add.region, sources: {}, events: [] };
+    Object.assign(cur.sources, add.sources || {});
+    const key = (e) => `${e.year}|${e.label}`;
+    const have = new Map(cur.events.map(e => [key(e), e]));
+    let n = 0;
+    for (const e of add.events || []) { if (have.has(key(e))) Object.assign(have.get(key(e)), e); else { cur.events.push(e); n++; } }
+    cur.events.sort((a, b) => a.year - b.year);
+    const out = `{\n "note": ${JSON.stringify(cur.note || '')},\n "region": ${JSON.stringify(cur.region || '')},\n "sources": {\n${Object.entries(cur.sources).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}\n },\n "events": [\n${cur.events.map(e => '  ' + JSON.stringify(e)).join(',\n')}\n ]\n}\n`;
+    write(tf, out);
+    report.push(`timeline ${p}: ${n} new events, ${cur.events.length} in all`);
+  }
 }
 if (!dry) { fs.mkdirSync(dir + 'merged', { recursive: true }); for (const f of files) fs.renameSync(dir + f, dir + 'merged/' + f); }
 console.log(report.join('\n') || 'Nothing to merge.');

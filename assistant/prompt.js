@@ -15,6 +15,8 @@ export const RULES = rules('this site');
 
 // Questions about dates, order, ages or rulers get the full date facts; others get only who-made-it and life spans.
 const OWNERSHIP_QUESTION = /\b(own|owned|owner|owners|ownership|family|families|inherit|inherited|heir|heirs|sold|bought|sale|lived here|lived in)\b/i;
+// "What was happening in the world (or in Denmark) when it was built?": add the wider events of those years.
+const CONTEXT_QUESTION = /\b(happening|happened|going on|meanwhile|at the time|at that time|in the world|in europe|elsewhere|in the country|context|wider|national)\b/i;
 const DATE_QUESTION = /\b(when|what year|which year|years?|before|after|during|how long|how old|age|aged|century|centuries|ago|older|oldest|newer|first|last|reign|reigned|king|queen|monarch|throne|dates?|period|same time)\b/i;
 
 // Write dates out in full for the model: "1834–39" -> "1834–1839", "c.1835" -> "about 1835".
@@ -89,7 +91,11 @@ export function buildPrompt({ question, sections, dates, nowYear = new Date().ge
   const qBoost = new Map([...boost].filter(([id]) => !(hereM && hereM.things.includes(id)) || m.things.includes(id) || m.named.includes(id)));
   const hereIsBest = namesSomething && hereNote && rank(sections, query, { boost: qBoost })[0]?.title === hereNote.title;
   const order = namesSomething && ranked.length && !hereIsBest ? [ranked[0], hereNote, ...ranked.slice(1)] : [hereNote, ...ranked];
-  const picked = order.filter(Boolean).slice(0, topK);
+  // Two sections on the same subject (a site's note and a reference pack's, e.g. 'Lancelot "Capability" Brown' and
+  // 'Lancelot "Capability" Brown (1716–1783)') would crowd out something else: keep the first of them.
+  const norm = (t) => String(t || '').replace(/\([^)]*\)/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim().toLowerCase();
+  const seen = new Set();
+  const picked = order.filter(Boolean).filter(x => { const k = norm(x.title); if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, topK);
   // Facts: what the question is about, plus the things where we are (so "was this built before the house?" works).
   const uniq = (a) => [...new Set(a)];
   const facts = calculatedFacts(dates, {
@@ -102,6 +108,26 @@ export function buildPrompt({ question, sections, dates, nowYear = new Date().ge
     ownership: OWNERSHIP_QUESTION.test(question),
     nowYear,
   });
+  // Wider events: the years come from a year in the question, else what it is about (or where we are).
+  if (CONTEXT_QUESTION.test(question) && dates.context?.length) {
+    const yq = question.match(/\b(1[0-9]{3}|20[0-2][0-9]|[1-9][0-9]{2})\b/);
+    let from = null, to = null;
+    if (yq) { from = to = +yq[1]; }
+    else {
+      const th = [...m.things, ...(hereM ? hereM.things : [])].map(id => dates.things.find(t => t.id === id)).find(t => t && t.from != null);
+      if (th) { from = th.from; to = th.to ?? th.from; }
+    }
+    if (from != null) {
+      const span = Math.max(15, Math.round((to - from) / 4));
+      const near = dates.context.filter(e => (e.to ?? e.year) >= from - span && e.year <= to + span)
+        .sort((a, b) => Math.abs(a.year - (from + to) / 2) - Math.abs(b.year - (from + to) / 2)).slice(0, 8)
+        .sort((a, b) => a.year - b.year);
+      const Yr = (y) => (y < 0 ? `${-y} BC` : String(y));
+      // The question is about the wider picture: keep the main fact about the thing itself, then the events.
+      if (near.length) facts.splice(yq ? 0 : 1);
+      for (const e of near) facts.push(`Meanwhile (${e.region === 'World' ? 'in the world' : 'in ' + e.region}), ${e.to && e.to !== e.year ? `${Yr(e.year)}–${Yr(e.to)}` : Yr(e.year)}: ${e.label}.`);
+    }
+  }
   const nameOf = (id) => (dates.things.find(t => t.id === id) || dates.people.find(p => p.id === id))?.name;
   const where = here ? `WHERE WE ARE: ${here.name}\n\n` : '';
   const nearest = here && here.nearest?.length && PRACTICAL_QUESTION.test(question) ? `NEAREST:\n${here.nearest.map(n => '- ' + n).join('\n')}\n\n` : '';

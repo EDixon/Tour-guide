@@ -228,3 +228,9 @@ a { color: var(--brand); }
 
 .pram-note { border-left-color: #2f5d9e; }
 .pram-row span.small { color: #2f5d9e; font-weight: 600; }
+
+.tl-context { margin-top: 10px; border-top: 1px dashed var(--line, #ccc); padding-top: 6px; }
+.tl-context > summary { cursor: pointer; font-size: 0.9em; color: var(--muted, #667); padding: 4px 0; list-style: none; }
+.tl-context > summary::-webkit-details-marker { display: none; }
+.tl-context[open] > summary .tl-chev, .tl-more[open] > summary .tl-chev { display: inline-block; transform: rotate(90deg); }
+.tl-ev.ctx { opacity: 0.92; font-size: 0.95em; }

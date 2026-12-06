@@ -7160,12 +7160,7 @@
  },
  "knowledge": {
   "site": "knowledge/karnak",
-  "reference": [
-   "rulers",
-   "egyptian-temples",
-   "egyptian-gods",
-   "ancient-building"
-  ]
+  "reference": ["rulers", "egyptian-temples", "egyptian-gods", "ancient-building", "egypt-history", "world-context"], "timeline": ["egypt-history", "world-context"]
  },
  "sources": {
   "1": [

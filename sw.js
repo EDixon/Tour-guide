@@ -1,5 +1,5 @@
 // Offline cache: everything the app needs is cached on first visit; afterwards it runs with no signal.
-const VERSION = 'tg-v28';
+const VERSION = 'tg-v29';
 const FILES = [
   './', 'index.html', 'style.css', 'app.js', 'planner.js', 'directions.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/maskable-512.png', 'tours/index.json', 'tours/wrest-park.json', 'tours/wrest-park.map.json', 'tours/wrest-park.photos.json',
@@ -15,6 +15,7 @@ const FILES = [
   'knowledge/reference/northern-renaissance/dates.json', 'knowledge/reference/early-astronomy/notes.md',
   'knowledge/reference/early-astronomy/dates.json', 'knowledge/reference/egyptian-temples/notes.md',
   'knowledge/reference/egyptian-temples/dates.json', 'knowledge/reference/egyptian-gods/notes.md', 'knowledge/reference/egyptian-gods/dates.json',
+  'knowledge/reference/denmark-history/notes.md', 'knowledge/reference/denmark-history/dates.json', 'knowledge/reference/denmark-history/timeline.json', 'knowledge/reference/world-context/notes.md', 'knowledge/reference/world-context/dates.json', 'knowledge/reference/world-context/timeline.json', 'knowledge/reference/britain-history/notes.md', 'knowledge/reference/britain-history/dates.json', 'knowledge/reference/britain-history/timeline.json', 'knowledge/reference/egypt-history/notes.md', 'knowledge/reference/egypt-history/dates.json', 'knowledge/reference/egypt-history/timeline.json',
   'knowledge/reference/ancient-building/notes.md', 'knowledge/reference/ancient-building/dates.json',
 ];
 // Photos: fetched best-effort after the essentials, so one slow or missing image can never stop the app installing.

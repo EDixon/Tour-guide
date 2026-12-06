@@ -12111,15 +12111,7 @@
  },
  "knowledge": {
   "site": "knowledge/frederiksborg",
-  "reference": [
-   "rulers",
-   "habsburgs",
-   "garden-styles",
-   "oldenburgs",
-   "nordic-wars",
-   "northern-renaissance",
-   "early-astronomy"
-  ]
+  "reference": ["rulers", "habsburgs", "garden-styles", "oldenburgs", "nordic-wars", "northern-renaissance", "early-astronomy", "denmark-history", "world-context"], "timeline": ["denmark-history", "world-context"]
  },
  "photos": "tours/frederiksborg.photos.json"
 }

@@ -3,7 +3,8 @@ import fs from 'node:fs';
 import { rank, parseSections } from '../assistant/retrieve.js';
 import { mentions } from '../assistant/maths.js';
 import { buildPrompt, plainDates, createSession, hereContext } from '../assistant/prompt.js';
-import { secs, dates, tour } from './load.mjs';
+import { secs, dates, tour, readText } from './load.mjs';
+import { loadKnowledge } from '../assistant/knowledge.js';
 let n = 0; const ok = (name, f) => { f(); n++; console.log('ok  ', name); };
 ok('sections parsed with sources', () => { assert.ok(secs.length >= 14); assert.ok(secs.every(s => s.text && !/^Sources:/m.test(s.text))); });
 ok('river question finds the canals', () => assert.match(rank(secs, 'Who made the river?')[0].title, /boundary canals/));
@@ -91,5 +92,25 @@ ok('the prompt names the site being visited, and practical questions get the nea
   assert.match(p.text, /NEAREST:[\s\S]*toilets: Toilets east of the Sacred Lake/);
   const q = buildPrompt({ question: 'Who built this?', sections: secs, dates, nowYear: 2026, here: hereContext({ tour: k, dates, sections: secs, stopId: 'lake' }) });
   assert.doesNotMatch(q.text, /NEAREST:/);
+});
+
+// Wider history (reference packs and their timelines), at Frederiksborg.
+const ftour = JSON.parse(fs.readFileSync(new URL('../tours/frederiksborg.json', import.meta.url)));
+const fk = await loadKnowledge(ftour, readText);
+ok('a national question is answered from the national pack', () => {
+  const r = createSession({ sections: fk.sections, dates: fk.dates, tour: ftour, nowYear: 2026 }).prompt('When did Denmark first have a parliament?', {});
+  assert.match(r.picked[0], /parliament/i);
+});
+ok('"what was happening in the world" brings in the wider events of those years', () => {
+  const r = createSession({ sections: fk.sections, dates: fk.dates, tour: ftour, nowYear: 2026 }).prompt('What was happening in the world when this was built?', { stopId: 'chapel' });
+  const ev = r.facts.filter(f => f.startsWith('Meanwhile'));
+  assert.ok(ev.length >= 2, r.facts.join('\n'));
+  assert.ok(r.facts.length <= 10);
+});
+ok('two sections on the same subject are not both picked', () => {
+  const s = createSession({ sections: secs, dates, tour, nowYear: 2026 });
+  const r = s.prompt('Who is Capability Brown?', { stopId: 'cbcol' });
+  const norm = (t) => t.replace(/\([^)]*\)/g, '').trim();
+  assert.equal(new Set(r.picked.map(norm)).size, r.picked.length);
 });
 console.log(`\n${n} passed`);

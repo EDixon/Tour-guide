@@ -8143,12 +8143,7 @@
  "introStop": "intro",
  "knowledge": {
   "site": "knowledge/wrest-park",
-  "reference": [
-   "rulers",
-   "habsburgs",
-   "garden-styles",
-   "farm-machinery"
-  ]
+  "reference": ["rulers", "habsburgs", "garden-styles", "farm-machinery", "britain-history", "world-context"], "timeline": ["britain-history", "world-context"]
  },
  "photos": "tours/wrest-park.photos.json"
 }

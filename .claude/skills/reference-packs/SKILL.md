@@ -16,6 +16,8 @@ From `research-plan.md` and the merged notes, list the background that questions
 - wars and events that shaped the site
 - for Egypt: chronology with competing date schemes, gods, scripts, later periods
 
+- every site: its country's national history (`denmark-history`, `britain-history`, `egypt-history`, or a new one) and `world-context`, each with a `timeline.json`, listed in both `knowledge.reference` and `knowledge.timeline`, so the Timeline tab and the assistant can put the site in context
+
 ## 2. Reuse first
 - Look in `knowledge/reference/`. A pack is a folder with `notes.md` and/or `dates.json`.
 - Add the packs that fit to `tours/<id>.json` → `knowledge.reference`.

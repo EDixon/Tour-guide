@@ -74,3 +74,25 @@ One object per line, so diffs stay readable.
 ## Checks
 
 `npm test` runs the date maths and retrieval tests. `node tools/ask.mjs --tour <id> --at <stop> "question"` prints the exact prompt the app would send, so a section's usefulness can be checked by asking a real question.
+
+## timeline.json: wider events for the timeline (reference packs)
+
+A pack can also hold `timeline.json`: national and world events that put a site's own history in context ("meanwhile in Denmark…"). The Timeline tab shows them, folded under each era, for every pack a tour lists in `knowledge.timeline` (e.g. `"timeline": ["denmark-history", "world-context"]`, alongside `reference`). The same events should also be covered by the pack's notes and dates, so the assistant can answer questions about them.
+
+```json
+{
+  "note": "What the pack covers and how events were chosen.",
+  "region": "Denmark",
+  "sources": { "ft-history": ["Folketinget, The history of the Danish Parliament", "https://..."] },
+  "events": [
+    {"year": 1849, "label": "Denmark's first constitution creates an elected parliament, the Rigsdag", "more": "Two to four sentences: what happened, why it mattered, and any disagreement between sources.", "src": ["ft-history"], "things": ["june-constitution"]}
+  ]
+}
+```
+
+- `year` is a whole year (negative for BC). Use `to` for an event that spans years (`"year": 1939, "to": 1945`).
+- `label` is a short line, under 90 characters, in full sentence case with full years.
+- `more` explains it in plain British English for a curious family. Say where sources disagree.
+- `src` are keys in `sources`. Every event needs at least one source.
+- `things` (optional) links to ids in the pack's `dates.json`.
+- Choose events of national or world importance: changes of government and constitution, wars, plagues, religious change, great inventions and discoveries. 30 to 60 events per pack.

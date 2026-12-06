@@ -1073,6 +1073,20 @@ function renderNowLight() {
 // it opens it full size with the credit. All of a tour's photos are fetched once when online, so
 // the service worker has them for offline use.
 let photoCredits = {};
+// Wider history for the timeline: knowledge/reference/<pack>/timeline.json for each pack the tour lists.
+let contextEvents = [];
+const REGION_FLAG = { Denmark: '🇩🇰', Britain: '🇬🇧', England: '🇬🇧', Egypt: '🇪🇬', World: '🌍' };
+function loadContext() {
+  contextEvents = [];
+  const packs = tour.knowledge?.timeline || [], forTour = tour.id;
+  Promise.all(packs.map(p => fetch(`knowledge/reference/${p}/timeline.json`).then(r => (r.ok ? r.json() : null)).catch(() => null)))
+    .then(list => {
+      if (tour.id !== forTour) return;
+      contextEvents = list.filter(Boolean).flatMap(t => (t.events || []).map(e => ({ ...e, region: e.region || t.region || 'World', sources: t.sources || {} })))
+        .sort((a, b) => a.year - b.year);
+      if (tab === 'time') render();
+    });
+}
 function loadPhotos() {
   if (!tour.photos) return;
   fetch(tour.photos).then(r => (r.ok ? r.json() : {})).then(c => {
@@ -1247,6 +1261,14 @@ function renderTimeline() {
     return `<details class="${cls} tl-more"><summary><span class="y">${x.year}</span><span>${esc(x.label)} <span class="tl-chev">▸</span></span></summary>
       <div class="tl-body"><p>${esc(x.more)}</p>${srcs ? `<div class="small muted">Source: ${srcs}</div>` : ''}${btns ? `<div class="btn-row">${btns}</div>` : ''}</div></details>`;
   };
+  const yr = (y, to) => { const f = (v) => (v < 0 ? `${-v} BC` : String(v)); return to && to !== y ? `${f(y)}–${f(to)}` : f(y); };
+  const ctxHtmlOne = (x) => {
+    const srcs = (x.src || []).map(k => x.sources[k]).filter(Boolean)
+      .map(([t, u]) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>` : esc(t)).join(' · ');
+    const ask = llm.available() ? `<div class="btn-row"><button class="btn ghost" data-do="ask" data-q="${esc(`Tell me more about this: ${x.label} (${yr(x.year, x.to)}).`)}">💬 Ask more</button></div>` : '';
+    return `<details class="tl-ev tl-more ctx"><summary><span class="y">${yr(x.year, x.to)}</span><span>${REGION_FLAG[x.region] || '🌍'} ${esc(x.label)} <span class="tl-chev">▸</span></span></summary>
+      <div class="tl-body">${x.more ? `<p>${esc(x.more)}</p>` : ''}${srcs ? `<div class="small muted">Source: ${srcs}</div>` : ''}${ask}</div></details>`;
+  };
   const html = tour.eras.map(e => {
     const evs = tour.events.filter(x => x.year >= e.from && x.year <= e.to);
     const stops = tour.stops.filter(s => s.era === e.id && s.kind === 'sight');
@@ -1254,13 +1276,16 @@ function renderTimeline() {
       ...evs.map(evHtml),
       ...stops.map(s => `<div class="tl-ev stop ${s.id === here ? 'here' : ''}" data-sheet="${s.id}"><span class="y">${s.date || ''}</span><span>📍 ${esc(s.name)} ${status(s.id)}</span></div>`),
     ];
+    const ctx = state.prefs.context === false ? [] : contextEvents.filter(x => x.year >= e.from && x.year <= e.to);
+    const regions = [...new Set(ctx.map(x => x.region))];
+    const ctxHtml = ctx.length ? `<details class="tl-context"><summary>${regions.map(r => REGION_FLAG[r] || '🌍').join('')} Meanwhile${regions.length ? ' in ' + esc(regions.map(r => r === 'World' ? 'the world' : r).join(' and ')) : ''}: ${ctx.length} event${ctx.length === 1 ? '' : 's'} <span class="tl-chev">▸</span></summary>${ctx.map(ctxHtmlOne).join('')}</details>` : '';
     return `<section class="tl-era ${e.id === hereEra ? 'here' : ''}" style="border-color:${e.colour}">
       <h2>${esc(e.name)}</h2><div class="years">${e.from}–${e.to === 2026 ? 'today' : e.to}</div>
-      <p>${esc(e.summary)}</p>${items.join('')}</section>`;
+      <p>${esc(e.summary)}</p>${items.join('')}${ctxHtml}</section>`;
   }).join('');
   const intro = tour.introStop && stop(tour.introStop);
   const brief = intro ? `<div class="card"><details><summary><b>${esc(intro.name)}</b> <span class="small muted">(${intro.bullets.length} points)</span></summary><ul class="bullets" style="margin-top:8px">${intro.bullets.map(b => bulletHtml(intro, b.id)).join('')}</ul></details></div>` : '';
-  return `${brief}<p class="small muted">How the place developed. 📍 = stops; tap one for details. Tap a line marked ▸ for more about it.</p>${html}`;
+  return `${brief}<p class="small muted">How the place developed. 📍 = stops; tap one for details. Tap a line marked ▸ for more about it.${contextEvents.length ? ' Each period also lists what was happening in the country and the world at the time.' : ''}</p>${html}`;
 }
 
 // ---------------------------------------------------------------- Map tab
@@ -2207,6 +2232,7 @@ async function boot() {
   model = P.buildModel(tour);
   loadOsm();
   loadPhotos();
+  loadContext();
   localStorage.setItem(LS + ':last', tour.id);
   if (tour.knowledge) setTimeout(() => knowledgeFiles(tour).forEach(f => fetch(f).catch(() => {})), 3000);
   state = load(tour.id) || freshState(tour);
