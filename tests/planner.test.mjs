@@ -320,4 +320,63 @@ test('pauseEnergy freezes energy and resume keeps visited stops out of the route
   for (const id of Object.keys(visited)) assert.ok(!resumed.route.includes(id), `visited ${id} must stay excluded on resume`);
 });
 
+
+// ---- Public transport (ride links) ----
+const rideTour = {
+  stops: [
+    { id: 'a', name: 'A', pos: [55.6700, 12.5700] },
+    { id: 'b', name: 'B', pos: [55.6700, 12.6100] },       // about 2.5 km east of A
+    { id: 'c', name: 'C', pos: [55.6710, 12.5715] },       // a short walk from A
+  ],
+  waypoints: [
+    { id: 's1', name: 'Station One', pos: [55.6702, 12.5705] },
+    { id: 's2', name: 'Station Two', pos: [55.6700, 12.6095] },
+  ],
+  paths: [
+    ['a', 'c', 0.3, 'Short street'],
+    ['a', 'b', 0.3, 'Long road'],
+    ['a', 's1', 0.3, 'To the station'],
+    ['s2', 'b', 0.3, 'From the station'],
+    ['s1', 's2', 0, 'Metro M9 from Station One to Station Two', null, { ride: { seconds: 420, mode: 'metro', line: 'M9' } }],
+  ],
+};
+const rideModel = buildModel(rideTour);
+const rideBase = { speed: 0.85, avoidSteps: false, transit: true };
+
+test('ride link: a long walk is replaced by walk, ride, walk when that is faster', () => {
+  const L = legs(rideModel, rideBase)('a', 'b').fast;
+  assert.deepEqual(L.path, ['a', 's1', 's2', 'b']);
+  assert.ok(L.time < 1100, `${L.time}`);
+});
+
+test('ride link: turning transit off gives the walking route', () => {
+  const L = legs(rideModel, { ...rideBase, transit: false })('a', 'b').fast;
+  assert.deepEqual(L.path, ['a', 'b']);
+  assert.ok(L.time > 2000, `${L.time}`);
+});
+
+test('ride link: a short hop never uses the ride', () => {
+  const L = legs(rideModel, rideBase)('a', 'c').fast;
+  assert.deepEqual(L.path, ['a', 'c']);
+});
+
+test('ride link: the ride time does not change with walking pace', () => {
+  const slow = legs(rideModel, { ...rideBase, speed: 0.5 })('s1', 's2').fast.time;
+  const fast = legs(rideModel, { ...rideBase, speed: 1.4 })('s1', 's2').fast.time;
+  assert.equal(slow, 420);
+  assert.equal(fast, 420);
+});
+
+test('ride link: a ride without a time is rejected', () => {
+  assert.throws(() => buildModel({ ...rideTour, paths: [['s1', 's2', 0, 'Bad', null, { ride: { mode: 'metro' } }]] }), /needs a time/);
+});
+
+test('ride link: nearest cafes are walking only', () => {
+  const cafeTour = { ...rideTour, stops: [...rideTour.stops.slice(0, 2), { ...rideTour.stops[2], facilities: ['cafe'] }, { id: 'far', name: 'Far cafe', pos: [55.6700, 12.6105], facilities: ['cafe'] }] };
+  const near = nearestCafes(buildModel(cafeTour), 'a', rideBase);
+  assert.equal(near[0].stop.id, 'c');
+  const far = near.find(c => c.stop.id === 'far');
+  assert.ok(far.time > 2000, 'a cafe 2.5 km away must be costed as a walk');
+});
+
 console.log(`\n${passed} passed`);

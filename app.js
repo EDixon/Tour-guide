@@ -36,7 +36,7 @@ function load(id) { try { return JSON.parse(localStorage.getItem(LS + ':' + id))
 function settings() {
   const d = P.defaultSettings(tour);
   const p = state.prefs;
-  return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps };
+  return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps, transit: p.transit !== false };
 }
 const energyNow = () => (state.phase === 'paused' && state.paused ? state.paused.energy : P.energyAt(state.energy, now(), settings()));
 function setEnergy(E, drainMult = state.energy.drainMult) { state.energy = { E: clamp(E, P.ENERGY_MIN, 1), at: now(), drainMult: clamp(drainMult, 0.5, 3) }; }
@@ -689,19 +689,29 @@ function upNext(skipFirst = true) {
     : `<span class="chip outline">${esc(stop(s.id).name)}</span>`).join('')}</div>`;
 }
 
+// "walk", or "with a metro ride" when the planned way includes a ride link.
+function legWord(leg) {
+  const rides = [];
+  for (let i = 1; i < (leg?.path?.length || 0); i++) { const e = model.adj.get(leg.path[i - 1])?.find(x => x.to === leg.path[i])?.e; if (e?.ride) rides.push(e.ride.mode); }
+  if (!rides.length) return 'walk';
+  const kinds = [...new Set(rides)];
+  return `with ${kinds.length > 1 ? 'a ride' : kinds[0] === 'metro' ? 'a metro ride' : kinds[0] === 'bus' ? 'a bus ride' : kinds[0] === 'ferry' ? 'a ferry ride' : 'a ride'}`;
+}
+const RIDE_ICON = { metro: '🚇', bus: '🚌', ferry: '⛴️', train: '🚆' };
 function legDirections(leg) {
   if (!leg?.path || leg.path.length < 2) return '';
   const parts = [];
   for (let i = 1; i < leg.path.length; i++) {
     const a = leg.path[i - 1], b = leg.path[i];
     const e = model.adj.get(a).find(x => x.to === b)?.e;
-    if (e && e.len < 5) continue; // zero-length hops (e.g. introduction → visitor centre)
+    if (e && !e.ride && e.len < 5) continue; // zero-length hops (e.g. introduction → visitor centre)
     const name = e?.name || `To ${model.nodes.get(b).name}`;
-    const secs = e ? (e.len * 1.15) / settings().speed : 0;
+    const secs = e?.ride ? e.ride.seconds : e ? (e.len * 1.15) / settings().speed : 0;
+    if (e?.ride) { parts.push({ name, secs, scenic: 0, ride: e.ride }); continue; }
     const last = parts[parts.length - 1];
     if (last && last.name === name) last.secs += secs; else parts.push({ name, secs, scenic: e?.scenic ?? 0 });
   }
-  return `<ol class="dirs">${parts.filter(p => p.name).map(p => `<li>${esc(p.name)}${p.scenic >= 0.8 ? ' 🌿' : ''} <span class="small">(${Math.max(1, Math.round(p.secs / 60))} min)</span></li>`).join('')}</ol>`;
+  return `<ol class="dirs">${parts.filter(p => p.name).map(p => `<li>${p.ride ? RIDE_ICON[p.ride.mode] || '🚆' : ''} ${esc(p.name)}${p.scenic >= 0.8 ? ' 🌿' : ''} <span class="small">(${Math.max(1, Math.round(p.secs / 60))} min)</span></li>`).join('')}</ol>`;
 }
 
 function navInfo() {
@@ -898,9 +908,9 @@ function renderPlan() {
       return;
     }
     const st = stop(s.id);
-    rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">${esc(st.name)}</span><div class="meta">${chip(st.era, stopDate(st))} ${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min walk${s.leg.scenic ? ' 🌿' : ''}${state.pinned[s.id] ?? st.mustSee ? ' · ★' : ''}</div></span><button data-sheet="${s.id}">⋯</button></li>`);
+    rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">${esc(st.name)}</span><div class="meta">${chip(st.era, stopDate(st))} ${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min ${legWord(s.leg)}${s.leg.scenic ? ' 🌿' : ''}${state.pinned[s.id] ?? st.mustSee ? ' · ★' : ''}</div></span><button data-sheet="${s.id}">⋯</button></li>`);
   });
-  if (plan.back?.leg) rows.push(`<li><span class="t">${fmtClock(plan.finish * 1000)}</span><span><span class="n">${esc(exitPlanLabel())}</span><div class="meta">${Math.max(1, Math.round(plan.back.leg.time / 60))} min walk${plan.back.leg.scenic ? ' 🌿' : ''}</div></span><button data-do="dest-open">🏁</button></li>`);
+  if (plan.back?.leg) rows.push(`<li><span class="t">${fmtClock(plan.finish * 1000)}</span><span><span class="n">${esc(exitPlanLabel())}</span><div class="meta">${Math.max(1, Math.round(plan.back.leg.time / 60))} min ${legWord(plan.back.leg)}${plan.back.leg.scenic ? ' 🌿' : ''}</div></span><button data-do="dest-open">🏁</button></li>`);
   const dropped = plan.dropped.map(d => `<li class="dropped"><span class="t">–</span><span><span class="n">${esc(stop(d.id).name)}</span><div class="meta">${esc(d.reason)}</div></span><button data-sheet="${d.id}">⋯</button></li>`);
   const skipped = Object.keys(state.skipped).map(id => `<li class="dropped"><span class="t">–</span><span><span class="n">${esc(stop(id).name)}</span><div class="meta">Skipped by you</div></span><button data-sheet="${id}">⋯</button></li>`);
   const slack = plan.slack;
@@ -1430,6 +1440,7 @@ function openSettings() {
     <div id="as-block">${assistantSettingsHtml()}</div>
     <h3>Tools</h3>
     <div class="field switch"><label for="s-steps">Avoid steps (pushchair). Also the 👶 button at the top.</label><input type="checkbox" id="s-steps" ${p.avoidSteps ? 'checked' : ''}></div>
+    ${model.edges.some(e => e.ride) ? `<div class="field switch"><label for="s-transit">Use public transport (metro, bus) when it beats walking</label><input type="checkbox" id="s-transit" ${p.transit !== false ? 'checked' : ''}></div>` : ''}
     <div class="field switch"><label for="s-gps">Use GPS (turn off for testing at home)</label><input type="checkbox" id="s-gps" ${p.useGps !== false ? 'checked' : ''}></div>
     <div class="field switch"><label for="s-track">Record GPS track (to correct paths later)</label><input type="checkbox" id="s-track" ${p.recordTrack ? 'checked' : ''}></div>
     <div class="btn-row"><button class="btn ghost" data-do="gpx">Export track (${state.track.length} pts)</button><button class="btn ghost" data-do="review">Review content</button></div>
@@ -1446,6 +1457,7 @@ function applySettings() {
   p.recordTrack = $('#s-track', sheet).checked;
   p.useGps = $('#s-gps', sheet).checked;
   p.avoidSteps = $('#s-steps', sheet).checked;
+  { const tr = $('#s-transit', sheet); if (tr) p.transit = tr.checked; }
   const segv = (n) => sheet.querySelector(`[data-seg="${n}"] .on`)?.dataset.v;
   p.speed = +(segv('speed') ?? p.speed); p.talkFactor = +(segv('talk') ?? p.talkFactor); p.volatility = segv('vol') ?? p.volatility;
   p.detail = segv('detail') ?? p.detail;

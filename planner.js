@@ -32,6 +32,7 @@ export function defaultSettings(tour) {
     leaveRate: 0.25,       // value per minute of "doing something else" (scaled down for gripping sites)
     allowBreaks: true,
     avoidSteps: false,     // pushchair mode: no stepped paths, no stops that need steps
+    transit: true,         // may use the tour's public transport links (metro, bus, ferry) when they beat walking
     detail: 'light',       // facts per stop: light | normal | full
   };
 }
@@ -167,7 +168,11 @@ export function buildModel(tour) {
   for (const p of tour.paths || []) {
     const [a, b, scenic = 0.3, name = '', door = null, opts = null] = p;
     if (!nodes.has(a) || !nodes.has(b)) throw new Error(`path refers to unknown node ${a}-${b}`);
-    const e = { a, b, scenic, name, door, steps: !!opts?.steps, len: haversine(nodes.get(a).pos, nodes.get(b).pos) };
+    // A ride link (opts.ride = { seconds, mode, line }) takes a fixed time, door to door from platform or stop to platform or stop,
+    // including the average wait. It is not scaled by walking pace.
+    const ride = opts?.ride ? { seconds: opts.ride.seconds, mode: opts.ride.mode || 'ride', line: opts.ride.line || '' } : null;
+    if (ride && !(ride.seconds > 0)) throw new Error(`ride ${a}-${b} needs a time in seconds`);
+    const e = { a, b, scenic, name, door, steps: !!opts?.steps, ride, len: haversine(nodes.get(a).pos, nodes.get(b).pos) };
     edges.push(e);
     adj.get(a).push({ to: b, e });
     adj.get(b).push({ to: a, e });
@@ -177,6 +182,7 @@ export function buildModel(tour) {
 
 function edgeSeconds(model, from, to, e, settings) {
   if (settings.avoidSteps && e.steps) return Infinity; // Dijkstra never relaxes an infinite edge
+  if (e.ride) return settings.transit === false ? Infinity : e.ride.seconds;
   const walk = model.tour.walk || {};
   const A = model.nodes.get(from), B = model.nodes.get(to);
   const inA = !!A.building, inB = !!B.building;
@@ -218,7 +224,7 @@ function pathTo(prev, src, dst) {
 }
 
 export function legs(model, settings) {
-  const key = `${settings.speed}|${settings.avoidSteps ? 'nostep' : ''}`;
+  const key = `${settings.speed}|${settings.avoidSteps ? 'nostep' : ''}|${settings.transit === false ? 'walkonly' : ''}`;
   if (model.legKey !== key) { model.legCache = new Map(); model.legKey = key; }
   return function leg(a, b) {
     const k = a + '>' + b;
@@ -295,7 +301,7 @@ export function cafeStops(model) {
   return fallback ? [fallback] : [];
 }
 export function nearestCafes(model, fromId, settings) {
-  const L = legs(model, settings);
+  const L = legs(model, { ...settings, transit: false }); // a refuge has to be walkable: no waiting for a train
   return cafeStops(model)
     .filter(s => !(settings.avoidSteps && needsSteps(model, s)))
     .map(stop => {
