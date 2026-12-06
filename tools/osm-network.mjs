@@ -167,6 +167,16 @@ if (startNode < 0) { console.error(`start ${tour.start} is not an outdoor stop`)
 const seen = new Set([startNode]), q = [startNode];
 while (q.length) { const u = q.pop(); for (const ei of A[u]) { const e = edges[ei]; const v = e.a === u ? e.b : e.a; if (!seen.has(v)) { seen.add(v); q.push(v); } } }
 let keep = edges.map(e => seen.has(e.a));
+// For stops the network doesn't reach, say where the nearest gap is, so a bridging "lines" entry can be written.
+for (const s of outdoor) {
+  const sn = nodes.findIndex(n => n.stop === s.id);
+  if (seen.has(sn)) continue;
+  const comp = new Set([sn]), qq = [sn];
+  while (qq.length) { const u = qq.pop(); for (const ei of A[u]) { const e = edges[ei]; const v = e.a === u ? e.b : e.a; if (!comp.has(v)) { comp.add(v); qq.push(v); } } }
+  let best = null;
+  for (const u of comp) for (const v of seen) { const d = d2(nodes[u].p, nodes[v].p); if (!best || d < best.d) best = { d, u, v }; }
+  console.log(`GAP ${s.id}: its piece (${comp.size} nodes) is ${best?.d.toFixed(0)} m from the main network, between ${best && ll(nodes[best.u].p)} and ${best && ll(nodes[best.v].p)}`);
+}
 const unreached = outdoor.filter(s => !seen.has(nodes.findIndex(n => n.stop === s.id))).map(s => s.id);
 // Prune dead ends that lead to no stop.
 for (let changed = true; changed;) {
