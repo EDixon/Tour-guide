@@ -79,7 +79,7 @@ const besideRoad = (f) => {
 };
 const walkable = (f) => !f.hw || (!f.priv && f.sub !== 'sidewalk' && f.sub !== 'crossing' && !/^(track|corridor|motorway|motorway_link|trunk|trunk_link)$/.test(f.hw) && !(f.hw === 'service' && !f.name) && !(f.hw === 'cycleway' && besideRoad(f)));
 let lines = map.features.filter(f => (f.kind === 'path' || f.kind === 'road') && f.line?.length > 1 && walkable(f))
-  .map(f => ({ pts: f.line.map(xy), steps: !!f.steps, road: f.kind === 'road', name: f.name || '' }))
+  .map(f => ({ pts: f.line.map(xy), steps: !!f.steps, road: f.kind === 'road', name: f.name || '', hw: f.hw || '' }))
   .filter(l => !excl.some(([c, r]) => l.pts.some(p => d2(p, c) < r)));
 for (const l of cfg.lines || []) lines.push({ pts: l.line.map(xy), steps: !!l.steps, road: false, name: l.name || '' });
 // Only paths inside the site outline (the OSM "site" area, plus 30 m), if there is one.
@@ -140,7 +140,7 @@ lines.forEach((l, i) => {
     const run = pts.slice(start, k + 1);
     if (run.length > 1 && d2(run[0], run.at(-1)) + run.length > 0) {
       const a = nodeAt(run[0]), b = nodeAt(run.at(-1));
-      if (a !== b) edges.push({ a, b, pts: run, steps: l.steps, road: l.road, name: l.name });
+      if (a !== b) edges.push({ a, b, pts: run, steps: l.steps, road: l.road, name: l.name, hw: l.hw });
     }
     start = k;
   }
@@ -284,7 +284,7 @@ for (let i = 0; i < E.length; i++) {
     if (nxt == null || !same(E[nxt], e)) break;
     ei = nxt;
   }
-  chains.push({ a: from, b: at, pts, steps: E[cur].steps, road: E[cur].road, connector: !!E[cur].connector, name: E[cur].name });
+  chains.push({ a: from, b: at, pts, steps: E[cur].steps, road: E[cur].road, connector: !!E[cur].connector, name: E[cur].name, hw: E[cur].hw });
 }
 function dp(pts, tol) {
   if (pts.length < 3) return [0, pts.length - 1];
@@ -301,23 +301,37 @@ function dp(pts, tol) {
 const water = map.features.filter(f => f.kind === 'water').flatMap(f => f.rings.map(r => r.map(xy)));
 const waterLines = map.features.filter(f => f.kind === 'waterline').map(f => f.line.map(xy));
 const woods = map.features.filter(f => f.kind === 'wood').flatMap(f => f.rings.slice(0, 1).map(r => r.map(xy)));
-const opens = map.features.filter(f => f.kind === 'lawn' || f.kind === 'garden').flatMap(f => f.rings.slice(0, 1).map(r => r.map(xy)));
+const opens = map.features.filter(f => f.kind === 'lawn' || f.kind === 'garden' || f.kind === 'park' || f.kind === 'playground').flatMap(f => f.rings.slice(0, 1).map(r => r.map(xy)));
 const corridors = (cfg.corridors || []).map(c => ({ ...c, pts: c.line.map(xy), within: c.within ?? 15 }));
 const landmarks = [...(cfg.landmarks || []).map(l => ({ name: l.name, p: xy(l.pos) })),
   ...tour.stops.filter(s => !building(s) && s.kind !== 'intro').map(s => ({ name: s.short && !s.short.includes('.') ? s.short : s.name, p: xy(s.pos) }))];
-function describe(pts, road, osmName) {
+// Sights worth walking past: the tour's own outdoor stops plus OpenStreetMap's monuments, churches, museums and the like.
+const SIGHT_TYPES = /^(memorial|monument|place_of_worship|attraction|museum|gallery|fountain|artwork|theatre|ruins|castle|tomb|archaeological_site|clock|viewpoint)$/;
+const lmFile = root + (tour.map?.osm || `tours/${id}.map.json`).replace('.map.json', '.landmarks.json');
+const sightPts = [...landmarks.map(l => l.p),
+  ...(fs.existsSync(lmFile) ? JSON.parse(fs.readFileSync(lmFile, 'utf8')).filter(r => SIGHT_TYPES.test(r[3])).map(r => xy([r[1], r[2]])) : [])];
+// How pleasant a link is to walk, 0 to 1 (stored as its `scenic` score). The kind of way sets the base: a pedestrian
+// street or park path beats a residential street, which beats a busy road. Water, green space and sights along it add.
+const HW_BASE = { pedestrian: 0.7, living_street: 0.65, footway: 0.5, path: 0.5, bridleway: 0.5, cycleway: 0.45, steps: 0.45,
+  residential: 0.35, service: 0.3, unclassified: 0.3, road: 0.3, tertiary: 0.2, tertiary_link: 0.2, secondary: 0.12, secondary_link: 0.12, primary: 0.05, primary_link: 0.05 };
+function describe(pts, road, osmName, hw) {
   const samples = [];
   for (let k = 1; k < pts.length; k++) for (const t of [0.15, 0.5, 0.85]) samples.push([pts[k - 1][0] + t * (pts[k][0] - pts[k - 1][0]), pts[k - 1][1] + t * (pts[k][1] - pts[k - 1][1])]);
   const cor = corridors.find(c => samples.every(p => distToLine(p, c.pts) <= c.within));
   const mid = samples[Math.floor(samples.length / 2)];
   let scenic;
   if (cor?.scenic != null) scenic = cor.scenic;
-  else if (road) scenic = 0.2;
   else {
-    const nearWater = samples.filter(p => water.some(r => distToRing(p, r) < 25 || inRing(p, r)) || waterLines.some(l => distToLine(p, l) < 20)).length / samples.length;
-    const inWood = samples.filter(p => woods.some(r => inRing(p, r))).length / samples.length;
-    const inOpen = samples.filter(p => opens.some(r => inRing(p, r))).length / samples.length;
-    scenic = nearWater > 0.6 ? 0.9 : inWood > 0.5 ? 0.55 : inOpen > 0.5 ? 0.5 : 0.4;
+    const frac = (test) => samples.filter(test).length / samples.length;
+    const nearWater = frac(p => water.some(r => distToRing(p, r) < 25 || inRing(p, r)) || waterLines.some(l => distToLine(p, l) < 20));
+    const inWood = frac(p => woods.some(r => inRing(p, r)));
+    const inOpen = frac(p => opens.some(r => inRing(p, r)));
+    const sights = Math.min(2, sightPts.filter(q => samples.some(p => d2(p, q) < 35)).length);
+    const base = HW_BASE[hw] ?? (road ? 0.2 : 0.45);
+    // Green and water count less beside a busy road.
+    const busy = /^(primary|secondary|tertiary)/.test(hw || '') ? 0.5 : 1;
+    scenic = base + busy * (0.35 * nearWater + 0.2 * Math.max(inWood, inOpen)) + 0.08 * sights;
+    scenic = Math.round(Math.min(0.95, scenic) * 100) / 100;
   }
   let name = cor?.name || osmName;
   if (!name) {
@@ -340,7 +354,7 @@ const paths = [];
 const pointNode = new Map();
 for (const c of chains) {
   const keepI = c.connector ? [0, c.pts.length - 1] : dp(c.pts, BEND);
-  const { name, scenic } = c.connector ? { name: c.name || '', scenic: 0.3 } : describe(c.pts, c.road, c.name);
+  const { name, scenic } = c.connector ? { name: c.name || '', scenic: 0.3 } : describe(c.pts, c.road, c.name, c.hw);
   const wname = c.connector ? '' : name; // a waypoint is not named after a stop's entrance
   let prev = wpFor(c.a, wname);
   for (let k = 1; k < keepI.length; k++) {

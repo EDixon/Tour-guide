@@ -3784,28 +3784,28 @@
   [
    "w10",
    "w11",
-   0.2,
+   0.54,
    "Frederiksborg Slot",
    null
   ],
   [
    "w11",
    "w12",
-   0.2,
+   0.54,
    "Frederiksborg Slot",
    null
   ],
   [
    "w7",
    "w13",
-   0.2,
+   0.35,
    "Vibekevej",
    null
   ],
   [
    "w13",
    "w14",
-   0.2,
+   0.35,
    "Vibekevej",
    null
   ],
@@ -3826,42 +3826,42 @@
   [
    "w18",
    "w19",
-   0.2,
+   0.43,
    "Kannikegade",
    null
   ],
   [
    "w19",
    "w15",
-   0.2,
+   0.43,
    "Kannikegade",
    null
   ],
   [
    "w20",
    "w21",
-   0.2,
+   0.81,
    "Møntportvejen",
    null
   ],
   [
    "w22",
    "w23",
-   0.2,
+   0.81,
    "Frederiksborg Slot",
    null
   ],
   [
    "w10",
    "w24",
-   0.2,
+   0.73,
    "Frederiksborg Slot",
    null
   ],
   [
    "w24",
    "w22",
-   0.2,
+   0.81,
    "Frederiksborg Slot",
    null
   ],
@@ -3875,14 +3875,14 @@
   [
    "w26",
    "w27",
-   0.2,
+   0.81,
    "Frederiksborg Slot",
    null
   ],
   [
    "w21",
    "w28",
-   0.2,
+   0.85,
    "Rendelæggerbakken",
    null
   ],
@@ -3924,35 +3924,35 @@
   [
    "w34",
    "w35",
-   0.2,
+   0.56,
    "Rendelæggerbakken",
    null
   ],
   [
    "w35",
    "w36",
-   0.2,
+   0.58,
    "Rendelæggerbakken",
    null
   ],
   [
    "w36",
    "w37",
-   0.2,
+   0.58,
    "Rendelæggerbakken",
    null
   ],
   [
    "w28",
    "w38",
-   0.2,
+   0.62,
    "Rendelæggerbakken",
    null
   ],
   [
    "w38",
    "w34",
-   0.2,
+   0.62,
    "Rendelæggerbakken",
    null
   ],
@@ -4008,7 +4008,7 @@
   [
    "w44",
    "w29",
-   0.2,
+   0.81,
    "Frederiksborg Slot",
    null
   ],
@@ -4029,7 +4029,7 @@
   [
    "w14",
    "w46",
-   0.2,
+   0.3,
    "Vibekevej",
    null
   ],
@@ -4050,7 +4050,7 @@
   [
    "w49",
    "w50",
-   0.2,
+   0.3,
    "Cecilie Lillemors Stræde",
    null
   ],
@@ -4113,21 +4113,21 @@
   [
    "w57",
    "w58",
-   0.9,
+   0.95,
    "Slotssøstien",
    null
   ],
   [
    "w58",
    "w59",
-   0.9,
+   0.95,
    "Slotssøstien",
    null
   ],
   [
    "w59",
    "w60",
-   0.9,
+   0.95,
    "Slotssøstien",
    null
   ],
@@ -4155,35 +4155,35 @@
   [
    "w64",
    "w65",
-   0.9,
+   0.93,
    "Path past the Pantry",
    null
   ],
   [
    "w65",
    "w66",
-   0.9,
+   0.93,
    "Path past the Pantry",
    null
   ],
   [
    "w66",
    "w67",
-   0.9,
+   0.93,
    "Path past the Pantry",
    null
   ],
   [
    "w67",
    "w64",
-   0.9,
+   0.93,
    "Path past the Pantry",
    null
   ],
   [
    "w64",
    "w29",
-   0.9,
+   0.95,
    "Møntportvejen",
    null
   ],
@@ -4239,14 +4239,14 @@
   [
    "w28",
    "w76",
-   0.9,
+   0.95,
    "Path past Batzkes Bakke",
    null
   ],
   [
    "w76",
    "w77",
-   0.9,
+   0.95,
    "Path past Batzkes Bakke",
    null
   ],
@@ -4260,63 +4260,63 @@
   [
    "w78",
    "w79",
-   0.4,
+   0.78,
    "Helsingørsgade",
    null
   ],
   [
    "w79",
    "w80",
-   0.4,
+   0.78,
    "Helsingørsgade",
    null
   ],
   [
    "w81",
    "w82",
-   0.4,
+   0.78,
    "Path past Slotsgade",
    null
   ],
   [
    "w82",
    "w83",
-   0.4,
+   0.78,
    "Path past Slotsgade",
    null
   ],
   [
    "w84",
    "w85",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w85",
    "w86",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w86",
    "w84",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w87",
    "w88",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w88",
    "w89",
-   0.4,
+   0.81,
    "Path past the Bath House",
    null
   ],
@@ -4330,42 +4330,42 @@
   [
    "w89",
    "w91",
-   0.4,
+   0.85,
    "Path past the Bath House",
    null
   ],
   [
    "w91",
    "w92",
-   0.4,
+   0.85,
    "Path past the Bath House",
    null
   ],
   [
    "w34",
    "w87",
-   0.9,
+   0.95,
    "Path past Monograms",
    null
   ],
   [
    "w87",
    "w90",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w90",
    "w93",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w93",
    "w94",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
@@ -4386,14 +4386,14 @@
   [
    "w94",
    "w96",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
   [
    "w96",
    "w84",
-   0.9,
+   0.95,
    "Path past the Bath House",
    null
   ],
@@ -4407,133 +4407,133 @@
   [
    "w98",
    "w63",
-   0.9,
+   0.95,
    "Path past Lake from Torvet",
    null
   ],
   [
    "w21",
    "w99",
-   0.9,
+   0.95,
    "Path past the Pantry",
    null
   ],
   [
    "w99",
    "w100",
-   0.9,
+   0.95,
    "Path past the Pantry",
    null
   ],
   [
    "w100",
    "w101",
-   0.9,
+   0.95,
    "Path past the Pantry",
    null
   ],
   [
    "w101",
    "w102",
-   0.9,
+   0.95,
    "Path past the Pantry",
    null
   ],
   [
    "w102",
    "w103",
-   0.9,
+   0.95,
    "Path past the Pantry",
    null
   ],
   [
    "w104",
    "w105",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w105",
    "w106",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w106",
    "w107",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w107",
    "w108",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w108",
    "w109",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w109",
    "w110",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w110",
    "w111",
-   0.4,
+   0.7,
    "Path past Garden top view",
    null
   ],
   [
    "w112",
    "w113",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w113",
    "w114",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w106",
    "w115",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w115",
    "w37",
-   0.4,
+   0.9,
    "Path past Café Havehuset",
    null
   ],
   [
    "w104",
    "w116",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w116",
    "w117",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
@@ -4554,35 +4554,35 @@
   [
    "w119",
    "w120",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w120",
    "w121",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w38",
    "w122",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w122",
    "w123",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w123",
    "w124",
-   0.9,
+   0.95,
    "Path past North façade view",
    null
   ],
@@ -4603,14 +4603,14 @@
   [
    "w123",
    "w127",
-   0.4,
+   0.84,
    "Path past Monograms",
    null
   ],
   [
    "w127",
    "w128",
-   0.4,
+   0.84,
    "Path past Monograms",
    null
   ],
@@ -4624,21 +4624,21 @@
   [
    "w129",
    "w130",
-   0.9,
+   0.95,
    "Path past North façade view",
    null
   ],
   [
    "w130",
    "w131",
-   0.9,
+   0.95,
    "Path past North façade view",
    null
   ],
   [
    "w124",
    "w131",
-   0.9,
+   0.95,
    "Path past North façade view",
    null
   ],
@@ -4659,35 +4659,35 @@
   [
    "w129",
    "w133",
-   0.4,
+   0.9,
    "Path past North façade view",
    null
   ],
   [
    "w133",
    "w114",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w133",
    "w134",
-   0.4,
+   0.95,
    "Path past Monograms",
    null
   ],
   [
    "w134",
    "w135",
-   0.4,
+   0.95,
    "Path past Monograms",
    null
   ],
   [
    "w135",
    "w132",
-   0.4,
+   0.95,
    "Path past Monograms",
    null
   ],
@@ -4708,7 +4708,7 @@
   [
    "w140",
    "w141",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -4722,56 +4722,56 @@
   [
    "w144",
    "w145",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w138",
    "w146",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w146",
    "w147",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w147",
    "w144",
-   0.4,
+   0.76,
    "Path past Cascade",
    null
   ],
   [
    "w144",
    "w148",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w148",
    "w149",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w149",
    "w150",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w150",
    "w142",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
@@ -4799,63 +4799,63 @@
   [
    "w149",
    "w153",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w148",
    "w154",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w155",
    "w156",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w156",
    "w157",
-   0.9,
+   0.93,
    "Path past Cascade",
    null
   ],
   [
    "w157",
    "w158",
-   0.4,
+   0.76,
    "Path past Cascade",
    null
   ],
   [
    "w158",
    "w140",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w140",
    "w159",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w159",
    "w160",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w160",
    "w161",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
@@ -4876,63 +4876,63 @@
   [
    "w146",
    "w163",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w164",
    "w141",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w141",
    "w165",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w165",
    "w166",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w166",
    "w167",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w167",
    "w168",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w168",
    "w169",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w169",
    "w170",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w170",
    "w164",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -4953,42 +4953,42 @@
   [
    "w139",
    "w163",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w163",
    "w145",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w145",
    "w154",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w154",
    "w153",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w153",
    "w172",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w172",
    "w143",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -5002,112 +5002,112 @@
   [
    "w158",
    "w164",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w155",
    "w169",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w162",
    "w168",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w159",
    "w165",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w156",
    "w170",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w161",
    "w167",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w173",
    "w174",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w175",
    "w176",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w176",
    "w177",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w178",
    "w179",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w179",
    "w180",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w180",
    "w181",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w181",
    "w182",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w182",
    "w183",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w183",
    "w184",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w184",
    "w185",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -5121,126 +5121,126 @@
   [
    "w186",
    "w187",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w188",
    "w189",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w150",
    "w172",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w190",
    "w183",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w191",
    "w192",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w193",
    "w184",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w194",
    "w195",
-   0.9,
+   0.95,
    "Path past Monograms",
    null
   ],
   [
    "w196",
    "w197",
-   0.9,
+   0.93,
    "Path past Monograms",
    null
   ],
   [
    "w122",
    "w198",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w198",
    "w199",
-   0.4,
+   0.76,
    "Path past Cascade",
    null
   ],
   [
    "w199",
    "w200",
-   0.4,
+   0.76,
    "Path past Garden top view",
    null
   ],
   [
    "w200",
    "w201",
-   0.4,
+   0.82,
    "Path past Garden top view",
    null
   ],
   [
    "w201",
    "w121",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w121",
    "w202",
-   0.4,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w202",
    "w104",
-   0.4,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w104",
    "w110",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w157",
    "w199",
-   0.4,
+   0.7,
    "Path past Cascade",
    null
   ],
   [
    "w203",
    "w182",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -5254,7 +5254,7 @@
   [
    "w205",
    "w181",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -5289,42 +5289,42 @@
   [
    "w209",
    "w205",
-   0.4,
+   0.9,
    "Path past Cascade",
    null
   ],
   [
    "w205",
    "w203",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w203",
    "w190",
-   0.9,
+   0.93,
    "Path past Cascade",
    null
   ],
   [
    "w190",
    "w210",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w210",
    "w193",
-   0.9,
+   0.93,
    "Path past Monograms",
    null
   ],
   [
    "w193",
    "w206",
-   0.9,
+   0.95,
    "Path past Monograms",
    null
   ],
@@ -5338,7 +5338,7 @@
   [
    "w209",
    "w180",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -5352,56 +5352,56 @@
   [
    "w174",
    "w189",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w189",
    "w177",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w177",
    "w187",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w187",
    "w211",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w211",
    "w192",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w192",
    "w195",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w195",
    "w197",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w197",
    "w174",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -5422,63 +5422,63 @@
   [
    "w191",
    "w194",
-   0.9,
+   0.95,
    "Path past Monograms",
    null
   ],
   [
    "w194",
    "w213",
-   0.9,
+   0.95,
    "Path past Monograms",
    null
   ],
   [
    "w213",
    "w196",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w196",
    "w173",
-   0.9,
+   0.93,
    "Path past Monograms",
    null
   ],
   [
    "w173",
    "w188",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w188",
    "w176",
-   0.4,
+   0.84,
    "Path past Cascade",
    null
   ],
   [
    "w176",
    "w175",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w175",
    "w186",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
   [
    "w214",
    "w215",
-   0.4,
+   0.45,
    "Path past the market square (Torvet)",
    null,
    {
@@ -5488,21 +5488,21 @@
   [
    "w117",
    "w216",
-   0.4,
+   0.87,
    "Path past Garden top view",
    null
   ],
   [
    "w216",
    "w111",
-   0.4,
+   0.87,
    "Path past Garden top view",
    null
   ],
   [
    "w147",
    "w217",
-   0.4,
+   0.7,
    "Path past Cascade",
    null
   ],
@@ -5523,98 +5523,98 @@
   [
    "w213",
    "w198",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w114",
    "w219",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w219",
    "w220",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w220",
    "w217",
-   0.4,
+   0.82,
    "Path past Cascade",
    null
   ],
   [
    "w217",
    "w111",
-   0.4,
+   0.82,
    "Path past Cascade",
    null
   ],
   [
    "w119",
    "w221",
-   0.4,
+   0.87,
    "Path past Garden top view",
    null
   ],
   [
    "w221",
    "w200",
-   0.4,
+   0.87,
    "Path past Garden top view",
    null
   ],
   [
    "w111",
    "w222",
-   0.4,
+   0.7,
    "Path past Cascade",
    null
   ],
   [
    "w222",
    "w223",
-   0.4,
+   0.7,
    "Path past Cascade",
    null
   ],
   [
    "w224",
    "w225",
-   0.4,
+   0.7,
    "Path past Batzkes Bakke",
    null
   ],
   [
    "w225",
    "w112",
-   0.4,
+   0.7,
    "Path past Batzkes Bakke",
    null
   ],
   [
    "w112",
    "w226",
-   0.4,
+   0.7,
    "Path past Batzkes Bakke",
    null
   ],
   [
    "w226",
    "w77",
-   0.4,
+   0.7,
    "Path past Batzkes Bakke",
    null
   ],
   [
    "w210",
    "w220",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
@@ -5635,63 +5635,63 @@
   [
    "w224",
    "w228",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w228",
    "w229",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w229",
    "w219",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w230",
    "w231",
-   0.4,
+   0.5,
    "Murer-Tonnys Stræde",
    null
   ],
   [
    "w231",
    "w62",
-   0.4,
+   0.62,
    "Murer-Tonnys Stræde",
    null
   ],
   [
    "w130",
    "w232",
-   0.9,
+   0.93,
    "Path past North façade view",
    null
   ],
   [
    "w232",
    "w114",
-   0.9,
+   0.93,
    "Path past North façade view",
    null
   ],
   [
    "w131",
    "w233",
-   0.9,
+   0.93,
    "Path past North façade view",
    null
   ],
   [
    "w233",
    "w122",
-   0.9,
+   0.93,
    "Path past North façade view",
    null
   ],
@@ -5740,7 +5740,7 @@
   [
    "w137",
    "w237",
-   0.4,
+   0.51,
    "C.Wesenberg-Lund Gyden",
    null,
    {
@@ -5750,21 +5750,21 @@
   [
    "w237",
    "w55",
-   0.4,
+   0.5,
    "C.Wesenberg-Lund Gyden",
    null
   ],
   [
    "w8",
    "w238",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
   [
    "w238",
    "w9",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
@@ -5778,7 +5778,7 @@
   [
    "w240",
    "w230",
-   0.4,
+   0.7,
    "Slotsgade",
    null
   ],
@@ -5792,7 +5792,7 @@
   [
    "w242",
    "w243",
-   0.4,
+   0.95,
    "Torvet",
    null
   ],
@@ -5865,7 +5865,7 @@
   [
    "w251",
    "w252",
-   0.9,
+   0.8,
    "Path past the town bridge",
    null,
    {
@@ -5882,7 +5882,7 @@
   [
    "w214",
    "w254",
-   0.4,
+   0.5,
    "Path past the market square (Torvet)",
    null
   ],
@@ -5910,308 +5910,308 @@
   [
    "w258",
    "w259",
-   0.9,
+   0.85,
    "Path past the Pantry",
    null
   ],
   [
    "w259",
    "w260",
-   0.9,
+   0.85,
    "Path past the Pantry",
    null
   ],
   [
    "w260",
    "w261",
-   0.9,
+   0.85,
    "Path past the Pantry",
    null
   ],
   [
    "w261",
    "w234",
-   0.9,
+   0.93,
    "Path past Chancellery",
    null
   ],
   [
    "w262",
    "w263",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w263",
    "w262",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w262",
    "w264",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w264",
    "w265",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w265",
    "w266",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w266",
    "w267",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w267",
    "w268",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w268",
    "w269",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w269",
    "w270",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w270",
    "w271",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w271",
    "w272",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w272",
    "w273",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w274",
    "w275",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w275",
    "w276",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w276",
    "w277",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w277",
    "w278",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w278",
    "w273",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w279",
    "w280",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w280",
    "w281",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w281",
    "w282",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w282",
    "w283",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w284",
    "w268",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w268",
    "w285",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w275",
    "w286",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w286",
    "w264",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w273",
    "w287",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w287",
    "w288",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w288",
    "w289",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w289",
    "w290",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w290",
    "w285",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w285",
    "w291",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w291",
    "w292",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w292",
    "w293",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w293",
    "w286",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w294",
    "w277",
-   0.4,
+   0.55,
    "Path past Station",
    null
   ],
   [
    "w46",
    "w295",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
   [
    "w295",
    "w294",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
   [
    "w294",
    "w296",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
   [
    "w296",
    "w297",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
   [
    "w297",
    "w14",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
@@ -6281,7 +6281,7 @@
   [
    "w234",
    "w40",
-   0.9,
+   0.95,
    "Path past Chancellery",
    null
   ],
@@ -6295,7 +6295,7 @@
   [
    "w258",
    "w261",
-   0.9,
+   0.85,
    "Path past the Pantry",
    null
   ],
@@ -6309,14 +6309,14 @@
   [
    "w12",
    "w305",
-   0.9,
+   0.85,
    "Path past the town bridge",
    null
   ],
   [
    "w305",
    "w251",
-   0.9,
+   0.85,
    "Path past the town bridge",
    null
   ],
@@ -6368,7 +6368,7 @@
   [
    "w83",
    "w311",
-   0.4,
+   0.45,
    "Path past Slotsgade",
    null,
    {
@@ -6378,518 +6378,518 @@
   [
    "w103",
    "w312",
-   0.9,
+   0.93,
    "Path past the Bath House",
    null
   ],
   [
    "w312",
    "w313",
-   0.9,
+   0.93,
    "Path past the Bath House",
    null
   ],
   [
    "w313",
    "w92",
-   0.9,
+   0.93,
    "Path past the Bath House",
    null
   ],
   [
    "w267",
    "w292",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w265",
    "w293",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w269",
    "w290",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w270",
    "w314",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w314",
    "w289",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w271",
    "w315",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w315",
    "w287",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w315",
    "w316",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w316",
    "w314",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w316",
    "w288",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w266",
    "w317",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w317",
    "w318",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w317",
    "w284",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w317",
    "w319",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w319",
    "w320",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w319",
    "w320",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w320",
    "w318",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w318",
    "w284",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w321",
    "w322",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w270",
    "w322",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w322",
    "w321",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w269",
    "w321",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w275",
    "w323",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w323",
    "w324",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w324",
    "w325",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w326",
    "w324",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w324",
    "w327",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w328",
    "w323",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w329",
    "w327",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w327",
    "w276",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w276",
    "w291",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w330",
    "w331",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w332",
    "w333",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w333",
    "w330",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w330",
    "w334",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w334",
    "w335",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w335",
    "w336",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w336",
    "w279",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w279",
    "w337",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w337",
    "w338",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w338",
    "w339",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w339",
    "w340",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w282",
    "w340",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w340",
    "w341",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w341",
    "w342",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w342",
    "w343",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w343",
    "w344",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w344",
    "w331",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w331",
    "w332",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w339",
    "w341",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w338",
    "w342",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w337",
    "w343",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w336",
    "w344",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w334",
    "w345",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w345",
    "w346",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w346",
    "w335",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w345",
    "w346",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w332",
    "w333",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w329",
    "w347",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w295",
    "w297",
-   0.4,
+   0.5,
    "Path past Station",
    null
   ],
   [
    "w281",
    "w283",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w280",
    "w348",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w348",
    "w274",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w274",
    "w328",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w328",
    "w326",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w326",
    "w349",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w349",
    "w347",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w347",
    "w325",
-   0.5,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w325",
    "w329",
-   0.5,
+   0.7,
    "Path past Station",
    null
   ],
   [
    "w283",
    "w348",
-   0.5,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w88",
    "w92",
-   0.4,
+   0.71,
    "Path past the Bath House",
    null
   ],
@@ -6945,21 +6945,21 @@
   [
    "w353",
    "w354",
-   0.4,
+   0.7,
    "Path past Lake view",
    null
   ],
   [
    "w354",
    "w74",
-   0.9,
+   0.95,
    "Path past Lake view",
    null
   ],
   [
    "w212",
    "w211",
-   0.9,
+   0.95,
    "Path past Cascade",
    null
   ],
@@ -7001,49 +7001,49 @@
   [
    "w357",
    "w201",
-   0.9,
+   0.93,
    "Path past Garden top view",
    null
   ],
   [
    "w166",
    "w160",
-   0.9,
+   0.95,
    "Path past Garden top view",
    null
   ],
   [
    "w224",
    "w223",
-   0.4,
+   0.7,
    "Path past Monograms",
    null
   ],
   [
    "w223",
    "w358",
-   0.4,
+   0.7,
    "Path past Cascade",
    null
   ],
   [
    "w358",
    "w217",
-   0.4,
+   0.7,
    "Path past Cascade",
    null
   ],
   [
    "w35",
    "w359",
-   0.4,
+   0.7,
    "Path past Garden top view",
    null
   ],
   [
    "w359",
    "w357",
-   0.4,
+   0.65,
    "Path past Garden top view",
    null,
    {
@@ -7053,21 +7053,21 @@
   [
    "w354",
    "w360",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w360",
    "w361",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w361",
    "w353",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
@@ -7081,7 +7081,7 @@
   [
    "w60",
    "w49",
-   0.4,
+   0.62,
    "Cecilie Lillemors Stræde",
    null
   ],
@@ -7095,7 +7095,7 @@
   [
    "w75",
    "w249",
-   0.9,
+   0.95,
    "Slotssøstien",
    null
   ],
@@ -7158,14 +7158,14 @@
   [
    "w5",
    "w363",
-   0.4,
+   0.53,
    "Path past Station",
    null
   ],
   [
    "w363",
    "w364",
-   0.4,
+   0.53,
    "Path past Station",
    null
   ],
@@ -7179,7 +7179,7 @@
   [
    "w366",
    "w367",
-   0.4,
+   0.65,
    "Path past North façade view",
    null,
    {
@@ -7189,70 +7189,70 @@
   [
    "w113",
    "w366",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w367",
    "w228",
-   0.4,
+   0.7,
    "Path past North façade view",
    null
   ],
   [
    "w252",
    "w33",
-   0.9,
+   0.85,
    "Path past the town bridge",
    null
   ],
   [
    "w305",
    "w309",
-   0.9,
+   0.93,
    "Path past the town bridge",
    null
   ],
   [
    "w115",
    "w368",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w368",
    "w369",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w36",
    "w369",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w369",
    "w105",
-   0.9,
+   0.95,
    "Path past Café Havehuset",
    null
   ],
   [
    "w215",
    "w370",
-   0.4,
+   0.5,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w370",
    "w371",
-   0.4,
+   0.45,
    "Path past the market square (Torvet)",
    null,
    {
@@ -7269,7 +7269,7 @@
   [
    "w73",
    "w353",
-   0.9,
+   0.95,
    "Path past Lake view",
    null
   ],
@@ -7290,126 +7290,126 @@
   [
    "w355",
    "w373",
-   0.4,
+   0.58,
    "Slotsarkaderne",
    null
   ],
   [
    "w373",
    "w374",
-   0.4,
+   0.58,
    "Slotsarkaderne",
    null
   ],
   [
    "w374",
    "w375",
-   0.4,
+   0.58,
    "Slotsarkaderne",
    null
   ],
   [
    "w375",
    "w311",
-   0.4,
+   0.58,
    "Slotsarkaderne",
    null
   ],
   [
    "w311",
    "w376",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w376",
    "w377",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w377",
    "w356",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w356",
    "w50",
-   0.4,
+   0.78,
    "Path past Slotsgade",
    null
   ],
   [
    "w50",
    "w378",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w378",
    "w379",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w379",
    "w231",
-   0.4,
+   0.7,
    "Path past Slotsgade",
    null
   ],
   [
    "w231",
    "w380",
-   0.4,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w380",
    "w381",
-   0.4,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w381",
    "w372",
-   0.4,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w80",
    "w78",
-   0.4,
+   0.78,
    "Path past Lake from Torvet",
    null
   ],
   [
    "w78",
    "w382",
-   0.4,
+   0.78,
    "Path past Lake from Torvet",
    null
   ],
   [
    "w382",
    "w383",
-   0.4,
+   0.78,
    "Path past Lake from Torvet",
    null
   ],
   [
    "w383",
    "w80",
-   0.4,
+   0.78,
    "Path past Lake from Torvet",
    null
   ],
@@ -7437,42 +7437,42 @@
   [
    "w256",
    "w56",
-   0.4,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w56",
    "w384",
-   0.4,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w384",
    "w371",
-   0.4,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w371",
    "w214",
-   0.4,
+   0.7,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w214",
    "w80",
-   0.4,
+   0.78,
    "Path past the market square (Torvet)",
    null
   ],
   [
    "w80",
    "w53",
-   0.4,
+   0.95,
    "Path past Lake from Torvet",
    null
   ],
@@ -7493,7 +7493,7 @@
   [
    "w362",
    "w372",
-   0.9,
+   0.95,
    "Path past Lake from Torvet",
    null
   ],
@@ -7514,21 +7514,21 @@
   [
    "w103",
    "w385",
-   0.9,
+   0.95,
    "Path past Queen's Island",
    null
   ],
   [
    "w385",
    "w88",
-   0.9,
+   0.95,
    "Path past Queen's Island",
    null
   ],
   [
    "w19",
    "w16",
-   0.4,
+   0.58,
    "Path past the market square (Torvet)",
    null
   ],

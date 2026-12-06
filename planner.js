@@ -32,6 +32,7 @@ export function defaultSettings(tour) {
     leaveRate: 0.25,       // value per minute of "doing something else" (scaled down for gripping sites)
     allowBreaks: true,
     avoidSteps: false,     // pushchair mode: no stepped paths, no stops that need steps
+    routeBias: 0.5,        // 0 = quickest way only; 1 = strongly prefer pedestrian streets, parks, water and sights (scored per link)
     transit: true,         // may use the tour's public transport links (metro, bus, ferry) when they beat walking
     detail: 'light',       // facts per stop: light | normal | full
   };
@@ -201,6 +202,7 @@ function edgeSeconds(model, from, to, e, settings) {
 
 // Dijkstra from `src` with a cost that can favour scenic edges.
 function dijkstra(model, src, settings, scenicBias) {
+  const comfort = 1.6 * (settings.routeBias ?? 0.5);
   const dist = new Map(), time = new Map(), scen = new Map(), prev = new Map();
   const done = new Set();
   dist.set(src, 0); time.set(src, 0); scen.set(src, 0);
@@ -221,7 +223,9 @@ function dijkstra(model, src, settings, scenicBias) {
     done.add(u);
     for (const { to, e } of model.adj.get(u)) {
       const t = edgeSeconds(model, u, to, e, settings);
-      const cost = t * (1 - scenicBias * e.scenic);
+      // Even the quickest way prefers pleasant links (pedestrian streets, park paths, water, sights) over busy
+      // roads: a link costs more the less pleasant it is. The scenic search also rewards pleasant links outright.
+      const cost = t * (1 + comfort * (1 - (e.scenic ?? 0.4))) * (1 - scenicBias * e.scenic);
       const nd = best + cost;
       if (nd < (dist.get(to) ?? Infinity)) {
         dist.set(to, nd); time.set(to, time.get(u) + t); scen.set(to, scen.get(u) + t * e.scenic); prev.set(to, u); push([nd, to]);
@@ -239,7 +243,7 @@ function pathTo(prev, src, dst) {
 }
 
 export function legs(model, settings) {
-  const key = `${settings.speed}|${settings.avoidSteps ? 'nostep' : ''}|${settings.transit === false ? 'walkonly' : ''}`;
+  const key = `${settings.speed}|${settings.avoidSteps ? 'nostep' : ''}|${settings.transit === false ? 'walkonly' : ''}|${settings.routeBias ?? 0.5}`;
   model.legCaches = model.legCaches || new Map();
   if (!model.legCaches.has(key)) model.legCaches.set(key, new Map());
   const cache = model.legCaches.get(key);
@@ -548,13 +552,38 @@ function improve(route, pool, ctx, fixedPrefix, deadlineMs, blocks) {
     for (let i = fixedPrefix; i < n; i++) for (const c of f) { const r = route.slice(); r[i] = c; yield r; }
     yield* insertMoves();
   };
-  let improved = true, rounds = 0;
-  while (improved && rounds++ < 400 && Date.now() < deadlineMs) {
-    improved = false;
-    for (const r of moves()) {
-      const e = evaluate(r, ctx);
-      if (e.score > cur.score + 1e-6) { route = r; cur = e; improved = true; break; }
+  const polish = () => {
+    let improved = true, rounds = 0;
+    while (improved && rounds++ < 400 && Date.now() < deadlineMs) {
+      improved = false;
+      for (const r of moves()) {
+        const e = evaluate(r, ctx);
+        if (e.score > cur.score + 1e-6) { route = r; cur = e; improved = true; break; }
+      }
     }
+  };
+  polish();
+  // Phase C: bring in a building's free rooms all at once, trimming whatever no longer fits, then polish that
+  // and keep it if it beats the current route. Single moves can't find this when the rooms only pay off together.
+  for (let pass = 0; pass < 3 && Date.now() < deadlineMs; pass++) {
+    const f = free(), saved = { route, cur };
+    let gained = false;
+    for (const blk of blocks) {
+      const b = blk.filter(id => f.includes(id));
+      if (b.length < 2) continue;
+      let bestR = null, bestE = null;
+      for (let p = fixedPrefix; p <= saved.route.length; p++) {
+        const r = [...saved.route.slice(0, p), ...b, ...saved.route.slice(p)];
+        const e = evaluate(r, ctx);
+        if (!bestE || e.score > bestE.score) { bestR = r; bestE = e; }
+      }
+      const t = fit(bestR, ctx, fixedPrefix);
+      route = t.route; cur = t.ev;
+      polish();
+      if (cur.feasible && cur.score > saved.cur.score + 1e-6) { gained = true; break; }
+      route = saved.route; cur = saved.cur;
+    }
+    if (!gained) break;
   }
   return { route, ev: cur };
 }

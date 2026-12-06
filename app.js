@@ -37,7 +37,7 @@ function load(id) { try { return JSON.parse(localStorage.getItem(LS + ':' + id))
 function settings() {
   const d = P.defaultSettings(tour);
   const p = state.prefs;
-  return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps, transit: p.transit !== false, ...(dayPlanToday() ? { breakMinutes: state.dayPlan.lunchMin, breakAt: state.dayPlan.lunchAt } : {}) };
+  return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps, transit: p.transit !== false, routeBias: p.routeBias ?? d.routeBias, ...(dayPlanToday() ? { breakMinutes: state.dayPlan.lunchMin, breakAt: state.dayPlan.lunchAt } : {}) };
 }
 const energyNow = () => (state.phase === 'paused' && state.paused ? state.paused.energy : P.energyAt(state.energy, now(), settings()));
 function setEnergy(E, drainMult = state.energy.drainMult) { state.energy = { E: clamp(E, P.ENERGY_MIN, 1), at: now(), drainMult: clamp(drainMult, 0.5, 3) }; }
@@ -1802,6 +1802,7 @@ function openSettings() {
     <div class="field switch"><label for="s-breaks">Suggest café breaks</label><input type="checkbox" id="s-breaks" ${p.allowBreaks ? 'checked' : ''}></div>
     <div class="field"><label>Walking pace</label>${seg('speed', [[0.7, 'Toddler'], [0.85, 'Family'], [1.1, 'Brisk']], p.speed)}</div>
     <div class="field"><label>Time per point</label>${seg('talk', [[1.1, 'Read only'], [1.5, 'Some chat'], [2.2, 'Lots of chat']], p.talkFactor)}</div>
+    <div class="field"><label>Walking routes</label>${seg('route', [['0', 'Quickest'], ['0.5', 'Balanced'], ['1', 'Nicest']], String(p.routeBias ?? 0.5))}<div class="hint">Nicer routes favour pedestrian streets, parks, water and sights over busy roads.</div></div>
     <div class="field"><label>How likely are we to have to leave early?</label>${seg('vol', [['calm', 'Unlikely'], ['normal', 'Normal'], ['chaotic', 'Very']], p.volatility)}</div>
     <div class="btn-row"><button class="btn" data-do="apply">Apply</button></div>
     <h3>Interests</h3>
@@ -1830,7 +1831,7 @@ function applySettings() {
   p.avoidSteps = $('#s-steps', sheet).checked;
   { const tr = $('#s-transit', sheet); if (tr) p.transit = tr.checked; }
   const segv = (n) => sheet.querySelector(`[data-seg="${n}"] .on`)?.dataset.v;
-  p.speed = +(segv('speed') ?? p.speed); p.talkFactor = +(segv('talk') ?? p.talkFactor); p.volatility = segv('vol') ?? p.volatility;
+  p.speed = +(segv('speed') ?? p.speed); p.talkFactor = +(segv('talk') ?? p.talkFactor); p.volatility = segv('vol') ?? p.volatility; if (segv('route') != null) p.routeBias = +segv('route');
   p.detail = segv('detail') ?? p.detail;
   const dl = $('#s-dl', sheet);
   if (dl && dl.value) state.deadline = timeFromInput(dl.value);

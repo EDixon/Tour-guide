@@ -20,7 +20,7 @@ One JSON file per site in `tours/`. Example: `wrest-park.json`.
 | `eras` | `[{id, name, from, to, colour, summary}]` for the timeline. |
 | `events` | `[{year, label, src, stop?, more?}]`. `stop` links an event to a stop. `more` is the explanation shown when the line is tapped on the Timeline: 1–3 sentences, under 60 words, answering the obvious follow-ups (what was damaged and who was affected by a fire; who bought it and why for a sale; what changed as a result). It is sourced by the event's `src` and must agree with the notes. Give every event whose label leaves a who, what or why question open a `more`. |
 | `waypoints` | `[{id, name, pos}]`: path junctions that aren't stops. |
-| `paths` | `[[a, b, scenic 0–1, name, door?, opts?]]`: walkable links. `scenic` drives route choice; `name` is used for directions; `door` = building id for links that enter a building (else `null`). `opts` is `{"steps": true}` for a link with steps, which pushchair mode (👶) avoids. |
+| `paths` | `[[a, b, scenic 0–1, name, door?, opts?]]`: walkable links. `scenic` is how pleasant the link is to walk (pedestrian street, park, water, sights; busy roads low): every route prefers pleasant links, by the "Walking routes" setting; `name` is used for directions; `door` = building id for links that enter a building (else `null`). `opts` is `{"steps": true}` for a link with steps, which pushchair mode (👶) avoids. |
 | `stops` | See below. |
 | `map` | `{osm, osmNote, note, features: [{kind: wood|garden|lawn|building|water, poly|line+width|circle+r, label?}]}`: schematic shapes. |
 | `photos` | Path of the photo credits file, `tours/<id>.photos.json` (see Photos under Bullet). |
