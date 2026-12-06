@@ -359,6 +359,19 @@ function endBreak() {
   render();
 }
 
+// We had a coffee or a rest without using the break screen: top up energy as the café break does,
+// drop any planned café stop (it has happened), and carry on with the same route.
+function breakTaken() {
+  if (state.phase === 'break') return endBreak();
+  setEnergy(Math.max(energyNow(), breakCfg().restore ?? 1), Math.max(1, state.energy.drainMult * 0.8));
+  state.depthMult = Math.max(1, (state.depthMult || 1) * 0.7);
+  logEv('break-taken', { at: state.at, phase: state.phase });
+  if (Array.isArray(state.route)) state.route = state.route.filter(id => id !== P.BREAK_ID);
+  if (state.phase === 'walking' && state.purpose === 'cafe') { state.purpose = null; replan({ keepTarget: false }); }
+  else replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop' });
+  toast('Break noted: energy topped up, same route.');
+  tab = 'now'; render();
+}
 function skipTarget() {
   if (state.purpose !== 'stop') { state.purpose = null; replan({ keepTarget: false }); render(); return; }
   state.skipped[state.target] = true;
@@ -1776,6 +1789,7 @@ function replanSheet() {
   openSheet(`<h2>🔄 Replan</h2>
     <p class="small muted">The route stays as it is until you ask for a change here.</p>
     <button class="btn block" data-do="replan-here">Replan from where we are now</button>
+    <button class="btn secondary block" style="margin-top:10px" data-do="break-taken">☕ We've just had a break (coffee or rest)</button>
     <button class="btn secondary block" style="margin-top:10px" data-do="replan-order">Re-optimise the order (keep my position)</button>
     <button class="btn ghost block" style="margin-top:10px" data-do="replan-time">Change finish time or destination…</button>
     <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
@@ -1859,6 +1873,7 @@ function handleDo(el) {
       state.phase = 'walking'; state.target = targetCafe; state.purpose = 'cafe'; state.leftAt = now();
       replan({ keepTarget: true }); tab = 'now'; return render();
     }
+    case 'break-taken': closeSheet(); return breakTaken();
     case 'replan-here': closeSheet(); return offRoute();
     case 'replan-order': closeSheet(); if (state.phase === 'stop') { replan({ keepTarget: false, optimise: true }); } else replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop', optimise: true }); tab = 'now'; return render();
     case 'replan-time': closeSheet(); return leaveSheet();
