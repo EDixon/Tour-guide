@@ -484,7 +484,7 @@ function startGps() {
       }
     }
     if (tab === 'now' && state.phase === 'walking') renderNowLight();
-    if (tab === 'map') renderMap();
+    if (tab === 'map') { followMapView(); renderMap(); }
   }, () => {}, { enableHighAccuracy: true, maximumAge: 5000, timeout: 20000 });
 }
 function onOrientation(e) {
@@ -555,7 +555,7 @@ function render() {
     v.innerHTML = '<div class="map-wrap" id="mapwrap"></div>';
     // Walking: open on the current leg, once per leg, so panning in between isn't undone.
     const lk = state.phase === 'walking' ? `${state.target}|${state.leftAt}` : '';
-    if (lk && lk !== mapLegKey) { mapLegKey = lk; mapView = legView() || mapView; }
+    if (lk && lk !== mapLegKey) { mapLegKey = lk; mapView = legView() || mapView; mapFollow = true; }
     renderMap(true);
   }
   else if (tab === 'time') v.innerHTML = renderTimeline();
@@ -1229,7 +1229,7 @@ function renderMap(fresh = false) {
   const pickTxt = mapPick === 'dest' ? 'Tap the map where you want to finish' : 'Tap where you are to re-route';
   if (fresh || !$('#map')) {
     wrap.classList.toggle('has-osm', !!osmLayer);
-    wrap.innerHTML = (osmLayer ? `<svg id="basemap" class="${k > 0.6 ? 'zfar' : ''}" viewBox="${vbs}" xmlns="http://www.w3.org/2000/svg">${osmBase()}</svg>` : '') + svg + `<div class="map-ctrl"><button data-map="in">＋</button><button data-map="out">－</button><button data-map="fit">⤢</button><button data-map="me">◎</button><button data-map="pick" title="We're here">📍</button></div>
+    wrap.innerHTML = (osmLayer ? `<svg id="basemap" class="${k > 1.0 ? 'zfar' : ''}" viewBox="${vbs}" xmlns="http://www.w3.org/2000/svg">${osmBase()}</svg>` : '') + svg + `<div class="map-ctrl"><button data-map="in">＋</button><button data-map="out">－</button><button data-map="fit">⤢</button><button data-map="me">◎</button><button data-map="pick" title="We're here">📍</button></div>
       <div class="map-legend" id="pickhint" style="top:auto;bottom:44px;background:var(--accent);color:#fff;${mapPick ? '' : 'display:none'}">${pickTxt}</div>
       <div class="map-legend">${legend}</div>
       <div class="map-note">${note}</div>`;
@@ -1237,19 +1237,40 @@ function renderMap(fresh = false) {
   } else {
     $('#map').outerHTML = svg;
     $('#basemap')?.setAttribute('viewBox', vbs);
-    $('#basemap')?.classList.toggle('zfar', k > 0.6);
+    $('#basemap')?.classList.toggle('zfar', k > 1.0);
     const h = $('#pickhint'); if (h) { h.style.display = mapPick ? '' : 'none'; h.textContent = pickTxt; }
   }
 }
-// A view that fits the current leg (and where we are now), for walking.
+// A view of the next few minutes of the current leg, from where we are now (and us), for walking.
+const AHEAD_SECS = 300;
+let mapFollow = false;
 function legView() {
   const leg = state.phase === 'walking' ? currentLeg() : null;
   if (!leg?.path?.length) return null;
-  const pts = leg.path.map(id => proj(nodePos(id)));
-  pts.push(proj(whereAmI().pos));
+  const me = whereAmI().pos;
+  let at = 0, bd = Infinity;
+  leg.path.forEach((id, i) => { const d = P.haversine(me, nodePos(id)); if (d < bd) { bd = d; at = i; } });
+  // If we are past the nearest node, start from the next one: nothing behind us is useful.
+  if (at < leg.path.length - 1 && P.haversine(me, nodePos(leg.path[at + 1])) < P.haversine(nodePos(leg.path[at]), nodePos(leg.path[at + 1]))) at++;
+  const pts = [proj(me)];
+  let secs = 0;
+  for (let i = Math.max(at, 0); i < leg.path.length && secs < AHEAD_SECS; i++) {
+    pts.push(proj(nodePos(leg.path[i])));
+    if (i + 1 >= leg.path.length) break;
+    const e = model.adj.get(leg.path[i])?.find(x => x.to === leg.path[i + 1])?.e;
+    if (e?.ride) break; // a ride is a jump across the city: stop at the station
+    secs += e ? (e.len * 1.15) / settings().speed : 0;
+    if (secs >= AHEAD_SECS) pts.push(proj(nodePos(leg.path[i + 1])));
+  }
   const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
-  const pad = 50, x0 = Math.min(...xs) - pad, x1 = Math.max(...xs) + pad, y0 = Math.min(...ys) - pad, y1 = Math.max(...ys) + pad;
-  return { x: x0, y: y0, w: Math.max(x1 - x0, 150), h: Math.max(y1 - y0, 150) };
+  const pad = 45, x0 = Math.min(...xs) - pad, x1 = Math.max(...xs) + pad, y0 = Math.min(...ys) - pad, y1 = Math.max(...ys) + pad;
+  const w = Math.max(x1 - x0, 140), h = Math.max(y1 - y0, 140);
+  return { x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - h / 2, w, h };
+}
+// While following, keep the view on the next few minutes as we move.
+function followMapView() {
+  if (!mapFollow || tab !== 'map' || state.phase !== 'walking') return;
+  const v = legView(); if (v) mapView = v;
 }
 let mapLegKey = '';
 function viewBoxNow() {
@@ -1268,7 +1289,7 @@ function bindMap(wrap) {
   wrap.addEventListener('pointerdown', (e) => {
     if (e.target.closest('.map-ctrl')) return;
     ptrs.set(e.pointerId, [e.clientX, e.clientY]);
-    startView = { ...mapView }; startPts = new Map(ptrs);
+    startView = { ...mapView }; startPts = new Map(ptrs); mapFollow = false;
     wrap.setPointerCapture?.(e.pointerId);
   });
   wrap.addEventListener('pointermove', (e) => {
@@ -1326,7 +1347,7 @@ function bindMap(wrap) {
   wrap.addEventListener('pointerup', up);
   wrap.addEventListener('pointercancel', up);
   wrap.addEventListener('wheel', (e) => {
-    e.preventDefault();
+    e.preventDefault(); mapFollow = false;
     const s = e.deltaY > 0 ? 1.15 : 1 / 1.15;
     const [wx, wy] = toWorld(e.clientX, e.clientY, mapView);
     mapView = { x: wx - (wx - mapView.x) * s, y: wy - (wy - mapView.y) * s, w: mapView.w * s, h: mapView.h * s };
@@ -1334,10 +1355,10 @@ function bindMap(wrap) {
   }, { passive: false });
   wrap.querySelector('.map-ctrl').addEventListener('click', (e) => {
     const b = e.target.closest('button'); if (!b) return;
-    const zoom = (s) => { const cx = mapView.x + mapView.w / 2, cy = mapView.y + mapView.h / 2; mapView = { x: cx - mapView.w * s / 2, y: cy - mapView.h * s / 2, w: mapView.w * s, h: mapView.h * s }; };
+    const zoom = (s) => { mapFollow = false; const cx = mapView.x + mapView.w / 2, cy = mapView.y + mapView.h / 2; mapView = { x: cx - mapView.w * s / 2, y: cy - mapView.h * s / 2, w: mapView.w * s, h: mapView.h * s }; };
     if (b.dataset.map === 'in') zoom(0.7);
     if (b.dataset.map === 'out') zoom(1.4);
-    if (b.dataset.map === 'fit') mapView = fitView();
+    if (b.dataset.map === 'fit') { mapView = fitView(); mapFollow = false; }
     if (b.dataset.map === 'pick') {
       if (state.phase === 'setup') return;
       mapPick = mapPick === 'here' ? null : 'here';
@@ -1345,7 +1366,7 @@ function bindMap(wrap) {
       if (mapPick) toast('Tap the map where you are.');
       return;
     }
-    if (b.dataset.map === 'me' && state.phase !== 'setup') { const lv = legView(); if (lv && mapView.w > lv.w * 1.05 + 5 || lv && mapView.w < lv.w * 0.95 - 5) mapView = lv; else { const [x, y] = proj(whereAmI().pos); mapView = { x: x - 150, y: y - 150, w: 300, h: 300 }; } }
+    if (b.dataset.map === 'me' && state.phase !== 'setup') { const lv = legView(); if (lv) { mapView = lv; mapFollow = true; } else { const [x, y] = proj(whereAmI().pos); mapView = { x: x - 150, y: y - 150, w: 300, h: 300 }; } }
     renderMap();
   });
 }
@@ -1785,6 +1806,7 @@ setInterval(() => {
   if (!state || state.phase === 'setup' || state.phase === 'paused') return;
   renderStatus();
   if (tab === 'now' && state.phase === 'walking') renderNowLight();
+  if (tab === 'map') { followMapView(); renderMap(); }
   if (state.phase === 'walking' && Date.now() - lastReplan > 120000) {
     lastReplan = Date.now();
     replan({ keepTarget: true, quiet: true });
