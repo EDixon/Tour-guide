@@ -7,7 +7,12 @@
   "significance": 0.85,
   "knowledge": {
     "site": "knowledge/copenhagen",
-    "reference": ["rulers", "oldenburgs", "nordic-wars", "northern-renaissance"]
+    "reference": [
+      "rulers",
+      "oldenburgs",
+      "nordic-wars",
+      "northern-renaissance"
+    ]
   },
   "hours": {
     "open": "09:00",
@@ -19,15 +24,46 @@
   "exitLabel": "Radisson Blu Scandinavia",
   "introStop": "intro",
   "destinations": [
-    { "id": "radisson", "name": "Radisson Blu Scandinavia", "note": "Your hotel on Amager Boulevard" },
-    { "id": "kongens-nytorv", "name": "Kongens Nytorv (Metro)", "note": "M1/M2/M3/M4 hub beside Nyhavn & Winter Wonderland" },
-    { "id": "norreport", "name": "Nørreport Station", "note": "Metro & trains near Rosenborg and the Round Tower" },
-    { "id": "central", "name": "Copenhagen Central Station", "note": "Main rail hub & airport trains near City Hall" },
-    { "id": "nyhavn", "name": "Nyhavn Canal", "note": "Historic canal cafés & Christmas stalls" },
-    { "id": "amalienborg", "name": "Amalienborg Palace", "note": "Royal square & nearby harbour bus" },
-    { "id": "osterport-cafe", "name": "Østerport Station", "note": "Metro & S-train right beside Kastellet" }
+    {
+      "id": "radisson",
+      "name": "Radisson Blu Scandinavia",
+      "note": "Your hotel on Amager Boulevard"
+    },
+    {
+      "id": "kongens-nytorv",
+      "name": "Kongens Nytorv (Metro)",
+      "note": "M1/M2/M3/M4 hub beside Nyhavn & Winter Wonderland"
+    },
+    {
+      "id": "norreport",
+      "name": "Nørreport Station",
+      "note": "Metro & trains near Rosenborg and the Round Tower"
+    },
+    {
+      "id": "central",
+      "name": "Copenhagen Central Station",
+      "note": "Main rail hub & airport trains near City Hall"
+    },
+    {
+      "id": "nyhavn",
+      "name": "Nyhavn Canal",
+      "note": "Historic canal cafés & Christmas stalls"
+    },
+    {
+      "id": "amalienborg",
+      "name": "Amalienborg Palace",
+      "note": "Royal square & nearby harbour bus"
+    },
+    {
+      "id": "osterport-cafe",
+      "name": "Østerport Station",
+      "note": "Metro & S-train right beside Kastellet"
+    }
   ],
-  "walk": { "detour": 1.18, "indoorFactor": 1.35 },
+  "walk": {
+    "detour": 1.18,
+    "indoorFactor": 1.35
+  },
   "buildings": {
     "black-diamond": {
       "name": "The Black Diamond (Royal Library)",
@@ -55,7 +91,12 @@
     }
   },
   "breaks": {
-    "cafe": { "label": "Warm-up & coffee", "minutes": 30, "restore": 0.85, "at": "blox-cafe" }
+    "cafe": {
+      "label": "Warm-up & coffee",
+      "minutes": 30,
+      "restore": 0.85,
+      "at": "blox-cafe"
+    }
   },
   "topics": {
     "royal": "Royals & power",
@@ -78,149 +119,1451 @@
     "popular": 0.75
   },
   "sources": {
-    "vc": ["VisitCopenhagen", "https://www.visitcopenhagen.com/"],
-    "ks-ros": ["Royal Danish Collection — Rosenborg Castle", "https://www.kongernessamling.dk/en/rosenborg/"],
-    "ks-ama": ["Royal Danish Collection — Amalienborg", "https://www.kongernessamling.dk/en/amalienborg/"],
-    "folk": ["Folketinget — Christiansborg Palace & The Tower", "https://www.thedanishparliament.dk/en/christiansborg-palace"],
-    "slks": ["Agency for Culture and Palaces (Slots- og Kulturstyrelsen)", "https://slks.dk/english"],
-    "marmor": ["Frederiks Kirke (Marmorkirken)", "https://www.marmorkirken.dk/"],
-    "dom": ["Copenhagen Cathedral (Vor Frue Kirke)", "https://www.kobenhavnsdomkirke.dk/"],
-    "rt": ["Rundetaarn", "https://www.rundetaarn.dk/en/"],
-    "kb": ["Royal Danish Library (Det Kgl. Bibliotek)", "https://www.kb.dk/en"],
-    "kk": ["City of Copenhagen (Københavns Kommune)", "https://www.kk.dk/"],
-    "de": ["Danish Chamber of Commerce — Børsen", "https://www.danskerhverv.dk/"],
-    "forsv": ["Danish Defence — Kastellet", "https://www.forsvaret.dk/"],
-    "alban": ["St. Alban's Church Copenhagen", "https://www.st-albans.dk/"],
-    "brit": ["Encyclopaedia Britannica — Copenhagen", "https://www.britannica.com/place/Copenhagen"],
-    "dm": ["Designmuseum Danmark & Café FORMAT", "https://designmuseum.dk/en/"],
-    "blox": ["BLOX & Main Library Copenhagen", "https://blox.dk/"],
-    "xmas": ["Copenhagen Christmas Markets 2026 Schedule", "https://www.visitnyhavn.com/"]
+    "vc": [
+      "VisitCopenhagen",
+      "https://www.visitcopenhagen.com/"
+    ],
+    "ks-ros": [
+      "Royal Danish Collection — Rosenborg Castle",
+      "https://www.kongernessamling.dk/en/rosenborg/"
+    ],
+    "ks-ama": [
+      "Royal Danish Collection — Amalienborg",
+      "https://www.kongernessamling.dk/en/amalienborg/"
+    ],
+    "folk": [
+      "Folketinget — Christiansborg Palace & The Tower",
+      "https://www.thedanishparliament.dk/en/christiansborg-palace"
+    ],
+    "slks": [
+      "Agency for Culture and Palaces (Slots- og Kulturstyrelsen)",
+      "https://slks.dk/english"
+    ],
+    "marmor": [
+      "Frederiks Kirke (Marmorkirken)",
+      "https://www.marmorkirken.dk/"
+    ],
+    "dom": [
+      "Copenhagen Cathedral (Vor Frue Kirke)",
+      "https://www.kobenhavnsdomkirke.dk/"
+    ],
+    "rt": [
+      "Rundetaarn",
+      "https://www.rundetaarn.dk/en/"
+    ],
+    "kb": [
+      "Royal Danish Library (Det Kgl. Bibliotek)",
+      "https://www.kb.dk/en"
+    ],
+    "kk": [
+      "City of Copenhagen (Københavns Kommune)",
+      "https://www.kk.dk/"
+    ],
+    "de": [
+      "Danish Chamber of Commerce — Børsen",
+      "https://www.danskerhverv.dk/"
+    ],
+    "forsv": [
+      "Danish Defence — Kastellet",
+      "https://www.forsvaret.dk/"
+    ],
+    "alban": [
+      "St. Alban's Church Copenhagen",
+      "https://www.st-albans.dk/"
+    ],
+    "brit": [
+      "Encyclopaedia Britannica — Copenhagen",
+      "https://www.britannica.com/place/Copenhagen"
+    ],
+    "dm": [
+      "Designmuseum Danmark & Café FORMAT",
+      "https://designmuseum.dk/en/"
+    ],
+    "blox": [
+      "BLOX & Main Library Copenhagen",
+      "https://blox.dk/"
+    ],
+    "xmas": [
+      "Copenhagen Christmas Markets 2026 Schedule",
+      "https://www.visitnyhavn.com/"
+    ],
+    "m-lines": [
+      "Metro (m.dk), routes and timetables",
+      "https://m.dk/en/routes-and-timetables/cityring/"
+    ],
+    "m-prams": [
+      "Metro (m.dk), bikes, scooters and prams",
+      "https://m.dk/en/travel-with-the-metro/contact-and-customer-service/bikes-scooters-and-prams/"
+    ],
+    "m-tickets": [
+      "Metro (m.dk), tickets",
+      "https://m.dk/en/travel-with-the-metro/tickets/"
+    ],
+    "dot-fares": [
+      "Din Offentlige Transport, two-zone single ticket",
+      "https://dinoffentligetransport.dk/find-billetter/enkeltbilletter/enkeltbillet-2-8-zoner"
+    ],
+    "wiki-metro-stations": [
+      "Wikipedia, List of Copenhagen Metro stations",
+      "https://en.wikipedia.org/wiki/List_of_Copenhagen_Metro_stations"
+    ]
   },
   "eras": [
-    { "id": "medieval", "name": "Bishop's Harbour", "from": 1167, "to": 1587, "colour": "#7a5b3e", "summary": "From Bishop Absalon's 1167 island fortress to royal capital of Denmark." },
-    { "id": "christian4", "name": "Christian IV's Golden Age", "from": 1588, "to": 1648, "colour": "#a23e2a", "summary": "Red-brick Dutch Renaissance spires, Rosenborg, Børsen and the Round Tower." },
-    { "id": "bastion", "name": "Siege & Star Fortress", "from": 1649, "to": 1727, "colour": "#49697a", "summary": "Surviving the 1659 Swedish winter assault, building Kastellet and digging Nyhavn." },
-    { "id": "rococo", "name": "Fires & Frederiksstaden", "from": 1728, "to": 1799, "colour": "#2e6b5e", "summary": "Rebuilding after the fires of 1728, 1794 and 1795; Amalienborg and Marble Bridge." },
-    { "id": "neoclassic", "name": "Bombardment & Neoclassicism", "from": 1800, "to": 1859, "colour": "#4e5d82", "summary": "British naval attacks of 1801 and 1807, followed by C. F. Hansen's restrained rebuild." },
-    { "id": "romantic", "name": "Civic Pride & Bronze", "from": 1860, "to": 1928, "colour": "#8b4f6b", "summary": "Ramparts levelled, Marmorkirken finished, City Hall, Little Mermaid and new Christiansborg." },
-    { "id": "modern", "name": "Modern Harbour City", "from": 1929, "to": 2026, "colour": "#2f5f75", "summary": "Pedestrianising Strøget, the Black Diamond, clean harbour water and rebuilding Børsen." }
+    {
+      "id": "medieval",
+      "name": "Bishop's Harbour",
+      "from": 1167,
+      "to": 1587,
+      "colour": "#7a5b3e",
+      "summary": "From Bishop Absalon's 1167 island fortress to royal capital of Denmark."
+    },
+    {
+      "id": "christian4",
+      "name": "Christian IV's Golden Age",
+      "from": 1588,
+      "to": 1648,
+      "colour": "#a23e2a",
+      "summary": "Red-brick Dutch Renaissance spires, Rosenborg, Børsen and the Round Tower."
+    },
+    {
+      "id": "bastion",
+      "name": "Siege & Star Fortress",
+      "from": 1649,
+      "to": 1727,
+      "colour": "#49697a",
+      "summary": "Surviving the 1659 Swedish winter assault, building Kastellet and digging Nyhavn."
+    },
+    {
+      "id": "rococo",
+      "name": "Fires & Frederiksstaden",
+      "from": 1728,
+      "to": 1799,
+      "colour": "#2e6b5e",
+      "summary": "Rebuilding after the fires of 1728, 1794 and 1795; Amalienborg and Marble Bridge."
+    },
+    {
+      "id": "neoclassic",
+      "name": "Bombardment & Neoclassicism",
+      "from": 1800,
+      "to": 1859,
+      "colour": "#4e5d82",
+      "summary": "British naval attacks of 1801 and 1807, followed by C. F. Hansen's restrained rebuild."
+    },
+    {
+      "id": "romantic",
+      "name": "Civic Pride & Bronze",
+      "from": 1860,
+      "to": 1928,
+      "colour": "#8b4f6b",
+      "summary": "Ramparts levelled, Marmorkirken finished, City Hall, Little Mermaid and new Christiansborg."
+    },
+    {
+      "id": "modern",
+      "name": "Modern Harbour City",
+      "from": 1929,
+      "to": 2026,
+      "colour": "#2f5f75",
+      "summary": "Pedestrianising Strøget, the Black Diamond, clean harbour water and rebuilding Børsen."
+    }
   ],
   "events": [
-    { "year": 1167, "label": "Bishop Absalon builds a castle on Slotsholmen", "stop": "christiansborg", "src": ["slks", "brit"], "more": "King Valdemar I granted the fishing village of Havn to Bishop Absalon, who fortified the tiny islet against Wendish raiders. That stronghold anchors today's Christiansborg." },
-    { "year": 1416, "label": "King Eric of Pomerania takes direct royal control of Copenhagen", "stop": "christiansborg", "src": ["brit"], "more": "After two centuries under the bishops of Roskilde, the crown seized Copenhagen Castle and turned the merchant port into the permanent seat of Danish kings." },
-    { "year": 1606, "label": "Christian IV begins Rosenborg summer house outside the walls", "stop": "rosenborg", "src": ["ks-ros"], "more": "Looking for a lighter retreat than cramped Copenhagen Castle, the young king laid out the King's Garden and raised a modest pavilion that grew into a red-brick palace by 1633." },
-    { "year": 1619, "label": "Construction starts on Børsen, Copenhagen's Stock Exchange", "stop": "borsen", "src": ["de"], "more": "Christian IV envisioned Copenhagen as Northern Europe's main trading hub and erected a long waterfront commodity hall where ships could unload straight beside merchants' booths." },
-    { "year": 1637, "label": "Foundation laid for the Round Tower and Trinitatis complex", "stop": "rundetaarn", "src": ["rt"], "more": "Christian IV combined a university church, an attic library and a rooftop astronomical observatory in one brick complex, replacing Tycho Brahe's lost island observatory." },
-    { "year": 1659, "label": "Citizens repel the Swedish winter assault on Copenhagen", "stop": "kastellet", "src": ["brit", "forsv"], "more": "During the Second Northern War, Swedish troops marched across frozen seas and stormed the snow-covered ramparts in February 1659, only to be beaten back by townspeople and soldiers." },
-    { "year": 1662, "label": "Henrik Ruse builds the pentagonal Kastellet citadel", "stop": "kastellet", "src": ["forsv"], "more": "Fresh from surviving the Swedish siege, King Frederick III hired Dutch military engineer Henrik Ruse to turn an older earthwork into a five-pointed star fortress guarding the harbour mouth." },
-    { "year": 1670, "label": "King Christian V lays out Kongens Nytorv", "stop": "kongens-nytorv", "src": ["vc", "brit"], "more": "Having demolished old inner ramparts, Christian V created a vast Parisian-style royal square to connect the medieval town with the booming new harbour quarter." },
-    { "year": 1671, "label": "Soldiers begin digging Nyhavn canal by hand", "stop": "nyhavn", "src": ["vc", "brit"], "more": "Seeking a direct shipping channel from the harbour to Kongens Nytorv, Christian V put Danish troops and Swedish prisoners of war to work excavating the canal through marshy ground." },
-    { "year": 1728, "label": "Great Fire of Copenhagen destroys nearly a third of the city", "stop": "magstraede", "src": ["brit"], "more": "A fire that started near the Western Gate burned for three days in October 1728, wiping out medieval timber streets, churches and the university library while narrowly sparing lanes like Magstræde." },
-    { "year": 1733, "label": "Christian VI demolishes medieval Copenhagen Castle for Christiansborg", "stop": "christiansborg", "src": ["folk", "slks"], "more": "Finding the medieval fortress damp and sinking into its own moat, Christian VI cleared it to build a vast Baroque palace with the Marble Bridge and royal riding grounds." },
-    { "year": 1749, "label": "Frederick V launches Frederiksstaden, Amalienborg and Marmorkirken", "stop": "amalienborg", "src": ["ks-ama", "marmor"], "more": "To celebrate 300 years of the Oldenburg dynasty, Frederick V commissioned architect Nicolai Eigtved to plan an aristocratic Rococo district centred on an octagonal square and a domed marble church." },
-    { "year": 1770, "label": "Building halts on Marmorkirken, leaving a ruin for 104 years", "stop": "marmorkirken", "src": ["marmor"], "more": "Escalating marble costs forced royal minister Johann Friedrich Struensee to cancel the half-built church, leaving ivy-covered limestone walls standing beside Amalienborg until 1874." },
-    { "year": 1794, "label": "Fire destroys the first Christiansborg; the royals move to Amalienborg", "stop": "amalienborg", "src": ["ks-ama", "folk"], "more": "An overheated stove pipe set the Baroque palace ablaze in February 1794. Homeless overnight, the royal family bought the four noble mansions at Amalienborg and never moved back." },
-    { "year": 1795, "label": "Second Great Fire sweeps from the naval dockyard across central streets", "stop": "stroget", "src": ["brit"], "more": "Ignited at the Holmen naval timber store, the June 1795 blaze destroyed over 900 houses and led to wider streets and strict bevelled street corners so fire engines could turn." },
-    { "year": 1801, "label": "Lord Nelson leads the British attack at the Battle of Copenhagen", "stop": "kastellet", "src": ["brit"], "more": "To break Denmark's armed neutrality with Russia, British warships battered the anchored Danish defensive line just off the harbour, famously inspiring Nelson to raise his telescope to his blind eye." },
-    { "year": 1807, "label": "British bombardment burns Copenhagen Cathedral and seizes the fleet", "stop": "vor-frue", "src": ["dom", "brit"], "more": "Fearing Napoleon would capture Denmark's warships, British forces bombarded the city with Congreve rockets for three nights, gutting medieval Vor Frue Kirke and taking the entire fleet." },
-    { "year": 1829, "label": "C. F. Hansen's neoclassical Copenhagen Cathedral is consecrated", "stop": "vor-frue", "src": ["dom"], "more": "Rebuilt on the scorched ruins of 1807 in austere Roman-inspired lines, the new cathedral was designed around Bertel Thorvaldsen's luminous white marble statues of Christ and the Apostles." },
-    { "year": 1884, "label": "Second Christiansborg Palace burns down", "stop": "christiansborg", "src": ["folk"], "more": "A chimney fire destroyed C. F. Hansen's neoclassical palace in October 1884, sparing the palace church and the 1740s riding grounds while forcing Parliament into temporary quarters for decades." },
-    { "year": 1894, "label": "Marmorkirken finally opens after 145 years", "stop": "marmorkirken", "src": ["marmor"], "more": "Financier C. F. Tietgen bought the ruined plot and backed architect Ferdinand Meldahl, who substituted cheaper Danish limestone for Norwegian marble to finish Scandinavia's widest church dome." },
-    { "year": 1905, "label": "Copenhagen City Hall opens on the levelled western ramparts", "stop": "radhus", "src": ["kk"], "more": "Once the city's old defensive walls were pulled down in the 1850s, architect Martin Nyrop built a Siena-inspired red-brick civic palace celebrating Danish craftsmanship and open public democracy." },
-    { "year": 1908, "label": "Gefion Fountain unveiled beside Kastellet", "stop": "gefion", "src": ["brit", "vc"], "more": "Funded by the Carlsberg Foundation to mark the brewery's fiftieth anniversary, Anders Bundgaard's monumental bronze depicts the Norse goddess Gefion ploughing Zealand out of Sweden." },
-    { "year": 1913, "label": "The Little Mermaid sculpture takes her seat on Langelinie", "stop": "mermaid", "src": ["brit", "vc"], "more": "Brewer Carl Jacobsen commissioned sculptor Edvard Eriksen after being moved by a Royal Theatre ballet based on Hans Christian Andersen's fairy tale; Eriksen's wife Eline posed for the body." },
-    { "year": 1928, "label": "The third and current Christiansborg Palace is completed", "stop": "christiansborg", "src": ["folk"], "more": "Designed by Thorvald Jørgensen in Neo-Baroque granite, the new palace became the world's only building to house a country's parliament, prime minister's office and supreme court together." },
-    { "year": 1962, "label": "Strøget becomes a permanent pedestrian street", "stop": "stroget", "src": ["kk", "vc"], "more": "Despite fierce shopkeeper protests predicting ruin, Copenhagen banned cars from its central shopping spine in November 1962, pioneering the car-free urban design now copied worldwide." },
-    { "year": 1999, "label": "The Black Diamond opens on the harbourfront", "stop": "black-diamond", "src": ["kb"], "more": "Schmidt Hammer Lassen's tilted granite-and-glass extension transformed the Royal Library into a bright public cultural hall and spearheaded Copenhagen's shift from industrial docks to clean public quays." },
-    { "year": 2024, "label": "Devastating fire strikes Børsen; heritage rebuild begins", "stop": "borsen", "src": ["de"], "more": "On 16 April 2024, flames engulfed the 400-year-old Old Stock Exchange during restoration work, collapsing its twisted dragon spire while passers-by helped rescue priceless paintings." }
+    {
+      "year": 1167,
+      "label": "Bishop Absalon builds a castle on Slotsholmen",
+      "stop": "christiansborg",
+      "src": [
+        "slks",
+        "brit"
+      ],
+      "more": "King Valdemar I granted the fishing village of Havn to Bishop Absalon, who fortified the tiny islet against Wendish raiders. That stronghold anchors today's Christiansborg."
+    },
+    {
+      "year": 1416,
+      "label": "King Eric of Pomerania takes direct royal control of Copenhagen",
+      "stop": "christiansborg",
+      "src": [
+        "brit"
+      ],
+      "more": "After two centuries under the bishops of Roskilde, the crown seized Copenhagen Castle and turned the merchant port into the permanent seat of Danish kings."
+    },
+    {
+      "year": 1606,
+      "label": "Christian IV begins Rosenborg summer house outside the walls",
+      "stop": "rosenborg",
+      "src": [
+        "ks-ros"
+      ],
+      "more": "Looking for a lighter retreat than cramped Copenhagen Castle, the young king laid out the King's Garden and raised a modest pavilion that grew into a red-brick palace by 1633."
+    },
+    {
+      "year": 1619,
+      "label": "Construction starts on Børsen, Copenhagen's Stock Exchange",
+      "stop": "borsen",
+      "src": [
+        "de"
+      ],
+      "more": "Christian IV envisioned Copenhagen as Northern Europe's main trading hub and erected a long waterfront commodity hall where ships could unload straight beside merchants' booths."
+    },
+    {
+      "year": 1637,
+      "label": "Foundation laid for the Round Tower and Trinitatis complex",
+      "stop": "rundetaarn",
+      "src": [
+        "rt"
+      ],
+      "more": "Christian IV combined a university church, an attic library and a rooftop astronomical observatory in one brick complex, replacing Tycho Brahe's lost island observatory."
+    },
+    {
+      "year": 1659,
+      "label": "Citizens repel the Swedish winter assault on Copenhagen",
+      "stop": "kastellet",
+      "src": [
+        "brit",
+        "forsv"
+      ],
+      "more": "During the Second Northern War, Swedish troops marched across frozen seas and stormed the snow-covered ramparts in February 1659, only to be beaten back by townspeople and soldiers."
+    },
+    {
+      "year": 1662,
+      "label": "Henrik Ruse builds the pentagonal Kastellet citadel",
+      "stop": "kastellet",
+      "src": [
+        "forsv"
+      ],
+      "more": "Fresh from surviving the Swedish siege, King Frederick III hired Dutch military engineer Henrik Ruse to turn an older earthwork into a five-pointed star fortress guarding the harbour mouth."
+    },
+    {
+      "year": 1670,
+      "label": "King Christian V lays out Kongens Nytorv",
+      "stop": "kongens-nytorv",
+      "src": [
+        "vc",
+        "brit"
+      ],
+      "more": "Having demolished old inner ramparts, Christian V created a vast Parisian-style royal square to connect the medieval town with the booming new harbour quarter."
+    },
+    {
+      "year": 1671,
+      "label": "Soldiers begin digging Nyhavn canal by hand",
+      "stop": "nyhavn",
+      "src": [
+        "vc",
+        "brit"
+      ],
+      "more": "Seeking a direct shipping channel from the harbour to Kongens Nytorv, Christian V put Danish troops and Swedish prisoners of war to work excavating the canal through marshy ground."
+    },
+    {
+      "year": 1728,
+      "label": "Great Fire of Copenhagen destroys nearly a third of the city",
+      "stop": "magstraede",
+      "src": [
+        "brit"
+      ],
+      "more": "A fire that started near the Western Gate burned for three days in October 1728, wiping out medieval timber streets, churches and the university library while narrowly sparing lanes like Magstræde."
+    },
+    {
+      "year": 1733,
+      "label": "Christian VI demolishes medieval Copenhagen Castle for Christiansborg",
+      "stop": "christiansborg",
+      "src": [
+        "folk",
+        "slks"
+      ],
+      "more": "Finding the medieval fortress damp and sinking into its own moat, Christian VI cleared it to build a vast Baroque palace with the Marble Bridge and royal riding grounds."
+    },
+    {
+      "year": 1749,
+      "label": "Frederick V launches Frederiksstaden, Amalienborg and Marmorkirken",
+      "stop": "amalienborg",
+      "src": [
+        "ks-ama",
+        "marmor"
+      ],
+      "more": "To celebrate 300 years of the Oldenburg dynasty, Frederick V commissioned architect Nicolai Eigtved to plan an aristocratic Rococo district centred on an octagonal square and a domed marble church."
+    },
+    {
+      "year": 1770,
+      "label": "Building halts on Marmorkirken, leaving a ruin for 104 years",
+      "stop": "marmorkirken",
+      "src": [
+        "marmor"
+      ],
+      "more": "Escalating marble costs forced royal minister Johann Friedrich Struensee to cancel the half-built church, leaving ivy-covered limestone walls standing beside Amalienborg until 1874."
+    },
+    {
+      "year": 1794,
+      "label": "Fire destroys the first Christiansborg; the royals move to Amalienborg",
+      "stop": "amalienborg",
+      "src": [
+        "ks-ama",
+        "folk"
+      ],
+      "more": "An overheated stove pipe set the Baroque palace ablaze in February 1794. Homeless overnight, the royal family bought the four noble mansions at Amalienborg and never moved back."
+    },
+    {
+      "year": 1795,
+      "label": "Second Great Fire sweeps from the naval dockyard across central streets",
+      "stop": "stroget",
+      "src": [
+        "brit"
+      ],
+      "more": "Ignited at the Holmen naval timber store, the June 1795 blaze destroyed over 900 houses and led to wider streets and strict bevelled street corners so fire engines could turn."
+    },
+    {
+      "year": 1801,
+      "label": "Lord Nelson leads the British attack at the Battle of Copenhagen",
+      "stop": "kastellet",
+      "src": [
+        "brit"
+      ],
+      "more": "To break Denmark's armed neutrality with Russia, British warships battered the anchored Danish defensive line just off the harbour, famously inspiring Nelson to raise his telescope to his blind eye."
+    },
+    {
+      "year": 1807,
+      "label": "British bombardment burns Copenhagen Cathedral and seizes the fleet",
+      "stop": "vor-frue",
+      "src": [
+        "dom",
+        "brit"
+      ],
+      "more": "Fearing Napoleon would capture Denmark's warships, British forces bombarded the city with Congreve rockets for three nights, gutting medieval Vor Frue Kirke and taking the entire fleet."
+    },
+    {
+      "year": 1829,
+      "label": "C. F. Hansen's neoclassical Copenhagen Cathedral is consecrated",
+      "stop": "vor-frue",
+      "src": [
+        "dom"
+      ],
+      "more": "Rebuilt on the scorched ruins of 1807 in austere Roman-inspired lines, the new cathedral was designed around Bertel Thorvaldsen's luminous white marble statues of Christ and the Apostles."
+    },
+    {
+      "year": 1884,
+      "label": "Second Christiansborg Palace burns down",
+      "stop": "christiansborg",
+      "src": [
+        "folk"
+      ],
+      "more": "A chimney fire destroyed C. F. Hansen's neoclassical palace in October 1884, sparing the palace church and the 1740s riding grounds while forcing Parliament into temporary quarters for decades."
+    },
+    {
+      "year": 1894,
+      "label": "Marmorkirken finally opens after 145 years",
+      "stop": "marmorkirken",
+      "src": [
+        "marmor"
+      ],
+      "more": "Financier C. F. Tietgen bought the ruined plot and backed architect Ferdinand Meldahl, who substituted cheaper Danish limestone for Norwegian marble to finish Scandinavia's widest church dome."
+    },
+    {
+      "year": 1905,
+      "label": "Copenhagen City Hall opens on the levelled western ramparts",
+      "stop": "radhus",
+      "src": [
+        "kk"
+      ],
+      "more": "Once the city's old defensive walls were pulled down in the 1850s, architect Martin Nyrop built a Siena-inspired red-brick civic palace celebrating Danish craftsmanship and open public democracy."
+    },
+    {
+      "year": 1908,
+      "label": "Gefion Fountain unveiled beside Kastellet",
+      "stop": "gefion",
+      "src": [
+        "brit",
+        "vc"
+      ],
+      "more": "Funded by the Carlsberg Foundation to mark the brewery's fiftieth anniversary, Anders Bundgaard's monumental bronze depicts the Norse goddess Gefion ploughing Zealand out of Sweden."
+    },
+    {
+      "year": 1913,
+      "label": "The Little Mermaid sculpture takes her seat on Langelinie",
+      "stop": "mermaid",
+      "src": [
+        "brit",
+        "vc"
+      ],
+      "more": "Brewer Carl Jacobsen commissioned sculptor Edvard Eriksen after being moved by a Royal Theatre ballet based on Hans Christian Andersen's fairy tale; Eriksen's wife Eline posed for the body."
+    },
+    {
+      "year": 1928,
+      "label": "The third and current Christiansborg Palace is completed",
+      "stop": "christiansborg",
+      "src": [
+        "folk"
+      ],
+      "more": "Designed by Thorvald Jørgensen in Neo-Baroque granite, the new palace became the world's only building to house a country's parliament, prime minister's office and supreme court together."
+    },
+    {
+      "year": 1962,
+      "label": "Strøget becomes a permanent pedestrian street",
+      "stop": "stroget",
+      "src": [
+        "kk",
+        "vc"
+      ],
+      "more": "Despite fierce shopkeeper protests predicting ruin, Copenhagen banned cars from its central shopping spine in November 1962, pioneering the car-free urban design now copied worldwide."
+    },
+    {
+      "year": 1999,
+      "label": "The Black Diamond opens on the harbourfront",
+      "stop": "black-diamond",
+      "src": [
+        "kb"
+      ],
+      "more": "Schmidt Hammer Lassen's tilted granite-and-glass extension transformed the Royal Library into a bright public cultural hall and spearheaded Copenhagen's shift from industrial docks to clean public quays."
+    },
+    {
+      "year": 2024,
+      "label": "Devastating fire strikes Børsen; heritage rebuild begins",
+      "stop": "borsen",
+      "src": [
+        "de"
+      ],
+      "more": "On 16 April 2024, flames engulfed the 400-year-old Old Stock Exchange during restoration work, collapsing its twisted dragon spire while passers-by helped rescue priceless paintings."
+    }
   ],
   "waypoints": [
-    { "id": "wp-amager", "name": "Amager Boulevard", "pos": [55.66835, 12.5829] },
-    { "id": "wp-langebro-n", "name": "H. C. Andersens Boulevard", "pos": [55.67105, 12.5774] },
-    { "id": "wp-stormgade", "name": "Stormgade", "pos": [55.67435, 12.5742] },
-    { "id": "wp-gammelstrand", "name": "Gammel Strand", "pos": [55.6776, 12.5781] },
-    { "id": "wp-holmens", "name": "Holmens Kanal", "pos": [55.6776, 12.5851] },
-    { "id": "wp-skindergade", "name": "Skindergade", "pos": [55.6793, 12.5754] },
-    { "id": "wp-kobmagergade", "name": "Købmagergade", "pos": [55.6825, 12.5754] },
-    { "id": "wp-gothersgade", "name": "Gothersgade", "pos": [55.6836, 12.5821] },
-    { "id": "wp-bredgade-s", "name": "Bredgade South", "pos": [55.6824, 12.5886] },
-    { "id": "wp-amaliegade", "name": "Amaliegade", "pos": [55.6869, 12.5955] },
-    { "id": "wp-esplanaden", "name": "Esplanaden", "pos": [55.6889, 12.5944] },
-    { "id": "wp-kongeport", "name": "Kastellet King's Gate", "pos": [55.6902, 12.5951] },
-    { "id": "wp-norgeport", "name": "Kastellet Norway Gate", "pos": [55.6926, 12.595] },
-    { "id": "wp-langelinie", "name": "Langelinie Promenade", "pos": [55.6914, 12.5988] }
+    {
+      "id": "wp-amager",
+      "name": "Amager Boulevard",
+      "pos": [
+        55.66835,
+        12.5829
+      ]
+    },
+    {
+      "id": "wp-langebro-n",
+      "name": "H. C. Andersens Boulevard",
+      "pos": [
+        55.67105,
+        12.5774
+      ]
+    },
+    {
+      "id": "wp-stormgade",
+      "name": "Stormgade",
+      "pos": [
+        55.67435,
+        12.5742
+      ]
+    },
+    {
+      "id": "wp-gammelstrand",
+      "name": "Gammel Strand",
+      "pos": [
+        55.6776,
+        12.5781
+      ]
+    },
+    {
+      "id": "wp-holmens",
+      "name": "Holmens Kanal",
+      "pos": [
+        55.6776,
+        12.5851
+      ]
+    },
+    {
+      "id": "wp-skindergade",
+      "name": "Skindergade",
+      "pos": [
+        55.6793,
+        12.5754
+      ]
+    },
+    {
+      "id": "wp-kobmagergade",
+      "name": "Købmagergade",
+      "pos": [
+        55.6825,
+        12.5754
+      ]
+    },
+    {
+      "id": "wp-gothersgade",
+      "name": "Gothersgade",
+      "pos": [
+        55.6836,
+        12.5821
+      ]
+    },
+    {
+      "id": "wp-bredgade-s",
+      "name": "Bredgade South",
+      "pos": [
+        55.6824,
+        12.5886
+      ]
+    },
+    {
+      "id": "wp-amaliegade",
+      "name": "Amaliegade",
+      "pos": [
+        55.6869,
+        12.5955
+      ]
+    },
+    {
+      "id": "wp-esplanaden",
+      "name": "Esplanaden",
+      "pos": [
+        55.6889,
+        12.5944
+      ]
+    },
+    {
+      "id": "wp-kongeport",
+      "name": "Kastellet King's Gate",
+      "pos": [
+        55.6902,
+        12.5951
+      ]
+    },
+    {
+      "id": "wp-norgeport",
+      "name": "Kastellet Norway Gate",
+      "pos": [
+        55.6926,
+        12.595
+      ]
+    },
+    {
+      "id": "wp-langelinie",
+      "name": "Langelinie Promenade",
+      "pos": [
+        55.6914,
+        12.5988
+      ]
+    },
+    {
+      "id": "st-radhuspladsen",
+      "name": "Rådhuspladsen metro",
+      "pos": [
+        55.6764,
+        12.5681
+      ]
+    },
+    {
+      "id": "st-gammelstrand",
+      "name": "Gammel Strand metro",
+      "pos": [
+        55.6778,
+        12.5797
+      ]
+    },
+    {
+      "id": "st-kongensnytorv",
+      "name": "Kongens Nytorv metro",
+      "pos": [
+        55.67933,
+        12.58517
+      ]
+    },
+    {
+      "id": "st-marmorkirken",
+      "name": "Marmorkirken metro",
+      "pos": [
+        55.6853,
+        12.5887
+      ]
+    },
+    {
+      "id": "st-osterport",
+      "name": "Østerport metro",
+      "pos": [
+        55.69222,
+        12.5875
+      ]
+    },
+    {
+      "id": "st-christianshavn",
+      "name": "Christianshavn metro",
+      "pos": [
+        55.67222,
+        12.59122
+      ]
+    }
   ],
   "paths": [
-    ["intro", "radisson", 0.2, "Radisson Blu lobby"],
-    ["radisson", "wp-amager", 0.3, "Amager Boulevard"],
-    ["wp-amager", "langebro", 0.7, "Langebro approach"],
-    ["langebro", "wp-langebro-n", 0.85, "Langebro bridge"],
-    ["langebro", "blox-cafe", 0.85, "Lille Langebro & Bryghuspladsen"],
-    ["wp-langebro-n", "blox-cafe", 0.65, "Bryghuspladsen"],
-    ["blox-cafe", "black-diamond", 0.9, "Søren Kierkegaards Plads waterfront"],
-    ["black-diamond", "diamond-cafe", 0.6, "Black Diamond atrium", "black-diamond"],
-    ["black-diamond", "library-garden", 0.85, "Tøjhusgade archway"],
-    ["blox-cafe", "library-garden", 0.65, "Christians Brygge"],
-    ["library-garden", "christiansborg", 0.8, "Rigsdagsgården"],
-    ["library-garden", "borsen", 0.75, "Proviantpassagen"],
-    ["borsen", "christiansborg", 0.7, "Christiansborg Slotsplads"],
-    ["borsen", "wp-holmens", 0.75, "Holmens Bro"],
-    ["christiansborg", "marmorbroen", 0.85, "Royal Riding Grounds"],
-    ["christiansborg", "hojbro", 0.8, "Højbro over Slotsholmskanalen"],
-    ["marmorbroen", "wp-stormgade", 0.7, "Stormbroen & Stormgade"],
-    ["marmorbroen", "magstraede", 0.8, "Snaregade & Magstræde"],
-    ["wp-langebro-n", "wp-stormgade", 0.4, "Vester Voldgade"],
-    ["wp-stormgade", "radhus", 0.5, "Vester Voldgade to City Hall Square"],
-    ["wp-stormgade", "magstraede", 0.75, "Rådhusstræde"],
-    ["radhus", "central", 0.4, "Vesterbrogade"],
-    ["radhus", "vor-frue", 0.6, "Nørregade"],
-    ["magstraede", "wp-gammelstrand", 0.85, "Nybrogade along the canal"],
-    ["wp-gammelstrand", "hojbro", 0.8, "Gammel Strand"],
-    ["wp-gammelstrand", "stroget", 0.75, "Amagertorv"],
-    ["hojbro", "stroget", 0.8, "Amagertorv"],
-    ["hojbro", "wp-holmens", 0.6, "Holmens Kanal"],
-    ["stroget", "arket-cafe", 0.75, "Købmagergade"],
-    ["stroget", "wp-skindergade", 0.7, "Klosterstræde"],
-    ["wp-skindergade", "vor-frue", 0.7, "Skindergade to Frue Plads", "vor-frue"],
-    ["wp-skindergade", "hovedbib-cafe", 0.6, "Fiolstræde & Krystalgade"],
-    ["vor-frue", "hovedbib-cafe", 0.65, "Krystalgade"],
-    ["hovedbib-cafe", "rundetaarn", 0.7, "Krystalgade"],
-    ["hovedbib-cafe", "norreport", 0.5, "Fiolstræde"],
-    ["arket-cafe", "rundetaarn", 0.75, "Købmagergade"],
-    ["rundetaarn", "wp-kobmagergade", 0.65, "Købmagergade North"],
-    ["wp-kobmagergade", "norreport", 0.5, "Kultorvet"],
-    ["wp-kobmagergade", "rosenborg", 0.85, "Landemærket & Kongens Have"],
-    ["norreport", "rosenborg", 0.8, "Øster Voldgade & Kongens Have"],
-    ["rosenborg", "wp-gothersgade", 0.9, "Kongens Have tree avenue"],
-    ["arket-cafe", "kongens-nytorv", 0.75, "Østergade (Strøget)"],
-    ["wp-holmens", "kongens-nytorv", 0.65, "Holmens Kanal"],
-    ["wp-gothersgade", "kongens-nytorv", 0.65, "Gothersgade"],
-    ["wp-gothersgade", "wp-bredgade-s", 0.6, "Store Kongensgade"],
-    ["kongens-nytorv", "nyhavn", 0.95, "Nyhavn canal promenade"],
-    ["kongens-nytorv", "wp-bredgade-s", 0.65, "Bredgade"],
-    ["nyhavn", "faergekro-cafe", 0.9, "Nyhavn sunny quay"],
-    ["faergekro-cafe", "wp-bredgade-s", 0.75, "Sankt Annæ Plads"],
-    ["nyhavn", "amalienborg", 0.85, "Amaliegade"],
-    ["wp-bredgade-s", "mormors-cafe", 0.7, "Bredgade"],
-    ["mormors-cafe", "marmorkirken", 0.8, "Frederiksgade", "marmorkirken"],
-    ["marmorkirken", "amalienborg", 0.95, "Frederiksgade axial vista"],
-    ["mormors-cafe", "format-cafe", 0.75, "Bredgade"],
-    ["marmorkirken", "format-cafe", 0.75, "Bredgade"],
-    ["amalienborg", "wp-amaliegade", 0.85, "Amaliegade"],
-    ["format-cafe", "wp-esplanaden", 0.7, "Bredgade to Esplanaden"],
-    ["wp-amaliegade", "wp-esplanaden", 0.75, "Esplanaden"],
-    ["wp-amaliegade", "gefion", 0.9, "Churchillparken waterfront"],
-    ["wp-esplanaden", "wp-kongeport", 0.85, "Kastellet moat bridge"],
-    ["wp-kongeport", "gefion", 0.85, "Churchillparken"],
-    ["wp-kongeport", "kastellet", 0.9, "King's Gate courtyard (flat)"],
-    ["kastellet", "wp-norgeport", 0.9, "Norway Gate bridge (flat)"],
-    ["kastellet", "wp-langelinie", 0.95, "Rampart steps to Langelinie", null, { "steps": true }],
-    ["gefion", "wp-langelinie", 0.95, "Langelinie harbour path"],
-    ["wp-langelinie", "mermaid", 0.95, "Langelinie waterfront"],
-    ["wp-norgeport", "mermaid", 0.9, "Langelinie Park north path"],
-    ["wp-norgeport", "osterport-cafe", 0.6, "Folke Bernadottes Allé"],
-    ["wp-esplanaden", "osterport-cafe", 0.6, "Grønningen"],
-    ["rosenborg", "osterport-cafe", 0.7, "Øster Voldgade"]
+    [
+      "intro",
+      "radisson",
+      0.2,
+      "Radisson Blu lobby"
+    ],
+    [
+      "radisson",
+      "wp-amager",
+      0.3,
+      "Amager Boulevard"
+    ],
+    [
+      "wp-amager",
+      "langebro",
+      0.7,
+      "Langebro approach"
+    ],
+    [
+      "langebro",
+      "wp-langebro-n",
+      0.85,
+      "Langebro bridge"
+    ],
+    [
+      "langebro",
+      "blox-cafe",
+      0.85,
+      "Lille Langebro & Bryghuspladsen"
+    ],
+    [
+      "wp-langebro-n",
+      "blox-cafe",
+      0.65,
+      "Bryghuspladsen"
+    ],
+    [
+      "blox-cafe",
+      "black-diamond",
+      0.9,
+      "Søren Kierkegaards Plads waterfront"
+    ],
+    [
+      "black-diamond",
+      "diamond-cafe",
+      0.6,
+      "Black Diamond atrium",
+      "black-diamond"
+    ],
+    [
+      "black-diamond",
+      "library-garden",
+      0.85,
+      "Tøjhusgade archway"
+    ],
+    [
+      "blox-cafe",
+      "library-garden",
+      0.65,
+      "Christians Brygge"
+    ],
+    [
+      "library-garden",
+      "christiansborg",
+      0.8,
+      "Rigsdagsgården"
+    ],
+    [
+      "library-garden",
+      "borsen",
+      0.75,
+      "Proviantpassagen"
+    ],
+    [
+      "borsen",
+      "christiansborg",
+      0.7,
+      "Christiansborg Slotsplads"
+    ],
+    [
+      "borsen",
+      "wp-holmens",
+      0.75,
+      "Holmens Bro"
+    ],
+    [
+      "christiansborg",
+      "marmorbroen",
+      0.85,
+      "Royal Riding Grounds"
+    ],
+    [
+      "christiansborg",
+      "hojbro",
+      0.8,
+      "Højbro over Slotsholmskanalen"
+    ],
+    [
+      "marmorbroen",
+      "wp-stormgade",
+      0.7,
+      "Stormbroen & Stormgade"
+    ],
+    [
+      "marmorbroen",
+      "magstraede",
+      0.8,
+      "Snaregade & Magstræde"
+    ],
+    [
+      "wp-langebro-n",
+      "wp-stormgade",
+      0.4,
+      "Vester Voldgade"
+    ],
+    [
+      "wp-stormgade",
+      "radhus",
+      0.5,
+      "Vester Voldgade to City Hall Square"
+    ],
+    [
+      "wp-stormgade",
+      "magstraede",
+      0.75,
+      "Rådhusstræde"
+    ],
+    [
+      "radhus",
+      "central",
+      0.4,
+      "Vesterbrogade"
+    ],
+    [
+      "radhus",
+      "vor-frue",
+      0.6,
+      "Nørregade"
+    ],
+    [
+      "magstraede",
+      "wp-gammelstrand",
+      0.85,
+      "Nybrogade along the canal"
+    ],
+    [
+      "wp-gammelstrand",
+      "hojbro",
+      0.8,
+      "Gammel Strand"
+    ],
+    [
+      "wp-gammelstrand",
+      "stroget",
+      0.75,
+      "Amagertorv"
+    ],
+    [
+      "hojbro",
+      "stroget",
+      0.8,
+      "Amagertorv"
+    ],
+    [
+      "hojbro",
+      "wp-holmens",
+      0.6,
+      "Holmens Kanal"
+    ],
+    [
+      "stroget",
+      "arket-cafe",
+      0.75,
+      "Købmagergade"
+    ],
+    [
+      "stroget",
+      "wp-skindergade",
+      0.7,
+      "Klosterstræde"
+    ],
+    [
+      "wp-skindergade",
+      "vor-frue",
+      0.7,
+      "Skindergade to Frue Plads",
+      "vor-frue"
+    ],
+    [
+      "wp-skindergade",
+      "hovedbib-cafe",
+      0.6,
+      "Fiolstræde & Krystalgade"
+    ],
+    [
+      "vor-frue",
+      "hovedbib-cafe",
+      0.65,
+      "Krystalgade"
+    ],
+    [
+      "hovedbib-cafe",
+      "rundetaarn",
+      0.7,
+      "Krystalgade"
+    ],
+    [
+      "hovedbib-cafe",
+      "norreport",
+      0.5,
+      "Fiolstræde"
+    ],
+    [
+      "arket-cafe",
+      "rundetaarn",
+      0.75,
+      "Købmagergade"
+    ],
+    [
+      "rundetaarn",
+      "wp-kobmagergade",
+      0.65,
+      "Købmagergade North"
+    ],
+    [
+      "wp-kobmagergade",
+      "norreport",
+      0.5,
+      "Kultorvet"
+    ],
+    [
+      "wp-kobmagergade",
+      "rosenborg",
+      0.85,
+      "Landemærket & Kongens Have"
+    ],
+    [
+      "norreport",
+      "rosenborg",
+      0.8,
+      "Øster Voldgade & Kongens Have"
+    ],
+    [
+      "rosenborg",
+      "wp-gothersgade",
+      0.9,
+      "Kongens Have tree avenue"
+    ],
+    [
+      "arket-cafe",
+      "kongens-nytorv",
+      0.75,
+      "Østergade (Strøget)"
+    ],
+    [
+      "wp-holmens",
+      "kongens-nytorv",
+      0.65,
+      "Holmens Kanal"
+    ],
+    [
+      "wp-gothersgade",
+      "kongens-nytorv",
+      0.65,
+      "Gothersgade"
+    ],
+    [
+      "wp-gothersgade",
+      "wp-bredgade-s",
+      0.6,
+      "Store Kongensgade"
+    ],
+    [
+      "kongens-nytorv",
+      "nyhavn",
+      0.95,
+      "Nyhavn canal promenade"
+    ],
+    [
+      "kongens-nytorv",
+      "wp-bredgade-s",
+      0.65,
+      "Bredgade"
+    ],
+    [
+      "nyhavn",
+      "faergekro-cafe",
+      0.9,
+      "Nyhavn sunny quay"
+    ],
+    [
+      "faergekro-cafe",
+      "wp-bredgade-s",
+      0.75,
+      "Sankt Annæ Plads"
+    ],
+    [
+      "nyhavn",
+      "amalienborg",
+      0.85,
+      "Amaliegade"
+    ],
+    [
+      "wp-bredgade-s",
+      "mormors-cafe",
+      0.7,
+      "Bredgade"
+    ],
+    [
+      "mormors-cafe",
+      "marmorkirken",
+      0.8,
+      "Frederiksgade",
+      "marmorkirken"
+    ],
+    [
+      "marmorkirken",
+      "amalienborg",
+      0.95,
+      "Frederiksgade axial vista"
+    ],
+    [
+      "mormors-cafe",
+      "format-cafe",
+      0.75,
+      "Bredgade"
+    ],
+    [
+      "marmorkirken",
+      "format-cafe",
+      0.75,
+      "Bredgade"
+    ],
+    [
+      "amalienborg",
+      "wp-amaliegade",
+      0.85,
+      "Amaliegade"
+    ],
+    [
+      "format-cafe",
+      "wp-esplanaden",
+      0.7,
+      "Bredgade to Esplanaden"
+    ],
+    [
+      "wp-amaliegade",
+      "wp-esplanaden",
+      0.75,
+      "Esplanaden"
+    ],
+    [
+      "wp-amaliegade",
+      "gefion",
+      0.9,
+      "Churchillparken waterfront"
+    ],
+    [
+      "wp-esplanaden",
+      "wp-kongeport",
+      0.85,
+      "Kastellet moat bridge"
+    ],
+    [
+      "wp-kongeport",
+      "gefion",
+      0.85,
+      "Churchillparken"
+    ],
+    [
+      "wp-kongeport",
+      "kastellet",
+      0.9,
+      "King's Gate courtyard (flat)"
+    ],
+    [
+      "kastellet",
+      "wp-norgeport",
+      0.9,
+      "Norway Gate bridge (flat)"
+    ],
+    [
+      "kastellet",
+      "wp-langelinie",
+      0.95,
+      "Rampart steps to Langelinie",
+      null,
+      {
+        "steps": true
+      }
+    ],
+    [
+      "gefion",
+      "wp-langelinie",
+      0.95,
+      "Langelinie harbour path"
+    ],
+    [
+      "wp-langelinie",
+      "mermaid",
+      0.95,
+      "Langelinie waterfront"
+    ],
+    [
+      "wp-norgeport",
+      "mermaid",
+      0.9,
+      "Langelinie Park north path"
+    ],
+    [
+      "wp-norgeport",
+      "osterport-cafe",
+      0.6,
+      "Folke Bernadottes Allé"
+    ],
+    [
+      "wp-esplanaden",
+      "osterport-cafe",
+      0.6,
+      "Grønningen"
+    ],
+    [
+      "rosenborg",
+      "osterport-cafe",
+      0.7,
+      "Øster Voldgade"
+    ],
+    [
+      "st-radhuspladsen",
+      "radhus",
+      0.2,
+      "To Rådhuspladsen metro"
+    ],
+    [
+      "st-radhuspladsen",
+      "vor-frue",
+      0.2,
+      "To Rådhuspladsen metro"
+    ],
+    [
+      "st-gammelstrand",
+      "hojbro",
+      0.2,
+      "To Gammel Strand metro"
+    ],
+    [
+      "st-gammelstrand",
+      "wp-gammelstrand",
+      0.2,
+      "To Gammel Strand metro"
+    ],
+    [
+      "st-kongensnytorv",
+      "kongens-nytorv",
+      0.2,
+      "To Kongens Nytorv metro"
+    ],
+    [
+      "st-kongensnytorv",
+      "wp-holmens",
+      0.2,
+      "To Kongens Nytorv metro"
+    ],
+    [
+      "st-marmorkirken",
+      "marmorkirken",
+      0.2,
+      "To Marmorkirken metro"
+    ],
+    [
+      "st-marmorkirken",
+      "mormors-cafe",
+      0.2,
+      "To Marmorkirken metro"
+    ],
+    [
+      "st-osterport",
+      "osterport-cafe",
+      0.2,
+      "To Østerport metro"
+    ],
+    [
+      "st-osterport",
+      "kastellet",
+      0.2,
+      "To Østerport metro"
+    ],
+    [
+      "central",
+      "st-radhuspladsen",
+      0,
+      "Metro M3 or M4 from København H to Rådhuspladsen (1 stop, about 6 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 330,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "central",
+      "st-gammelstrand",
+      0,
+      "Metro M3 or M4 from København H to Gammel Strand (2 stops, about 7 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 420,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "central",
+      "st-kongensnytorv",
+      0,
+      "Metro M3 or M4 from København H to Kongens Nytorv (3 stops, about 9 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 510,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "central",
+      "st-marmorkirken",
+      0,
+      "Metro M3 or M4 from København H to Marmorkirken (4 stops, about 10 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 600,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "central",
+      "st-osterport",
+      0,
+      "Metro M3 or M4 from København H to Østerport (5 stops, about 12 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 690,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-radhuspladsen",
+      "st-gammelstrand",
+      0,
+      "Metro M3 or M4 from Rådhuspladsen to Gammel Strand (1 stop, about 6 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 330,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-radhuspladsen",
+      "st-kongensnytorv",
+      0,
+      "Metro M3 or M4 from Rådhuspladsen to Kongens Nytorv (2 stops, about 7 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 420,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-radhuspladsen",
+      "st-marmorkirken",
+      0,
+      "Metro M3 or M4 from Rådhuspladsen to Marmorkirken (3 stops, about 9 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 510,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-radhuspladsen",
+      "st-osterport",
+      0,
+      "Metro M3 or M4 from Rådhuspladsen to Østerport (4 stops, about 10 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 600,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-gammelstrand",
+      "st-kongensnytorv",
+      0,
+      "Metro M3 or M4 from Gammel Strand to Kongens Nytorv (1 stop, about 6 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 330,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-gammelstrand",
+      "st-marmorkirken",
+      0,
+      "Metro M3 or M4 from Gammel Strand to Marmorkirken (2 stops, about 7 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 420,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-gammelstrand",
+      "st-osterport",
+      0,
+      "Metro M3 or M4 from Gammel Strand to Østerport (3 stops, about 9 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 510,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-kongensnytorv",
+      "st-marmorkirken",
+      0,
+      "Metro M3 or M4 from Kongens Nytorv to Marmorkirken (1 stop, about 6 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 330,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-kongensnytorv",
+      "st-osterport",
+      0,
+      "Metro M3 or M4 from Kongens Nytorv to Østerport (2 stops, about 7 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 420,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "st-marmorkirken",
+      "st-osterport",
+      0,
+      "Metro M3 or M4 from Marmorkirken to Østerport (1 stop, about 6 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 330,
+          "mode": "metro",
+          "line": "M3/M4"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "st-kongensnytorv",
+      0,
+      "Metro M1 or M2 from Nørreport to Kongens Nytorv (about 6 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 360,
+          "mode": "metro",
+          "line": "M1/M2"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "st-christianshavn",
+      0,
+      "Metro M1 or M2 from Nørreport to Christianshavn (about 7 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 420,
+          "mode": "metro",
+          "line": "M1/M2"
+        }
+      }
+    ],
+    [
+      "st-kongensnytorv",
+      "st-christianshavn",
+      0,
+      "Metro M1 or M2 from Kongens Nytorv to Christianshavn (about 5 min with the wait and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 300,
+          "mode": "metro",
+          "line": "M1/M2"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "central",
+      0,
+      "Metro M1/M2 from Nørreport to Kongens Nytorv, change to M3 or M4 for København H (about 15 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 900,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "st-radhuspladsen",
+      0,
+      "Metro M1/M2 from Nørreport to Kongens Nytorv, change to M3 or M4 for Rådhuspladsen (about 14 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 810,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "st-gammelstrand",
+      0,
+      "Metro M1/M2 from Nørreport to Kongens Nytorv, change to M3 or M4 for Gammel Strand (about 12 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 720,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "st-marmorkirken",
+      0,
+      "Metro M1/M2 from Nørreport to Kongens Nytorv, change to M3 or M4 for Marmorkirken (about 12 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 720,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "norreport",
+      "st-osterport",
+      0,
+      "Metro M1/M2 from Nørreport to Kongens Nytorv, change to M3 or M4 for Østerport (about 14 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 810,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "st-christianshavn",
+      "central",
+      0,
+      "Metro M1/M2 from Christianshavn to Kongens Nytorv, change to M3 or M4 for København H (about 14 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 840,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "st-christianshavn",
+      "st-radhuspladsen",
+      0,
+      "Metro M1/M2 from Christianshavn to Kongens Nytorv, change to M3 or M4 for Rådhuspladsen (about 13 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 750,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "st-christianshavn",
+      "st-gammelstrand",
+      0,
+      "Metro M1/M2 from Christianshavn to Kongens Nytorv, change to M3 or M4 for Gammel Strand (about 11 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 660,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "st-christianshavn",
+      "st-marmorkirken",
+      0,
+      "Metro M1/M2 from Christianshavn to Kongens Nytorv, change to M3 or M4 for Marmorkirken (about 11 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 660,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ],
+    [
+      "st-christianshavn",
+      "st-osterport",
+      0,
+      "Metro M1/M2 from Christianshavn to Kongens Nytorv, change to M3 or M4 for Østerport (about 13 min with the waits, the change and the lifts)",
+      null,
+      {
+        "ride": {
+          "seconds": 750,
+          "mode": "metro",
+          "line": "M1/M2+M3/M4"
+        }
+      }
+    ]
   ],
   "stops": [
     {
@@ -228,7 +1571,10 @@
       "name": "Copenhagen in Winter",
       "short": "Overview",
       "kind": "intro",
-      "pos": [55.6671, 12.58643],
+      "pos": [
+        55.6671,
+        12.58643
+      ],
       "era": "medieval",
       "date": 1167,
       "dateLabel": "1167–2026",
@@ -237,10 +1583,59 @@
       "look": "Before stepping out into the crisp December air, here is how Copenhagen's harbour, fires and kings shaped the streets ahead.",
       "note": "All sights on this route are free, with warm free interiors and child-friendly cafés spaced along the way. Pause anytime if you split the walk across days.",
       "bullets": [
-        { "id": 1, "t": "Copenhagen began in 1167 when Bishop Absalon built a timber-and-stone castle on the tiny islet of Slotsholmen to guard a fishing harbour against Baltic raiders.", "imp": 5, "tags": { "maritime": 0.9, "royal": 0.7 }, "src": ["slks", "brit"] },
-        { "id": 2, "t": "King Christian IV gave the skyline its green copper spires and red brick between 1588 and 1648, building Rosenborg, Børsen and the Round Tower.", "imp": 5, "tags": { "royal": 0.9, "architecture": 1, "engineering": 0.7 }, "src": ["ks-ros", "rt", "de"] },
-        { "id": 3, "t": "Catastrophic fires in 1728, 1794 and 1795, plus the 1807 British bombardment, wiped out most medieval timber streets and created today's clean classical facades.", "imp": 4, "tags": { "fires": 1, "architecture": 0.8 }, "src": ["brit", "dom"] },
-        { "id": 4, "t": "In mid-December, daylight fades by 15:40, which turns the historic centre into a warm winter stage of candlelit cafés, evergreen garlands and festive wooden markets.", "imp": 4, "tags": { "winter": 1 }, "src": ["vc", "xmas"] }
+        {
+          "id": 1,
+          "t": "Copenhagen began in 1167 when Bishop Absalon built a timber-and-stone castle on the tiny islet of Slotsholmen to guard a fishing harbour against Baltic raiders.",
+          "imp": 5,
+          "tags": {
+            "maritime": 0.9,
+            "royal": 0.7
+          },
+          "src": [
+            "slks",
+            "brit"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "King Christian IV gave the skyline its green copper spires and red brick between 1588 and 1648, building Rosenborg, Børsen and the Round Tower.",
+          "imp": 5,
+          "tags": {
+            "royal": 0.9,
+            "architecture": 1,
+            "engineering": 0.7
+          },
+          "src": [
+            "ks-ros",
+            "rt",
+            "de"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Catastrophic fires in 1728, 1794 and 1795, plus the 1807 British bombardment, wiped out most medieval timber streets and created today's clean classical facades.",
+          "imp": 4,
+          "tags": {
+            "fires": 1,
+            "architecture": 0.8
+          },
+          "src": [
+            "brit",
+            "dom"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "In mid-December, daylight fades by 15:40, which turns the historic centre into a warm winter stage of candlelit cafés, evergreen garlands and festive wooden markets.",
+          "imp": 4,
+          "tags": {
+            "winter": 1
+          },
+          "src": [
+            "vc",
+            "xmas"
+          ]
+        }
       ]
     },
     {
@@ -248,11 +1643,18 @@
       "name": "Radisson Blu Scandinavia",
       "short": "Radisson Blu",
       "kind": "facility",
-      "pos": [55.6671, 12.58643],
+      "pos": [
+        55.6671,
+        12.58643
+      ],
       "era": "modern",
       "date": 1973,
       "dwell": 0,
-      "facilities": ["hotel", "cafe", "toilet"],
+      "facilities": [
+        "hotel",
+        "cafe",
+        "toilet"
+      ],
       "note": "Your base hotel on Amager Boulevard 70. Warm lobby lounge, lifts, toilets and coffee right across Langebro from Slotsholmen.",
       "bullets": []
     },
@@ -261,11 +1663,18 @@
       "name": "BLOX Eats",
       "short": "BLOX Eats",
       "kind": "facility",
-      "pos": [55.67245, 12.57931],
+      "pos": [
+        55.67245,
+        12.57931
+      ],
       "era": "modern",
       "date": 2018,
       "dwell": 0,
-      "facilities": ["cafe", "toilet", "babychange"],
+      "facilities": [
+        "cafe",
+        "toilet",
+        "babychange"
+      ],
       "note": "Spacious harbourfront café in the BLOX building (Bryghuspladsen 10) with step-free access, plenty of pram space, high chairs and baby-changing facilities.",
       "bullets": []
     },
@@ -274,13 +1683,20 @@
       "name": "Black Diamond Café",
       "short": "Diamond Café",
       "kind": "facility",
-      "pos": [55.67335, 12.58245],
+      "pos": [
+        55.67335,
+        12.58245
+      ],
       "building": "black-diamond",
       "indoor": true,
       "era": "modern",
       "date": 1999,
       "dwell": 0,
-      "facilities": ["cafe", "toilet", "babychange"],
+      "facilities": [
+        "cafe",
+        "toilet",
+        "babychange"
+      ],
       "note": "Inside the free warm glass atrium of the Royal Library (Søren Kierkegaards Plads 1). Step-free lifts, harbour views, toilets and baby changing.",
       "bullets": []
     },
@@ -289,11 +1705,19 @@
       "name": "Main Library Café (Hovedbiblioteket)",
       "short": "Library Café",
       "kind": "facility",
-      "pos": [55.68079, 12.5737],
+      "pos": [
+        55.68079,
+        12.5737
+      ],
       "era": "modern",
       "date": 1993,
       "dwell": 0,
-      "facilities": ["cafe", "toilet", "babychange", "play"],
+      "facilities": [
+        "cafe",
+        "toilet",
+        "babychange",
+        "play"
+      ],
       "note": "Krystalgade 15: ground-floor café plus a free indoor children's library floor upstairs with play corners, lifts, buggy parking and baby changing.",
       "bullets": []
     },
@@ -302,11 +1726,18 @@
       "name": "ARKET Café",
       "short": "ARKET Café",
       "kind": "facility",
-      "pos": [55.68048, 12.57805],
+      "pos": [
+        55.68048,
+        12.57805
+      ],
       "era": "modern",
       "date": 2017,
       "dwell": 0,
-      "facilities": ["cafe", "toilet", "babychange"],
+      "facilities": [
+        "cafe",
+        "toilet",
+        "babychange"
+      ],
       "note": "Købmagergade 33: bright Nordic vegetarian café with step-free lift, wide aisles for pushchairs, cinnamon buns and a family toilet with changing table.",
       "bullets": []
     },
@@ -315,11 +1746,17 @@
       "name": "Nyhavns Færgekro",
       "short": "Nyhavns Færgekro",
       "kind": "facility",
-      "pos": [55.68072, 12.58829],
+      "pos": [
+        55.68072,
+        12.58829
+      ],
       "era": "bastion",
       "date": 1681,
       "dwell": 0,
-      "facilities": ["cafe", "toilet"],
+      "facilities": [
+        "cafe",
+        "toilet"
+      ],
       "note": "Nyhavn 5: historic timbered canal-side inn with warm indoor rooms, high chairs, hot drinks and space to park a pushchair out of the December chill.",
       "bullets": []
     },
@@ -328,11 +1765,17 @@
       "name": "Café Mormors",
       "short": "Café Mormors",
       "kind": "facility",
-      "pos": [55.6842, 12.58994],
+      "pos": [
+        55.6842,
+        12.58994
+      ],
       "era": "modern",
       "date": 2005,
       "dwell": 0,
-      "facilities": ["cafe", "toilet"],
+      "facilities": [
+        "cafe",
+        "toilet"
+      ],
       "note": "Bredgade 45, steps from Marmorkirken and Amalienborg: cosy retro living-room café serving hot chocolate and cakes; compact at busy lunchtimes with large prams.",
       "bullets": []
     },
@@ -341,11 +1784,18 @@
       "name": "Café FORMAT (Designmuseum)",
       "short": "Café FORMAT",
       "kind": "facility",
-      "pos": [55.68663, 12.59245],
+      "pos": [
+        55.68663,
+        12.59245
+      ],
       "era": "rococo",
       "date": 1757,
       "dwell": 0,
-      "facilities": ["cafe", "toilet", "babychange"],
+      "facilities": [
+        "cafe",
+        "toilet",
+        "babychange"
+      ],
       "note": "Bredgade 68: free entry to the café, shop and courtyard garden without a museum ticket. Spacious, calm and well placed between Amalienborg and Kastellet.",
       "bullets": []
     },
@@ -354,11 +1804,18 @@
       "name": "Espresso House Østerport",
       "short": "Østerport Café",
       "kind": "facility",
-      "pos": [55.6921, 12.58698],
+      "pos": [
+        55.6921,
+        12.58698
+      ],
       "era": "romantic",
       "date": 1897,
       "dwell": 0,
-      "facilities": ["cafe", "station", "toilet"],
+      "facilities": [
+        "cafe",
+        "station",
+        "toilet"
+      ],
       "note": "Oslo Plads 8 right beside Østerport Station (Metro M3/M4 & S-train): reliable warm refuge with hot drinks and pastries after the windy Kastellet and Mermaid walk.",
       "bullets": []
     },
@@ -367,11 +1824,17 @@
       "name": "Nørreport Station",
       "short": "Nørreport",
       "kind": "facility",
-      "pos": [55.68343, 12.57177],
+      "pos": [
+        55.68343,
+        12.57177
+      ],
       "era": "modern",
       "date": 1918,
       "dwell": 0,
-      "facilities": ["station", "toilet"],
+      "facilities": [
+        "station",
+        "toilet"
+      ],
       "note": "Denmark's busiest rail and Metro interchange (M1/M2 direct to Islands Brygge or Amager, plus S-trains), steps from Rosenborg and Torvehallerne food market.",
       "bullets": []
     },
@@ -380,11 +1843,17 @@
       "name": "Copenhagen Central Station",
       "short": "Central Station",
       "kind": "facility",
-      "pos": [55.6728, 12.56486],
+      "pos": [
+        55.6728,
+        12.56486
+      ],
       "era": "romantic",
       "date": 1911,
       "dwell": 0,
-      "facilities": ["station", "toilet"],
+      "facilities": [
+        "station",
+        "toilet"
+      ],
       "note": "Historic timber-vaulted main railway station (Københavns Hovedbanegård) with Metro M3/M4, airport trains, warm concourse cafés and public toilets.",
       "bullets": []
     },
@@ -393,7 +1862,10 @@
       "name": "Langebro & Inderhavnen",
       "short": "Langebro",
       "kind": "sight",
-      "pos": [55.66965, 12.57945],
+      "pos": [
+        55.66965,
+        12.57945
+      ],
       "era": "modern",
       "date": 1954,
       "dateLabel": "1690 / 1954",
@@ -403,11 +1875,48 @@
       "photoSpot": true,
       "look": "Pause halfway across the bridge to look north along Inderhavnen toward the dark glass wall of the Black Diamond and the historic green spires beyond.",
       "note": "Exposed to harbour wind in December; wide pavement with gentle ramps, easy for pushchairs. Keep little ones well clear of the busy cycle lane.",
-      "kids": ["Watch the yellow harbour buses gliding across the water beneath the bridge."],
+      "kids": [
+        "Watch the yellow harbour buses gliding across the water beneath the bridge."
+      ],
       "bullets": [
-        { "id": 1, "t": "Bridges have linked the island of Amager to central Copenhagen here since 1690; today's twin-leaf steel bascule bridge opened in 1954.", "imp": 5, "tags": { "engineering": 0.9, "maritime": 0.8 }, "src": ["brit", "kk"] },
-        { "id": 2, "t": "Until the late 1990s this waterway was a polluted commercial port; massive sewage retention basins turned it clean enough for year-round harbour swimming.", "imp": 4, "tags": { "engineering": 1, "maritime": 0.7, "winter": 0.8 }, "src": ["vc", "kk"] },
-        { "id": 3, "t": "On crisp December mornings, local winter swimmers still plunge into the freezing harbour at Islands Brygge just south of the bridge before warming up in saunas.", "imp": 3, "tags": { "winter": 1 }, "src": ["vc"] }
+        {
+          "id": 1,
+          "t": "Bridges have linked the island of Amager to central Copenhagen here since 1690; today's twin-leaf steel bascule bridge opened in 1954.",
+          "imp": 5,
+          "tags": {
+            "engineering": 0.9,
+            "maritime": 0.8
+          },
+          "src": [
+            "brit",
+            "kk"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Until the late 1990s this waterway was a polluted commercial port; massive sewage retention basins turned it clean enough for year-round harbour swimming.",
+          "imp": 4,
+          "tags": {
+            "engineering": 1,
+            "maritime": 0.7,
+            "winter": 0.8
+          },
+          "src": [
+            "vc",
+            "kk"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "On crisp December mornings, local winter swimmers still plunge into the freezing harbour at Islands Brygge just south of the bridge before warming up in saunas.",
+          "imp": 3,
+          "tags": {
+            "winter": 1
+          },
+          "src": [
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -415,7 +1924,10 @@
       "name": "The Black Diamond (Royal Library)",
       "short": "Black Diamond",
       "kind": "sight",
-      "pos": [55.67335, 12.58245],
+      "pos": [
+        55.67335,
+        12.58245
+      ],
       "building": "black-diamond",
       "indoor": true,
       "era": "modern",
@@ -427,12 +1939,59 @@
       "photoSpot": true,
       "look": "Stand inside the soaring wavy-walled atrium where a full-height glass canyon frames the harbour water right outside.",
       "note": "Free warm public atrium, lifts, toilets and baby changing. Exhibition rooms are ticketed, but the dramatic atrium and harbour terrace are completely free.",
-      "kids": ["Count the sky-bridges crossing high overhead inside the giant glass hall."],
+      "kids": [
+        "Count the sky-bridges crossing high overhead inside the giant glass hall."
+      ],
       "bullets": [
-        { "id": 1, "t": "Opened in 1999 by architects Schmidt Hammer Lassen, the Black Diamond is clad in 2,500 tonnes of polished Absolute Black granite cut in Zimbabwe.", "imp": 5, "tags": { "architecture": 1, "engineering": 0.9 }, "src": ["kb"] },
-        { "id": 2, "t": "Its tilted facades lean outward over the quay so the dark stone mirrors both the ripples of the harbour and low winter sunlight.", "imp": 4, "tags": { "architecture": 0.9, "winter": 0.6 }, "src": ["kb", "vc"] },
-        { "id": 3, "t": "Three overhead glass bridges stitch this sleek extension directly into Hans Jørgen Holm's 1906 red-brick Royal Library across the street.", "imp": 4, "tags": { "architecture": 0.8, "engineering": 0.7 }, "src": ["kb"] },
-        { "id": 4, "t": "As Denmark's national library, the building holds copies of almost every Danish book printed since 1482 alongside Hans Christian Andersen's original manuscripts.", "imp": 3, "tags": { "art": 0.7, "royal": 0.5 }, "src": ["kb"] }
+        {
+          "id": 1,
+          "t": "Opened in 1999 by architects Schmidt Hammer Lassen, the Black Diamond is clad in 2,500 tonnes of polished Absolute Black granite cut in Zimbabwe.",
+          "imp": 5,
+          "tags": {
+            "architecture": 1,
+            "engineering": 0.9
+          },
+          "src": [
+            "kb"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Its tilted facades lean outward over the quay so the dark stone mirrors both the ripples of the harbour and low winter sunlight.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.9,
+            "winter": 0.6
+          },
+          "src": [
+            "kb",
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Three overhead glass bridges stitch this sleek extension directly into Hans Jørgen Holm's 1906 red-brick Royal Library across the street.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.8,
+            "engineering": 0.7
+          },
+          "src": [
+            "kb"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "As Denmark's national library, the building holds copies of almost every Danish book printed since 1482 alongside Hans Christian Andersen's original manuscripts.",
+          "imp": 3,
+          "tags": {
+            "art": 0.7,
+            "royal": 0.5
+          },
+          "src": [
+            "kb"
+          ]
+        }
       ]
     },
     {
@@ -440,7 +1999,10 @@
       "name": "Royal Library Garden",
       "short": "Library Garden",
       "kind": "sight",
-      "pos": [55.67432, 12.5813],
+      "pos": [
+        55.67432,
+        12.5813
+      ],
       "era": "christian4",
       "date": 1602,
       "dateLabel": "1602 / 1920",
@@ -449,11 +2011,48 @@
       "popular": 2,
       "look": "Step through the brick archway into a quiet walled rectangle centred on a long reflecting pool and a seated bronze philosopher.",
       "note": "Sheltered from the harbour wind by four sides of historic brick; flat gravel and paving suitable for pushchairs.",
-      "kids": ["Look for the old iron mooring ring set right into the red brick wall."],
+      "kids": [
+        "Look for the old iron mooring ring set right into the red brick wall."
+      ],
       "bullets": [
-        { "id": 1, "t": "This calm courtyard garden was once Christian IV's fortified 1600s naval harbour basin, where royal warships loaded cannon and provisions behind locked gates.", "imp": 5, "tags": { "maritime": 1, "royal": 0.7, "engineering": 0.8 }, "src": ["kb", "slks"] },
-        { "id": 2, "t": "When the basin silted up and was filled in during 1864, landscape architects turned it into a sheltered garden in 1920, keeping a central pool to echo the lost water.", "imp": 4, "tags": { "architecture": 0.7, "engineering": 0.7 }, "src": ["kb", "vc"] },
-        { "id": 3, "t": "The bronze statue beside the pool honours Danish philosopher Søren Kierkegaard, who walked these surrounding streets daily while writing his famous books.", "imp": 3, "tags": { "art": 0.8 }, "src": ["kb"] }
+        {
+          "id": 1,
+          "t": "This calm courtyard garden was once Christian IV's fortified 1600s naval harbour basin, where royal warships loaded cannon and provisions behind locked gates.",
+          "imp": 5,
+          "tags": {
+            "maritime": 1,
+            "royal": 0.7,
+            "engineering": 0.8
+          },
+          "src": [
+            "kb",
+            "slks"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "When the basin silted up and was filled in during 1864, landscape architects turned it into a sheltered garden in 1920, keeping a central pool to echo the lost water.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.7,
+            "engineering": 0.7
+          },
+          "src": [
+            "kb",
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "The bronze statue beside the pool honours Danish philosopher Søren Kierkegaard, who walked these surrounding streets daily while writing his famous books.",
+          "imp": 3,
+          "tags": {
+            "art": 0.8
+          },
+          "src": [
+            "kb"
+          ]
+        }
       ]
     },
     {
@@ -461,7 +2060,10 @@
       "name": "Børsen (Old Stock Exchange)",
       "short": "Børsen",
       "kind": "sight",
-      "pos": [55.67548, 12.58403],
+      "pos": [
+        55.67548,
+        12.58403
+      ],
       "era": "christian4",
       "date": 1625,
       "dateLabel": "1619–1640",
@@ -470,12 +2072,59 @@
       "popular": 3,
       "look": "Look at the long Dutch Renaissance brick hall beside Slotsholmskanalen, now wrapped in specialist scaffolding as master craftspeople rebuild it.",
       "note": "Exterior view only. Following the major fire of April 2024, historic reconstruction is actively underway using traditional brick, timber and copper craft.",
-      "kids": ["Spot the big cranes and carpenters rebuilding the royal merchant hall."],
+      "kids": [
+        "Spot the big cranes and carpenters rebuilding the royal merchant hall."
+      ],
       "bullets": [
-        { "id": 1, "t": "King Christian IV built Børsen between 1619 and 1640 as Northern Europe's grandest commodity exchange, letting merchant barges tie up straight beside the trading booths.", "imp": 5, "tags": { "maritime": 1, "royal": 0.8, "architecture": 0.9 }, "src": ["de"] },
-        { "id": 2, "t": "For four centuries its signature feature was a 56-metre lead-and-copper spire shaped from the intertwined tails of four dragons, meant to guard the hall from fire.", "imp": 5, "tags": { "architecture": 1, "art": 0.8 }, "src": ["de"] },
-        { "id": 3, "t": "Tragically, a fire during restoration on 16 April 2024 destroyed half the roof and toppled the dragon spire, while passers-by dashed inside to rescue paintings.", "imp": 5, "tags": { "fires": 1, "engineering": 0.7 }, "src": ["de"] },
-        { "id": 4, "t": "The Danish Chamber of Commerce pledged to rebuild Børsen faithfully using traditional seventeenth-century joinery, sandstone carvings and hand-shaped copper.", "imp": 4, "tags": { "engineering": 1, "architecture": 0.8 }, "src": ["de"] }
+        {
+          "id": 1,
+          "t": "King Christian IV built Børsen between 1619 and 1640 as Northern Europe's grandest commodity exchange, letting merchant barges tie up straight beside the trading booths.",
+          "imp": 5,
+          "tags": {
+            "maritime": 1,
+            "royal": 0.8,
+            "architecture": 0.9
+          },
+          "src": [
+            "de"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "For four centuries its signature feature was a 56-metre lead-and-copper spire shaped from the intertwined tails of four dragons, meant to guard the hall from fire.",
+          "imp": 5,
+          "tags": {
+            "architecture": 1,
+            "art": 0.8
+          },
+          "src": [
+            "de"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Tragically, a fire during restoration on 16 April 2024 destroyed half the roof and toppled the dragon spire, while passers-by dashed inside to rescue paintings.",
+          "imp": 5,
+          "tags": {
+            "fires": 1,
+            "engineering": 0.7
+          },
+          "src": [
+            "de"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "The Danish Chamber of Commerce pledged to rebuild Børsen faithfully using traditional seventeenth-century joinery, sandstone carvings and hand-shaped copper.",
+          "imp": 4,
+          "tags": {
+            "engineering": 1,
+            "architecture": 0.8
+          },
+          "src": [
+            "de"
+          ]
+        }
       ]
     },
     {
@@ -483,7 +2132,10 @@
       "name": "Christiansborg Palace & Free Tower",
       "short": "Christiansborg",
       "kind": "sight",
-      "pos": [55.67552, 12.57866],
+      "pos": [
+        55.67552,
+        12.57866
+      ],
       "era": "romantic",
       "date": 1928,
       "dateLabel": "1167 / 1907–1928",
@@ -494,12 +2146,62 @@
       "photoSpot": true,
       "look": "Walk straight through the grand archway into the granite inner courtyard; the free Tower entrance (Tårnet) sits right inside the King's Gate.",
       "note": "Palace reception rooms are ticketed, so skip them — the courtyards and the 106-metre Tower lift are completely free (Tue–Sat 11:00–21:00, Sun 11:00–17:30, closed Monday; brief security check; prams stay at base).",
-      "kids": ["Spot the big bronze crowns stacked on top of the tall green tower."],
+      "kids": [
+        "Spot the big bronze crowns stacked on top of the tall green tower."
+      ],
       "bullets": [
-        { "id": 1, "t": "Christiansborg is the only building in the world to house a nation's parliament, prime minister's office and supreme court together under one roof.", "imp": 5, "tags": { "royal": 0.9, "architecture": 0.8 }, "src": ["folk"] },
-        { "id": 2, "t": "This Neo-Baroque granite palace completed in 1928 is actually the fifth stronghold on Slotsholmen, standing over Bishop Absalon's 1167 fortress ruins.", "imp": 5, "tags": { "royal": 0.8, "fires": 0.9 }, "src": ["folk", "slks"] },
-        { "id": 3, "t": "Two grand earlier palaces burned down here in 1794 and 1884; the first fire drove the Danish royal family permanently across town to Amalienborg.", "imp": 4, "tags": { "fires": 1, "royal": 0.8 }, "src": ["folk", "ks-ama"] },
-        { "id": 4, "t": "At 106 metres, the central tower was deliberately made 40 centimetres taller than Copenhagen City Hall; take the free lift up for panoramic winter views over every copper spire.", "imp": 5, "tags": { "engineering": 0.9, "architecture": 0.9, "winter": 0.7 }, "src": ["folk", "kk"] }
+        {
+          "id": 1,
+          "t": "Christiansborg is the only building in the world to house a nation's parliament, prime minister's office and supreme court together under one roof.",
+          "imp": 5,
+          "tags": {
+            "royal": 0.9,
+            "architecture": 0.8
+          },
+          "src": [
+            "folk"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "This Neo-Baroque granite palace completed in 1928 is actually the fifth stronghold on Slotsholmen, standing over Bishop Absalon's 1167 fortress ruins.",
+          "imp": 5,
+          "tags": {
+            "royal": 0.8,
+            "fires": 0.9
+          },
+          "src": [
+            "folk",
+            "slks"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Two grand earlier palaces burned down here in 1794 and 1884; the first fire drove the Danish royal family permanently across town to Amalienborg.",
+          "imp": 4,
+          "tags": {
+            "fires": 1,
+            "royal": 0.8
+          },
+          "src": [
+            "folk",
+            "ks-ama"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "At 106 metres, the central tower was deliberately made 40 centimetres taller than Copenhagen City Hall; take the free lift up for panoramic winter views over every copper spire.",
+          "imp": 5,
+          "tags": {
+            "engineering": 0.9,
+            "architecture": 0.9,
+            "winter": 0.7
+          },
+          "src": [
+            "folk",
+            "kk"
+          ]
+        }
       ]
     },
     {
@@ -507,7 +2209,10 @@
       "name": "Marble Bridge & Riding Grounds",
       "short": "Marble Bridge",
       "kind": "sight",
-      "pos": [55.6749, 12.57678],
+      "pos": [
+        55.6749,
+        12.57678
+      ],
       "era": "rococo",
       "date": 1745,
       "dateLabel": "1739–1745",
@@ -517,11 +2222,49 @@
       "photoSpot": true,
       "look": "Admire the graceful sandstone-clad bridge flanked by twin copper-roofed pavilions, leading straight into the curved yellow Baroque riding arena.",
       "note": "Completely free open courtyard; if the royal horses are being exercised in the winter riding ring, you can watch quietly from the rail.",
-      "kids": ["Look up at the carved stone shields and helmets on the twin bridge pavilions."],
+      "kids": [
+        "Look up at the carved stone shields and helmets on the twin bridge pavilions."
+      ],
       "bullets": [
-        { "id": 1, "t": "Designed by Nicolai Eigtved between 1739 and 1745, the Marble Bridge and the sweeping Riding Grounds are the only major pieces of the first Christiansborg to survive both great palace fires.", "imp": 5, "tags": { "architecture": 1, "fires": 0.9, "royal": 0.8 }, "src": ["slks", "folk"] },
-        { "id": 2, "t": "Despite its name, the bridge is faced in German sandstone rather than marble, with ornate Rococo stonework and twin domed guard pavilions framing the royal entrance.", "imp": 4, "tags": { "architecture": 0.9, "engineering": 0.7 }, "src": ["slks"] },
-        { "id": 3, "t": "The curved wings around the sandy arena still house the Royal Stables' white Kladruber carriage horses, which pull the monarch's golden coach on ceremonial winter days.", "imp": 4, "tags": { "royal": 0.9, "winter": 0.6 }, "src": ["slks", "vc"] }
+        {
+          "id": 1,
+          "t": "Designed by Nicolai Eigtved between 1739 and 1745, the Marble Bridge and the sweeping Riding Grounds are the only major pieces of the first Christiansborg to survive both great palace fires.",
+          "imp": 5,
+          "tags": {
+            "architecture": 1,
+            "fires": 0.9,
+            "royal": 0.8
+          },
+          "src": [
+            "slks",
+            "folk"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Despite its name, the bridge is faced in German sandstone rather than marble, with ornate Rococo stonework and twin domed guard pavilions framing the royal entrance.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.9,
+            "engineering": 0.7
+          },
+          "src": [
+            "slks"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "The curved wings around the sandy arena still house the Royal Stables' white Kladruber carriage horses, which pull the monarch's golden coach on ceremonial winter days.",
+          "imp": 4,
+          "tags": {
+            "royal": 0.9,
+            "winter": 0.6
+          },
+          "src": [
+            "slks",
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -529,7 +2272,10 @@
       "name": "Magstræde",
       "short": "Magstræde",
       "kind": "sight",
-      "pos": [55.67642, 12.57547],
+      "pos": [
+        55.67642,
+        12.57547
+      ],
       "era": "medieval",
       "date": 1520,
       "dateLabel": "1520s–1700s",
@@ -539,11 +2285,49 @@
       "photoSpot": true,
       "look": "Look down the crooked lane of leaning ochre, terracotta and half-timbered town houses paved in rough grey granite setts.",
       "note": "Original uneven cobblestones can jolt a sleeping baby in a pushchair; stick to the smoother pavement strip along the house walls.",
-      "kids": ["Find the crooked brightly painted houses and count how many colours you see."],
+      "kids": [
+        "Find the crooked brightly painted houses and count how many colours you see."
+      ],
       "bullets": [
-        { "id": 1, "t": "Laid out around the 1520s along the old shoreline, Magstræde is one of Copenhagen's oldest surviving streets, narrowly escaping the devastating fires of 1728 and 1795.", "imp": 5, "tags": { "fires": 1, "architecture": 0.8 }, "src": ["vc", "brit"] },
-        { "id": 2, "t": "Its blunt old Danish name comes from the public privies — called 'mag' — that once stood over the edge of the harbour at the foot of the lane.", "imp": 4, "tags": { "winter": 0.6, "engineering": 0.6 }, "src": ["vc"] },
-        { "id": 3, "t": "Notice how the corner buildings at the ends of nearby streets have angled bevelled walls: a fire regulation introduced after 1795 so horse-drawn fire ladders could swing round tight bends.", "imp": 4, "tags": { "engineering": 1, "fires": 0.9, "architecture": 0.7 }, "src": ["brit", "vc"] }
+        {
+          "id": 1,
+          "t": "Laid out around the 1520s along the old shoreline, Magstræde is one of Copenhagen's oldest surviving streets, narrowly escaping the devastating fires of 1728 and 1795.",
+          "imp": 5,
+          "tags": {
+            "fires": 1,
+            "architecture": 0.8
+          },
+          "src": [
+            "vc",
+            "brit"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Its blunt old Danish name comes from the public privies — called 'mag' — that once stood over the edge of the harbour at the foot of the lane.",
+          "imp": 4,
+          "tags": {
+            "winter": 0.6,
+            "engineering": 0.6
+          },
+          "src": [
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Notice how the corner buildings at the ends of nearby streets have angled bevelled walls: a fire regulation introduced after 1795 so horse-drawn fire ladders could swing round tight bends.",
+          "imp": 4,
+          "tags": {
+            "engineering": 1,
+            "fires": 0.9,
+            "architecture": 0.7
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -551,7 +2335,10 @@
       "name": "City Hall & Rådhuspladsen Market",
       "short": "City Hall",
       "kind": "sight",
-      "pos": [55.67527, 12.56985],
+      "pos": [
+        55.67527,
+        12.56985
+      ],
       "building": "radhus-hall",
       "indoor": true,
       "era": "romantic",
@@ -562,12 +2349,59 @@
       "popular": 4,
       "look": "Look up at the gilded statue of Bishop Absalon over the main door before stepping inside the soaring covered brick hall and browsing the December square.",
       "note": "Main hall is free Mon–Fri 09:00–16:00 and Sat 09:30–13:00 (closed Sunday). Rådhuspladsen hosts a traditional Christmas market 11–20 December 2026 alongside Copenhagen's giant spruce tree.",
-      "kids": ["Look for the polar bears and sea creatures carved around the grand brick entrance."],
+      "kids": [
+        "Look for the polar bears and sea creatures carved around the grand brick entrance."
+      ],
       "bullets": [
-        { "id": 1, "t": "Completed in 1905 by architect Martin Nyrop, Copenhagen City Hall blends Italian medieval civic palaces with Nordic Viking-age woodwork, polar bears and gilded copper.", "imp": 5, "tags": { "architecture": 1, "art": 0.8 }, "src": ["kk"] },
-        { "id": 2, "t": "Just inside the lobby sits Jens Olsen's astronomical World Clock of 1955, an astonishing mechanical masterpiece of 15,448 parts calculated to stay accurate within half a second over 300 years.", "imp": 5, "tags": { "engineering": 1, "art": 0.7 }, "src": ["kk"] },
-        { "id": 3, "t": "Rådhuspladsen sits directly on top of Copenhagen's vanished western fortification ramparts, levelled in the 1850s so the overcrowded walled town could finally expand.", "imp": 4, "tags": { "engineering": 0.8, "architecture": 0.7 }, "src": ["kk", "brit"] },
-        { "id": 4, "t": "Every December a towering Danish spruce lights up the square, joined between 11 and 20 December 2026 by wooden stalls selling mulled gløgg and hot æbleskiver pancakes.", "imp": 4, "tags": { "winter": 1 }, "src": ["xmas", "vc"] }
+        {
+          "id": 1,
+          "t": "Completed in 1905 by architect Martin Nyrop, Copenhagen City Hall blends Italian medieval civic palaces with Nordic Viking-age woodwork, polar bears and gilded copper.",
+          "imp": 5,
+          "tags": {
+            "architecture": 1,
+            "art": 0.8
+          },
+          "src": [
+            "kk"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Just inside the lobby sits Jens Olsen's astronomical World Clock of 1955, an astonishing mechanical masterpiece of 15,448 parts calculated to stay accurate within half a second over 300 years.",
+          "imp": 5,
+          "tags": {
+            "engineering": 1,
+            "art": 0.7
+          },
+          "src": [
+            "kk"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Rådhuspladsen sits directly on top of Copenhagen's vanished western fortification ramparts, levelled in the 1850s so the overcrowded walled town could finally expand.",
+          "imp": 4,
+          "tags": {
+            "engineering": 0.8,
+            "architecture": 0.7
+          },
+          "src": [
+            "kk",
+            "brit"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "Every December a towering Danish spruce lights up the square, joined between 11 and 20 December 2026 by wooden stalls selling mulled gløgg and hot æbleskiver pancakes.",
+          "imp": 4,
+          "tags": {
+            "winter": 1
+          },
+          "src": [
+            "xmas",
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -575,7 +2409,10 @@
       "name": "Copenhagen Cathedral (Vor Frue Kirke)",
       "short": "Cathedral",
       "kind": "sight",
-      "pos": [55.67937, 12.57263],
+      "pos": [
+        55.67937,
+        12.57263
+      ],
       "building": "vor-frue",
       "indoor": true,
       "era": "neoclassic",
@@ -586,11 +2423,46 @@
       "popular": 3,
       "look": "Step inside the serene, barrel-vaulted white sanctuary lined with twelve larger-than-life Carrara marble apostles leading to the open-armed statue of Christ.",
       "note": "Free warm interior usually open Monday to Saturday 08:30–17:00 (closed during services). Step-free side ramp available for pushchairs.",
-      "kids": ["Count the giant white marble statues standing along each side of the nave."],
+      "kids": [
+        "Count the giant white marble statues standing along each side of the nave."
+      ],
       "bullets": [
-        { "id": 1, "t": "The medieval cathedral on this site burned during the 1807 British rocket bombardment; architect C. F. Hansen rebuilt it between 1817 and 1829 in crisp neoclassical style.", "imp": 5, "tags": { "fires": 1, "architecture": 1 }, "src": ["dom", "brit"] },
-        { "id": 2, "t": "World-famous Danish sculptor Bertel Thorvaldsen sculpted the luminous white marble figures of the Twelve Apostles and the welcoming Christ at the altar — a statue copied in churches worldwide.", "imp": 5, "tags": { "art": 1, "architecture": 0.7 }, "src": ["dom"] },
-        { "id": 3, "t": "Since the Middle Ages Vor Frue Kirke has hosted Denmark's royal weddings and coronations, including the 2004 wedding of King Frederik X and Queen Mary.", "imp": 4, "tags": { "royal": 0.9 }, "src": ["dom"] }
+        {
+          "id": 1,
+          "t": "The medieval cathedral on this site burned during the 1807 British rocket bombardment; architect C. F. Hansen rebuilt it between 1817 and 1829 in crisp neoclassical style.",
+          "imp": 5,
+          "tags": {
+            "fires": 1,
+            "architecture": 1
+          },
+          "src": [
+            "dom",
+            "brit"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "World-famous Danish sculptor Bertel Thorvaldsen sculpted the luminous white marble figures of the Twelve Apostles and the welcoming Christ at the altar — a statue copied in churches worldwide.",
+          "imp": 5,
+          "tags": {
+            "art": 1,
+            "architecture": 0.7
+          },
+          "src": [
+            "dom"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Since the Middle Ages Vor Frue Kirke has hosted Denmark's royal weddings and coronations, including the 2004 wedding of King Frederik X and Queen Mary.",
+          "imp": 4,
+          "tags": {
+            "royal": 0.9
+          },
+          "src": [
+            "dom"
+          ]
+        }
       ]
     },
     {
@@ -598,7 +2470,10 @@
       "name": "The Round Tower (Exterior)",
       "short": "Round Tower",
       "kind": "sight",
-      "pos": [55.68138, 12.57578],
+      "pos": [
+        55.68138,
+        12.57578
+      ],
       "era": "christian4",
       "date": 1642,
       "dateLabel": "1637–1642",
@@ -608,12 +2483,58 @@
       "photoSpot": true,
       "look": "Tilt your head up at the golden picture-puzzle inscription near the top of the massive 35-metre yellow-and-red brick cylinder.",
       "note": "Exterior stop (climbing the tower is ticketed). Trinitatis Church beside the tower is free to peek into when open.",
-      "kids": ["Spot the shiny gold heart, crown and sword high up on the brick tower."],
+      "kids": [
+        "Spot the shiny gold heart, crown and sword high up on the brick tower."
+      ],
       "bullets": [
-        { "id": 1, "t": "Built by King Christian IV between 1637 and 1642, the Round Tower houses Europe's oldest functioning astronomical observatory, paired with a university library and Trinitatis Church.", "imp": 5, "tags": { "engineering": 1, "royal": 0.8, "architecture": 0.9 }, "src": ["rt"] },
-        { "id": 2, "t": "Instead of stairs, a 209-metre cobbled spiral ramp winds seven and a half turns around a hollow core so horses and carts could haul heavy telescopes and books to the roof.", "imp": 5, "tags": { "engineering": 1, "architecture": 0.8 }, "src": ["rt"] },
-        { "id": 3, "t": "In 1716, Tsar Peter the Great of Russia famously rode a horse straight up the brick ramp while his empress Catherine followed behind in a four-horse carriage.", "imp": 4, "tags": { "royal": 0.9 }, "src": ["rt"] },
-        { "id": 4, "t": "High on the brickwork, Christian IV's golden rebus reads: 'May God lead the right doctrine and justice into the heart of the crowned King Christian IV, 1642.'", "imp": 4, "tags": { "art": 0.8, "royal": 0.7 }, "src": ["rt"] }
+        {
+          "id": 1,
+          "t": "Built by King Christian IV between 1637 and 1642, the Round Tower houses Europe's oldest functioning astronomical observatory, paired with a university library and Trinitatis Church.",
+          "imp": 5,
+          "tags": {
+            "engineering": 1,
+            "royal": 0.8,
+            "architecture": 0.9
+          },
+          "src": [
+            "rt"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Instead of stairs, a 209-metre cobbled spiral ramp winds seven and a half turns around a hollow core so horses and carts could haul heavy telescopes and books to the roof.",
+          "imp": 5,
+          "tags": {
+            "engineering": 1,
+            "architecture": 0.8
+          },
+          "src": [
+            "rt"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "In 1716, Tsar Peter the Great of Russia famously rode a horse straight up the brick ramp while his empress Catherine followed behind in a four-horse carriage.",
+          "imp": 4,
+          "tags": {
+            "royal": 0.9
+          },
+          "src": [
+            "rt"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "High on the brickwork, Christian IV's golden rebus reads: 'May God lead the right doctrine and justice into the heart of the crowned King Christian IV, 1642.'",
+          "imp": 4,
+          "tags": {
+            "art": 0.8,
+            "royal": 0.7
+          },
+          "src": [
+            "rt"
+          ]
+        }
       ]
     },
     {
@@ -621,7 +2542,10 @@
       "name": "Rosenborg Castle Exterior & Kongens Have",
       "short": "Rosenborg",
       "kind": "sight",
-      "pos": [55.68571, 12.57745],
+      "pos": [
+        55.68571,
+        12.57745
+      ],
       "era": "christian4",
       "date": 1633,
       "dateLabel": "1606–1633",
@@ -632,12 +2556,59 @@
       "photoSpot": true,
       "look": "Walk along the moat path in Kongens Have to see the fairy-tale red-brick castle, sandstone trim and green copper spires reflected in the winter water.",
       "note": "Castle interior is ticketed, so we enjoy the free moat-side views and Kongens Have (Denmark's oldest royal park, open daily from 07:00, flat gravel paths ideal for pushchairs). Royal Guards march past around 11:30 toward Amalienborg.",
-      "kids": ["Spot the big bronze lion statue guarding the corner of the King's Garden."],
+      "kids": [
+        "Spot the big bronze lion statue guarding the corner of the King's Garden."
+      ],
       "bullets": [
-        { "id": 1, "t": "King Christian IV began Rosenborg in 1606 as a light summer pavilion outside the medieval city walls, expanding it in stages until 1633 into his favourite Dutch Renaissance retreat.", "imp": 5, "tags": { "royal": 1, "architecture": 1 }, "src": ["ks-ros"] },
-        { "id": 2, "t": "Because it sat outside the congested old city, Rosenborg escaped every great Copenhagen fire and preserves 400 years of royal treasures, including the Danish Crown Jewels in its basement vault.", "imp": 5, "tags": { "royal": 1, "fires": 0.9 }, "src": ["ks-ros"] },
-        { "id": 3, "t": "Christian IV loved engineering gimmicks: inside he installed hidden acoustic shafts so musicians playing in the cellar seemed to fill his winter chamber with invisible music.", "imp": 4, "tags": { "engineering": 1, "royal": 0.7 }, "src": ["ks-ros"] },
-        { "id": 4, "t": "Surrounding the moat, Kongens Have was opened to the public in the 1770s; at 11:30 each morning, the Royal Life Guards march out of the nearby barracks in bearskin caps on their way to Amalienborg.", "imp": 4, "tags": { "winter": 0.7, "royal": 0.8 }, "src": ["ks-ros", "ks-ama"] }
+        {
+          "id": 1,
+          "t": "King Christian IV began Rosenborg in 1606 as a light summer pavilion outside the medieval city walls, expanding it in stages until 1633 into his favourite Dutch Renaissance retreat.",
+          "imp": 5,
+          "tags": {
+            "royal": 1,
+            "architecture": 1
+          },
+          "src": [
+            "ks-ros"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Because it sat outside the congested old city, Rosenborg escaped every great Copenhagen fire and preserves 400 years of royal treasures, including the Danish Crown Jewels in its basement vault.",
+          "imp": 5,
+          "tags": {
+            "royal": 1,
+            "fires": 0.9
+          },
+          "src": [
+            "ks-ros"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Christian IV loved engineering gimmicks: inside he installed hidden acoustic shafts so musicians playing in the cellar seemed to fill his winter chamber with invisible music.",
+          "imp": 4,
+          "tags": {
+            "engineering": 1,
+            "royal": 0.7
+          },
+          "src": [
+            "ks-ros"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "Surrounding the moat, Kongens Have was opened to the public in the 1770s; at 11:30 each morning, the Royal Life Guards march out of the nearby barracks in bearskin caps on their way to Amalienborg.",
+          "imp": 4,
+          "tags": {
+            "winter": 0.7,
+            "royal": 0.8
+          },
+          "src": [
+            "ks-ros",
+            "ks-ama"
+          ]
+        }
       ]
     },
     {
@@ -645,7 +2616,10 @@
       "name": "Strøget & Stork Fountain",
       "short": "Strøget",
       "kind": "sight",
-      "pos": [55.67895, 12.57958],
+      "pos": [
+        55.67895,
+        12.57958
+      ],
       "era": "modern",
       "date": 1962,
       "dateLabel": "1894 / 1962",
@@ -654,11 +2628,47 @@
       "popular": 4,
       "look": "Stand at Amagertorv where the 1894 bronze Stork Fountain anchors Europe's pioneering pedestrian street beneath sparkling December fir garlands.",
       "note": "Flat, wide, car-free granite paving ideal for pushchairs; busiest between 13:00 and 17:00 on December Saturdays.",
-      "kids": ["Find the three bronze storks spreading their wings on top of the fountain."],
+      "kids": [
+        "Find the three bronze storks spreading their wings on top of the fountain."
+      ],
       "bullets": [
-        { "id": 1, "t": "In November 1962 Copenhagen banned cars along this 1.1-kilometre chain of old streets, creating one of the world's first major pedestrian zones despite shopkeepers fearing collapse.", "imp": 5, "tags": { "engineering": 0.9, "winter": 0.7 }, "src": ["kk", "vc"] },
-        { "id": 2, "t": "The gamble succeeded so completely that Danish architect Jan Gehl used Strøget's data to redesign car-free city squares from New York to Melbourne.", "imp": 4, "tags": { "engineering": 0.9, "architecture": 0.7 }, "src": ["vc"] },
-        { "id": 3, "t": "At Amagertorv, the 1894 bronze Stork Fountain was a silver-wedding gift to Crown Prince Frederik and Princess Louise; newly qualified midwives still dance around it every June.", "imp": 4, "tags": { "art": 0.9, "royal": 0.6 }, "src": ["vc"] }
+        {
+          "id": 1,
+          "t": "In November 1962 Copenhagen banned cars along this 1.1-kilometre chain of old streets, creating one of the world's first major pedestrian zones despite shopkeepers fearing collapse.",
+          "imp": 5,
+          "tags": {
+            "engineering": 0.9,
+            "winter": 0.7
+          },
+          "src": [
+            "kk",
+            "vc"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "The gamble succeeded so completely that Danish architect Jan Gehl used Strøget's data to redesign car-free city squares from New York to Melbourne.",
+          "imp": 4,
+          "tags": {
+            "engineering": 0.9,
+            "architecture": 0.7
+          },
+          "src": [
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "At Amagertorv, the 1894 bronze Stork Fountain was a silver-wedding gift to Crown Prince Frederik and Princess Louise; newly qualified midwives still dance around it every June.",
+          "imp": 4,
+          "tags": {
+            "art": 0.9,
+            "royal": 0.6
+          },
+          "src": [
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -666,7 +2676,10 @@
       "name": "Højbro Plads Christmas Market",
       "short": "Højbro Market",
       "kind": "sight",
-      "pos": [55.67835, 12.57989],
+      "pos": [
+        55.67835,
+        12.57989
+      ],
       "era": "rococo",
       "date": 1795,
       "dateLabel": "1795 / Dec 2026",
@@ -677,11 +2690,47 @@
       "photoSpot": true,
       "look": "Browse the glowing wooden Christmas huts framed by the equestrian statue of Bishop Absalon and the towers of Christiansborg just across the canal.",
       "note": "Free entry. Open 14 November to 20 December 2026 (Mon–Wed 11:00–19:00, Thu 11:00–20:00, Fri–Sat 11:00–21:00, Sun 12:00–19:00). Magical once dusk falls around 15:40.",
-      "kids": ["Spot Bishop Absalon riding his rearing bronze horse above the glowing Christmas huts."],
+      "kids": [
+        "Spot Bishop Absalon riding his rearing bronze horse above the glowing Christmas huts."
+      ],
       "bullets": [
-        { "id": 1, "t": "Højbro Plads exists only because the Great Fire of 1795 wiped out an entire densely packed block here; city planners left the scorched ground open as a permanent firebreak.", "imp": 5, "tags": { "fires": 1, "engineering": 0.8 }, "src": ["brit", "vc"] },
-        { "id": 2, "t": "For the 2026 season, the square hosts a North Atlantic Christmas market celebrating Denmark, Greenland and the Faroe Islands, with woolly knitwear, crafts, spiced gløgg and hot æbleskiver.", "imp": 5, "tags": { "winter": 1 }, "src": ["xmas"] },
-        { "id": 3, "t": "At the square's edge, Vilhelm Bissen's 1902 bronze shows Copenhagen's founder Bishop Absalon in chainmail, turning his gaze straight back across the canal toward his 1167 castle site.", "imp": 4, "tags": { "art": 0.9, "royal": 0.5 }, "src": ["vc", "slks"] }
+        {
+          "id": 1,
+          "t": "Højbro Plads exists only because the Great Fire of 1795 wiped out an entire densely packed block here; city planners left the scorched ground open as a permanent firebreak.",
+          "imp": 5,
+          "tags": {
+            "fires": 1,
+            "engineering": 0.8
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "For the 2026 season, the square hosts a North Atlantic Christmas market celebrating Denmark, Greenland and the Faroe Islands, with woolly knitwear, crafts, spiced gløgg and hot æbleskiver.",
+          "imp": 5,
+          "tags": {
+            "winter": 1
+          },
+          "src": [
+            "xmas"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "At the square's edge, Vilhelm Bissen's 1902 bronze shows Copenhagen's founder Bishop Absalon in chainmail, turning his gaze straight back across the canal toward his 1167 castle site.",
+          "imp": 4,
+          "tags": {
+            "art": 0.9,
+            "royal": 0.5
+          },
+          "src": [
+            "vc",
+            "slks"
+          ]
+        }
       ]
     },
     {
@@ -689,7 +2738,10 @@
       "name": "Kongens Nytorv & Winter Wonderland",
       "short": "Kongens Nytorv",
       "kind": "sight",
-      "pos": [55.68043, 12.58627],
+      "pos": [
+        55.68043,
+        12.58627
+      ],
       "era": "bastion",
       "date": 1670,
       "dateLabel": "1670 / Dec 2026",
@@ -700,12 +2752,60 @@
       "photoSpot": true,
       "look": "Take in the royal square's festive wooden chalets, the central winter ice rink and the famously lavish Christmas facade of Hotel d'Angleterre.",
       "note": "Free entry. Winter Wonderland runs 13 November to 29 December 2026 (closed 24–25 Dec): ice rink from 10:00; market stalls Mon–Thu 14:00–20:00, Fri–Sat 11:00–21:00, Sun 11:00–20:00. Metro hub directly underneath.",
-      "kids": ["Watch the skaters gliding around the big horse statue in the middle of the square."],
+      "kids": [
+        "Watch the skaters gliding around the big horse statue in the middle of the square."
+      ],
       "bullets": [
-        { "id": 1, "t": "King Christian V laid out Kongens Nytorv in 1670 over demolished ramparts to rival Paris's royal squares, placing a lead equestrian statue of himself — nicknamed 'The Horse' — at the centre.", "imp": 5, "tags": { "royal": 0.9, "architecture": 0.9 }, "src": ["vc", "brit"] },
-        { "id": 2, "t": "In December the square hosts Copenhagen Winter Wonderland, pairing a festive outdoor ice rink around the statue with timber chalets selling hot cocoa, pastries and Nordic decorations.", "imp": 5, "tags": { "winter": 1 }, "src": ["xmas", "vc"] },
-        { "id": 3, "t": "Across the pavement, the five-star Hotel d'Angleterre unveils a new themed facade of tens of thousands of fairy lights each November — one of Copenhagen's most anticipated winter traditions.", "imp": 4, "tags": { "winter": 1, "architecture": 0.7 }, "src": ["vc"] },
-        { "id": 4, "t": "The grand domed building on the south side is the Royal Danish Theatre of 1874, where the ballet adaptation of Hans Christian Andersen's Little Mermaid first inspired the harbour statue.", "imp": 3, "tags": { "art": 0.8, "architecture": 0.7 }, "src": ["brit", "vc"] }
+        {
+          "id": 1,
+          "t": "King Christian V laid out Kongens Nytorv in 1670 over demolished ramparts to rival Paris's royal squares, placing a lead equestrian statue of himself — nicknamed 'The Horse' — at the centre.",
+          "imp": 5,
+          "tags": {
+            "royal": 0.9,
+            "architecture": 0.9
+          },
+          "src": [
+            "vc",
+            "brit"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "In December the square hosts Copenhagen Winter Wonderland, pairing a festive outdoor ice rink around the statue with timber chalets selling hot cocoa, pastries and Nordic decorations.",
+          "imp": 5,
+          "tags": {
+            "winter": 1
+          },
+          "src": [
+            "xmas",
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Across the pavement, the five-star Hotel d'Angleterre unveils a new themed facade of tens of thousands of fairy lights each November — one of Copenhagen's most anticipated winter traditions.",
+          "imp": 4,
+          "tags": {
+            "winter": 1,
+            "architecture": 0.7
+          },
+          "src": [
+            "vc"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "The grand domed building on the south side is the Royal Danish Theatre of 1874, where the ballet adaptation of Hans Christian Andersen's Little Mermaid first inspired the harbour statue.",
+          "imp": 3,
+          "tags": {
+            "art": 0.8,
+            "architecture": 0.7
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -713,7 +2813,10 @@
       "name": "Nyhavn & Christmas Market",
       "short": "Nyhavn",
       "kind": "sight",
-      "pos": [55.68005, 12.58925],
+      "pos": [
+        55.68005,
+        12.58925
+      ],
       "era": "bastion",
       "date": 1673,
       "dateLabel": "1671–1673",
@@ -724,12 +2827,60 @@
       "photoSpot": true,
       "look": "Walk along the sunny north quay where colourful gabled merchants' houses and tall wooden sailing ships reflect in the canal beside fairy-lit market stalls.",
       "note": "Stay on the north (odd-numbered) pavement for the market stalls and best sunlight. In December, canal boats are covered and heated if you ever fancy a quick harbour cruise.",
-      "kids": ["Count how many wooden ships with tall masts are floating along the canal."],
+      "kids": [
+        "Count how many wooden ships with tall masts are floating along the canal."
+      ],
       "bullets": [
-        { "id": 1, "t": "Dug by hand between 1671 and 1673 by Danish soldiers and Swedish prisoners of war, Nyhavn brought merchant ships straight from the sea to Kongens Nytorv.", "imp": 5, "tags": { "maritime": 1, "engineering": 0.9, "royal": 0.6 }, "src": ["vc", "brit"] },
-        { "id": 2, "t": "House number 9, completed in 1681, is the oldest surviving building on the quay; for centuries the strip buzzed with sailors, tattoo parlours and rowdy dockside taverns.", "imp": 4, "tags": { "maritime": 0.9, "architecture": 0.8 }, "src": ["vc"] },
-        { "id": 3, "t": "Hans Christian Andersen lived in three different houses here — numbers 20, 67 and 18 — writing his very first fairy tales, including 'The Princess and the Pea', at number 20.", "imp": 5, "tags": { "art": 1 }, "src": ["vc", "brit"] },
-        { "id": 4, "t": "From late November through late December, wooden huts line the historic quay serving spiced gløgg, roasted almonds and crispy æbleskiver under strung lanterns.", "imp": 4, "tags": { "winter": 1 }, "src": ["xmas", "vc"] }
+        {
+          "id": 1,
+          "t": "Dug by hand between 1671 and 1673 by Danish soldiers and Swedish prisoners of war, Nyhavn brought merchant ships straight from the sea to Kongens Nytorv.",
+          "imp": 5,
+          "tags": {
+            "maritime": 1,
+            "engineering": 0.9,
+            "royal": 0.6
+          },
+          "src": [
+            "vc",
+            "brit"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "House number 9, completed in 1681, is the oldest surviving building on the quay; for centuries the strip buzzed with sailors, tattoo parlours and rowdy dockside taverns.",
+          "imp": 4,
+          "tags": {
+            "maritime": 0.9,
+            "architecture": 0.8
+          },
+          "src": [
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Hans Christian Andersen lived in three different houses here — numbers 20, 67 and 18 — writing his very first fairy tales, including 'The Princess and the Pea', at number 20.",
+          "imp": 5,
+          "tags": {
+            "art": 1
+          },
+          "src": [
+            "vc",
+            "brit"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "From late November through late December, wooden huts line the historic quay serving spiced gløgg, roasted almonds and crispy æbleskiver under strung lanterns.",
+          "imp": 4,
+          "tags": {
+            "winter": 1
+          },
+          "src": [
+            "xmas",
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -737,7 +2888,10 @@
       "name": "Marmorkirken (Frederik's Church)",
       "short": "Marmorkirken",
       "kind": "sight",
-      "pos": [55.68494, 12.58958],
+      "pos": [
+        55.68494,
+        12.58958
+      ],
       "building": "marmorkirken",
       "indoor": true,
       "era": "romantic",
@@ -749,12 +2903,59 @@
       "photoSpot": true,
       "look": "Step inside the vast circular nave and gaze straight up into Scandinavia's largest church dome, painted with twelve gilded apostles.",
       "note": "Free warm nave interior (Mon–Thu & Sat 10:00–17:00, Fri 12:00–17:00, Sun 13:00–17:00). Skip the ticketed dome stairs; the main floor is step-free via side access and wonderfully warm in winter.",
-      "kids": ["Look straight up inside the giant round dome and spot the twelve golden figures."],
+      "kids": [
+        "Look straight up inside the giant round dome and spot the twelve golden figures."
+      ],
       "bullets": [
-        { "id": 1, "t": "Spanning 31 metres across and rising on twelve massive columns, Marmorkirken boasts the largest church dome in Scandinavia, inspired directly by St. Peter's in Rome.", "imp": 5, "tags": { "architecture": 1, "engineering": 0.9 }, "src": ["marmor"] },
-        { "id": 2, "t": "King Frederick V laid the foundation stone in 1749 using Norwegian marble, but spiralling costs halted work in 1770, leaving an ivy-covered ruin beside the royal palace for over a century.", "imp": 5, "tags": { "royal": 0.8, "engineering": 0.8 }, "src": ["marmor"] },
-        { "id": 3, "t": "Financier C. F. Tietgen rescued the project in 1874; architect Ferdinand Meldahl substituted affordable Danish limestone and finally opened the church in 1894 — 145 years after it began.", "imp": 4, "tags": { "architecture": 0.9, "engineering": 0.8 }, "src": ["marmor"] },
-        { "id": 4, "t": "Step back onto Frederiksgade outside to admire the razor-straight Baroque axis linking the church dome, Amalienborg's equestrian statue and the modern Opera House across the harbour.", "imp": 4, "tags": { "architecture": 0.9, "maritime": 0.5 }, "src": ["ks-ama", "marmor"] }
+        {
+          "id": 1,
+          "t": "Spanning 31 metres across and rising on twelve massive columns, Marmorkirken boasts the largest church dome in Scandinavia, inspired directly by St. Peter's in Rome.",
+          "imp": 5,
+          "tags": {
+            "architecture": 1,
+            "engineering": 0.9
+          },
+          "src": [
+            "marmor"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "King Frederick V laid the foundation stone in 1749 using Norwegian marble, but spiralling costs halted work in 1770, leaving an ivy-covered ruin beside the royal palace for over a century.",
+          "imp": 5,
+          "tags": {
+            "royal": 0.8,
+            "engineering": 0.8
+          },
+          "src": [
+            "marmor"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Financier C. F. Tietgen rescued the project in 1874; architect Ferdinand Meldahl substituted affordable Danish limestone and finally opened the church in 1894 — 145 years after it began.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.9,
+            "engineering": 0.8
+          },
+          "src": [
+            "marmor"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "Step back onto Frederiksgade outside to admire the razor-straight Baroque axis linking the church dome, Amalienborg's equestrian statue and the modern Opera House across the harbour.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.9,
+            "maritime": 0.5
+          },
+          "src": [
+            "ks-ama",
+            "marmor"
+          ]
+        }
       ]
     },
     {
@@ -762,7 +2963,10 @@
       "name": "Amalienborg Palace",
       "short": "Amalienborg",
       "kind": "sight",
-      "pos": [55.68403, 12.5932],
+      "pos": [
+        55.68403,
+        12.5932
+      ],
       "era": "rococo",
       "date": 1760,
       "dateLabel": "1750–1760",
@@ -774,13 +2978,73 @@
       "photoSpot": true,
       "look": "Stand in the octagonal cobbled plaza ringed by four identical Rococo mansions and Jacques Saly's towering bronze statue of King Frederick V.",
       "note": "Daily Changing of the Guard takes place at 12:00 noon (free, no ticket needed; Royal Guard band plays when the monarch is in residence — look for the Danish flag flying on the roof).",
-      "kids": ["Spot the Royal Guards in their tall fuzzy bearskin hats marching across the square."],
+      "kids": [
+        "Spot the Royal Guards in their tall fuzzy bearskin hats marching across the square."
+      ],
       "bullets": [
-        { "id": 1, "t": "Built between 1750 and 1760 by Nicolai Eigtved, these four matching Rococo palaces were originally private town mansions for four wealthy aristocratic families, not a royal residence.", "imp": 5, "tags": { "architecture": 1, "royal": 0.9 }, "src": ["ks-ama"] },
-        { "id": 2, "t": "When Christiansborg burned down in February 1794, the homeless royal family bought all four mansions overnight and have made Amalienborg their winter home ever since.", "imp": 5, "tags": { "royal": 1, "fires": 1, "winter": 0.6 }, "src": ["ks-ama", "folk"] },
-        { "id": 3, "t": "Look at the roofs: if the red-and-white Dannebrog flag is flying over a palace, King Frederik X or Queen Margrethe II is in residence today.", "imp": 4, "tags": { "royal": 1 }, "src": ["ks-ama"] },
-        { "id": 4, "t": "The bronze equestrian statue of Frederick V at the centre took French sculptor Jacques Saly twenty years to cast and cost more than all four surrounding palaces combined.", "imp": 4, "tags": { "art": 1, "engineering": 0.8, "royal": 0.7 }, "src": ["ks-ama"] },
-        { "id": 5, "t": "Every day at 12:00 sharp, the Royal Life Guards complete their march from Rosenborg to relieve the sentries — keep a respectful distance from their marching lines.", "imp": 4, "tags": { "royal": 0.9, "winter": 0.5 }, "src": ["ks-ama", "vc"] }
+        {
+          "id": 1,
+          "t": "Built between 1750 and 1760 by Nicolai Eigtved, these four matching Rococo palaces were originally private town mansions for four wealthy aristocratic families, not a royal residence.",
+          "imp": 5,
+          "tags": {
+            "architecture": 1,
+            "royal": 0.9
+          },
+          "src": [
+            "ks-ama"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "When Christiansborg burned down in February 1794, the homeless royal family bought all four mansions overnight and have made Amalienborg their winter home ever since.",
+          "imp": 5,
+          "tags": {
+            "royal": 1,
+            "fires": 1,
+            "winter": 0.6
+          },
+          "src": [
+            "ks-ama",
+            "folk"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Look at the roofs: if the red-and-white Dannebrog flag is flying over a palace, King Frederik X or Queen Margrethe II is in residence today.",
+          "imp": 4,
+          "tags": {
+            "royal": 1
+          },
+          "src": [
+            "ks-ama"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "The bronze equestrian statue of Frederick V at the centre took French sculptor Jacques Saly twenty years to cast and cost more than all four surrounding palaces combined.",
+          "imp": 4,
+          "tags": {
+            "art": 1,
+            "engineering": 0.8,
+            "royal": 0.7
+          },
+          "src": [
+            "ks-ama"
+          ]
+        },
+        {
+          "id": 5,
+          "t": "Every day at 12:00 sharp, the Royal Life Guards complete their march from Rosenborg to relieve the sentries — keep a respectful distance from their marching lines.",
+          "imp": 4,
+          "tags": {
+            "royal": 0.9,
+            "winter": 0.5
+          },
+          "src": [
+            "ks-ama",
+            "vc"
+          ]
+        }
       ]
     },
     {
@@ -788,7 +3052,10 @@
       "name": "Gefion Fountain & St. Alban's Church",
       "short": "Gefion Fountain",
       "kind": "sight",
-      "pos": [55.6894, 12.59735],
+      "pos": [
+        55.6894,
+        12.59735
+      ],
       "era": "romantic",
       "date": 1908,
       "dateLabel": "1887 / 1908",
@@ -798,11 +3065,46 @@
       "photoSpot": true,
       "look": "Admire the dramatic bronze goddess driving four straining oxen down the stone steps beside the flint-faced spire of Copenhagen's Anglican church.",
       "note": "In deep winter frost the fountain water is turned off to prevent pipe damage. St. Alban's Church is closed to sightseeing October–March (worship only), so enjoy its English Gothic exterior.",
-      "kids": ["Count all four giant bronze oxen pulling the goddess's plough."],
+      "kids": [
+        "Count all four giant bronze oxen pulling the goddess's plough."
+      ],
       "bullets": [
-        { "id": 1, "t": "Unveiled in 1908, Anders Bundgaard's monumental bronze depicts the Norse myth of how Copenhagen's island of Zealand was created.", "imp": 5, "tags": { "art": 1 }, "src": ["brit", "vc"] },
-        { "id": 2, "t": "Promised by the Swedish king as much land as she could plough in a single night, the goddess Gefion turned her four sons into mighty oxen and carved out Zealand, leaving Sweden's Lake Vänern behind.", "imp": 5, "tags": { "art": 1 }, "src": ["brit", "vc"] },
-        { "id": 3, "t": "Right behind the fountain rises St. Alban's Church of 1887, built in traditional English flint-and-limestone Gothic for Copenhagen's British community and Princess Alexandra of Denmark.", "imp": 4, "tags": { "architecture": 0.9, "royal": 0.6 }, "src": ["alban"] }
+        {
+          "id": 1,
+          "t": "Unveiled in 1908, Anders Bundgaard's monumental bronze depicts the Norse myth of how Copenhagen's island of Zealand was created.",
+          "imp": 5,
+          "tags": {
+            "art": 1
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Promised by the Swedish king as much land as she could plough in a single night, the goddess Gefion turned her four sons into mighty oxen and carved out Zealand, leaving Sweden's Lake Vänern behind.",
+          "imp": 5,
+          "tags": {
+            "art": 1
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Right behind the fountain rises St. Alban's Church of 1887, built in traditional English flint-and-limestone Gothic for Copenhagen's British community and Princess Alexandra of Denmark.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.9,
+            "royal": 0.6
+          },
+          "src": [
+            "alban"
+          ]
+        }
       ]
     },
     {
@@ -810,7 +3112,10 @@
       "name": "Kastellet Star Fortress",
       "short": "Kastellet",
       "kind": "sight",
-      "pos": [55.69142, 12.5944],
+      "pos": [
+        55.69142,
+        12.5944
+      ],
       "era": "bastion",
       "date": 1664,
       "dateLabel": "1662–1664",
@@ -820,12 +3125,60 @@
       "photoSpot": true,
       "look": "Cross the timber moat bridge through the Baroque King's Gate to see crisp rows of terracotta-red barracks, a white church and an 1847 wooden windmill on the grass rampart.",
       "note": "Free public park and active Danish military base (open 06:00–22:00). The central path between King's Gate and Norway Gate is flat and pram-friendly; the high grass rampart walk is windy in winter.",
-      "kids": ["Spot the old black-and-white windmill standing up on the grassy hill."],
+      "kids": [
+        "Spot the old black-and-white windmill standing up on the grassy hill."
+      ],
       "bullets": [
-        { "id": 1, "t": "Built between 1662 and 1664 by Dutch military engineer Henrik Ruse, Kastellet is one of Northern Europe's best-preserved five-pointed star fortresses.", "imp": 5, "tags": { "engineering": 1, "fires": 0.8 }, "src": ["forsv"] },
-        { "id": 2, "t": "Its angled earthen bastions were designed after the 1659 Swedish siege so defenders could sweep every approaching ditch with crossfire while soaking up enemy cannonballs in packed earth.", "imp": 5, "tags": { "engineering": 1, "fires": 0.9 }, "src": ["forsv", "brit"] },
-        { "id": 3, "t": "Those vivid oxblood-red rows of barracks still function as an active Danish Defence headquarters; inside sits the 1847 King's Bastion windmill, which once ground flour in case of siege.", "imp": 4, "tags": { "architecture": 0.8, "engineering": 0.7 }, "src": ["forsv"] },
-        { "id": 4, "t": "Kastellet's coastal guns roared during Lord Nelson's 1801 Battle of Copenhagen, and on 9 April 1940 German troops landed right beside these gates at the start of the wartime occupation.", "imp": 4, "tags": { "fires": 1, "maritime": 0.7 }, "src": ["brit", "forsv"] }
+        {
+          "id": 1,
+          "t": "Built between 1662 and 1664 by Dutch military engineer Henrik Ruse, Kastellet is one of Northern Europe's best-preserved five-pointed star fortresses.",
+          "imp": 5,
+          "tags": {
+            "engineering": 1,
+            "fires": 0.8
+          },
+          "src": [
+            "forsv"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Its angled earthen bastions were designed after the 1659 Swedish siege so defenders could sweep every approaching ditch with crossfire while soaking up enemy cannonballs in packed earth.",
+          "imp": 5,
+          "tags": {
+            "engineering": 1,
+            "fires": 0.9
+          },
+          "src": [
+            "forsv",
+            "brit"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Those vivid oxblood-red rows of barracks still function as an active Danish Defence headquarters; inside sits the 1847 King's Bastion windmill, which once ground flour in case of siege.",
+          "imp": 4,
+          "tags": {
+            "architecture": 0.8,
+            "engineering": 0.7
+          },
+          "src": [
+            "forsv"
+          ]
+        },
+        {
+          "id": 4,
+          "t": "Kastellet's coastal guns roared during Lord Nelson's 1801 Battle of Copenhagen, and on 9 April 1940 German troops landed right beside these gates at the start of the wartime occupation.",
+          "imp": 4,
+          "tags": {
+            "fires": 1,
+            "maritime": 0.7
+          },
+          "src": [
+            "brit",
+            "forsv"
+          ]
+        }
       ]
     },
     {
@@ -833,7 +3186,10 @@
       "name": "The Little Mermaid",
       "short": "Little Mermaid",
       "kind": "sight",
-      "pos": [55.69287, 12.59929],
+      "pos": [
+        55.69287,
+        12.59929
+      ],
       "era": "romantic",
       "date": 1913,
       "dateLabel": "1913",
@@ -843,11 +3199,48 @@
       "photoSpot": true,
       "look": "Find the 1.25-metre bronze figure perched on her granite boulder right at the water's edge along Langelinie promenade.",
       "note": "Very exposed to icy Øresund winds in December — wrap up warm, visit before sunset around 15:40, and retreat afterward to Espresso House Østerport or Café FORMAT.",
-      "kids": ["Spot the little bronze mermaid sitting quietly on her rock by the water."],
+      "kids": [
+        "Spot the little bronze mermaid sitting quietly on her rock by the water."
+      ],
       "bullets": [
-        { "id": 1, "t": "Unveiled in 1913, Edvard Eriksen's 1.25-metre bronze statue was commissioned by Carlsberg brewer Carl Jacobsen after he fell in love with a ballet of Hans Christian Andersen's tale.", "imp": 5, "tags": { "art": 1, "maritime": 0.6 }, "src": ["brit", "vc"] },
-        { "id": 2, "t": "Prima ballerina Ellen Price inspired the head, but declined to pose unclothed — so the sculptor's own wife, Eline Eriksen, modelled the body.", "imp": 4, "tags": { "art": 0.9 }, "src": ["brit", "vc"] },
-        { "id": 3, "t": "Despite looking fragile, she has survived losing her head twice (in 1964 and 1998), an arm in 1984 and being blasted off her rock in 2003 — each time recast from the family's original mould.", "imp": 4, "tags": { "art": 0.8, "engineering": 0.5 }, "src": ["brit", "vc"] }
+        {
+          "id": 1,
+          "t": "Unveiled in 1913, Edvard Eriksen's 1.25-metre bronze statue was commissioned by Carlsberg brewer Carl Jacobsen after he fell in love with a ballet of Hans Christian Andersen's tale.",
+          "imp": 5,
+          "tags": {
+            "art": 1,
+            "maritime": 0.6
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        },
+        {
+          "id": 2,
+          "t": "Prima ballerina Ellen Price inspired the head, but declined to pose unclothed — so the sculptor's own wife, Eline Eriksen, modelled the body.",
+          "imp": 4,
+          "tags": {
+            "art": 0.9
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        },
+        {
+          "id": 3,
+          "t": "Despite looking fragile, she has survived losing her head twice (in 1964 and 1998), an arm in 1984 and being blasted off her rock in 2003 — each time recast from the family's original mould.",
+          "imp": 4,
+          "tags": {
+            "art": 0.8,
+            "engineering": 0.5
+          },
+          "src": [
+            "brit",
+            "vc"
+          ]
+        }
       ]
     }
   ],

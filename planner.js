@@ -177,7 +177,7 @@ export function buildModel(tour) {
     adj.get(a).push({ to: b, e });
     adj.get(b).push({ to: a, e });
   }
-  return { tour, nodes, adj, edges, stopsById: new Map(tour.stops.map(s => [s.id, s])), legCache: new Map(), legKey: '' };
+  return { tour, nodes, adj, edges, stopsById: new Map(tour.stops.map(s => [s.id, s])), legCaches: new Map() };
 }
 
 function edgeSeconds(model, from, to, e, settings) {
@@ -225,10 +225,12 @@ function pathTo(prev, src, dst) {
 
 export function legs(model, settings) {
   const key = `${settings.speed}|${settings.avoidSteps ? 'nostep' : ''}|${settings.transit === false ? 'walkonly' : ''}`;
-  if (model.legKey !== key) { model.legCache = new Map(); model.legKey = key; }
+  model.legCaches = model.legCaches || new Map();
+  if (!model.legCaches.has(key)) model.legCaches.set(key, new Map());
+  const cache = model.legCaches.get(key);
   return function leg(a, b) {
     const k = a + '>' + b;
-    let L = model.legCache.get(k);
+    let L = cache.get(k);
     if (L) return L;
     if (a === b) {
       L = { fast: { time: 0, scenicSec: 0, path: [a] }, scenic: null };
@@ -249,7 +251,7 @@ export function legs(model, settings) {
         L = { fast, scenic };
       }
     }
-    model.legCache.set(k, L);
+    cache.set(k, L);
     return L;
   };
 }
@@ -271,7 +273,7 @@ function setTempNode(model, id, pos, name, edgeName) {
     model.edges = model.edges.filter(e => e.a !== id && e.b !== id);
     model.nodes.delete(id); model.adj.delete(id);
   }
-  model._dj = {}; model.legCache = new Map(); model.legKey = '';
+  model._dj = {}; model.legCaches = new Map();
   if (!pos) return;
   model.nodes.set(id, { id, pos, name, waypoint: true });
   model.adj.set(id, []);
