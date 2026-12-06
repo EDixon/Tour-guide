@@ -218,3 +218,10 @@ a { color: var(--brand); }
 .nm-me { position: absolute; left: 50%; top: 50%; width: 38px; height: 38px; margin: -19px 0 0 -19px; filter: drop-shadow(0 1px 3px rgba(0,0,0,0.4)); }
 .nm-n { position: absolute; width: 24px; height: 24px; margin: -12px 0 0 -12px; border-radius: 50%; background: var(--card); border: 1px solid var(--line); font-size: 0.7rem; font-weight: 700; display: grid; place-items: center; }
 .nav-info { margin-top: 10px; }
+
+/* the next instruction */
+.turn { display: flex; gap: 12px; align-items: center; margin-top: 12px; padding: 12px 14px; border-radius: 14px; background: var(--brand); color: #fff; }
+.turn:empty { display: none; }
+.turn-icon { font-size: 2rem; line-height: 1; flex: none; }
+.turn-main { font-size: 1.1rem; font-weight: 700; line-height: 1.25; }
+.turn-then { font-size: 0.85rem; opacity: 0.85; margin-top: 3px; }

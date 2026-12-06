@@ -1,4 +1,5 @@
 import * as P from './planner.js';
+import * as D from './directions.js';
 import { llm } from './assistant/llm.js';
 import { createSession } from './assistant/prompt.js';
 import { loadKnowledge, knowledgeFiles } from './assistant/knowledge.js';
@@ -779,6 +780,7 @@ function renderWalking() {
     <div class="small muted">${purpose === 'exit' ? 'Tour complete' : 'Next'}</div>
     <h1>${esc(title)}</h1>
     ${purpose === 'stop' ? `<div>${chip(s.era, stopDate(s))}${s.approx ? '<span class="chip outline">approx. position</span>' : ''}</div>` : ''}
+    <div class="turn" id="turn">${turnHtml(nav)}</div>
     ${navMapHtml()}
     <div class="nav-info">
       <div class="dist" id="dist">${nav.remaining != null ? fmtDist(nav.remaining) : `~${fmtDur(nav.legLeft)}`}</div>
@@ -799,6 +801,34 @@ function renderWalking() {
   ${purpose === 'stop' ? `<div class="small muted">Coming up</div>${upNext()}` : ''}
   <button class="btn ghost block" style="margin-top:14px" data-do="offroute">📍 We're somewhere else: re-route</button>`;
 }
+// ---- The next instruction, in words: "In 100 m: turn left onto Gothersgade, just after the Netto".
+let stepsFor = { key: '', steps: [] };
+function legSteps(path) {
+  const key = path.join() + '|' + landmarkList.length;
+  if (stepsFor.key !== key) stepsFor = { key, steps: D.turnSteps(model, path, landmarkList) };
+  return stepsFor.steps;
+}
+function turnHtml(nav) {
+  const path = nav.leg?.path;
+  if (!path || path.length < 2) return '';
+  const steps = legSteps(path);
+  const prog = D.progressAlong(model, path, nav.me.pos);
+  const targetName = state.target ? (stop(state.target)?.short && !stop(state.target).short.includes('.') ? stop(state.target).short : stop(state.target)?.name) : '';
+  if (prog.off > Math.max(70, (nav.me.acc || 0) + 40) && nav.me.kind === 'gps') {
+    return `<div class="turn-icon">↩️</div><div><div class="turn-main">About ${Math.round(prog.off / 10) * 10} m off the route</div><div class="turn-then">Head back towards the dotted line, or tap Replan.</div></div>`;
+  }
+  const n = D.nextStep(steps, prog.along, targetName);
+  if (!n) return '';
+  const after = steps.find(x => x.dist > n.step.dist + 1 && x.kind !== 'start');
+  const then = after && n.step.kind !== 'arrive' && after.dist - n.step.dist < 400 ? `<div class="turn-then">Then ${D.sayStep(after, targetName).replace(/^./, c => c.toLowerCase())} (${Math.round((after.dist - n.step.dist) / 10) * 10} m)</div>` : '';
+  return `<div class="turn-icon">${n.icon}</div><div><div class="turn-main">${esc(n.text)}</div>${then}</div>`;
+}
+function updateTurn(nav) {
+  const el = $('#turn'); if (!el) return;
+  const h = turnHtml(nav);
+  if (el.innerHTML !== h) el.innerHTML = h;
+}
+
 // ---- Live navigation map on the Now screen: a close-up of where we are, turning with the phone.
 // Up is the way the phone faces (compass); without a compass, up is the way to the next point on the route.
 const NM_METRES = 300; // visible width, metres
@@ -872,6 +902,7 @@ function renderNowLight() {
   const d = $('#dist'); if (!d) return;
   d.textContent = nav.remaining != null ? fmtDist(nav.remaining) : `~${fmtDur(nav.legLeft)}`;
   updateNavMap(nav);
+  updateTurn(nav);
   const w = $('#dirword'); if (w) w.innerHTML = dirWord(nav);
   const g = $('#gpsline'); if (g) g.textContent = nav.me.kind === 'gps' ? `GPS ±${Math.round(nav.me.acc)} m` : 'Position estimated from walking time';
   const slot = $('#bannerslot');
@@ -1077,7 +1108,22 @@ function renderTimeline() {
 // schematic shapes are drawn instead.
 let osmLayer = null, osmSvg = '';
 const OSM_FILL = { site: 'var(--site)', field: 'var(--field)', park: 'var(--park)', lawn: 'var(--lawn)', garden: 'var(--garden)', playground: 'var(--garden)', wood: 'var(--wood)', parking: 'var(--parking)', water: 'var(--water)', building: 'var(--building)' };
+let landmarkList = [];
+// Named things along the way ("the Netto"): OpenStreetMap shops, cafés and so on, plus the tour's own sights.
+function loadLandmarks() {
+  const own = tour.stops.filter(s => s.kind === 'sight' && !s.indoor).map(s => ({ name: s.short && !s.short.includes('.') ? s.short : s.name, pos: s.pos, type: 'sight' }));
+  landmarkList = own;
+  if (!tour.map?.osm) return;
+  fetch(tour.map.osm.replace('.map.json', '.landmarks.json')).then(r => r.ok ? r.json() : []).then(l => {
+    if (Array.isArray(l)) {
+      // A name that occurs more than once is a chain (Netto, 7-Eleven): the ones people recognise.
+      const count = new Map(); for (const x of l) count.set(x[0], (count.get(x[0]) || 0) + 1);
+      landmarkList = [...own, ...l.map(([name, la, lo, type]) => ({ name, pos: [la, lo], type, chain: count.get(name) > 1 }))];
+    }
+  }).catch(() => {});
+}
 function loadOsm() {
+  loadLandmarks();
   if (!tour.map?.osm) return;
   fetch(tour.map.osm).then(r => r.ok ? r.json() : null).then(l => {
     if (!l?.features) return;
