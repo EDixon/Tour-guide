@@ -1,5 +1,5 @@
 {
-  "note": "Site dates for frederiksborg.",
+  "note": "Dates for the Danish history pack.",
   "things": [
     {"id":"dk-viking-age","name":"the Danish Viking Age","names":["viking age","vikings"],"from":800,"to":1050,"approx":true,"verb":"lasted"},
     {"id":"dk-ribe-founded","name":"Ribe","names":["ribe"],"from":710,"to":710,"approx":true,"verb":"founded","who":"as a trading place, making it Denmark's oldest town"},
@@ -85,7 +85,7 @@
     {"id":"dk-harald-bluetooth","name":"Harald Bluetooth","names":["harald bluetooth","harald blåtand","bluetooth"],"died":[987],"who":"king of Denmark who made the Danes Christian and raised the large Jelling stone","events":[[958,"became king of Denmark (about)"],[965,"raised the large Jelling stone (about)"]]},
     {"id":"dk-cnut-the-great","name":"Cnut the Great","names":["cnut","canute","knud den store","cnut the great"],"died":[1035,11],"who":"king of England, Denmark and Norway","events":[[1016,"became king of England"],[1018,"became king of Denmark"],[1028,"took Norway"]]},
     {"id":"dk-valdemar-i","name":"Valdemar I the Great","names":["valdemar the great","valdemar i"],"born":[1131],"died":[1182,5],"who":"king of Denmark who ended the civil wars and founded the medieval kingdom's power","events":[[1157,"became sole king of Denmark"]]},
-    {"id":"dk-absalon","name":"Bishop Absalon","names":["absalon","bishop absalon","archbishop absalon"],"died":[1201,3],"who":"warrior bishop and archbishop, founder of Copenhagen","events":[[1158,"became bishop of Roskilde"],[1167,"built a fortress at Havn, the origin of Copenhagen"],[1178,"became archbishop of Lund"]]},
+    {"id":"dk-absalon","name":"Bishop Absalon","names":["absalon","bishop absalon","archbishop absalon"],"died":[1201,3],"who":"warrior bishop and archbishop, founder of Copenhagen","events":[[1158,"became bishop of Roskilde"],[1167,"built a fortress at Havn, the origin of Copenhagen"],[1177,"became archbishop of Lund (some sources say 1178)"]]},
     {"id":"dk-valdemar-ii","name":"Valdemar II the Victorious","names":["valdemar the victorious","valdemar ii"],"born":[1170],"died":[1241,3],"who":"king of Denmark who issued the Jutland Law and is linked to the Dannebrog legend","events":[[1202,"became king"],[1219,"was at Lindanise (Tallinn), where the Dannebrog legend places the flag falling from the sky"],[1241,"issued the Jutland Law"]]},
     {"id":"dk-erik-klipping","name":"Erik V Klipping","names":["erik klipping","eric klipping","eric v","erik v"],"born":[1249],"died":[1286,11],"who":"king of Denmark whose 1282 håndfæstning promised an annual Danehof","events":[[1259,"became king"],[1282,"issued the håndfæstning promising a yearly Danehof"]]},
     {"id":"dk-valdemar-atterdag","name":"Valdemar IV Atterdag","names":["valdemar atterdag","valdemar iv","atterdag"],"died":[1375,10],"who":"king of Denmark who restored the kingdom after its pawning to German counts","events":[[1340,"became king"],[1361,"took Visby"],[1370,"accepted the Peace of Stralsund"]]},
