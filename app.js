@@ -492,8 +492,7 @@ function onOrientation(e) {
   const h = e.webkitCompassHeading ?? (e.alpha != null ? 360 - e.alpha : null);
   if (h == null) return;
   heading = h;
-  const a = $('#arrow');
-  if (a) a.style.transform = `rotate(${(+a.dataset.bearing - heading + 360) % 360}deg)`;
+  rotateNavMap();
 }
 window.addEventListener('deviceorientationabsolute', onOrientation);
 window.addEventListener('deviceorientation', (e) => { if (e.absolute || e.webkitCompassHeading != null) onOrientation(e); });
@@ -550,7 +549,7 @@ function render() {
   v.classList.toggle('map-mode', tab === 'map');
   const actionsOn = state.phase !== 'setup' && state.phase !== 'paused';
   $('#actions').style.display = actionsOn ? 'flex' : 'none';
-  if (tab === 'now') v.innerHTML = renderNow();
+  if (tab === 'now') { v.innerHTML = renderNow(); if (state.phase === 'walking') updateNavMap(); }
   else if (tab === 'map') {
     v.innerHTML = '<div class="map-wrap" id="mapwrap"></div>';
     // Walking: open on the current leg, once per leg, so panning in between isn't undone.
@@ -775,13 +774,11 @@ function renderWalking() {
     <div class="small muted">${purpose === 'exit' ? 'Tour complete' : 'Next'}</div>
     <h1>${esc(title)}</h1>
     ${purpose === 'stop' ? `<div>${chip(s.era, stopDate(s))}${s.approx ? '<span class="chip outline">approx. position</span>' : ''}</div>` : ''}
-    <div class="nav-card" style="margin-top:12px">
-      <div class="arrow-wrap"><svg class="arrow" id="arrow" data-bearing="${nav.brg.toFixed(0)}" viewBox="0 0 24 24" style="transform:rotate(${((nav.brg - (heading ?? 0)) + 360) % 360}deg)"><path d="M12 2 L19 21 L12 17 L5 21 Z" fill="var(--route)"/></svg></div>
-      <div>
-        <div class="dist" id="dist">${nav.remaining != null ? fmtDist(nav.remaining) : `~${fmtDur(nav.legLeft)}`}</div>
-        <div class="muted" id="dirword">head ${P.compassWord(nav.brg)}${heading == null ? ' <span class="small">(compass off; arrow is north-up)</span>' : ''}</div>
-        <div class="small muted" id="gpsline">${nav.me.kind === 'gps' ? `GPS ±${Math.round(nav.me.acc)} m` : 'Position estimated from walking time'}</div>
-      </div>
+    ${navMapHtml()}
+    <div class="nav-info">
+      <div class="dist" id="dist">${nav.remaining != null ? fmtDist(nav.remaining) : `~${fmtDur(nav.legLeft)}`}</div>
+      <div class="muted" id="dirword">${dirWord(nav)}</div>
+      <div class="small muted" id="gpsline">${nav.me.kind === 'gps' ? `GPS ±${Math.round(nav.me.acc)} m` : 'Position estimated from walking time'}</div>
     </div>
     ${scenicNote}
     ${legDirections(nav.leg)}
@@ -797,14 +794,69 @@ function renderWalking() {
   ${purpose === 'stop' ? `<div class="small muted">Coming up</div>${upNext()}` : ''}
   <button class="btn ghost block" style="margin-top:14px" data-do="offroute">📍 We're somewhere else: re-route</button>`;
 }
+// ---- Live navigation map on the Now screen: a close-up of where we are, turning with the phone.
+// Up is the way the phone faces (compass); without a compass, up is the way to the next point on the route.
+const NM_METRES = 300; // visible width, metres
+let nmUp = 0;
+function dirWord(nav) { return `head ${P.compassWord(nav.brg)}${heading == null ? ' <span class="small">(no compass: map turns to face the route)</span>' : ''}`; }
+function navMapHtml() {
+  const base = osmLayer ? `<svg id="nm-base" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">${osmBase()}</svg>` : '';
+  return `<div class="navmap" id="navmap"><div class="nm-rot" id="nm-rot">${base}<svg id="nm-top" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"></svg></div>
+    <svg class="nm-me" viewBox="-20 -20 40 40"><path d="M0 -15 L11 13 L0 8 L-11 13 Z" fill="#1a73e8" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/></svg>
+    <div class="nm-n" id="nm-n">N</div></div>`;
+}
+function rotateNavMap(brg) {
+  const r = $('#nm-rot'); if (!r) return;
+  if (brg != null) nmUp = brg;
+  const up = heading ?? nmUp;
+  r.style.transform = `rotate(${(-up).toFixed(0)}deg)`;
+  const n = $('#nm-n');
+  if (n) { const a = -up * Math.PI / 180; n.style.left = `${50 + 44 * Math.sin(a)}%`; n.style.top = `${50 - 44 * Math.cos(a)}%`; }
+}
+function updateNavMap(nav = navInfo()) {
+  const el = $('#navmap'); if (!el) return;
+  const W = el.clientWidth || 360, H = el.clientHeight || 320;
+  const k = NM_METRES / W;
+  const [mx, my] = proj(nav.me.pos);
+  const w = 1.6 * W * k, h = 1.6 * H * k; // the rotating layer is 160% of the frame so corners stay filled
+  const vbs = `${(mx - w / 2).toFixed(1)} ${(my - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`;
+  $('#nm-base')?.setAttribute('viewBox', vbs);
+  const top = $('#nm-top'); if (!top) return;
+  top.setAttribute('viewBox', vbs);
+  const pt = (id) => proj(nodePos(id)).map(v => v.toFixed(1)).join(',');
+  const parts = [];
+  const route = (path, cur) => {
+    if (!path || path.length < 2) return;
+    const wd = (cur ? 6 : 3.5) * k, op = cur ? 1 : 0.55;
+    let walk = [path[0]];
+    const flush = () => { if (walk.length > 1) parts.push(`<polyline points="${walk.map(pt).join(' ')}" fill="none" stroke="var(--route)" stroke-width="${wd}" stroke-linecap="round" stroke-linejoin="round" opacity="${op}"/>`); };
+    for (let i = 1; i < path.length; i++) {
+      const ride = model.adj.get(path[i - 1])?.find(x => x.to === path[i])?.e.ride;
+      if (ride) { flush(); walk = [path[i]]; parts.push(`<polyline points="${pt(path[i - 1])} ${pt(path[i])}" fill="none" stroke="#2f5d9e" stroke-width="${wd}" stroke-dasharray="${8 * k},${6 * k}" opacity="${op}"/>`); } else walk.push(path[i]);
+    }
+    flush();
+  };
+  if (plan?.steps?.[1] && state.purpose === 'stop') route(plan.steps[1].leg.path, false);
+  route(nav.leg?.path, true);
+  for (const s of tour.stops) {
+    if (s.kind === 'intro') continue;
+    const [x, y] = proj(s.pos);
+    if (Math.abs(x - mx) > w / 2 || Math.abs(y - my) > h / 2) continue;
+    const tgt = s.id === state.target;
+    const fac = s.kind === 'facility' ? facilityMark(s) : null;
+    if (tgt) parts.push(`<circle class="pulse" cx="${x}" cy="${y}" r="${22 * k}" fill="var(--accent)" opacity="0.4"/>`);
+    parts.push(`<circle cx="${x}" cy="${y}" r="${(tgt ? 11 : 6.5) * k}" fill="${tgt ? 'var(--accent)' : fac ? fac.fill : state.visited[s.id] ? '#8a8f8c' : 'var(--brand)'}" stroke="#fff" stroke-width="${2 * k}"/>`);
+  }
+  top.innerHTML = parts.join('');
+  rotateNavMap(nav.brg);
+}
 function renderNowLight() {
   if (state.phase !== 'walking') return;
   const nav = navInfo();
   const d = $('#dist'); if (!d) return;
   d.textContent = nav.remaining != null ? fmtDist(nav.remaining) : `~${fmtDur(nav.legLeft)}`;
-  const a = $('#arrow');
-  if (a) { a.dataset.bearing = nav.brg.toFixed(0); a.style.transform = `rotate(${((nav.brg - (heading ?? 0)) + 360) % 360}deg)`; }
-  const w = $('#dirword'); if (w) w.innerHTML = `head ${P.compassWord(nav.brg)}${heading == null ? ' <span class="small">(compass off; arrow is north-up)</span>' : ''}`;
+  updateNavMap(nav);
+  const w = $('#dirword'); if (w) w.innerHTML = dirWord(nav);
   const g = $('#gpsline'); if (g) g.textContent = nav.me.kind === 'gps' ? `GPS ±${Math.round(nav.me.acc)} m` : 'Position estimated from walking time';
   const slot = $('#bannerslot');
   if (slot) { const h = bannerHtml(nav, stop(state.target) || { name: activeExitLabel() }); if (slot.innerHTML !== h) slot.innerHTML = h; }
@@ -1015,6 +1067,7 @@ function loadOsm() {
     if (!l?.features) return;
     osmLayer = l; osmSvg = '';
     if (tab === 'map') renderMap(true);
+    else if (tab === 'now' && state?.phase === 'walking') render();
   }).catch(() => {});
 }
 function osmBase() {
