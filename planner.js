@@ -181,7 +181,12 @@ export function buildModel(tour) {
 }
 
 function edgeSeconds(model, from, to, e, settings) {
-  if (settings.avoidSteps && e.steps) return Infinity; // Dijkstra never relaxes an infinite edge
+  if (settings.avoidSteps && e.steps) {
+    // Inside a building where the pushchair can be parked, steps are walked carrying the toddler.
+    const A = model.nodes.get(from), B = model.nodes.get(to);
+    const parkOK = A.building && A.building === B.building && model.tour.buildings?.[A.building]?.pram;
+    if (!parkOK) return Infinity; // Dijkstra never relaxes an infinite edge
+  }
   if (e.ride) return settings.transit === false ? Infinity : e.ride.seconds;
   const walk = model.tour.walk || {};
   const A = model.nodes.get(from), B = model.nodes.get(to);
@@ -381,6 +386,7 @@ export function evaluate(route, ctx, detail = false) {
     const L = legAt(i, at, stopNode, t);
     const leaveFrom = t;
     t += L.fast.time; at = stopNode;
+    if (ctx.pramless?.has(id) && !ctx.pramless.has(route[i - 1])) t += ctx.parkSec(id);
     if (id === BREAK_ID) {
       const arrive = t;
       // A break is worth more the more tired you are, but only if there's touring after it.
@@ -469,6 +475,10 @@ export function buildContext(model, state, settings, nowS) {
     cafeIds: cafes.length ? cafes : [brk.at || exitId],
     breakRestore: brk.restore ?? 1,
     breakValue: settings.breakValue ?? 9,
+    // Pushchair mode: stops visited with the pushchair parked; each separate visit costs the time to park and collect it,
+    // so the search groups them into one trip.
+    pramless: settings.avoidSteps ? new Set(tour.stops.filter(s => pramless(model, s)).map(s => s.id)) : null,
+    parkSec: (id) => (pramPark(model, model.stopsById.get(id))?.parkSeconds ?? 120),
   };
 }
 
@@ -476,11 +486,18 @@ export function buildContext(model, state, settings, nowS) {
 export function needsSteps(model, s) {
   return !!(s.steps || (s.building && model.tour.buildings?.[s.building]?.steps));
 }
+// Pushchair parking: a building with `pram` lets the family leave the pushchair (buildings.<id>.pram) and carry
+// the toddler to its stops that need steps, instead of leaving those stops out. Returns the building's pram info.
+export function pramPark(model, s) {
+  return s?.building ? model.tour.buildings?.[s.building]?.pram || null : null;
+}
+// In pushchair mode, is this a stop visited without the pushchair (parked below)?
+export function pramless(model, s) { return !!(needsSteps(model, s) && pramPark(model, s)); }
 export function candidates(model, state, settings = {}) {
   return model.tour.stops
     .filter(s => s.kind !== 'facility' && s.kind !== 'intro')
     .filter(s => !(state.visited || {})[s.id] && !(state.skipped || {})[s.id])
-    .filter(s => !(settings.avoidSteps && needsSteps(model, s)))
+    .filter(s => !(settings.avoidSteps && needsSteps(model, s) && !pramPark(model, s)))
     .map(s => s.id);
 }
 
@@ -689,7 +706,7 @@ function describe(model, route, ctx, settings, state, pool) {
   }
   if (settings.avoidSteps) {
     for (const s of model.tour.stops) {
-      if (needsSteps(model, s) && s.kind !== 'facility' && !(state.visited || {})[s.id] && !(state.skipped || {})[s.id]) dropped.push({ id: s.id, reason: 'Needs steps (avoiding steps)' });
+      if (needsSteps(model, s) && !pramPark(model, s) && s.kind !== 'facility' && !(state.visited || {})[s.id] && !(state.skipped || {})[s.id]) dropped.push({ id: s.id, reason: 'Needs steps (avoiding steps)' });
     }
   }
   return {

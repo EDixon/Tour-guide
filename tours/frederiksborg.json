@@ -22,7 +22,13 @@
       "name": "The castle museum",
       "entrySeconds": 300,
       "exitSeconds": 120,
-      "note": "Tickets and lockers in the lobby (no backpacks or large bags inside). Pushchairs are allowed: the custodians say where to leave them. Slings and umbrella pushchairs can be borrowed at the ticket office. A lift serves all floors except the chapel and the last short flight of steps (the museum says ten; one visitor guide says four) to the Great Hall."
+      "note": "Tickets and lockers in the lobby (no backpacks or large bags inside). Pushchairs are allowed: the custodians say where to leave them. Slings and umbrella pushchairs can be borrowed at the ticket office. A lift serves all floors except the chapel and the last short flight of steps (the museum says ten; one visitor guide says four) to the Great Hall.",
+      "pram": {
+        "parkSeconds": 120,
+        "park": "Leave the pushchair where the custodians say: below the steps to the chapel and the Great Hall, or at the top of the cellar's spiral stairs.",
+        "collect": "Collect the pushchair where you left it.",
+        "note": "Pushchairs are allowed in the museum and the lift serves every floor except the chapel and the Great Hall; the Gods Recreated cellar is down steep spiral stairs only. The custodians say where to leave the pushchair, and slings and umbrella pushchairs can be borrowed at the ticket office (operator, practical information). In pushchair mode the plan visits the rooms without step-free access in one go, so the pushchair is parked once."
+      }
     }
   },
   "breaks": {
@@ -9951,7 +9957,8 @@
         }
       ],
       "photo": "chapel-nave",
-      "popular": 4
+      "popular": 4,
+      "steps": true
     },
     {
       "id": "oratory",
@@ -10065,7 +10072,8 @@
         }
       ],
       "popular": 1,
-      "mustSee": false
+      "mustSee": false,
+      "steps": true
     },
     {
       "id": "orders",
@@ -10206,7 +10214,8 @@
         }
       ],
       "popular": 0,
-      "mustSee": false
+      "mustSee": false,
+      "steps": true
     },
     {
       "id": "greathall",
@@ -10359,7 +10368,8 @@
         }
       ],
       "photo": "great-hall-whole",
-      "popular": 3
+      "popular": 3,
+      "steps": true
     },
     {
       "id": "rose",

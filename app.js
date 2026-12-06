@@ -775,6 +775,15 @@ function bannerHtml(nav, s) {
   return '';
 }
 
+// Pushchair parking prompts (pushchair mode only): leave it before the first stop without step-free access, collect it after the last.
+function pramNote(prevId, id) {
+  if (!state.prefs.avoidSteps) return '';
+  const a = prevId && prevId !== P.BREAK_ID ? stop(prevId) : null, b = id && id !== P.BREAK_ID ? stop(id) : null;
+  const inB = b && P.pramless(model, b), inA = a && P.pramless(model, a);
+  if (inB && !inA) return `🅿️ ${P.pramPark(model, b).park}`;
+  if (!inB && inA) return `🅿️ ${P.pramPark(model, a).collect || 'Collect the pushchair.'}`;
+  return '';
+}
 function renderWalking() {
   const tgt = state.target;
   if (!tgt) return `<div class="card">Working out the plan…</div>`;
@@ -802,6 +811,7 @@ function renderWalking() {
     </div>
     ${scenicNote}
     ${legDirections(nav.leg)}
+    ${(() => { const n = purpose === 'stop' || purpose === 'exit' || purpose === 'cafe' ? pramNote(state.from, tgt) : ''; return n ? `<div class="note pram-note">${esc(n)}</div>` : ''; })()}
     ${indoor}
     ${cafeNote}
     ${bullets}
@@ -1026,6 +1036,9 @@ function renderPlan() {
       return;
     }
     const st = stop(s.id);
+    const prevId = i > 0 ? plan.steps[i - 1].id || plan.steps[i - 1].node : (state.phase === 'stop' ? state.at : state.from);
+    const pn = pramNote(prevId, s.id);
+    if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
     rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">${esc(st.name)}</span><div class="meta">${chip(st.era, stopDate(st))} ${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min ${legWord(s.leg)}${s.leg.scenic ? ' 🌿' : ''}${state.pinned[s.id] ?? st.mustSee ? ' · ★' : ''}</div></span><button data-sheet="${s.id}">⋯</button></li>`);
   });
   if (plan.back?.leg) rows.push(`<li><span class="t">${fmtClock(plan.finish * 1000)}</span><span><span class="n">${esc(exitPlanLabel())}</span><div class="meta">${Math.max(1, Math.round(plan.back.leg.time / 60))} min ${legWord(plan.back.leg)}${plan.back.leg.scenic ? ' 🌿' : ''}</div></span><button data-do="dest-open">🏁</button></li>`);
@@ -1057,7 +1070,7 @@ function stopSheet(id) {
     <h2 style="margin-top:8px">${esc(s.name)}</h2>
     ${s.look ? `<p class="look">${thumbHtml(s.photo)}${esc(s.look)}</p>` : ''}
     ${s.note ? `<div class="note">ⓘ ${esc(s.note)}</div>` : ''}
-    ${P.needsSteps(model, s) ? `<div class="note">Steps here${state.prefs.avoidSteps ? ': left out while avoiding steps (👶).' : '.'}</div>` : ''}
+    ${P.needsSteps(model, s) ? `<div class="note">Steps here${P.pramPark(model, s) ? `: no step-free access. ${esc(P.pramPark(model, s).note)}` : state.prefs.avoidSteps ? ': left out while avoiding steps (👶).' : '.'}</div>` : ''}
     <p class="small muted">${s.bullets.length} points · about ${Math.round((s.dwell + s.bullets.reduce((n, b) => n + P.bulletSeconds(b, settings()), 0)) / 60)} min for everything</p>
     ${state.phase !== 'setup' && state.phase !== 'paused' && !isVisited ? `<button class="btn block" data-do="goto" data-id="${id}">Go here next</button>` : ''}
     <div class="btn-row">

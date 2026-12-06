@@ -1,7 +1,7 @@
 // Run with: node tests/planner.test.mjs
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes } from '../planner.js';
+import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes, pramless } from '../planner.js';
 
 const tour = JSON.parse(readFileSync(new URL('../tours/wrest-park.json', import.meta.url)));
 const model = buildModel(tour);
@@ -388,6 +388,16 @@ test('a fixed route keeps its order and only refreshes the times', () => {
   const later = plan(model, mk(180), S(), NOW + 600, { fixedRoute: fixed.route });
   assert.deepEqual(later.route, fixed.route);
   assert.ok(later.steps[0].arrive >= fixed.steps[0].arrive);
+});
+
+test('pushchair mode groups the rooms without step-free access so the pushchair is parked once', () => {
+  const f = JSON.parse(readFileSync(new URL('../tours/frederiksborg.json', import.meta.url)));
+  const m = buildModel(f), st = { ...defaultSettings(f), avoidSteps: true };
+  const p = plan(m, { from: f.start, deadlineS: 15 * 3600, E0: 1, drainMult: 1, visited: {}, skipped: {}, pinned: {} }, st, 10 * 3600);
+  const flags = p.route.filter(id => id !== BREAK_ID).map(id => pramless(m, m.stopsById.get(id)));
+  const runs = flags.filter((x, i) => x && !flags[i - 1]).length;
+  assert.ok(flags.some(Boolean), 'parkable rooms should stay in the plan');
+  assert.equal(runs, 1, `pram-less rooms should form one group: ${p.route.join(' > ')}`);
 });
 
 console.log(`\n${passed} passed`);
