@@ -816,7 +816,17 @@ function rotateNavMap(brg) {
 function updateNavMap(nav = navInfo()) {
   const el = $('#navmap'); if (!el) return;
   const W = el.clientWidth || 360, H = el.clientHeight || 320;
-  const k = NM_METRES / W;
+  // Width in metres: 300 normally, wider when the route is further off (say we're not on it yet), so it is always in view.
+  let across = NM_METRES, near = null;
+  const path = nav.leg?.path;
+  if (path?.length) {
+    let bd = Infinity;
+    path.forEach((id, i) => { const d = P.haversine(nav.me.pos, nodePos(id)); if (d < bd) { bd = d; near = { id, i, d }; } });
+    let reach = near.d, run = 0;
+    for (let i = near.i; i < path.length - 1 && run < 250; i++) { run += P.haversine(nodePos(path[i]), nodePos(path[i + 1])); reach = Math.max(reach, P.haversine(nav.me.pos, nodePos(path[i + 1]))); }
+    across = Math.min(5000, Math.max(NM_METRES, reach * 2.6 + 60));
+  }
+  const k = across / W;
   const [mx, my] = proj(nav.me.pos);
   const w = 1.6 * W * k, h = 1.6 * H * k; // the rotating layer is 160% of the frame so corners stay filled
   const vbs = `${(mx - w / 2).toFixed(1)} ${(my - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`;
@@ -838,6 +848,7 @@ function updateNavMap(nav = navInfo()) {
   };
   if (plan?.steps?.[1] && state.purpose === 'stop') route(plan.steps[1].leg.path, false);
   route(nav.leg?.path, true);
+  if (near && near.d > 40) parts.push(`<line x1="${mx}" y1="${my}" x2="${proj(nodePos(near.id))[0]}" y2="${proj(nodePos(near.id))[1]}" stroke="#555" stroke-width="${3 * k}" stroke-dasharray="${4 * k},${5 * k}"/>`);
   for (const s of tour.stops) {
     if (s.kind === 'intro') continue;
     const [x, y] = proj(s.pos);
