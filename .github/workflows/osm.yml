@@ -65,7 +65,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tours/*.map.json sites/*/osm-pois.json
+          git add tours/*.map.json tours/*.landmarks.json sites/*/osm-pois.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "OpenStreetMap layer: $(git diff --cached --name-only | grep map.json | xargs -n1 basename | sed 's/.map.json//' | paste -sd, -)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

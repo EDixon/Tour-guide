@@ -56,6 +56,8 @@ function query([s, w, n, e]) {
   way["landuse"~"^(forest|grass|meadow|reservoir|basin|orchard|farmland|allotments|recreation_ground|village_green|cemetery)$"]${b};
   way["leisure"~"^(garden|park|pitch|playground|nature_reserve)$"]${b};
   way["amenity"~"^(parking|toilets|cafe|restaurant)$"]${b};
+  way["shop"]["name"]${b};
+  node["shop"]["name"]${b};
   way["historic"]${b};
   way["tourism"]${b};
   way["man_made"]${b};
@@ -191,7 +193,7 @@ const bbox = bboxFor();
 console.log(`Area ${bbox.join(',')} (south, west, north, east)`);
 const data = await fetchOverpass(query(bbox));
 const features = [], pois = [];
-const POI_TAGS = ['amenity', 'tourism', 'historic', 'man_made', 'leisure', 'entrance', 'barrier', 'natural', 'memorial', 'artwork_type', 'artist_name', 'start_date', 'heritage', 'listed_status', 'HE_ref', 'wikidata', 'wikipedia', 'description', 'inscription', 'access', 'fee', 'wheelchair', 'opening_hours', 'capacity', 'operator', 'building', 'highway', 'surface'];
+const POI_TAGS = ['shop', 'brand', 'amenity', 'tourism', 'historic', 'man_made', 'leisure', 'entrance', 'barrier', 'natural', 'memorial', 'artwork_type', 'artist_name', 'start_date', 'heritage', 'listed_status', 'HE_ref', 'wikidata', 'wikipedia', 'description', 'inscription', 'access', 'fee', 'wheelchair', 'opening_hours', 'capacity', 'operator', 'building', 'highway', 'surface'];
 const tagsFor = (t) => Object.fromEntries(Object.entries(t).filter(([k]) => POI_TAGS.includes(k) || k.startsWith('name')));
 const centre = (pts) => pts.reduce((a, p) => [a[0] + p[0] / pts.length, a[1] + p[1] / pts.length], [0, 0]).map(R5);
 
@@ -263,6 +265,14 @@ fs.writeFileSync(out, '{\n' + Object.entries(layer).filter(([k]) => k !== 'featu
   + '\n  "features": [\n' + features.map(f => '    ' + JSON.stringify(f)).join(',\n') + '\n  ]\n}\n');
 fs.mkdirSync(root + `sites/${id}`, { recursive: true });
 fs.writeFileSync(root + `sites/${id}/osm-pois.json`, JSON.stringify({ attribution: layer.attribution, licence: layer.licence, fetched: layer.fetched, pois }, null, 1) + '\n');
+// Named things a person walking by would recognise ("turn left after the Netto"): shops, cafés, pubs,
+// banks, hotels, museums, churches. Small and served, so the app can say it in its directions.
+const LM_AMENITY = /^(cafe|restaurant|pub|bar|fast_food|bank|pharmacy|cinema|theatre|library|place_of_worship|post_office|ice_cream|food_court|marketplace|fountain)$/;
+const LM_TOURISM = /^(hotel|museum|attraction|gallery|hostel|information)$/;
+const landmarks = pois.filter(p => p.tags?.name && (p.tags.shop || LM_AMENITY.test(p.tags.amenity || '') || LM_TOURISM.test(p.tags.tourism || '') || p.tags.historic))
+  .map(p => [p.tags.name, p.pos[0], p.pos[1], p.tags.shop ? 'shop' : p.tags.amenity || p.tags.tourism || p.tags.historic]);
+fs.writeFileSync(root + `tours/${id}.landmarks.json`, '[\n' + landmarks.map(l => JSON.stringify(l)).join(',\n') + '\n]\n');
+console.log(`Wrote tours/${id}.landmarks.json: ${landmarks.length} landmarks`);
 const count = {}; for (const f of features) count[f.kind] = (count[f.kind] || 0) + 1;
 console.log(`Wrote ${out}: ${features.length} features (${Object.entries(count).map(([k, n]) => `${k} ${n}`).join(', ')}), ${(fs.statSync(out).size / 1024).toFixed(0)} KB`);
 console.log(`Wrote sites/${id}/osm-pois.json: ${pois.length} points`);
