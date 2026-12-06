@@ -199,17 +199,27 @@ function dijkstra(model, src, settings, scenicBias) {
   const dist = new Map(), time = new Map(), scen = new Map(), prev = new Map();
   const done = new Set();
   dist.set(src, 0); time.set(src, 0); scen.set(src, 0);
-  for (;;) {
-    let u = null, best = Infinity;
-    for (const [k, d] of dist) if (!done.has(k) && d < best) { best = d; u = k; }
-    if (u == null) break;
+  // Binary min-heap of [cost, node]: a street-level network has thousands of nodes.
+  const heap = [[0, src]];
+  const push = (it) => { let i = heap.push(it) - 1; while (i > 0) { const p = (i - 1) >> 1; if (heap[p][0] <= heap[i][0]) break; [heap[p], heap[i]] = [heap[i], heap[p]]; i = p; } };
+  const pop = () => {
+    const top = heap[0], last = heap.pop();
+    if (heap.length) {
+      heap[0] = last;
+      for (let i = 0; ;) { let m = i; const l = 2 * i + 1, r = l + 1; if (l < heap.length && heap[l][0] < heap[m][0]) m = l; if (r < heap.length && heap[r][0] < heap[m][0]) m = r; if (m === i) break; [heap[m], heap[i]] = [heap[i], heap[m]]; i = m; }
+    }
+    return top;
+  };
+  while (heap.length) {
+    const [best, u] = pop();
+    if (done.has(u)) continue;
     done.add(u);
     for (const { to, e } of model.adj.get(u)) {
       const t = edgeSeconds(model, u, to, e, settings);
       const cost = t * (1 - scenicBias * e.scenic);
       const nd = best + cost;
       if (nd < (dist.get(to) ?? Infinity)) {
-        dist.set(to, nd); time.set(to, time.get(u) + t); scen.set(to, scen.get(u) + t * e.scenic); prev.set(to, u);
+        dist.set(to, nd); time.set(to, time.get(u) + t); scen.set(to, scen.get(u) + t * e.scenic); prev.set(to, u); push([nd, to]);
       }
     }
   }

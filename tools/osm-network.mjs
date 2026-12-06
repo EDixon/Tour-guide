@@ -64,7 +64,10 @@ const distToLine = (p, line) => { let m = Infinity; for (let i = 1; i < line.len
 
 // ---------- lines ----------
 const excl = (cfg.exclude || []).map(([la, lo, r]) => [xy([la, lo]), r]);
-let lines = map.features.filter(f => (f.kind === 'path' || f.kind === 'road') && f.line?.length > 1)
+// Walkable ways only: no sidewalks or crossings (the road centre line stands for them), cycle lanes,
+// tracks, private ways or unnamed service yards. Layers fetched before road classes were recorded have no `hw`.
+const walkable = (f) => !f.hw || (!f.priv && f.sub !== 'sidewalk' && f.sub !== 'crossing' && !/^(cycleway|track|corridor|motorway|motorway_link|trunk|trunk_link)$/.test(f.hw) && !(f.hw === 'service' && !f.name));
+let lines = map.features.filter(f => (f.kind === 'path' || f.kind === 'road') && f.line?.length > 1 && walkable(f))
   .map(f => ({ pts: f.line.map(xy), steps: !!f.steps, road: f.kind === 'road', name: f.name || '' }))
   .filter(l => !excl.some(([c, r]) => l.pts.some(p => d2(p, c) < r)));
 for (const l of cfg.lines || []) lines.push({ pts: l.line.map(xy), steps: !!l.steps, road: false, name: l.name || '' });

@@ -2,7 +2,7 @@
 // paths and car parks, so the map is to scale, plus a list of named points (toilets, statues,
 // viewpoints) for the survey.
 //
-// Usage: node tools/fetch-osm.mjs <site-id> [--bbox south,west,north,east] [--margin metres]
+// Usage: node tools/fetch-osm.mjs <site-id> [--bbox south,west,north,east] [--margin metres] [--lean]
 //   Area: --bbox if given, else the tour's stops and waypoints plus a margin (default 250 m),
 //   else the site's position in tours/index.json plus 700 m.
 // Writes:
@@ -221,6 +221,8 @@ for (const el of data.elements) {
   const f = { kind };
   if (t.name) f.name = t.name;
   if (kind === 'path' && t.highway === 'steps') f.steps = true;
+  // Road class, so the network builder can leave out sidewalks, cycle lanes and service yards.
+  if (kind === 'path' || kind === 'road') { f.hw = t.highway; if (t.footway) f.sub = t.footway; if (t.access === 'private' || t.access === 'no') f.priv = 1; }
   if (kind === 'waterline') f.width = WATER_WIDTH[t.waterway] ?? 3;
   if (rings.length) {
     const rs = rings.map(r => simplify(clipRing(r, bbox))).filter(r => r.length > 2).map(r => r.map(p => [R5(p[0]), R5(p[1])]));
@@ -237,6 +239,18 @@ for (const el of data.elements) {
 const LAYER = { site: 0, field: 1, park: 2, lawn: 3, garden: 3, playground: 3, wood: 3, parking: 3, water: 4, waterline: 5, road: 6, path: 7, wall: 8, building: 9 };
 const area = (f) => f.rings ? Math.abs(f.rings[0].reduce((s, p, i, r) => { const q = r[(i + 1) % r.length]; return s + p[1] * q[0] - q[1] * p[0]; }, 0)) : 0;
 features.sort((a, b) => LAYER[a.kind] - LAYER[b.kind] || (LAYER[a.kind] === 3 ? area(b) - area(a) : 0));
+// --lean: a big city layer would be several megabytes. Drop car parks and walls, small unnamed
+// buildings and small lawns; the streets and paths all stay.
+if (args.includes('--lean')) {
+  const M2 = 111320 * Math.cos(bbox[0] * Math.PI / 180) * 110574;
+  const keepLean = (f) => {
+    if (f.kind === 'parking' || f.kind === 'wall') return false;
+    if (f.kind === 'building') return f.name || area(f) * M2 >= 600;
+    if (f.kind === 'lawn') return f.name || area(f) * M2 >= 400;
+    return true;
+  };
+  for (let i = features.length - 1; i >= 0; i--) if (!keepLean(features[i])) features.splice(i, 1);
+}
 const layer = {
   attribution: '© OpenStreetMap contributors',
   licence: 'Open Database Licence (ODbL) 1.0, https://www.openstreetmap.org/copyright',
