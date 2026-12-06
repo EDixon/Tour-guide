@@ -103013,73 +103013,11 @@
    null
   ],
   [
-   "blox-cafe",
-   "black-diamond",
-   0.9,
-   "Søren Kierkegaards Plads waterfront"
-  ],
-  [
    "black-diamond",
    "diamond-cafe",
    0.6,
    "Black Diamond atrium",
    "black-diamond"
-  ],
-  [
-   "black-diamond",
-   "library-garden",
-   0.85,
-   "Tøjhusgade archway"
-  ],
-  [
-   "w221",
-   "radhus",
-   0.5,
-   "Vester Voldgade to City Hall Square"
-  ],
-  [
-   "radhus",
-   "central",
-   0.4,
-   "Vesterbrogade"
-  ],
-  [
-   "radhus",
-   "vor-frue",
-   0.6,
-   "Nørregade"
-  ],
-  [
-   "w111",
-   "vor-frue",
-   0.7,
-   "Skindergade to Frue Plads",
-   "vor-frue"
-  ],
-  [
-   "vor-frue",
-   "hovedbib-cafe",
-   0.65,
-   "Krystalgade"
-  ],
-  [
-   "mormors-cafe",
-   "marmorkirken",
-   0.8,
-   "Frederiksgade",
-   "marmorkirken"
-  ],
-  [
-   "marmorkirken",
-   "amalienborg",
-   0.95,
-   "Frederiksgade axial vista"
-  ],
-  [
-   "marmorkirken",
-   "format-cafe",
-   0.75,
-   "Bredgade"
   ],
   [
    "st-radhuspladsen",
@@ -103544,6 +103482,72 @@
      "line": "M1/M2+M3/M4"
     }
    }
+  ],
+  [
+   "radisson",
+   "w4799",
+   0.3,
+   ""
+  ],
+  [
+   "diamond-cafe",
+   "w3909",
+   0.3,
+   "Entrance to Black Diamond Café"
+  ],
+  [
+   "diamond-cafe",
+   "w1758",
+   0.3,
+   "Entrance to Black Diamond Café"
+  ],
+  [
+   "black-diamond",
+   "w3909",
+   0.3,
+   "Entrance to The Black Diamond (Royal Library)"
+  ],
+  [
+   "black-diamond",
+   "w1758",
+   0.3,
+   "Entrance to The Black Diamond (Royal Library)"
+  ],
+  [
+   "radhus",
+   "w3825",
+   0.3,
+   "Entrance to City Hall & Rådhuspladsen Market"
+  ],
+  [
+   "radhus",
+   "w3824",
+   0.3,
+   "Entrance to City Hall & Rådhuspladsen Market"
+  ],
+  [
+   "vor-frue",
+   "w892",
+   0.3,
+   "Entrance to Copenhagen Cathedral (Vor Frue Kirke)"
+  ],
+  [
+   "vor-frue",
+   "w893",
+   0.3,
+   "Entrance to Copenhagen Cathedral (Vor Frue Kirke)"
+  ],
+  [
+   "marmorkirken",
+   "w1010",
+   0.3,
+   "Entrance to Marmorkirken (Frederik's Church)"
+  ],
+  [
+   "marmorkirken",
+   "w875",
+   0.3,
+   "Entrance to Marmorkirken (Frederik's Church)"
   ]
  ],
  "stops": [
