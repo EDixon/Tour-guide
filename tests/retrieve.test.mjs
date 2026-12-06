@@ -113,4 +113,8 @@ ok('two sections on the same subject are not both picked', () => {
   const norm = (t) => t.replace(/\([^)]*\)/g, '').trim();
   assert.equal(new Set(r.picked.map(norm)).size, r.picked.length);
 });
+ok('the basics about the place we are at lead the facts, not a neighbouring thing', () => {
+  const r = createSession({ sections: fk.sections, dates: fk.dates, tour: ftour, nowYear: 2026 }).prompt('What is this room for and when was it built?', { stopId: 'rose' });
+  assert.match(r.facts[0], /^The Rose \(Rosen\)/);
+});
 console.log(`\n${n} passed`);

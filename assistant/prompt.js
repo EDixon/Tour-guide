@@ -128,6 +128,19 @@ export function buildPrompt({ question, sections, dates, nowYear = new Date().ge
       for (const e of near) facts.push(`Meanwhile (${e.region === 'World' ? 'in the world' : 'in ' + e.region}), ${e.to && e.to !== e.year ? `${Yr(e.year)}–${Yr(e.to)}` : Yr(e.year)}: ${e.label}.`);
     }
   }
+  // The basics about the place we are standing at (what it is, when it was built, who for) come first, so a long
+  // list of comparisons never buries them: the thing whose name best matches the stop's name leads.
+  if (here && about === 'here') {
+    const words = (t) => new Set(String(t).toLowerCase().replace(/[^\p{L}\p{N}\s]/gu, ' ').split(/\s+/).filter(w => w.length > 2 && !['the', 'and', 'for', 'from'].includes(w)));
+    const sw = [...words(here.name)];   // in the order the stop's name gives them: "The Rose ... and Gods Recreated" leads with the Rose
+    const cand = dates.things.filter(t => (t.stops || []).includes(here.id))
+      .map(t => { const tw = words(t.name), at = sw.map((w, i) => (tw.has(w) ? i : -1)).filter(i => i >= 0); return { t, n: at.length, first: at.length ? Math.min(...at) : 99 }; })
+      .filter(x => x.n > 0).sort((x, y) => x.first - y.first || y.n - x.n)[0];
+    if (cand && cand.n > 0) {
+      const lead = (cand.t.name + ' (').toLowerCase(), i = facts.findIndex(f => f.toLowerCase().startsWith(lead));
+      if (i > 0) facts.unshift(...facts.splice(i, 1));
+    }
+  }
   const nameOf = (id) => (dates.things.find(t => t.id === id) || dates.people.find(p => p.id === id))?.name;
   const where = here ? `WHERE WE ARE: ${here.name}\n\n` : '';
   const nearest = here && here.nearest?.length && PRACTICAL_QUESTION.test(question) ? `NEAREST:\n${here.nearest.map(n => '- ' + n).join('\n')}\n\n` : '';
