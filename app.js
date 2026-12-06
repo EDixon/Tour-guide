@@ -1078,7 +1078,7 @@ function updateTurn(nav) {
 
 // ---- Live navigation map on the Now screen: a close-up of where we are, turning with the phone.
 // Up is the way the phone faces (compass); without a compass, up is the way to the next point on the route.
-const NM_METRES = 300; // visible width, metres
+const NM_MIN_METRES = 110; // narrowest the Now map gets, metres across
 let nmUp = 0;
 function dirWord(nav) { return `head ${P.compassWord(nav.brg)}${heading == null ? ' <span class="small">(no compass: map turns to face the route)</span>' : ''}`; }
 function navMapHtml() {
@@ -1098,19 +1098,23 @@ function rotateNavMap(brg) {
 function updateNavMap(nav = navInfo()) {
   const el = $('#navmap'); if (!el) return;
   const W = el.clientWidth || 360, H = el.clientHeight || 320;
-  // Width in metres: 300 normally, wider when the route is further off (say we're not on it yet), so it is always in view.
-  let across = NM_METRES, near = null;
+  // Zoom: show about a minute of walking ahead, or as far as the next turn if that is further (up to 250 m).
+  // We sit low in the frame (65% down) so most of it is the way ahead. Wider only when we are off the route.
+  let near = null;
   const path = nav.leg?.path;
-  if (path?.length) {
+  let aheadM = settings().speed * 60;
+  if (path?.length > 1) {
     let bd = Infinity;
     path.forEach((id, i) => { const d = P.haversine(nav.me.pos, nodePos(id)); if (d < bd) { bd = d; near = { id, i, d }; } });
-    let reach = near.d, run = 0;
-    for (let i = near.i; i < path.length - 1 && run < 250; i++) { run += P.haversine(nodePos(path[i]), nodePos(path[i + 1])); reach = Math.max(reach, P.haversine(nav.me.pos, nodePos(path[i + 1]))); }
-    across = Math.min(5000, Math.max(NM_METRES, reach * 2.6 + 60));
+    const n = D.nextStep(legSteps(path), D.progressAlong(model, path, nav.me.pos).along);
+    if (n) aheadM = Math.min(250, Math.max(aheadM, n.remaining + 15));
   }
+  aheadM = Math.max(aheadM, 60);
+  let across = Math.max(NM_MIN_METRES, W * (aheadM * 1.08) / (0.65 * H));
+  if (near && near.d > 40) across = Math.min(5000, Math.max(across, near.d * 2.2 + 60));
   const k = across / W;
   const [mx, my] = proj(nav.me.pos);
-  const w = 1.6 * W * k, h = 1.6 * H * k; // the rotating layer is 160% of the frame so corners stay filled
+  const w = 1.8 * W * k, h = 1.8 * H * k; // the rotating layer is 180% of the frame, with us 65% down, so corners stay filled
   const vbs = `${(mx - w / 2).toFixed(1)} ${(my - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`;
   $('#nm-base')?.setAttribute('viewBox', vbs);
   const top = $('#nm-top'); if (!top) return;
