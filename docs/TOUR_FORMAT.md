@@ -10,6 +10,7 @@ One JSON file per site in `tours/`. Example: `wrest-park.json`.
 | `significance` | 0–1 default for “how gripping is this place” (royal castle ~0.8, random country house ~0.3). |
 | `hours` | `{open, close, note}`. `close` caps the default deadline. |
 | `start`, `exit` | Stop ids: normally the main car park, so the walk to the entrance and back is counted. The car park and main entrance are facility stops (`facilities: ["parking"]` / `["entrance"]`); they are often not where the visitor centre is. |
+| `starts`, `destinations` | Optional lists of `{id, label, note}` the visitor can choose as the start and the finish destination (first entry is the default start). The app also offers "where I am now" (GPS) as a start, and a map pin or coordinates as a finish. |
 | `introStop` | Id of a stop with `kind: "intro"`: the story in brief, shown at the start (trimmed like any stop) and on the Timeline tab. Give it a path to the start node and optionally `attnBoost` (e.g. 0.15) so a few more of its points are kept. |
 | `walk` | `{detour, indoorFactor}`: multipliers on straight-line distance for outdoor paths and indoor rooms. |
 | `buildings` | `{id: {name, entrySeconds, exitSeconds, note, steps?}}`: one-off cost of going in (e.g. leaving the pushchair). `steps: true` if the way in has steps and no lift or ramp: pushchair mode then leaves out its rooms. |
@@ -40,6 +41,7 @@ One JSON file per site in `tours/`. Example: `wrest-park.json`.
   "popular": 4,                    // 0–5 how often visitors single it out in reviews and guides (see below)
   "mustSee": true,                 // planner includes it whenever feasible
   "quietBefore": "09:30",          // optional: crowded after this local time, so the planner prefers it earlier
+  "closes": "15:40",               // optional: must be seen before this local time (a garden that shuts at sunset); stops in a building default to hours.close
   "steps": true,                   // optional: the stop itself needs steps (pushchair mode leaves it out)
   "photoSpot": true,               // a viewpoint people stop to photograph (camera on the map); "look" says where to point
   "photo": "pavilion-vista",       // optional photo beside the "look" line

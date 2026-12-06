@@ -1,7 +1,7 @@
 // Run with: node tests/planner.test.mjs
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes, pramless } from '../planner.js';
+import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes, pramless, planDay } from '../planner.js';
 
 const tour = JSON.parse(readFileSync(new URL('../tours/wrest-park.json', import.meta.url)));
 const model = buildModel(tour);
@@ -398,6 +398,29 @@ test('pushchair mode groups the rooms without step-free access so the pushchair 
   const runs = flags.filter((x, i) => x && !flags[i - 1]).length;
   assert.ok(flags.some(Boolean), 'parkable rooms should stay in the plan');
   assert.equal(runs, 1, `pram-less rooms should form one group: ${p.route.join(' > ')}`);
+});
+
+test('a stop is not planned after its closing time', () => {
+  const f = JSON.parse(readFileSync(new URL('../tours/frederiksborg.json', import.meta.url)));
+  const m = buildModel(f), st = defaultSettings(f);
+  const p = plan(m, { from: f.start, deadlineS: 17 * 3600, E0: 1, drainMult: 1, visited: {}, skipped: {}, pinned: {} }, st, 14 * 3600);
+  for (const s of p.steps) if (s.type === 'stop') {
+    const c = f.stops.find(x => x.id === s.id).closes;
+    if (c) { const [h, mm] = c.split(':').map(Number); assert.ok(s.arrive < h * 3600 + mm * 60, `${s.id} at ${fmt(s.arrive)} after closing ${c}`); }
+  }
+});
+
+test('a day planned ahead stops for lunch at the lunch café and does not repeat stops', () => {
+  const f = JSON.parse(readFileSync(new URL('../tours/frederiksborg.json', import.meta.url)));
+  const m = buildModel(f), st = defaultSettings(f);
+  const d = planDay(m, st, { from: 'station', exit: 'station', startS: 10 * 3600, endS: 16 * 3600, lunchS: 12.5 * 3600, lunchMin: 45, lunchAt: f.breaks.cafe.at });
+  assert.ok(d.morning.finish <= 12.5 * 3600 + 1, `morning ends ${fmt(d.morning.finish)}`);
+  assert.equal(d.lunch.leave - d.lunch.arrive, 45 * 60);
+  assert.ok(d.afternoon.steps[0].legStart >= d.lunch.leave - 1);
+  assert.ok(d.afternoon.finish <= 16 * 3600 + 1);
+  const ids = d.route.filter(id => id !== BREAK_ID);
+  assert.equal(new Set(ids).size, ids.length, 'no stop twice');
+  assert.equal(d.route.filter(id => id === BREAK_ID).length, 1);
 });
 
 console.log(`\n${passed} passed`);

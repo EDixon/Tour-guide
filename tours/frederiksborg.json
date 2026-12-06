@@ -12,6 +12,30 @@
  },
  "start": "station",
  "exit": "station",
+ "starts": [
+  {
+   "id": "station",
+   "label": "Hillerød Station (S-train)",
+   "note": "Arriving or leaving by train."
+  },
+  {
+   "id": "torvet",
+   "label": "The market square (Torvet)",
+   "note": "The town square just south of the castle lake, if arriving by bus or car."
+  }
+ ],
+ "destinations": [
+  {
+   "id": "station",
+   "label": "Hillerød Station (S-train)",
+   "note": "Arriving or leaving by train."
+  },
+  {
+   "id": "torvet",
+   "label": "The market square (Torvet)",
+   "note": "The town square just south of the castle lake, if arriving by bus or car."
+  }
+ ],
  "introStop": "intro",
  "walk": {
   "detour": 1.15,
@@ -10822,7 +10846,8 @@
    ],
    "photo": "north-front",
    "popular": 0,
-   "mustSee": false
+   "mustSee": false,
+   "closes": "15:40"
   },
   {
    "id": "monograms",
@@ -10959,7 +10984,8 @@
    ],
    "photo": "parterre-scrolls",
    "popular": 1,
-   "mustSee": false
+   "mustSee": false,
+   "closes": "15:40"
   },
   {
    "id": "cascade",
@@ -11112,7 +11138,8 @@
     }
    ],
    "photo": "cascade-axis",
-   "popular": 3
+   "popular": 3,
+   "closes": "15:40"
   },
   {
    "id": "gardentop",
@@ -11248,7 +11275,8 @@
    ],
    "photo": "garden-top-winter",
    "popular": 2,
-   "mustSee": true
+   "mustSee": true,
+   "closes": "15:40"
   },
   {
    "id": "havehuset",

@@ -353,7 +353,7 @@ export function evaluate(route, ctx, detail = false) {
   const E = (time) => Math.max(ENERGY_MIN, E0 - ctx.drain * (time - eT));
   const S = (time) => Math.exp(-ctx.hazard * (time - ctx.t0));
   const M = (time) => (0.6 + 0.4 * E(time)) * S(time); // value multiplier: tired families get less from each stop
-  let base = 0, chronoMax = ctx.chronoMax;
+  let base = 0, chronoMax = ctx.chronoMax, late = 0;
   const items = [];
   const steps = detail ? [] : null;
   const legAt = (i, a, b, time) => {
@@ -406,6 +406,8 @@ export function evaluate(route, ctx, detail = false) {
     base += (c.lead.v + c.sight) * m + (ctx.mustSee.has(id) ? MUST_BONUS : 0);
     const arrive = t;
     t += c.dwell + c.lead.t;
+    // Closing time: the stop must be seen before it shuts (sunset for a garden, closing for the museum).
+    if (ctx.closes?.[id] != null) late += Math.max(0, t - ctx.midnight - ctx.closes[id]);
     c.groups.forEach((g, k) => items.push({ kind: 'b', i, seq: k, v: g.v * m, t: g.t, r: g.r * m, ids: g.ids }));
     if (detail) steps.push({ id, node: id, leg: L, legStart: leaveFrom, arrive, mult: m, energy: E(arrive) });
   }
@@ -413,6 +415,7 @@ export function evaluate(route, ctx, detail = false) {
   const backStart = t;
   t += back.fast.time;
   let slack = ctx.deadline - t;
+  if (late > 0) slack = Math.min(slack, -late);
   if (slack < 0) {
     return { feasible: false, score: base - 1000 + slack * 0.05 - ctx.lambda * (t - ctx.t0), finish: t, slack, steps, back };
   }
@@ -444,15 +447,21 @@ export function buildContext(model, state, settings, nowS) {
   // nowS is epoch seconds in the app and seconds since midnight in tests; work out local midnight.
   const quiet = {};
   for (const s of tour.stops) if (s.quietBefore) { const [h, m] = s.quietBefore.split(':').map(Number); quiet[s.id] = h * 3600 + m * 60; }
+  // Closing times: a stop's own `closes` "HH:MM", else the site's closing time for stops inside a building.
+  const hm = (x) => { const [h, m] = String(x).split(':').map(Number); return h * 3600 + m * 60; };
+  const closes = {};
+  for (const s of tour.stops) { const c = s.closes || (s.building && tour.hours?.close); if (c) closes[s.id] = hm(c); }
   let midnight = 0;
   if (nowS > 2 * 86400) { const d = new Date(nowS * 1000); midnight = nowS - (d.getHours() * 3600 + d.getMinutes() * 60 + d.getSeconds()); }
-  const brk = tour.breaks?.cafe || { minutes: 20, restore: 1, at: tour.exit };
+  const brk0 = tour.breaks?.cafe || { minutes: 20, restore: 1, at: tour.exit };
+  // A day planned ahead can fix the lunch length and café (settings.breakMinutes, settings.breakAt).
+  const brk = { ...brk0, ...(settings.breakMinutes ? { minutes: settings.breakMinutes } : {}), ...(settings.breakAt && model.nodes.has(settings.breakAt) ? { at: settings.breakAt } : {}) };
   const cafes = cafeStops(model).filter(s => !(settings.avoidSteps && needsSteps(model, s))).map(s => s.id);
   const visitedDates = Object.keys(state.visited || {}).map(id => model.stopsById.get(id)?.date ?? 0);
   const exitId = state.exit && model.nodes.has(state.exit) ? state.exit : tour.exit;
   return {
     t0: nowS,
-    quiet, midnight,
+    quiet, midnight, closes,
     crowdMult: 1 - (tour.crowdPenalty ?? 0.3),
     from: state.from || tour.start,
     deadline: state.deadlineS,
@@ -472,7 +481,7 @@ export function buildContext(model, state, settings, nowS) {
     mustSee: new Set(tour.stops.filter(s => (state.pinned || {})[s.id] ?? s.mustSee).map(s => s.id)),
     breakSec: (brk.minutes ?? 20) * 60,
     breakAt: brk.at || cafes[0] || exitId,
-    cafeIds: cafes.length ? cafes : [brk.at || exitId],
+    cafeIds: settings.breakAt && model.nodes.has(settings.breakAt) ? [settings.breakAt] : cafes.length ? cafes : [brk.at || exitId],
     breakRestore: brk.restore ?? 1,
     breakValue: settings.breakValue ?? 9,
     // Pushchair mode: stops visited with the pushchair parked; each separate visit costs the time to park and collect it,
@@ -726,4 +735,36 @@ function describe(model, route, ctx, settings, state, pool) {
 export function bulletsForArrival(planResult, stopId) {
   const s = planResult.steps.find(x => x.type === 'stop' && x.id === stopId);
   return s ? s.bullets : null;
+}
+
+// Plan a whole day ahead: the morning up to lunch at the lunch café, then the afternoon from there with energy
+// restored. day: { from, exit, startS, endS, lunchS, lunchMin, lunchAt, visited, skipped, pinned }, times in the
+// same seconds as plan() (epoch seconds in the app). Without lunchS the day is planned in one go.
+// Returns { morning, lunch: {node, arrive, leave} | null, afternoon, route } where route can seed the live plan.
+export function planDay(model, settings, day, opts = {}) {
+  const base = { drainMult: 1, depthMult: 1, visited: { ...(day.visited || {}) }, skipped: day.skipped || {}, pinned: day.pinned || {} };
+  const lunchAt = day.lunchAt && model.nodes.has(day.lunchAt) ? day.lunchAt : null;
+  if (!day.lunchS || !lunchAt || day.lunchS <= day.startS || day.lunchS >= day.endS) {
+    const whole = plan(model, { ...base, from: day.from, exit: day.exit, deadlineS: day.endS, E0: 1 }, settings, day.startS, opts);
+    return { morning: whole, lunch: null, afternoon: null, route: whole.route.slice() };
+  }
+  const halves = (mSkip, aSkip) => {
+    const morning = plan(model, { ...base, skipped: { ...base.skipped, ...mSkip }, from: day.from, exit: lunchAt, deadlineS: day.lunchS, E0: 1, noBreak: true }, settings, day.startS, opts);
+    // Lunch starts on arrival at the café (no later than the planned time, as the morning is fitted to end by then).
+    const arrive = Math.min(morning.finish, day.lunchS), leave = arrive + (day.lunchMin ?? 40) * 60;
+    const seen = { ...base.visited };
+    for (const id of morning.route) if (id !== BREAK_ID) seen[id] = true;
+    const afternoon = plan(model, { ...base, skipped: { ...base.skipped, ...aSkip }, visited: seen, from: lunchAt, exit: day.exit, deadlineS: day.endS, E0: 1, noBreak: true }, settings, leave, opts);
+    return { morning, lunch: { node: lunchAt, arrive, leave }, afternoon, route: [...morning.route, BREAK_ID, ...afternoon.route], score: morning.score + afternoon.score };
+  };
+  let best = halves({}, {});
+  // Pushchair mode: lunch can split the rooms without step-free access into two trips (parking the pushchair twice).
+  // Also try them all in the morning, or all in the afternoon, and keep the better day.
+  if (settings.avoidSteps) {
+    const pl = Object.fromEntries(model.tour.stops.filter(s => pramless(model, s)).map(s => [s.id, true]));
+    const inM = best.morning.route.some(id => pl[id]), inA = best.afternoon.route.some(id => pl[id]);
+    if (inM && inA) for (const v of [halves({}, pl), halves(pl, {})]) if (v.score > best.score - 0.5) best = v;
+  }
+  const { score, ...out } = best;
+  return out;
 }

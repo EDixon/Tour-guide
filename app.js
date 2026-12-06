@@ -37,14 +37,20 @@ function load(id) { try { return JSON.parse(localStorage.getItem(LS + ':' + id))
 function settings() {
   const d = P.defaultSettings(tour);
   const p = state.prefs;
-  return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps, transit: p.transit !== false };
+  return { ...d, weights: { ...d.weights, ...p.weights }, siteInterest: p.siteInterest, chrono: p.chrono, volatility: p.volatility, speed: p.speed, talkFactor: p.talkFactor, allowBreaks: p.allowBreaks, detail: p.detail || d.detail, avoidSteps: !!p.avoidSteps, transit: p.transit !== false, ...(dayPlanToday() ? { breakMinutes: state.dayPlan.lunchMin, breakAt: state.dayPlan.lunchAt } : {}) };
 }
 const energyNow = () => (state.phase === 'paused' && state.paused ? state.paused.energy : P.energyAt(state.energy, now(), settings()));
 function setEnergy(E, drainMult = state.energy.drainMult) { state.energy = { E: clamp(E, P.ENERGY_MIN, 1), at: now(), drainMult: clamp(drainMult, 0.5, 3) }; }
 const stop = (id) => model.stopsById.get(id);
 const nodePos = (id) => model.nodes.get(id)?.pos;
 const era = (id) => tour.eras.find(e => e.id === id);
-const breakCfg = () => tour.breaks?.cafe || { minutes: 20, at: tour.exit, restore: 1, label: 'Café' };
+const breakCfg = () => {
+  const c = tour.breaks?.cafe || { minutes: 20, at: tour.exit, restore: 1, label: 'Café' };
+  return dayPlanToday() ? { ...c, minutes: state.dayPlan.lunchMin, at: state.dayPlan.lunchAt || c.at } : c;
+};
+// A day planned ahead (📅 on the setup screen) is used when its date is today.
+const ymd = (ms) => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+const dayPlanToday = () => !!(state?.dayPlan && state.dayPlan.date === ymd(now()));
 const logEv = (type, data = {}) => { state.log.push({ t: now(), type, ...data }); if (state.log.length > 400) state.log.shift(); };
 
 // End destination helpers: tours default to `tour.exit`, or a custom preset / map pin / coordinates.
@@ -62,10 +68,27 @@ function activeExitId() {
 function activeExitLabel() {
   const d = state?.destination;
   if (d?.label) return d.label;
+  const preset = tour.destinations?.find(x => x.id === activeExitId());
+  if (preset?.label) return preset.label;
   const s = stop(activeExitId());
   return s?.short || s?.name || tour.exitLabel || 'the car';
 }
-const hasCustomFinish = () => !!(state?.destination || tour?.exitLabel);
+// Start points: the tour's presets (`tour.starts`), or its single start; 'gps' starts from where the phone is.
+function startPresets() {
+  return tour.starts?.length ? tour.starts : [{ id: tour.start, label: stop(tour.start)?.name || 'Tour start' }];
+}
+function activeStartId() {
+  const c = state?.startChoice;
+  if (c === 'gps') return 'gps';
+  return startPresets().some(p => p.id === c) && model.nodes.has(c) ? c : startPresets()[0].id;
+}
+function activeStartLabel() {
+  const id = activeStartId();
+  if (id === 'gps') return 'where you are now';
+  const p = startPresets().find(x => x.id === id);
+  return p?.label || stop(id)?.name || 'start';
+}
+const hasCustomFinish = () => !!(state?.destination || tour?.exitLabel || tour?.destinations?.length);
 const exitDeadlineLabel = () => hasCustomFinish() ? `Finish at ${activeExitLabel()} by` : 'Back at the car by';
 const exitShortLabel = () => hasCustomFinish() ? `${activeExitLabel()} by` : 'car by';
 const exitHeadingLabel = () => hasCustomFinish() ? `Head to ${activeExitLabel()}` : 'Head back to the car';
@@ -142,22 +165,29 @@ function diffToast(a, b) {
 // ---------------------------------------------------------------- actions
 function startTour(deadlineMs) {
   state.deadline = deadlineMs;
-  state.from = tour.start;
+  state.from = activeStartId() === 'gps' ? tour.start : activeStartId();
+  if (activeStartId() === 'gps') {
+    const g = gpsFresh();
+    if (g) { state.herePos = [g.lat, g.lon]; P.setHere(model, state.herePos); state.from = P.HERE_ID; }
+    else toast(`No GPS fix yet, so starting from ${startPresets()[0].label}. Use Replan from here once the phone has a fix.`);
+  }
   state.leftAt = now();
   state.paused = null;
   syncExitNode();
   setEnergy(1, 1); state.depthMult = 1;
-  logEv('start', { deadline: deadlineMs, exit: activeExitId() });
+  const usePlan = dayPlanToday() && Array.isArray(state.dayPlan.route);
+  if (usePlan) state.route = state.dayPlan.route.slice();
+  logEv('start', { deadline: deadlineMs, exit: activeExitId(), dayPlan: usePlan });
   const intro = tour.introStop && !state.visited[tour.introStop] && stop(tour.introStop);
   if (intro) {
     // Always open with the story in brief on the first session; its points are trimmed like any other stop's.
     state.phase = 'stop'; state.at = intro.id; state.arrivedAt = now();
-    replan({ quiet: true, optimise: true });
+    replan({ quiet: true, optimise: !usePlan });
     const step = plan.steps.find(s => s.type === 'stop' && s.id === intro.id);
     state.shown = step ? step.bullets : [intro.bullets[0].id]; state.extra = [];
   } else {
     state.phase = 'walking';
-    replan({ keepTarget: false, quiet: true, optimise: true });
+    replan({ keepTarget: false, quiet: true, optimise: !usePlan });
   }
   requestWake();
   startGps();
@@ -283,6 +313,104 @@ function parseCoords(raw) {
   return [lat, lon];
 }
 
+function openStartSheet() {
+  const cur = activeStartId();
+  const rows = [...startPresets(), { id: 'gps', label: '📍 Where I am now', note: 'Uses the phone’s GPS when you press Start.' }].map(p => {
+    const active = cur === p.id;
+    return `<li><button class="site-row${active ? ' current' : ''}" data-do="start-pick" data-id="${esc(p.id)}">
+      <span class="site-name">${esc(p.label || stop(p.id)?.name || p.id)}</span>
+      <span class="small muted">${active ? 'Current start' : esc(p.note || '')}</span></button></li>`;
+  }).join('');
+  openSheet(`<h2>Start from</h2>
+    <p class="small muted">Where the walk begins. The first leg is planned from here.</p>
+    <ul class="site-list">${rows}</ul>
+    <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
+}
+
+// ---- Plan a day ahead: start and finish times, lunch time and length, on a chosen date.
+function openDaySheet() {
+  const dp = state.dayPlan;
+  const tomorrow = new Date(now() + 86400e3);
+  const date = dp?.date || ymd(tomorrow.getTime());
+  const hhmm = (ms, dflt) => ms ? timeInputValue(new Date(ms)) : dflt;
+  const lunchOK = !!(tour.breaks?.cafe || P.cafeStops(model).length);
+  const cafeName = stop(tour.breaks?.cafe?.at)?.name || tour.breaks?.cafe?.label || 'the café';
+  openSheet(`<h2>📅 Plan a day ahead</h2>
+    <p class="small muted">Works out the whole day from the times you expect, with energy fresh at the start and restored by lunch. Nothing changes on the day until you start.</p>
+    ${tour.hours?.note ? `<p class="note small">${esc(tour.hours.note)}</p>` : ''}
+    <div class="field"><label for="dp-date">Date</label><input type="date" id="dp-date" value="${esc(date)}"></div>
+    <div class="btn-row">
+      <div class="field"><label for="dp-start">Start</label><input type="time" id="dp-start" value="${hhmm(dp?.startMs, tour.hours?.open || '10:00')}"></div>
+      <div class="field"><label for="dp-end">Finish by</label><input type="time" id="dp-end" value="${hhmm(dp?.endMs, tour.hours?.close || '16:00')}"></div>
+    </div>
+    <div class="field"><label>From ${esc(activeStartId() === 'gps' ? (startPresets()[0].label + ' (GPS on the day)') : activeStartLabel())} to ${esc(activeExitLabel())}</label>
+      <div class="btn-row"><button class="btn ghost" data-do="start-open" data-back="day">Change start…</button><button class="btn ghost" data-do="dest-open" data-back="day">Change finish…</button></div></div>
+    ${lunchOK ? `<div class="field switch"><label for="dp-lunch-on">Lunch at ${esc(cafeName)}</label><input type="checkbox" id="dp-lunch-on" ${dp?.lunchMin === 0 ? '' : 'checked'}></div>
+    <div class="btn-row">
+      <div class="field"><label for="dp-lunch">Lunch at</label><input type="time" id="dp-lunch" value="${hhmm(dp?.lunchMs, '12:30')}"></div>
+      <div class="field"><label for="dp-lunch-min">Minutes</label><input type="number" id="dp-lunch-min" min="10" max="120" step="5" value="${dp?.lunchMin || tour.breaks?.cafe?.minutes || 40}"></div>
+    </div>` : ''}
+    <button class="btn block" data-do="day-make">Make the plan</button>
+    <div id="dp-out"></div>
+    <button class="btn ghost block" style="margin-top:10px" data-do="close">Close</button>`);
+}
+function dayInputs() {
+  const sh = $('#sheet-body');
+  const val = (sel) => $(sel, sh)?.value || '';
+  const date = val('#dp-date');
+  const at = (hm) => { const [y, mo, d] = date.split('-').map(Number), [h, m] = hm.split(':').map(Number); return new Date(y, mo - 1, d, h, m, 0, 0).getTime(); };
+  if (!date || !val('#dp-start') || !val('#dp-end')) return { err: 'Enter a date, a start time and a finish time.' };
+  const startMs = at(val('#dp-start')), endMs = at(val('#dp-end'));
+  if (endMs <= startMs + 30 * 60e3) return { err: 'The finish time needs to be at least half an hour after the start.' };
+  const lunchOn = !!$('#dp-lunch-on', sh)?.checked;
+  const lunchMs = lunchOn && val('#dp-lunch') ? at(val('#dp-lunch')) : null;
+  const lunchMin = lunchOn ? Math.max(10, Math.min(120, +val('#dp-lunch-min') || 40)) : 0;
+  if (lunchMs && (lunchMs <= startMs || lunchMs + lunchMin * 60e3 >= endMs)) return { err: 'Lunch needs to fall between the start and the finish.' };
+  return { date, startMs, endMs, lunchMs, lunchMin };
+}
+function makeDayPlan(inp) {
+  syncExitNode();
+  const lunchAt = tour.breaks?.cafe?.at || P.cafeStops(model)[0]?.id || null;
+  const from = activeStartId() === 'gps' ? startPresets()[0].id : activeStartId();
+  const st = { ...settings(), breakMinutes: inp.lunchMin || undefined, breakAt: lunchAt || undefined };
+  const day = P.planDay(model, st, { from, exit: activeExitId(), startS: inp.startMs / 1000, endS: inp.endMs / 1000, lunchS: inp.lunchMs ? inp.lunchMs / 1000 : null, lunchMin: inp.lunchMin, lunchAt, visited: state.visited, skipped: state.skipped, pinned: state.pinned });
+  return { ...inp, from, lunchAt: day.lunch ? lunchAt : null, day };
+}
+function dayPlanHtml(r) {
+  const { day } = r;
+  const rows = [`<li><span class="t">${fmtClock(r.startMs)}</span><span><span class="n">Leave ${esc(stop(r.from)?.name || 'the start')}</span></span><span></span></li>`];
+  let prev = r.from;
+  const stopRows = (p) => p.steps.forEach(s => {
+    if (s.type !== 'stop') return;
+    const pn = pramNote(prev, s.id);
+    if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
+    rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">${esc(stop(s.id).name)}</span><div class="meta">${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min ${legWord(s.leg)}</div></span><span></span></li>`);
+    prev = s.id;
+  });
+  stopRows(day.morning);
+  if (day.lunch) {
+    const pn = pramNote(prev, day.lunch.node);
+    if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
+    rows.push(`<li class="break"><span class="t">${fmtClock(day.lunch.arrive * 1000)}</span><span><span class="n">🍽 Lunch at ${esc(stop(day.lunch.node)?.name || 'the café')}</span><div class="meta">until ${fmtClock(day.lunch.leave * 1000)}</div></span><span></span></li>`);
+    prev = day.lunch.node;
+    stopRows(day.afternoon);
+  }
+  const last = day.afternoon || day.morning;
+  const pn = pramNote(prev, null);
+  if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
+  rows.push(`<li><span class="t">${fmtClock(last.finish * 1000)}</span><span><span class="n">🏁 ${esc(activeExitLabel())}</span><div class="meta">${Math.max(0, Math.round((r.endMs / 1000 - last.finish) / 60))} min to spare before ${fmtClock(r.endMs)}</div></span><span></span></li>`);
+  const inRoute = new Set(r.day.route);
+  const missed = tour.stops.filter(s => s.kind === 'sight' && !inRoute.has(s.id) && !state.visited[s.id] && s.id !== tour.introStop).map(s => s.short || s.name);
+  const nStops = r.day.route.filter(id => id !== P.BREAK_ID).length;
+  return `<h3>${esc(new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }))}: ${nStops} stops</h3>
+    <ul class="plan-list">${rows.join('')}</ul>
+    ${missed.length ? `<p class="small muted">Not fitted in: ${esc(missed.join('; '))}.</p>` : ''}
+    <p class="small muted">Times assume your current settings (walking speed${state.prefs.avoidSteps ? ', pushchair mode' : ''}, interests, detail). Garden and museum closing times are respected.</p>
+    <button class="btn block" data-do="day-use">Use this plan on ${esc(new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long' }))}</button>
+    ${state.dayPlan ? '<button class="btn ghost block" style="margin-top:8px" data-do="day-forget">Forget the saved plan</button>' : ''}`;
+}
+let dayDraft = null, startReturnTo = null;
+
 let destReturnTo = null;
 function openDestinationSheet(back = null) {
   destReturnTo = back;
@@ -312,7 +440,7 @@ function openDestinationSheet(back = null) {
       <input type="text" id="dest-label" placeholder="e.g. Dinner, Metro, Hotel" value="${esc(customLbl)}"></div>
     <div id="dest-err" class="small" style="color:var(--warn);margin-bottom:8px"></div>
     <button class="btn block" data-do="dest-coords">Use these coordinates</button>
-    <button class="btn ghost block" style="margin-top:10px" data-do="${back === 'resume' ? 'open-resume' : 'close'}">${back === 'resume' ? 'Back' : 'Cancel'}</button>`);
+    <button class="btn ghost block" style="margin-top:10px" data-do="${back === 'resume' ? 'open-resume' : back === 'day' ? 'day-open' : 'close'}">${back ? 'Back' : 'Cancel'}</button>`);
 }
 
 function arrive() {
@@ -634,6 +762,7 @@ function renderNow() {
 }
 
 function defaultDeadline() {
+  if (dayPlanToday()) return new Date(state.dayPlan.endMs);
   const close = tour.hours?.close;
   let d = new Date(now() + 2 * 3600e3);
   if (close) {
@@ -657,7 +786,7 @@ function renderSetup() {
   const nStops = tour.stops.filter(s => s.kind !== 'facility').length;
   const nBul = tour.stops.reduce((n, s) => n + s.bullets.length, 0);
   const nVisited = tour.stops.filter(s => s.kind === 'sight' && state.visited[s.id]).length;
-  const startName = stop(tour.start)?.name || 'start';
+  const startName = activeStartLabel();
   const showDest = !!(tour.destinations?.length || tour.exitLabel || state.destination);
   return `
   <div class="card">
@@ -669,6 +798,10 @@ function renderSetup() {
       <label for="dl">${esc(exitDeadlineLabel())}</label>
       <input type="time" id="dl" value="${timeInputValue(defaultDeadline())}">
     </div>
+    <div class="field">
+      <label>Start from</label>
+      <div class="dest-row"><span class="dest-val">${esc(activeStartLabel()[0].toUpperCase() + activeStartLabel().slice(1))}</span><button class="btn ghost" data-do="start-open">Change…</button></div>
+    </div>
     ${showDest ? `<div class="field">
       <label>Finish destination</label>
       <div class="dest-row"><span class="dest-val">${esc(activeExitLabel())}</span><button class="btn ghost" data-do="dest-open">Change…</button></div>
@@ -679,7 +812,9 @@ function renderSetup() {
       <div class="hint">Low = happy to skim and leave early. High = willing to linger and hear more.</div>
     </div>
     <div class="field switch"><label for="chrono">Follow the story in time order where it's not much further</label><input type="checkbox" id="chrono" ${p.chrono ? 'checked' : ''}></div>
-    <button class="btn block" id="go">Start at ${esc(startName)}</button>
+    ${dayPlanToday() ? `<div class="note">📅 Using the day you planned: lunch at ${esc(stop(state.dayPlan.lunchAt)?.name || 'the café')} at about ${fmtClock(state.dayPlan.lunchMs)} for ${state.dayPlan.lunchMin} min. The order is kept until you use 🔄 Replan.</div>` : ''}
+    <button class="btn secondary block" style="margin-bottom:10px" data-do="day-open">📅 Plan a day ahead${state.dayPlan && !dayPlanToday() ? ` (saved for ${esc(state.dayPlan.date)})` : ''}</button>
+    <button class="btn block" id="go">Start ${activeStartId() === 'gps' ? 'from here' : `at ${esc(startName)}`}</button>
   </div>
   <div class="card small muted">
     Tip: try it at home first. Settings has a simulated clock (+5 / +15 min) so you can walk through a day on the sofa.
@@ -1898,16 +2033,37 @@ function handleDo(el) {
     case 'tab-plan': tab = 'plan'; return render();
     case 'toggle-visit': return toggleVisited(id);
     case 'dest-open': return openDestinationSheet(el.dataset.back || null);
+    case 'start-open': startReturnTo = el.dataset.back || null; return openStartSheet();
+    case 'day-open': return openDaySheet();
+    case 'day-make': {
+      const inp = dayInputs(), out = $('#dp-out');
+      if (inp.err) { out.innerHTML = `<p class="small" style="color:var(--warn)">${esc(inp.err)}</p>`; return; }
+      out.innerHTML = '<p class="small muted">Working it out…</p>';
+      setTimeout(() => { dayDraft = makeDayPlan(inp); out.innerHTML = dayPlanHtml(dayDraft); }, 30);
+      return;
+    }
+    case 'day-use': {
+      if (!dayDraft) return;
+      const r = dayDraft;
+      state.dayPlan = { date: r.date, startMs: r.startMs, endMs: r.endMs, lunchMs: r.day.lunch ? r.day.lunch.arrive * 1000 : null, lunchMin: r.day.lunch ? r.lunchMin : 0, lunchAt: r.lunchAt, route: r.day.route };
+      save(); closeSheet(); render();
+      toast(r.date === ymd(now()) ? 'Plan saved: press Start to follow it.' : `Plan saved for ${new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long' })}. It is used when you start on that day.`);
+      return;
+    }
+    case 'day-forget': state.dayPlan = null; dayDraft = null; save(); closeSheet(); toast('Saved plan forgotten.'); return render();
+    case 'start-pick': { state.startChoice = id; save(); closeSheet(); render(); const back = startReturnTo; startReturnTo = null; if (back === 'day') openDaySheet(); return; }
     case 'dest-preset': {
       const lbl = el.dataset.label || stop(id)?.name || 'Destination';
       const back = destReturnTo; destReturnTo = null;
       closeSheet();
       setDestination(id === tour.exit && !tour.destinations?.length ? null : { mode: 'stop', id, label: lbl });
       if (back === 'resume') openResumeSheet();
+      if (back === 'day') openDaySheet();
       return;
     }
     case 'dest-map': {
       closeSheet();
+      destReturnTo = null;
       mapPick = 'dest'; tab = 'map'; render();
       toast('Tap the map where you want to finish.');
       return;
@@ -1925,6 +2081,7 @@ function handleDo(el) {
       closeSheet();
       setDestination({ mode: 'custom', pos, label: lbl });
       if (back === 'resume') openResumeSheet();
+      if (back === 'day') openDaySheet();
       return;
     }
   }

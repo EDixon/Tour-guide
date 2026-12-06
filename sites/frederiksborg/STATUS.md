@@ -53,3 +53,10 @@ Updated: 2026-12-04
 - 2026-12-04: research batches 1, 2, 3 and visitors dispatched (batches 4 to 8 next)
 - 2026-12-02: started; brief written; `copenhagen` branch created
 - 2026-12-02: survey done. OpenStreetMap layer and photo list fetched; 31 stops (24 sights, 6 facilities, intro); 32 timeline events; draft dates and owners; research plan in 8 batches plus visitors
+
+## 6 December 2026: app updates
+- Network rebuilt from the refetched OSM layer (road classes, landmarks); outline widened at the station so Søndre Jernbanevej is kept; park cycleways now walkable.
+- Pushchair parking (`buildings.castle.pram`): chapel, oratory, orders, Great Hall and cellar are grouped in pushchair mode, with leave and collect prompts. Orders is only probably reached by the chapel steps.
+- Start and finish choices: Hillerød Station (default) or the market square; GPS start in the app.
+- Garden stops close at sunset (`closes: "15:40"`); castle rooms at 17:00.
+- Plan a day ahead (📅 on the setup screen) with lunch at Rabarbergaarden.
