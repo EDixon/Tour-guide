@@ -1,10 +1,10 @@
 // Offline cache: everything the app needs is cached on first visit; afterwards it runs with no signal.
-const VERSION = 'tg-v25';
+const VERSION = 'tg-v26';
 const FILES = [
   './', 'index.html', 'style.css', 'app.js', 'planner.js', 'directions.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/maskable-512.png', 'tours/index.json', 'tours/wrest-park.json', 'tours/wrest-park.map.json', 'tours/wrest-park.photos.json',
   'tours/karnak.json', 'tours/karnak.map.json', 'tours/karnak.photos.json', 'tours/frederiksborg.json', 'tours/frederiksborg.map.json',
-  'tours/frederiksborg.photos.json', 'tours/copenhagen.json', 'tours/copenhagen.map.json', 'tours/copenhagen.landmarks.json', 'assistant/llm.js', 'assistant/prompt.js',
+  'tours/frederiksborg.photos.json', 'tours/copenhagen.json', 'tours/copenhagen.map.json', 'tours/copenhagen.landmarks.json', 'tours/frederiksborg.landmarks.json', 'assistant/llm.js', 'assistant/prompt.js',
   'assistant/maths.js', 'assistant/retrieve.js', 'assistant/knowledge.js', 'knowledge/wrest-park/notes.md', 'knowledge/wrest-park/dates.json',
   'knowledge/reference/rulers/notes.md', 'knowledge/reference/rulers/dates.json', 'knowledge/reference/habsburgs/notes.md',
   'knowledge/reference/habsburgs/dates.json', 'knowledge/reference/garden-styles/notes.md', 'knowledge/reference/garden-styles/dates.json',

@@ -58,4 +58,8 @@ test('progress and the next instruction', () => {
   const last = nextStep(steps, 465, 'B');
   assert.match(last.text, /Arrive at B/);
 });
+test('a bend in the same street is not said; a real turn to stay on it is', () => {
+  assert.equal(sayStep({ kind: 'turn', word: 'turn right', street: 'Storegade', from: 'Storegade' }), 'Turn right to stay on Storegade');
+  assert.equal(sayStep({ kind: 'turn', word: 'turn left', street: 'Lillegade', from: 'Storegade' }), 'Turn left onto Lillegade');
+});
 console.log(`\n${passed} passed`);

@@ -96,6 +96,8 @@ export function turnSteps(model, path, landmarks = []) {
     const outE = info.edges[c.i], inE = info.edges[c.i - 1];
     // Name the street we turn into; if it is unnamed use where we are going.
     const street = plainName(outE?.name);
+    // A bend in the street we are already on is not a manoeuvre.
+    if (street && street === plainName(inE?.name) && Math.abs(c.delta) < 60) continue;
     const lm = landmarkNear(info.pos[c.i], c.inB, landmarks);
     steps.push({ i: c.i, dist: c.dist, kind: 'turn', ...turnWord(c.delta), delta: Math.round(c.delta), street, from: plainName(inE?.name), landmark: lm });
   }
@@ -138,7 +140,7 @@ export function sayStep(s, targetName = '') {
   if (s.kind === 'ride') return `Take the ${s.mode === 'metro' ? 'metro' : s.mode} from ${s.from} to ${s.to}`;
   if (s.kind === 'continue') return `Continue onto ${s.street}`;
   if (s.kind === 'start') return `Head ${compass(s.bearing)}${s.street ? ` on ${s.street}` : ''}`;
-  const onto = s.street ? ` onto ${s.street}` : '';
+  const onto = s.street ? (s.street === s.from ? ` to stay on ${s.street}` : ` onto ${s.street}`) : '';
   const lm = s.landmark ? `, ${s.landmark.rel === 'at' ? 'by' : s.landmark.rel === 'before' ? 'just before' : 'just after'} the ${s.landmark.name}` : '';
   return `${s.word[0].toUpperCase()}${s.word.slice(1)}${onto}${lm}`;
 }

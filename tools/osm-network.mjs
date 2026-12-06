@@ -68,9 +68,16 @@ const distToLine = (p, line) => { let m = Infinity; for (let i = 1; i < line.len
 
 // ---------- lines ----------
 const excl = (cfg.exclude || []).map(([la, lo, r]) => [xy([la, lo]), r]);
-// Walkable ways only: no sidewalks or crossings (the road centre line stands for them), cycle lanes,
+// Walkable ways only: no sidewalks or crossings (the road centre line stands for them), roadside cycle tracks,
 // tracks, private ways or unnamed service yards. Layers fetched before road classes were recorded have no `hw`.
-const walkable = (f) => !f.hw || (!f.priv && f.sub !== 'sidewalk' && f.sub !== 'crossing' && !/^(cycleway|track|corridor|motorway|motorway_link|trunk|trunk_link)$/.test(f.hw) && !(f.hw === 'service' && !f.name));
+// A cycleway counts as walkable when it is not a cycle track beside a road: in Danish parks most paths are
+// shared foot and cycle paths tagged highway=cycleway, while the tracks along streets stay out (the street stands for them).
+const roadLines = map.features.filter(f => f.kind === 'road' && f.line?.length > 1 && f.hw !== 'service').map(f => f.line.map(xy));
+const besideRoad = (f) => {
+  const pts = f.line.map(xy), near = pts.filter(p => roadLines.some(r => distToLine(p, r) < 18)).length;
+  return near / pts.length > 0.5;
+};
+const walkable = (f) => !f.hw || (!f.priv && f.sub !== 'sidewalk' && f.sub !== 'crossing' && !/^(track|corridor|motorway|motorway_link|trunk|trunk_link)$/.test(f.hw) && !(f.hw === 'service' && !f.name) && !(f.hw === 'cycleway' && besideRoad(f)));
 let lines = map.features.filter(f => (f.kind === 'path' || f.kind === 'road') && f.line?.length > 1 && walkable(f))
   .map(f => ({ pts: f.line.map(xy), steps: !!f.steps, road: f.kind === 'road', name: f.name || '' }))
   .filter(l => !excl.some(([c, r]) => l.pts.some(p => d2(p, c) < r)));
