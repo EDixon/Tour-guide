@@ -1344,6 +1344,10 @@ function viewBoxNow() {
 function bindMap(wrap) {
   const ptrs = new Map();
   let startView = null, startPts = null;
+  // One gesture = from the first finger down to the last up. It is a tap only if it stayed put, was
+  // short, and never had a second finger: otherwise a drag or pinch could select a stop on release.
+  let g = { moved: 0, multi: false, t0: 0, origin: new Map() };
+  const isTap = () => !g.multi && g.moved < 16 && performance.now() - g.t0 < 500;
   const toWorld = (cx, cy, v) => {
     const r = wrap.getBoundingClientRect();
     return [v.x + (cx - r.left) / r.width * v.w, v.y + (cy - r.top) / r.height * v.h];
@@ -1352,13 +1356,17 @@ function bindMap(wrap) {
   const redraw = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; renderMap(); }); };
   wrap.addEventListener('pointerdown', (e) => {
     if (e.target.closest('.map-ctrl')) return;
+    if (ptrs.size === 0) g = { moved: 0, multi: false, t0: performance.now(), origin: new Map() };
     ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+    g.origin.set(e.pointerId, [e.clientX, e.clientY]);
+    if (ptrs.size > 1) g.multi = true;
     startView = { ...mapView }; startPts = new Map(ptrs); mapFollow = false;
     wrap.setPointerCapture?.(e.pointerId);
   });
   wrap.addEventListener('pointermove', (e) => {
     if (!ptrs.has(e.pointerId)) return;
     ptrs.set(e.pointerId, [e.clientX, e.clientY]);
+    const o = g.origin.get(e.pointerId); if (o) g.moved = Math.max(g.moved, Math.hypot(e.clientX - o[0], e.clientY - o[1]));
     const r = wrap.getBoundingClientRect();
     if (ptrs.size === 1 && startPts.size === 1) {
       const [sx, sy] = [...startPts.values()][0];
@@ -1378,7 +1386,7 @@ function bindMap(wrap) {
     const was = ptrs.get(e.pointerId), st = startPts?.get(e.pointerId);
     ptrs.delete(e.pointerId);
     startView = { ...mapView }; startPts = new Map(ptrs);
-    if (was && st && Math.hypot(was[0] - st[0], was[1] - st[1]) < 6 && mapPick) {
+    if (was && st && isTap() && mapPick) {
       const [wx, wy] = toWorld(e.clientX, e.clientY, viewBoxNow());
       const lat0 = LAT0(), lon0 = model.nodes.get(tour.start).pos[1];
       const pos = [lat0 - wy / 110574, lon0 + wx / (Math.cos(lat0 * Math.PI / 180) * 111320)];
@@ -1393,8 +1401,8 @@ function bindMap(wrap) {
       }
       return;
     }
-    if (was && st && Math.hypot(was[0] - st[0], was[1] - st[1]) < 10) {
-      // Generous finger-sized hit area: anything within ~32 px of the tap counts. If several
+    if (was && st && isTap()) {
+      // Generous finger-sized hit area: anything within ~24 px of the tap counts. If several
       // stops are that close (e.g. rooms in the house), offer a short list to pick from.
       const vb = viewBoxNow();
       const r = wrap.getBoundingClientRect();
@@ -1402,7 +1410,7 @@ function bindMap(wrap) {
       const [wx, wy] = toWorld(e.clientX, e.clientY, vb);
       const hits = tour.stops.filter(s => s.kind === 'sight')
         .map(s => { const [x, y] = proj(s.pos); return { s, d: Math.hypot(x - wx, y - wy) / k }; })
-        .filter(h => h.d < 32).sort((a, b) => a.d - b.d);
+        .filter(h => h.d < 24).sort((a, b) => a.d - b.d);
       if (hits.length === 1 || (hits.length > 1 && hits[1].d - hits[0].d > 14)) stopSheet(hits[0].s.id);
       else if (hits.length > 1) openSheet(`<h2>Which one?</h2>${hits.slice(0, 6).map(h => `<button class="btn secondary block" style="margin-top:10px" data-sheet="${h.s.id}">${esc(h.s.name)}</button>`).join('')}
         <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
