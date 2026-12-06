@@ -551,7 +551,13 @@ function render() {
   const actionsOn = state.phase !== 'setup' && state.phase !== 'paused';
   $('#actions').style.display = actionsOn ? 'flex' : 'none';
   if (tab === 'now') v.innerHTML = renderNow();
-  else if (tab === 'map') { v.innerHTML = '<div class="map-wrap" id="mapwrap"></div>'; renderMap(true); }
+  else if (tab === 'map') {
+    v.innerHTML = '<div class="map-wrap" id="mapwrap"></div>';
+    // Walking: open on the current leg, once per leg, so panning in between isn't undone.
+    const lk = state.phase === 'walking' ? `${state.target}|${state.leftAt}` : '';
+    if (lk && lk !== mapLegKey) { mapLegKey = lk; mapView = legView() || mapView; }
+    renderMap(true);
+  }
   else if (tab === 'time') v.innerHTML = renderTimeline();
   else if (tab === 'plan') v.innerHTML = renderPlan();
   bindView();
@@ -1026,8 +1032,16 @@ function osmBase() {
       out.push(`<path d="${f.rings.map(ring).join('')}" fill="${fill}" fill-rule="evenodd"${edge}/>`);
     } else if (f.line) {
       if (f.kind === 'waterline') out.push(line(f, 'var(--water)', f.width || 3));
-      else if (f.kind === 'road') out.push(line(f, 'var(--road)', 4, NS));
-      else if (f.kind === 'path') out.push(line(f, 'var(--path)', 1.6, NS + (f.steps ? ' stroke-dasharray="2 2"' : '')));
+      else if (f.kind === 'road') {
+        // Wider for main streets; service lanes only when zoomed in.
+        const major = /^(primary|secondary|tertiary|trunk)/.test(f.hw || '');
+        out.push(line(f, 'var(--road)', major ? 4.5 : f.hw === 'service' ? 1.6 : 3, NS + (f.hw === 'service' ? ' class="fine"' : '')));
+      } else if (f.kind === 'path') {
+        // Sidewalks, crossings and cycle lanes only when zoomed in, so the streets read clearly from afar.
+        const fine = f.sub === 'sidewalk' || f.sub === 'crossing' || f.hw === 'cycleway' || f.hw === 'service';
+        const wide = f.hw === 'pedestrian' ? 3 : 1.4;
+        out.push(line(f, 'var(--path)', wide, NS + (fine ? ' class="fine"' : '') + (f.steps ? ' stroke-dasharray="2 2"' : '')));
+      }
       else if (f.kind === 'wall') out.push(line(f, 'var(--wall)', 1.2, NS));
     }
   }
@@ -1079,6 +1093,35 @@ function osmLabels(k) {
   }
   return out.join('');
 }
+// Street names along their roads, upright and only where they fit, when zoomed in (k = metres per pixel).
+let streetGeo = null;
+function streetLabels(k, vb) {
+  if (!osmLayer || k > 3.5) return '';
+  if (!streetGeo) {
+    streetGeo = [];
+    for (const f of osmLayer.features) {
+      if (!f.line || !f.name || (f.kind !== 'road' && f.kind !== 'path') || f.hw === 'service') continue;
+      const pts = f.line.map(proj);
+      let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+      if (len < 25) continue;
+      const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+      streetGeo.push({ name: f.name, pts, len, x0: Math.min(...xs), x1: Math.max(...xs), y0: Math.min(...ys), y1: Math.max(...ys) });
+    }
+  }
+  const fs = 10.5 * k, out = [], seen = new Set();
+  const vis = streetGeo.filter(g => g.x1 > vb.x && g.x0 < vb.x + vb.w && g.y1 > vb.y && g.y0 < vb.y + vb.h && g.len > g.name.length * fs * 0.62).sort((a, b) => b.len - a.len);
+  let n = 0;
+  for (const g of vis) {
+    if (n >= 70) break;
+    const key = g.name + '|' + Math.round(g.pts[0][0] / (150 * k)) + '|' + Math.round(g.pts[0][1] / (150 * k));
+    if (seen.has(key)) continue; seen.add(key);
+    const cdx = g.pts[g.pts.length - 1][0] - g.pts[0][0], cdy = g.pts[g.pts.length - 1][1] - g.pts[0][1];
+    const pts = (Math.abs(cdx) >= Math.abs(cdy) ? cdx < 0 : cdy > 0) ? [...g.pts].reverse() : g.pts; // keep the text upright
+    const id = 'sl' + n++;
+    out.push(`<path id="${id}" d="M${pts.map(p => p[0].toFixed(1) + ',' + p[1].toFixed(1)).join('L')}" fill="none"/><text class="lbl street" font-size="${fs}" stroke-width="${3 * k}" dy="${-1.5 * k}"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${esc(g.name)}</textPath></text>`);
+  }
+  return out.join('');
+}
 const LAT0 = () => tour.map?.centre?.[0] ?? model.nodes.get(tour.start).pos[0];
 function proj(p) {
   const lat0 = LAT0(), lon0 = model.nodes.get(tour.start).pos[1];
@@ -1103,7 +1146,7 @@ function renderMap(fresh = false) {
   const k = vb.w / W; // metres per pixel
   const pt = (p) => proj(p).map(v => v.toFixed(1)).join(',');
   const parts = [];
-  if (osmLayer) parts.push(osmLabels(k));
+  if (osmLayer) parts.push(osmLabels(k), streetLabels(k, vb));
   for (const f of osmLayer ? [] : tour.map?.features || []) {
     const fill = { wood: 'var(--wood)', garden: 'var(--garden)', lawn: 'var(--lawn)', building: 'var(--building)', water: 'var(--water)' }[f.kind];
     if (f.poly) parts.push(`<polygon points="${f.poly.map(pt).join(' ')}" fill="${fill}" stroke="${f.kind === 'building' ? '#8c7b5e' : 'none'}" stroke-width="${1.5 * k}"/>`);
@@ -1129,7 +1172,18 @@ function renderMap(fresh = false) {
     if (plan.back?.leg) legsList.push({ path: plan.back.leg.path });
     for (const L of legsList) {
       if (!L.path || L.path.length < 2) continue;
-      parts.push(`<polyline points="${L.path.map(id => pt(nodePos(id))).join(' ')}" fill="none" stroke="var(--route)" stroke-width="${(L.cur ? 5 : 3) * k}" stroke-linecap="round" stroke-linejoin="round" opacity="${L.cur ? 0.9 : 0.45}"/>`);
+      const w = (L.cur ? 5 : 3) * k;
+      // Walking stretches in one line; rides (metro and so on) as a dashed blue line between the stations.
+      let walk = [L.path[0]];
+      const flush = () => { if (walk.length > 1) parts.push(`<polyline points="${walk.map(id => pt(nodePos(id))).join(' ')}" fill="none" stroke="var(--route)" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" opacity="${L.cur ? 1 : 0.6}"/>`); };
+      for (let i = 1; i < L.path.length; i++) {
+        const ride = model.adj.get(L.path[i - 1])?.find(x => x.to === L.path[i])?.e.ride;
+        if (ride) {
+          flush(); walk = [L.path[i]];
+          parts.push(`<polyline points="${pt(nodePos(L.path[i - 1]))} ${pt(nodePos(L.path[i]))}" fill="none" stroke="#2f5d9e" stroke-width="${w}" stroke-dasharray="${6 * k},${5 * k}" stroke-linecap="butt"/>`);
+        } else walk.push(L.path[i]);
+      }
+      flush();
     }
   }
   // stops
@@ -1175,7 +1229,7 @@ function renderMap(fresh = false) {
   const pickTxt = mapPick === 'dest' ? 'Tap the map where you want to finish' : 'Tap where you are to re-route';
   if (fresh || !$('#map')) {
     wrap.classList.toggle('has-osm', !!osmLayer);
-    wrap.innerHTML = (osmLayer ? `<svg id="basemap" viewBox="${vbs}" xmlns="http://www.w3.org/2000/svg">${osmBase()}</svg>` : '') + svg + `<div class="map-ctrl"><button data-map="in">＋</button><button data-map="out">－</button><button data-map="fit">⤢</button><button data-map="me">◎</button><button data-map="pick" title="We're here">📍</button></div>
+    wrap.innerHTML = (osmLayer ? `<svg id="basemap" class="${k > 0.6 ? 'zfar' : ''}" viewBox="${vbs}" xmlns="http://www.w3.org/2000/svg">${osmBase()}</svg>` : '') + svg + `<div class="map-ctrl"><button data-map="in">＋</button><button data-map="out">－</button><button data-map="fit">⤢</button><button data-map="me">◎</button><button data-map="pick" title="We're here">📍</button></div>
       <div class="map-legend" id="pickhint" style="top:auto;bottom:44px;background:var(--accent);color:#fff;${mapPick ? '' : 'display:none'}">${pickTxt}</div>
       <div class="map-legend">${legend}</div>
       <div class="map-note">${note}</div>`;
@@ -1183,9 +1237,21 @@ function renderMap(fresh = false) {
   } else {
     $('#map').outerHTML = svg;
     $('#basemap')?.setAttribute('viewBox', vbs);
+    $('#basemap')?.classList.toggle('zfar', k > 0.6);
     const h = $('#pickhint'); if (h) { h.style.display = mapPick ? '' : 'none'; h.textContent = pickTxt; }
   }
 }
+// A view that fits the current leg (and where we are now), for walking.
+function legView() {
+  const leg = state.phase === 'walking' ? currentLeg() : null;
+  if (!leg?.path?.length) return null;
+  const pts = leg.path.map(id => proj(nodePos(id)));
+  pts.push(proj(whereAmI().pos));
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const pad = 50, x0 = Math.min(...xs) - pad, x1 = Math.max(...xs) + pad, y0 = Math.min(...ys) - pad, y1 = Math.max(...ys) + pad;
+  return { x: x0, y: y0, w: Math.max(x1 - x0, 150), h: Math.max(y1 - y0, 150) };
+}
+let mapLegKey = '';
 function viewBoxNow() {
   const v = $('#map')?.viewBox?.baseVal;
   return v ? { x: v.x, y: v.y, w: v.width, h: v.height } : mapView;
@@ -1279,7 +1345,7 @@ function bindMap(wrap) {
       if (mapPick) toast('Tap the map where you are.');
       return;
     }
-    if (b.dataset.map === 'me' && state.phase !== 'setup') { const [x, y] = proj(whereAmI().pos); mapView = { x: x - 150, y: y - 150, w: 300, h: 300 }; }
+    if (b.dataset.map === 'me' && state.phase !== 'setup') { const lv = legView(); if (lv && mapView.w > lv.w * 1.05 + 5 || lv && mapView.w < lv.w * 0.95 - 5) mapView = lv; else { const [x, y] = proj(whereAmI().pos); mapView = { x: x - 150, y: y - 150, w: 300, h: 300 }; } }
     renderMap();
   });
 }
