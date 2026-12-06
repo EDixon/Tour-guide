@@ -368,48 +368,137 @@ function dayInputs() {
   if (lunchMs && (lunchMs <= startMs || lunchMs + lunchMin * 60e3 >= endMs)) return { err: 'Lunch needs to fall between the start and the finish.' };
   return { date, startMs, endMs, lunchMs, lunchMin };
 }
-function makeDayPlan(inp) {
-  syncExitNode();
+function dayParams(inp) {
   const lunchAt = tour.breaks?.cafe?.at || P.cafeStops(model)[0]?.id || null;
   const from = activeStartId() === 'gps' ? startPresets()[0].id : activeStartId();
-  const st = { ...settings(), breakMinutes: inp.lunchMin || undefined, breakAt: lunchAt || undefined };
-  const day = P.planDay(model, st, { from, exit: activeExitId(), startS: inp.startMs / 1000, endS: inp.endMs / 1000, lunchS: inp.lunchMs ? inp.lunchMs / 1000 : null, lunchMin: inp.lunchMin, lunchAt, visited: state.visited, skipped: state.skipped, pinned: state.pinned });
-  return { ...inp, from, lunchAt: day.lunch ? lunchAt : null, day };
+  return { from, exit: activeExitId(), startS: inp.startMs / 1000, endS: inp.endMs / 1000, lunchS: inp.lunchMs ? inp.lunchMs / 1000 : null, lunchMin: inp.lunchMin, lunchAt: inp.lunchMs ? lunchAt : null, visited: state.visited, skipped: state.skipped, pinned: state.pinned };
+}
+const daySettings = () => ({ ...settings(), breakMinutes: dayDraft?.lunchMin || undefined, breakAt: dayDraft?.params.lunchAt || undefined });
+function makeDayPlan(inp) {
+  syncExitNode();
+  const params = dayParams(inp);
+  const st = { ...settings(), breakMinutes: inp.lunchMin || undefined, breakAt: params.lunchAt || undefined };
+  const day = P.planDay(model, st, params);
+  return { ...inp, from: params.from, lunchAt: day.lunch ? params.lunchAt : null, params, day, edited: false };
+}
+// Hand edits keep the order you set and only work out the new times.
+function dayApply(route) {
+  const r = dayDraft;
+  r.day = P.retimeDay(model, daySettings(), r.params, route);
+  r.edited = true;
+  const out = $('#dp-out'); if (out) out.innerHTML = dayPlanHtml(r);
+}
+function dayInsertBest(route, id) {
+  let best = null;
+  for (let p = 0; p <= route.length; p++) {
+    const cand = [...route.slice(0, p), id, ...route.slice(p)];
+    const d = P.retimeDay(model, daySettings(), dayDraft.params, cand);
+    const last = d.afternoon || d.morning;
+    const over = Math.max(0, last.finish - dayDraft.params.endS) + (d.lunch && dayDraft.params.lunchS ? Math.max(0, d.morning.finish - dayDraft.params.lunchS) : 0);
+    if (!best || over < best.over - 1 || (Math.abs(over - best.over) <= 1 && last.finish < best.fin)) best = { cand, over, fin: last.finish };
+  }
+  return best.cand;
+}
+// What the day looks like on a map: base map, each walk (morning one colour, afternoon another), numbered stops.
+function dayMapHtml(r) {
+  const route = r.day.route;
+  const seq = [r.from, ...route.map(id => (id === P.BREAK_ID ? r.lunchAt : id)), r.params.exit];
+  const leg = P.legs(model, daySettings());
+  const seg = [], pts = [];
+  let afternoon = false;
+  const cut = route.indexOf(P.BREAK_ID);
+  for (let i = 1; i < seq.length; i++) {
+    if (seq[i - 1] === seq[i]) continue;
+    const path = leg(seq[i - 1], seq[i]).fast.path.filter(id => nodePos(id));
+    const xy = path.map(id => proj(nodePos(id)));
+    pts.push(...xy);
+    afternoon = cut >= 0 && i - 1 > cut;
+    seg.push(`<polyline points="${xy.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${afternoon ? '#c26a1b' : '#1a73e8'}" stroke-width="4" vector-effect="non-scaling-stroke" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>`);
+  }
+  if (!pts.length) return '';
+  const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+  const pad = 70, x0 = Math.min(...xs) - pad, x1 = Math.max(...xs) + pad, y0 = Math.min(...ys) - pad, y1 = Math.max(...ys) + pad;
+  const w = Math.max(x1 - x0, 200), h = Math.max(y1 - y0, 160);
+  const k = w / 360;
+  let n = 0;
+  const marks = [[r.from, 'S'], ...route.map(id => [id === P.BREAK_ID ? r.lunchAt : id, id === P.BREAK_ID ? '🍽' : String(++n)]), [r.params.exit, '🏁']];
+  const dots = marks.map(([id, label]) => { const [x, y] = proj(nodePos(id)); const emoji = label.length > 1 || label === 'S';
+    return `<g><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(emoji ? 11 : 9) * k}" fill="${label === 'S' || label === '🏁' ? '#1d2320' : '#fff'}" stroke="#1d2320" stroke-width="${1.5 * k}"/><text x="${x.toFixed(1)}" y="${(y + 3.6 * k).toFixed(1)}" text-anchor="middle" font-size="${(emoji ? 10 : 10.5) * k}" font-weight="700" fill="${label === 'S' || label === '🏁' ? '#fff' : '#1d2320'}">${label}</text></g>`; }).join('');
+  dayMapFit = { x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - h / 2, w, h };
+  if (!dayMapView) dayMapView = { ...dayMapFit };
+  const vb = `${dayMapView.x} ${dayMapView.y} ${dayMapView.w} ${dayMapView.h}`;
+  const base = osmLayer ? `<g class="${k > 1.0 ? 'zfar' : ''}">${osmBase()}</g>` : '';
+  return `<div class="daymap${dayMapBig ? ' big' : ''}"><div class="dm-ctl"><button data-dm="in">＋</button><button data-dm="out">－</button><button data-dm="fit">⤢</button><button data-dm="big">${dayMapBig ? '▭' : '⛶'}</button></div><svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg" class="${k > 1.0 ? 'zfar' : ''}">${base}${seg.join('')}${dots}</svg>
+    <div class="small muted">Blue: before lunch. Orange: after lunch. Numbers match the list.</div></div>`;
 }
 function dayPlanHtml(r) {
   const { day } = r;
+  const route = day.route;
+  const closeOf = (id) => { const s = stop(id); const c = s?.closes || (s?.building && tour.hours?.close); if (!c) return null; const [h, m] = c.split(':').map(Number); const d = new Date(r.startMs); d.setHours(h, m, 0, 0); return d.getTime() / 1000; };
+  const warns = [];
   const rows = [`<li><span class="t">${fmtClock(r.startMs)}</span><span><span class="n">Leave ${esc(stop(r.from)?.name || 'the start')}</span></span><span></span></li>`];
-  let prev = r.from;
-  const stopRows = (p) => p.steps.forEach(s => {
-    if (s.type !== 'stop') return;
-    const pn = pramNote(prev, s.id);
+  let prev = r.from, n = 0;
+  const ctl = (id, i) => `<span class="day-ctl"><button data-do="day-up" data-id="${esc(id)}" aria-label="Move earlier"${i === 0 ? ' disabled' : ''}>↑</button><button data-do="day-down" data-id="${esc(id)}" aria-label="Move later"${i === route.length - 1 ? ' disabled' : ''}>↓</button>${id === P.BREAK_ID ? '' : `<button data-do="day-drop" data-id="${esc(id)}" aria-label="Remove">✕</button>`}</span>`;
+  const stepAt = new Map();
+  for (const p of [day.morning, day.afternoon]) if (p) for (const s of p.steps) if (s.type === 'stop') stepAt.set(s.id, s);
+  route.forEach((id, i) => {
+    if (id === P.BREAK_ID) {
+      const pn = pramNote(prev, day.lunch.node);
+      if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
+      rows.push(`<li class="break"><span class="t">${fmtClock(day.lunch.arrive * 1000)}</span><span><span class="n">🍽 Lunch at ${esc(stop(day.lunch.node)?.name || 'the café')}</span><div class="meta">until ${fmtClock(day.lunch.leave * 1000)}${r.params.lunchS && day.lunch.arrive > r.params.lunchS + 300 ? ` · ${Math.round((day.lunch.arrive - r.params.lunchS) / 60)} min later than planned` : ''}</div></span>${ctl(id, i)}</li>`);
+      prev = day.lunch.node; return;
+    }
+    const s = stepAt.get(id); if (!s) return;
+    const pn = pramNote(prev, id);
     if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
-    rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n">${esc(stop(s.id).name)}</span><div class="meta">${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min ${legWord(s.leg)}</div></span><span></span></li>`);
-    prev = s.id;
+    const c = closeOf(id);
+    const late = c && s.arrive > c;
+    if (late) warns.push(`${stop(id).short || stop(id).name} is reached at ${fmtClock(s.arrive * 1000)}, after it closes (${fmtClock(c * 1000)})`);
+    rows.push(`<li><span class="t">${fmtClock(s.arrive * 1000)}</span><span><span class="n"><b class="dn">${++n}</b> ${esc(stop(id).name)}</span><div class="meta">${s.bullets.length}/${s.total} points · ${Math.max(1, Math.round(s.leg.time / 60))} min ${legWord(s.leg)}${late ? ' · ⚠ closed' : ''}</div></span>${ctl(id, i)}</li>`);
+    prev = id;
   });
-  stopRows(day.morning);
-  if (day.lunch) {
-    const pn = pramNote(prev, day.lunch.node);
-    if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
-    rows.push(`<li class="break"><span class="t">${fmtClock(day.lunch.arrive * 1000)}</span><span><span class="n">🍽 Lunch at ${esc(stop(day.lunch.node)?.name || 'the café')}</span><div class="meta">until ${fmtClock(day.lunch.leave * 1000)}</div></span><span></span></li>`);
-    prev = day.lunch.node;
-    stopRows(day.afternoon);
-  }
   const last = day.afternoon || day.morning;
   const pn = pramNote(prev, null);
   if (pn) rows.push(`<li class="pram-row"><span class="t"></span><span class="small">${esc(pn)}</span><span></span></li>`);
-  rows.push(`<li><span class="t">${fmtClock(last.finish * 1000)}</span><span><span class="n">🏁 ${esc(activeExitLabel())}</span><div class="meta">${Math.max(0, Math.round((r.endMs / 1000 - last.finish) / 60))} min to spare before ${fmtClock(r.endMs)}</div></span><span></span></li>`);
-  const inRoute = new Set(r.day.route);
-  const missed = tour.stops.filter(s => s.kind === 'sight' && !inRoute.has(s.id) && !state.visited[s.id] && s.id !== tour.introStop).map(s => s.short || s.name);
-  const nStops = r.day.route.filter(id => id !== P.BREAK_ID).length;
+  const spare = Math.round((r.endMs / 1000 - last.finish) / 60);
+  rows.push(`<li><span class="t">${fmtClock(last.finish * 1000)}</span><span><span class="n">🏁 ${esc(activeExitLabel())}</span><div class="meta">${spare >= 0 ? `${spare} min to spare before ${fmtClock(r.endMs)}` : `<b>${-spare} min after your ${fmtClock(r.endMs)} finish</b>`}</div></span><span></span></li>`);
+  if (spare < 0) warns.unshift(`The day finishes ${-spare} min after your finish time: remove a stop or move one earlier`);
+  const inRoute = new Set(route);
+  const left = tour.stops.filter(s => s.kind === 'sight' && !inRoute.has(s.id) && !state.visited[s.id] && s.id !== tour.introStop && !(state.prefs.avoidSteps && P.needsSteps(model, s) && !P.pramPark(model, s)));
+  const nStops = route.filter(id => id !== P.BREAK_ID).length;
+  const dayName = new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long' });
   return `<h3>${esc(new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }))}: ${nStops} stops</h3>
-    <ul class="plan-list">${rows.join('')}</ul>
-    ${missed.length ? `<p class="small muted">Not fitted in: ${esc(missed.join('; '))}.</p>` : ''}
-    <p class="small muted">Times assume your current settings (walking speed${state.prefs.avoidSteps ? ', pushchair mode' : ''}, interests, detail). Garden and museum closing times are respected.</p>
-    <button class="btn block" data-do="day-use">Use this plan on ${esc(new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long' }))}</button>
+    ${dayMapHtml(r)}
+    ${warns.length ? `<div class="note" style="border-left-color:var(--warn)">${warns.map(esc).join('<br>')}</div>` : ''}
+    <ul class="plan-list day-list">${rows.join('')}</ul>
+    <p class="small muted"><b>3/7 points</b> means three of the seven facts about that stop are planned to be read in the time available; the headline fact always comes first. Use ↑ ↓ to reorder (times update), ✕ to drop a stop.</p>
+    ${left.length ? `<details class="day-left"><summary>Left out: ${left.length} stop${left.length === 1 ? '' : 's'} (tap to add one back)</summary>${left.map(s => `<div class="day-add"><span>${esc(s.short || s.name)}</span><button class="btn ghost" data-do="day-add" data-id="${esc(s.id)}">＋ Add</button></div>`).join('')}</details>` : ''}
+    <p class="small muted">Times assume your current settings (walking speed${state.prefs.avoidSteps ? ', pushchair mode' : ''}, interests, detail). Garden and museum closing times are checked.</p>
+    <button class="btn block" data-do="day-use">Use this plan on ${esc(dayName)}</button>
+    ${r.edited ? '<button class="btn ghost block" style="margin-top:8px" data-do="day-make">Start again: let the planner choose</button>' : ''}
     ${state.dayPlan ? '<button class="btn ghost block" style="margin-top:8px" data-do="day-forget">Forget the saved plan</button>' : ''}`;
 }
 let dayDraft = null, startReturnTo = null;
+let dayMapView = null, dayMapFit = null, dayMapKey = '', dayMapBig = false;
+// Zoom, pan and enlarge for the day-plan map (buttons and one-finger drag; the zoom keeps the numbers readable).
+function bindDayMap(root) {
+  const redraw = () => { const m = $('.daymap svg', root); if (m && dayMapView) { m.setAttribute('viewBox', `${dayMapView.x} ${dayMapView.y} ${dayMapView.w} ${dayMapView.h}`); } };
+  const zoom = (f) => { const v = dayMapView, cx = v.x + v.w / 2, cy = v.y + v.h / 2, w = Math.max(60, Math.min(dayMapFit.w * 2, v.w * f)), h = w * v.h / v.w; dayMapView = { x: cx - w / 2, y: cy - h / 2, w, h }; redraw(); };
+  root.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-dm]'); if (!b || !dayMapView) return;
+    const a = b.dataset.dm;
+    if (a === 'in') zoom(0.6); else if (a === 'out') zoom(1 / 0.6); else if (a === 'fit') { dayMapView = { ...dayMapFit }; redraw(); }
+    else if (a === 'big') { dayMapBig = !dayMapBig; $('.daymap', root)?.classList.toggle('big', dayMapBig); b.textContent = dayMapBig ? '▭' : '⛶'; }
+  });
+  let drag = null;
+  root.addEventListener('pointerdown', (e) => { if (!e.target.closest('.daymap svg') || !dayMapView) return; drag = { x: e.clientX, y: e.clientY, v: { ...dayMapView } }; e.target.closest('.daymap svg').setPointerCapture?.(e.pointerId); });
+  root.addEventListener('pointermove', (e) => {
+    if (!drag) return; const svg = $('.daymap svg', root), r = svg.getBoundingClientRect();
+    dayMapView = { ...drag.v, x: drag.v.x - (e.clientX - drag.x) / r.width * drag.v.w, y: drag.v.y - (e.clientY - drag.y) / r.height * drag.v.h }; redraw();
+  });
+  const end = () => { drag = null; };
+  root.addEventListener('pointerup', end); root.addEventListener('pointercancel', end);
+}
 
 let destReturnTo = null;
 function openDestinationSheet(back = null) {
@@ -1204,6 +1293,7 @@ function renderPlan() {
     </div>
     ${plan.slack > 15 * 60 ? '<p class="small muted">Finishing early on purpose: at your current interest and energy, the remaining stops aren’t worth the time. Tap “Loving it” or raise interest in Settings to stretch it.</p>' : ''}
     <ul class="plan-list">${rows.join('')}</ul>
+    <p class="small muted">"3/7 points": three of the seven facts about that stop are planned in the time available. The headline fact always comes first, and more are added when there is time to spare.</p>
   </div>
   ${dropped.length + skipped.length ? `<h3>Left out</h3><div class="card"><ul class="plan-list">${dropped.join('')}${skipped.join('')}</ul></div>` : ''}
   ${visited.length ? `<h3>Done</h3><div class="card"><ul class="plan-list">${visited.join('')}</ul></div>` : ''}`;
@@ -2060,12 +2150,12 @@ function handleDo(el) {
     case 'toggle-visit': return toggleVisited(id);
     case 'dest-open': return openDestinationSheet(el.dataset.back || null);
     case 'start-open': startReturnTo = el.dataset.back || null; return openStartSheet();
-    case 'day-open': return openDaySheet();
+    case 'day-open': dayMapView = null; return openDaySheet();
     case 'day-make': {
       const inp = dayInputs(), out = $('#dp-out');
       if (inp.err) { out.innerHTML = `<p class="small" style="color:var(--warn)">${esc(inp.err)}</p>`; return; }
       out.innerHTML = '<p class="small muted">Working it out…</p>';
-      setTimeout(() => { dayDraft = makeDayPlan(inp); out.innerHTML = dayPlanHtml(dayDraft); }, 30);
+      setTimeout(() => { dayMapView = null; dayDraft = makeDayPlan(inp); out.innerHTML = dayPlanHtml(dayDraft); if (!out.dataset.dm) { bindDayMap(out); out.dataset.dm = '1'; } }, 30);
       return;
     }
     case 'day-use': {
@@ -2076,6 +2166,15 @@ function handleDo(el) {
       toast(r.date === ymd(now()) ? 'Plan saved: press Start to follow it.' : `Plan saved for ${new Date(r.startMs).toLocaleDateString('en-GB', { weekday: 'long' })}. It is used when you start on that day.`);
       return;
     }
+    case 'day-up': case 'day-down': {
+      if (!dayDraft) return;
+      const route = dayDraft.day.route.slice(), i = route.indexOf(id), j = d === 'day-up' ? i - 1 : i + 1;
+      if (i < 0 || j < 0 || j >= route.length) return;
+      [route[i], route[j]] = [route[j], route[i]];
+      return dayApply(route);
+    }
+    case 'day-drop': { if (!dayDraft) return; return dayApply(dayDraft.day.route.filter(x => x !== id)); }
+    case 'day-add': { if (!dayDraft) return; return dayApply(dayInsertBest(dayDraft.day.route, id)); }
     case 'day-forget': state.dayPlan = null; dayDraft = null; save(); closeSheet(); toast('Saved plan forgotten.'); return render();
     case 'start-pick': { state.startChoice = id; save(); closeSheet(); render(); const back = startReturnTo; startReturnTo = null; if (back === 'day') openDaySheet(); return; }
     case 'dest-preset': {

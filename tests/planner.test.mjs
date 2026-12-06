@@ -1,7 +1,7 @@
 // Run with: node tests/planner.test.mjs
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
-import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes, pramless, planDay } from '../planner.js';
+import { buildModel, plan, defaultSettings, legs, BREAK_ID, stopCurve, setHere, HERE_ID, setExit, EXIT_ID, pauseEnergy, cafeStops, nearestCafes, pramless, planDay, retimeDay } from '../planner.js';
 
 const tour = JSON.parse(readFileSync(new URL('../tours/wrest-park.json', import.meta.url)));
 const model = buildModel(tour);
@@ -421,6 +421,19 @@ test('a day planned ahead stops for lunch at the lunch café and does not repeat
   const ids = d.route.filter(id => id !== BREAK_ID);
   assert.equal(new Set(ids).size, ids.length, 'no stop twice');
   assert.equal(d.route.filter(id => id === BREAK_ID).length, 1);
+});
+
+test('a hand-edited day keeps its order and only re-times; the same order reproduces the plan', () => {
+  const f = JSON.parse(readFileSync(new URL('../tours/frederiksborg.json', import.meta.url)));
+  const m = buildModel(f), st = defaultSettings(f);
+  const day = { from: 'station', exit: 'station', startS: 10 * 3600, endS: 16 * 3600, lunchS: 12.5 * 3600, lunchMin: 40, lunchAt: f.breaks.cafe.at };
+  const d = planDay(m, st, day);
+  const same = retimeDay(m, st, day, d.route);
+  assert.deepEqual(same.route, d.route);
+  assert.ok(Math.abs(same.afternoon.finish - d.afternoon.finish) < 1);
+  const shorter = retimeDay(m, st, day, d.route.filter((x, i) => i !== 2));
+  assert.equal(shorter.route.length, d.route.length - 1);
+  assert.ok(shorter.afternoon.finish < d.afternoon.finish + 1);
 });
 
 console.log(`\n${passed} passed`);

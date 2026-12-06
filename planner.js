@@ -454,7 +454,7 @@ export function buildContext(model, state, settings, nowS) {
   // Closing times: a stop's own `closes` "HH:MM", else the site's closing time for stops inside a building.
   const hm = (x) => { const [h, m] = String(x).split(':').map(Number); return h * 3600 + m * 60; };
   const closes = {};
-  for (const s of tour.stops) { const c = s.closes || (s.building && tour.hours?.close); if (c) closes[s.id] = hm(c); }
+  if (!settings.ignoreClosing) for (const s of tour.stops) { const c = s.closes || (s.building && tour.hours?.close); if (c) closes[s.id] = hm(c); }
   let midnight = 0;
   if (nowS > 2 * 86400) { const d = new Date(nowS * 1000); midnight = nowS - (d.getHours() * 3600 + d.getMinutes() * 60 + d.getSeconds()); }
   const brk0 = tour.breaks?.cafe || { minutes: 20, restore: 1, at: tour.exit };
@@ -796,4 +796,24 @@ export function planDay(model, settings, day, opts = {}) {
   }
   const { score, ...out } = best;
   return out;
+}
+
+// Re-time a day whose order the visitor has changed by hand: same order, new times. `route` is the flat order with
+// BREAK_ID where lunch falls. Closing times are not enforced here (the caller reports them), so a squeezed day shows
+// its true times; if it overruns, only the headline fact is planned at each stop.
+export function retimeDay(model, settings, day, route, opts = {}) {
+  const st = { ...settings, ignoreClosing: true };
+  const base = { drainMult: 1, depthMult: 1, visited: { ...(day.visited || {}) }, skipped: day.skipped || {}, pinned: day.pinned || {}, noBreak: true, E0: 1 };
+  const lunchAt = day.lunchAt && model.nodes.has(day.lunchAt) ? day.lunchAt : null;
+  const i = route.indexOf(BREAK_ID);
+  if (i < 0 || !lunchAt) {
+    const whole = plan(model, { ...base, from: day.from, exit: day.exit, deadlineS: day.endS }, st, day.startS, { ...opts, fixedRoute: route.filter(x => x !== BREAK_ID) });
+    return { morning: whole, lunch: null, afternoon: null, route: whole.route.slice() };
+  }
+  const morning = plan(model, { ...base, from: day.from, exit: lunchAt, deadlineS: day.lunchS ?? day.endS }, st, day.startS, { ...opts, fixedRoute: route.slice(0, i) });
+  const arrive = morning.finish, leave = arrive + (day.lunchMin ?? 40) * 60;
+  const seen = { ...base.visited };
+  for (const id of morning.route) seen[id] = true;
+  const afternoon = plan(model, { ...base, visited: seen, from: lunchAt, exit: day.exit, deadlineS: day.endS }, st, leave, { ...opts, fixedRoute: route.slice(i + 1) });
+  return { morning, lunch: { node: lunchAt, arrive, leave }, afternoon, route: [...morning.route, BREAK_ID, ...afternoon.route] };
 }

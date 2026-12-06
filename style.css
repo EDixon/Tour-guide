@@ -234,3 +234,19 @@ a { color: var(--brand); }
 .tl-context > summary::-webkit-details-marker { display: none; }
 .tl-context[open] > summary .tl-chev, .tl-more[open] > summary .tl-chev { display: inline-block; transform: rotate(90deg); }
 .tl-ev.ctx { opacity: 0.92; font-size: 0.95em; }
+
+.daymap { margin: 8px 0; }
+.daymap { position: relative; }
+.daymap svg { width: 100%; height: 260px; touch-action: none; background: var(--water, #dfe9f0); border-radius: 12px; display: block; }
+.daymap svg.zfar .fine, .daymap svg .zfar .fine { display: none; }
+.day-list li { align-items: flex-start; }
+.dn { display: inline-block; min-width: 1.5em; text-align: center; border-radius: 50%; background: #1d2320; color: #fff; font-size: 0.8em; padding: 1px 4px; }
+.day-ctl { display: flex; gap: 4px; }
+.day-ctl button { min-width: 36px; min-height: 36px; border: 1px solid var(--line, #ccc); background: var(--card); border-radius: 8px; font-size: 1rem; }
+.day-ctl button:disabled { opacity: 0.3; }
+.day-left > summary { cursor: pointer; padding: 8px 0; font-weight: 600; }
+.day-add { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 0; }
+
+.daymap.big svg { height: 62vh; }
+.dm-ctl { position: absolute; top: 8px; right: 8px; display: flex; flex-direction: column; gap: 4px; z-index: 2; }
+.dm-ctl button { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--line, #bbb); background: rgba(255,255,255,0.92); font-size: 1.1rem; }
