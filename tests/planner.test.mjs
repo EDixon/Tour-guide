@@ -379,4 +379,15 @@ test('ride link: nearest cafes are walking only', () => {
   assert.ok(far.time > 2000, 'a cafe 2.5 km away must be costed as a walk');
 });
 
+test('a fixed route keeps its order and only refreshes the times', () => {
+  const base = plan(model, mk(180), S(), NOW);
+  const rev = [...base.route].reverse();
+  const fixed = plan(model, mk(180), S(), NOW, { fixedRoute: rev });
+  assert.deepEqual(fixed.route.filter(id => id !== BREAK_ID), rev.filter(id => id !== BREAK_ID));
+  // later in the day the same fixed order comes back unchanged, only the times move
+  const later = plan(model, mk(180), S(), NOW + 600, { fixedRoute: fixed.route });
+  assert.deepEqual(later.route, fixed.route);
+  assert.ok(later.steps[0].arrive >= fixed.steps[0].arrive);
+});
+
 console.log(`\n${passed} passed`);

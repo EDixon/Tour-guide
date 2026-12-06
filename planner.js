@@ -570,6 +570,14 @@ export function plan(model, state, settings, nowS, opts = {}) {
   // In pushchair mode, leave out stops with no step-free way to them (they are listed as dropped).
   const pool = candidates(model, state, settings).filter(id => !(settings.avoidSteps && ctx.leg(state.from, id).noStepFree));
   if (state.forceFirst && !pool.includes(state.forceFirst) && model.stopsById.get(state.forceFirst)?.kind === 'intro') pool.unshift(state.forceFirst);
+  // A fixed route (the plan the family is already following): keep its order, only refresh the times.
+  if (opts.fixedRoute) {
+    const allowed = new Set([...pool, ...(state.onBreak || state.noBreak ? [] : [BREAK_ID])]);
+    let r = opts.fixedRoute.filter(id => allowed.has(id) && id !== state.forceFirst);
+    if (state.forceFirst && (pool.includes(state.forceFirst) || model.stopsById.get(state.forceFirst))) r = [state.forceFirst, ...r];
+    // A stop that became available since (say a skipped one un-skipped) is not added: that needs a replan.
+    return describe(model, r, ctx, settings, state, pool);
+  }
   const blocks = buildingBlocks(model, pool);
   let fixed = 0, route = [];
   if (state.forceFirst && pool.includes(state.forceFirst)) { route = [state.forceFirst]; fixed = 1; }

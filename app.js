@@ -86,7 +86,10 @@ function chip(eraId, label) {
 function stopDate(s) { return s.dateLabel || (s.date ? String(s.date) : ''); }
 
 // ---------------------------------------------------------------- planning
-function replan({ keepTarget = true, quiet = false } = {}) {
+// The route only changes when `optimise` is true (the family asked: Replan, a new finish time, skipping,
+// settings and so on). Every other call keeps the saved order and just refreshes the times, so the
+// plan does not drift between restarts or as the clock moves.
+function replan({ keepTarget = true, quiet = false, optimise = false } = {}) {
   const prev = plan;
   const st = settings();
   let nowS = now() / 1000, from = state.from, E0 = energyNow(), onBreak = false, forceFirst = null;
@@ -105,10 +108,12 @@ function replan({ keepTarget = true, quiet = false } = {}) {
     forceFirst = state.target;
   }
   const seeds = prev ? [prev.route] : [];
+  const fixedRoute = !optimise && Array.isArray(state.route) && state.route.length ? state.route.filter(id => id === P.BREAK_ID || !state.visited[id] || id === forceFirst) : null;
   plan = P.plan(model, {
     from, exit: activeExitId(), deadlineS: state.deadline / 1000, E0, drainMult: state.energy.drainMult, depthMult: state.depthMult || 1,
     visited: state.visited, skipped: state.skipped, pinned: state.pinned, forceFirst, onBreak,
-  }, st, nowS, { seeds });
+  }, st, nowS, { seeds, fixedRoute });
+  state.route = plan.route.slice();
   if (state.phase === 'walking' && !forceFirst && state.purpose !== 'cafe' && state.purpose !== 'loo') setTargetFromPlan();
   if (!quiet && prev) diffToast(prev, plan);
   save();
@@ -146,12 +151,12 @@ function startTour(deadlineMs) {
   if (intro) {
     // Always open with the story in brief on the first session; its points are trimmed like any other stop's.
     state.phase = 'stop'; state.at = intro.id; state.arrivedAt = now();
-    replan({ quiet: true });
+    replan({ quiet: true, optimise: true });
     const step = plan.steps.find(s => s.type === 'stop' && s.id === intro.id);
     state.shown = step ? step.bullets : [intro.bullets[0].id]; state.extra = [];
   } else {
     state.phase = 'walking';
-    replan({ keepTarget: false, quiet: true });
+    replan({ keepTarget: false, quiet: true, optimise: true });
   }
   requestWake();
   startGps();
@@ -262,7 +267,7 @@ function setDestination(dest, { quiet = false } = {}) {
   logEv('destination', { dest });
   if (state.purpose === 'exit') state.target = activeExitId();
   if (state.phase !== 'setup' && state.phase !== 'paused' && state.phase !== 'done') {
-    replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop', quiet: true });
+    replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop', quiet: true, optimise: true });
   }
   save();
   if (!quiet) toast(`Finish destination set to ${activeExitLabel()}.`);
@@ -367,7 +372,7 @@ function goTo(id, purpose = 'stop') {
   if (state.phase === 'break') { state.from = state.at; state.at = null; state.breakKind = null; }
   if (state.skipped[id]) delete state.skipped[id];
   state.phase = 'walking'; state.target = id; state.purpose = purpose; state.leftAt = now();
-  replan({ keepTarget: true });
+  replan({ keepTarget: true, optimise: true });
   closeSheet(); tab = 'now'; render();
 }
 function finishStopSilently() {
@@ -396,15 +401,15 @@ function bored() {
     // Trim this stop hard (they want to move on now), then plan the rest with the new mood.
     const keep = state.depthMult;
     state.depthMult = keep * 3;
-    replan({ quiet: true });
+    replan({ quiet: true, optimise: true });
     const step = plan.steps.find(s => s.type === 'stop' && s.id === state.at);
     if (step) state.shown = state.shown.filter(id => step.bullets.includes(id));
     state.extra = [];
     state.depthMult = keep;
-    replan({ quiet: true });
+    replan({ quiet: true, optimise: true });
     toast('Got it. Trimmed this stop, fewer facts from now on, and a coffee break will come sooner.');
   } else {
-    replan({ keepTarget: true });
+    replan({ keepTarget: true, optimise: true });
     toast('Got it. Fewer facts per stop from now on, and a coffee break will come sooner.');
   }
   render();
@@ -417,7 +422,7 @@ function loving() {
   const here = state.at || (state.purpose === 'stop' ? state.target : null);
   if (here) nudgeWeights(here, 0.03);
   logEv('loving', { at: here });
-  replan({ quiet: false });
+  replan({ quiet: false, optimise: true });
   toast('Noted. A bit more depth from now on.');
   render();
 }
@@ -431,7 +436,7 @@ function rerouteFrom(pos, how) {
   P.setHere(model, pos);
   state.from = P.HERE_ID; state.phase = 'walking'; state.purpose = null; state.leftAt = now();
   logEv('reroute', { pos, how });
-  replan({ keepTarget: false, quiet: true });
+  replan({ keepTarget: false, quiet: true, optimise: true });
   mapPick = null; tab = 'now';
   const t = state.target && stop(state.target);
   toast(`Re-routed from where you are.${t ? ' Next: ' + t.name + '.' : ''}`);
@@ -465,7 +470,7 @@ function moreBullet() {
 function setDeadline(ms) {
   state.deadline = ms;
   logEv('deadline', { deadline: ms });
-  replan({ keepTarget: false });
+  replan({ keepTarget: false, optimise: true });
   render();
 }
 
@@ -595,7 +600,7 @@ function togglePram() {
   if (state.phase !== 'setup' && state.phase !== 'paused') {
     const t = state.target && stop(state.target);
     const keep = state.phase === 'walking' && state.purpose === 'stop' && !(state.prefs.avoidSteps && t && P.needsSteps(model, t));
-    replan({ keepTarget: keep, quiet: true });
+    replan({ keepTarget: keep, quiet: true, optimise: true });
   }
   save(); render();
   toast(state.prefs.avoidSteps ? 'Avoiding steps: the route is step-free from here.' : 'Steps are fine again: back to the usual route.');
@@ -1622,7 +1627,7 @@ function applySettings() {
   p.detail = segv('detail') ?? p.detail;
   const dl = $('#s-dl', sheet);
   if (dl && dl.value) state.deadline = timeFromInput(dl.value);
-  if (state.phase !== 'setup') replan({ keepTarget: state.phase === 'walking' });
+  if (state.phase !== 'setup') replan({ keepTarget: state.phase === 'walking', optimise: true });
   save(); closeSheet(); render();
 }
 // Interests live on their own screen with an explicit Save, so they can't be nudged by accident.
@@ -1654,7 +1659,7 @@ function saveInterests() {
   sheet.querySelectorAll('[data-w]').forEach(i => { p.weights[i.dataset.w] = +i.value; });
   p.siteInterest = +$('#s-si', sheet).value;
   logEv('interests', { w: p.weights, si: p.siteInterest });
-  if (state.phase !== 'setup') replan({ keepTarget: state.phase === 'walking' });
+  if (state.phase !== 'setup') replan({ keepTarget: state.phase === 'walking', optimise: true });
   save(); closeSheet(); render();
   toast('Interests saved.');
 }
@@ -1721,6 +1726,14 @@ function coffeeSheet() {
     ${others ? `<h3>Other nearby cafés</h3><ul class="cafe-list">${others}</ul>` : ''}
     <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
 }
+function replanSheet() {
+  openSheet(`<h2>🔄 Replan</h2>
+    <p class="small muted">The route stays as it is until you ask for a change here.</p>
+    <button class="btn block" data-do="replan-here">Replan from where we are now</button>
+    <button class="btn secondary block" style="margin-top:10px" data-do="replan-order">Re-optimise the order (keep my position)</button>
+    <button class="btn ghost block" style="margin-top:10px" data-do="replan-time">Change finish time or destination…</button>
+    <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
+}
 function leaveSheet() {
   const quick = [30, 60, 90, 120].map(m => `<button class="btn ghost" data-do="leave-in" data-min="${m}">in ${m < 60 ? m + ' min' : m / 60 + ' h'}</button>`).join('');
   openSheet(`<h2>🕒 ${esc(exitDeadlineLabel())}…</h2>
@@ -1765,9 +1778,9 @@ function handleDo(el) {
     case 'endbreak': return endBreak();
     case 'resume': state.phase = 'walking'; state.from = state.at || tour.exit; state.leftAt = now(); replan({ keepTarget: false }); return render();
     case 'goto': return goTo(id);
-    case 'pin': state.pinned[id] = !(state.pinned[id] ?? stop(id).mustSee); if (state.phase !== 'setup') replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop' && state.target !== id }); save(); stopSheet(id); return render();
-    case 'skipid': state.skipped[id] = true; if (state.target === id && state.phase === 'walking') replan({ keepTarget: false }); else if (state.phase !== 'setup') replan(); closeSheet(); return render();
-    case 'unskip': delete state.skipped[id]; if (state.phase !== 'setup') replan(); closeSheet(); return render();
+    case 'pin': state.pinned[id] = !(state.pinned[id] ?? stop(id).mustSee); if (state.phase !== 'setup') replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop' && state.target !== id, optimise: true }); save(); stopSheet(id); return render();
+    case 'skipid': state.skipped[id] = true; if (state.target === id && state.phase === 'walking') replan({ keepTarget: false, optimise: true }); else if (state.phase !== 'setup') replan({ optimise: true }); closeSheet(); return render();
+    case 'unskip': delete state.skipped[id]; if (state.phase !== 'setup') replan({ optimise: true }); closeSheet(); return render();
     case 'close': return closeSheet();
     case 'ask': return openAsk(el.dataset.q || '');
     case 'pram': return togglePram();
@@ -1789,7 +1802,7 @@ function handleDo(el) {
     case 'gpx': return exportGpx();
     case 'review': return openReview();
     case 'close-review': reviewMode = false; closeSheet(); return render();
-    case 'clock5': case 'clock15': state.clockOffset += (d === 'clock5' ? 5 : 15) * 60000; save(); renderStatus(); toast(`Clock is now ${fmtClock(now())}`); if (state.phase !== 'setup') { replan({ keepTarget: true, quiet: true }); } render(); return;
+    case 'clock5': case 'clock15': state.clockOffset += (d === 'clock5' ? 5 : 15) * 60000; save(); renderStatus(); toast(`Clock is now ${fmtClock(now())}`); if (state.phase !== 'setup') { replan({ keepTarget: true, quiet: true, optimise: true }); } render(); return;
     case 'clock0': state.clockOffset = 0; save(); render(); return;
     case 'loo-go': closeSheet(); if (state.phase === 'stop') finishStopSilently(); if (state.phase === 'break') { state.from = state.at; state.at = null; } state.phase = 'walking'; state.target = id; state.purpose = 'loo'; state.leftAt = now(); replan({ keepTarget: true }); tab = 'now'; return render();
     case 'coffee-go': {
@@ -1800,6 +1813,9 @@ function handleDo(el) {
       state.phase = 'walking'; state.target = targetCafe; state.purpose = 'cafe'; state.leftAt = now();
       replan({ keepTarget: true }); tab = 'now'; return render();
     }
+    case 'replan-here': closeSheet(); return offRoute();
+    case 'replan-order': closeSheet(); if (state.phase === 'stop') { replan({ keepTarget: false, optimise: true }); } else replan({ keepTarget: state.phase === 'walking' && state.purpose === 'stop', optimise: true }); tab = 'now'; return render();
+    case 'replan-time': closeSheet(); return leaveSheet();
     case 'leave-in': closeSheet(); return setDeadline(now() + (+el.dataset.min) * 60000);
     case 'leave-set': { const v = $('#lv').value; closeSheet(); if (v) setDeadline(timeFromInput(v)); return; }
     case 'pause': closeSheet(); return pauseTour();
@@ -1851,7 +1867,7 @@ document.addEventListener('click', (e) => {
     if (a === 'loving') return loving();
     if (a === 'loo') return looSheet();
     if (a === 'coffee') return coffeeSheet();
-    if (a === 'leave') return leaveSheet();
+    if (a === 'leave') return replanSheet();
   }
   if (e.target.closest('#btn-settings')) return openSettings();
   if (e.target.closest('#title')) return openSites();
@@ -1879,10 +1895,12 @@ setInterval(() => {
   renderStatus();
   if (tab === 'now' && state.phase === 'walking') renderNowLight();
   if (tab === 'map') { followMapView(); renderMap(); }
+  // Refresh times only; the order never changes by itself. If we are now running short, say so once.
   if (state.phase === 'walking' && Date.now() - lastReplan > 120000) {
     lastReplan = Date.now();
     replan({ keepTarget: true, quiet: true });
-    if (plan && !plan.feasible && state.purpose === 'stop') { replan({ keepTarget: false }); toast('Running short of time: plan changed.'); render(); }
+    if (plan && !plan.feasible && state.purpose === 'stop' && !state._shortNudged) { state._shortNudged = true; toast('Running short of time. Tap Replan when you want the plan changed.'); }
+    if (plan?.feasible) state._shortNudged = false;
   }
   if (state.phase === 'break' && now() > state.breakEnds && !state._breakNudged) { state._breakNudged = true; toast('Planned break time is up. Tap “Back on tour” when ready.'); }
 }, 20000);
