@@ -1,7 +1,7 @@
 {
  "attribution": "© OpenStreetMap contributors",
  "licence": "Open Database Licence (ODbL) 1.0, https://www.openstreetmap.org/copyright",
- "fetched": "2026-12-05",
+ "fetched": "2026-12-06",
  "pois": [
   {
    "osm": "node/297063078",
@@ -42,6 +42,7 @@
    ],
    "tags": {
     "amenity": "fuel",
+    "brand": "Circle K",
     "name": "Circle K",
     "opening_hours": "24/7",
     "operator": "Circle K",
@@ -97,6 +98,29 @@
    }
   },
   {
+   "osm": "node/1420767956",
+   "pos": [
+    55.931726,
+    12.298782
+   ],
+   "tags": {
+    "name": "Tingstedet",
+    "shop": "antiques"
+   }
+  },
+  {
+   "osm": "node/1420778709",
+   "pos": [
+    55.931027,
+    12.298185
+   ],
+   "tags": {
+    "name": "VEGA Cykler ApS",
+    "opening_hours": "Mo-Fr 09:00-17:30",
+    "shop": "bicycle"
+   }
+  },
+  {
    "osm": "node/1483797691",
    "pos": [
     55.9404,
@@ -138,6 +162,7 @@
    ],
    "tags": {
     "amenity": "fuel",
+    "brand": "Q8",
     "name": "Q8"
    }
   },
@@ -150,6 +175,17 @@
    "tags": {
     "amenity": "bank",
     "name": "Spar Nord"
+   }
+  },
+  {
+   "osm": "node/1584914097",
+   "pos": [
+    55.931532,
+    12.315599
+   ],
+   "tags": {
+    "name": "Familiebilen",
+    "shop": "car_repair"
    }
   },
   {
@@ -263,6 +299,21 @@
    ],
    "tags": {
     "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/1625939564",
+   "pos": [
+    55.927093,
+    12.310677
+   ],
+   "tags": {
+    "brand": "7-Eleven",
+    "name": "7-Eleven",
+    "opening_hours": "24/7",
+    "operator": "7-Eleven",
+    "shop": "convenience",
+    "wheelchair": "limited"
    }
   },
   {
@@ -523,6 +574,20 @@
    }
   },
   {
+   "osm": "node/1710529086",
+   "pos": [
+    55.928944,
+    12.298536
+   ],
+   "tags": {
+    "brand": "Bilka",
+    "name": "Bilka",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "operator": "Bilka",
+    "shop": "supermarket"
+   }
+  },
+  {
    "osm": "node/1710534020",
    "pos": [
     55.930214,
@@ -530,6 +595,7 @@
    ],
    "tags": {
     "amenity": "bank",
+    "brand": "Danske Bank",
     "name": "Danske Bank",
     "operator": "Danske Bank"
    }
@@ -553,6 +619,19 @@
    ],
    "tags": {
     "historic": "memorial"
+   }
+  },
+  {
+   "osm": "node/1710544427",
+   "pos": [
+    55.93566,
+    12.293926
+   ],
+   "tags": {
+    "brand": "365discount",
+    "name": "365discount",
+    "opening_hours": "Mo-Su 08:00-21:00",
+    "shop": "supermarket"
    }
   },
   {
@@ -750,6 +829,17 @@
    }
   },
   {
+   "osm": "node/1920814943",
+   "pos": [
+    55.93239,
+    12.298499
+   ],
+   "tags": {
+    "name": "Salon Nails Hillerød",
+    "shop": "hairdresser"
+   }
+  },
+  {
    "osm": "node/1920814946",
    "pos": [
     55.9298,
@@ -757,6 +847,7 @@
    ],
    "tags": {
     "amenity": "cafe",
+    "brand": "Vivaldi",
     "name": "Cafe Vivaldi Hillerød",
     "opening_hours": "Mo-Fr 11:00-21:30; Sa,Su 10:00-21:30"
    }
@@ -784,6 +875,19 @@
    }
   },
   {
+   "osm": "node/1920821295",
+   "pos": [
+    55.932147,
+    12.29859
+   ],
+   "tags": {
+    "brand": "Dansk Røde Kors Genbrug",
+    "name": "Dansk Røde Kors Genbrug",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 10:00-14:00",
+    "shop": "charity"
+   }
+  },
+  {
    "osm": "node/1920821297",
    "pos": [
     55.931879,
@@ -791,6 +895,7 @@
    ],
    "tags": {
     "amenity": "bank",
+    "brand": "Nordea",
     "name": "Nordea",
     "opening_hours": "Mo-We,Fr 10:00-16:00; Th 10:00-16:00"
    }
@@ -808,6 +913,41 @@
    }
   },
   {
+   "osm": "node/1920840947",
+   "pos": [
+    55.930605,
+    12.299368
+   ],
+   "tags": {
+    "name": "Munck",
+    "opening_hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-14:00",
+    "shop": "clothes"
+   }
+  },
+  {
+   "osm": "node/1920840950",
+   "pos": [
+    55.930295,
+    12.299631
+   ],
+   "tags": {
+    "name": "Jan Ehlers Juvel & Urhus",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00",
+    "shop": "gift"
+   }
+  },
+  {
+   "osm": "node/1920840954",
+   "pos": [
+    55.930719,
+    12.299604
+   ],
+   "tags": {
+    "name": "Wunderwear",
+    "shop": "clothes"
+   }
+  },
+  {
    "osm": "node/1920840957",
    "pos": [
     55.931086,
@@ -821,6 +961,40 @@
    }
   },
   {
+   "osm": "node/1920840963",
+   "pos": [
+    55.930914,
+    12.299121
+   ],
+   "tags": {
+    "name": "Kjøller",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-19:00; Sa 09:00-15:00",
+    "shop": "clothes"
+   }
+  },
+  {
+   "osm": "node/1920840965",
+   "pos": [
+    55.931119,
+    12.298928
+   ],
+   "tags": {
+    "name": "Kjøller",
+    "shop": "clothes"
+   }
+  },
+  {
+   "osm": "node/1920853649",
+   "pos": [
+    55.929496,
+    12.302335
+   ],
+   "tags": {
+    "name": "Bogkælderen",
+    "shop": "books"
+   }
+  },
+  {
    "osm": "node/1920853666",
    "pos": [
     55.929926,
@@ -828,6 +1002,7 @@
    ],
    "tags": {
     "amenity": "bank",
+    "brand": "Jyske Bank",
     "name": "Jyske Bank",
     "opening_hours": "Mo-Fr 10:00-16:00"
    }
@@ -1313,6 +1488,18 @@
    }
   },
   {
+   "osm": "node/4064108157",
+   "pos": [
+    55.933258,
+    12.31248
+   ],
+   "tags": {
+    "name": "Cut & Go",
+    "opening_hours": "Mo-Fr 09:30-18:00; Sa 09:30-16:00",
+    "shop": "hairdresser"
+   }
+  },
+  {
    "osm": "node/4111995801",
    "pos": [
     55.930876,
@@ -1348,6 +1535,17 @@
    }
   },
   {
+   "osm": "node/4387077388",
+   "pos": [
+    55.929027,
+    12.298909
+   ],
+   "tags": {
+    "name": "Kiosk Bien",
+    "shop": "kiosk"
+   }
+  },
+  {
    "osm": "node/4393253890",
    "pos": [
     55.934872,
@@ -1357,6 +1555,19 @@
     "amenity": "toilets",
     "fee": "no",
     "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/4404068199",
+   "pos": [
+    55.930597,
+    12.30508
+   ],
+   "tags": {
+    "name": "Lumi Genbrug",
+    "opening_hours": "10:00-17:00; Sa 10:00-14:00; Su,PH off",
+    "operator": "Luthersk Mission",
+    "shop": "charity"
    }
   },
   {
@@ -1401,7 +1612,8 @@
    "tags": {
     "amenity": "fast_food",
     "name": "Big Mamma",
-    "opening_hours": "Tu-Fr 11:00-21:00; Sa,Su 12:00-21:00"
+    "opening_hours": "Tu-Fr 11:00-21:00; Sa,Su 12:00-21:00",
+    "shop": "craft"
    }
   },
   {
@@ -1440,6 +1652,73 @@
    }
   },
   {
+   "osm": "node/4872357942",
+   "pos": [
+    55.933713,
+    12.296546
+   ],
+   "tags": {
+    "name": "Zone Beauty",
+    "shop": "beauty"
+   }
+  },
+  {
+   "osm": "node/4872357943",
+   "pos": [
+    55.933597,
+    12.296516
+   ],
+   "tags": {
+    "name": "Slots Design",
+    "opening_hours": "Mo-Fr 10:00-17:00; Sa 10:00-14:00",
+    "shop": "interior_decoration"
+   }
+  },
+  {
+   "osm": "node/4872357944",
+   "pos": [
+    55.933214,
+    12.296903
+   ],
+   "tags": {
+    "name": "Izabel Camille",
+    "shop": "jewelry"
+   }
+  },
+  {
+   "osm": "node/4872357945",
+   "pos": [
+    55.933121,
+    12.297081
+   ],
+   "tags": {
+    "name": "Salon Rosted",
+    "shop": "beauty"
+   }
+  },
+  {
+   "osm": "node/4872357948",
+   "pos": [
+    55.932752,
+    12.29786
+   ],
+   "tags": {
+    "name": "B.C. Hairdesign",
+    "shop": "hairdresser"
+   }
+  },
+  {
+   "osm": "node/4872357955",
+   "pos": [
+    55.932407,
+    12.297345
+   ],
+   "tags": {
+    "name": "BabySam",
+    "shop": "baby_goods"
+   }
+  },
+  {
    "osm": "node/4879085670",
    "pos": [
     55.929383,
@@ -1471,6 +1750,7 @@
    ],
    "tags": {
     "amenity": "cafe",
+    "brand": "Espresso House",
     "name": "Espresso House Hillerød",
     "operator": "Baresso Coffee"
    }
@@ -1873,6 +2153,18 @@
    }
   },
   {
+   "osm": "node/6298669956",
+   "pos": [
+    55.930025,
+    12.303723
+   ],
+   "tags": {
+    "name": "Guldsmed Charlotte Tijhuis",
+    "opening_hours": "We-Sa 10:00-17:30",
+    "shop": "jewelry"
+   }
+  },
+  {
    "osm": "node/6303039185",
    "pos": [
     55.937312,
@@ -1952,6 +2244,29 @@
    }
   },
   {
+   "osm": "node/6567207057",
+   "pos": [
+    55.928356,
+    12.297963
+   ],
+   "tags": {
+    "name": "Kaufmann",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa-Su 10:00-17:00",
+    "shop": "clothes"
+   }
+  },
+  {
+   "osm": "node/6569770560",
+   "pos": [
+    55.933825,
+    12.314203
+   ],
+   "tags": {
+    "name": "Nettolager",
+    "shop": "storage_rental"
+   }
+  },
+  {
    "osm": "node/7111588422",
    "pos": [
     55.926808,
@@ -1959,8 +2274,10 @@
    ],
    "tags": {
     "amenity": "cafe",
+    "brand": "Lagkagehuset",
     "name": "Lagkagehuset",
-    "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 07:00-16:00"
+    "opening_hours": "Mo-Fr 07:00-17:00; Sa,Su 07:00-16:00",
+    "shop": "bakery"
    }
   },
   {
@@ -2001,6 +2318,18 @@
    ],
    "tags": {
     "man_made": "street_cabinet"
+   }
+  },
+  {
+   "osm": "node/7221288058",
+   "pos": [
+    55.931232,
+    12.298549
+   ],
+   "tags": {
+    "name": "Barok Strik",
+    "opening_hours": "Tu-Fr 10:00-17:30; Sa 10:00-14:00",
+    "shop": "clothes"
    }
   },
   {
@@ -2570,6 +2899,17 @@
    }
   },
   {
+   "osm": "node/8366874884",
+   "pos": [
+    55.932611,
+    12.298054
+   ],
+   "tags": {
+    "name": "Sweater House",
+    "shop": "clothes"
+   }
+  },
+  {
    "osm": "node/8427638694",
    "pos": [
     55.939417,
@@ -2611,6 +2951,20 @@
    }
   },
   {
+   "osm": "node/8506323971",
+   "pos": [
+    55.927864,
+    12.312958
+   ],
+   "tags": {
+    "brand": "Lidl",
+    "name": "Lidl",
+    "opening_hours": "Mo-Su 07:00-21:00; easter -3 days 08:00-20:00; easter -2 days 08:00-20:00; easter 08:00-20:00; easter +1 day 08:00-20:00",
+    "operator": "LIDL",
+    "shop": "supermarket"
+   }
+  },
+  {
    "osm": "node/8509464987",
    "pos": [
     55.932752,
@@ -2618,6 +2972,54 @@
    ],
    "tags": {
     "amenity": "ferry_terminal"
+   }
+  },
+  {
+   "osm": "node/8549926276",
+   "pos": [
+    55.932545,
+    12.297614
+   ],
+   "tags": {
+    "name": "Løberen Hillerød",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-14:00",
+    "shop": "sports"
+   }
+  },
+  {
+   "osm": "node/8611315130",
+   "pos": [
+    55.931089,
+    12.3065
+   ],
+   "tags": {
+    "name": "EuroMix Hillerød",
+    "opening_hours": "Mo-Su 09:00-19:00",
+    "shop": "confectionery"
+   }
+  },
+  {
+   "osm": "node/8611315133",
+   "pos": [
+    55.92828,
+    12.298621
+   ],
+   "tags": {
+    "name": "Babysam",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+    "shop": "baby_goods"
+   }
+  },
+  {
+   "osm": "node/8611315135",
+   "pos": [
+    55.93578,
+    12.294004
+   ],
+   "tags": {
+    "name": "Holte Vinlager Hillerød",
+    "opening_hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-14:00",
+    "shop": "alcohol"
    }
   },
   {
@@ -2640,6 +3042,33 @@
    "tags": {
     "amenity": "kitchen",
     "name": "Lions Park Plejecenter Afdelingskøkken 1.sal"
+   }
+  },
+  {
+   "osm": "node/8654996547",
+   "pos": [
+    55.928527,
+    12.298466
+   ],
+   "tags": {
+    "brand": "Matas",
+    "name": "Matas",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+    "operator": "Matas",
+    "shop": "chemist"
+   }
+  },
+  {
+   "osm": "node/8654996553",
+   "pos": [
+    55.928628,
+    12.293355
+   ],
+   "tags": {
+    "brand": "føtex Slagter",
+    "name": "føtex Slagter",
+    "operator": "føtex",
+    "shop": "butcher"
    }
   },
   {
@@ -2694,6 +3123,66 @@
    }
   },
   {
+   "osm": "node/9170636955",
+   "pos": [
+    55.928932,
+    12.298433
+   ],
+   "tags": {
+    "name": "Bilka Bager",
+    "operator": "Bilka",
+    "shop": "bakery"
+   }
+  },
+  {
+   "osm": "node/9170636956",
+   "pos": [
+    55.928809,
+    12.298682
+   ],
+   "tags": {
+    "brand": "BR",
+    "name": "BR Hillerød",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+    "shop": "toys"
+   }
+  },
+  {
+   "osm": "node/9170636957",
+   "pos": [
+    55.929228,
+    12.300559
+   ],
+   "tags": {
+    "name": "Jackpot Kolonial",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "osm": "node/9170636958",
+   "pos": [
+    55.928657,
+    12.293384
+   ],
+   "tags": {
+    "name": "føtex Bager",
+    "operator": "føtex",
+    "shop": "bakery"
+   }
+  },
+  {
+   "osm": "node/9170636962",
+   "pos": [
+    55.928905,
+    12.298436
+   ],
+   "tags": {
+    "name": "Bilka Slagter",
+    "operator": "Bilka",
+    "shop": "butcher"
+   }
+  },
+  {
    "osm": "node/9170636963",
    "pos": [
     55.928056,
@@ -2716,6 +3205,103 @@
    }
   },
   {
+   "osm": "node/9173401666",
+   "pos": [
+    55.931041,
+    12.298228
+   ],
+   "tags": {
+    "name": "Nordic Tea",
+    "shop": "tea"
+   }
+  },
+  {
+   "osm": "node/9173401672",
+   "pos": [
+    55.935864,
+    12.294636
+   ],
+   "tags": {
+    "name": "Refina Kiosken",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa 09:00-16:00",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "osm": "node/9173401673",
+   "pos": [
+    55.928837,
+    12.298233
+   ],
+   "tags": {
+    "name": "Bilka Delikatesse",
+    "operator": "Bilka",
+    "shop": "deli"
+   }
+  },
+  {
+   "osm": "node/9173401677",
+   "pos": [
+    55.930845,
+    12.298183
+   ],
+   "tags": {
+    "name": "Hillerød Hundesalon",
+    "shop": "pet_grooming"
+   }
+  },
+  {
+   "osm": "node/9173401678",
+   "pos": [
+    55.92946,
+    12.300747
+   ],
+   "tags": {
+    "brand": "Matas",
+    "name": "Matas",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 11:00-15:00",
+    "operator": "Matas",
+    "shop": "chemist"
+   }
+  },
+  {
+   "osm": "node/9173401679",
+   "pos": [
+    55.929325,
+    12.30203
+   ],
+   "tags": {
+    "name": "Helsam Hillerød",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-15:00",
+    "shop": "health_food"
+   }
+  },
+  {
+   "osm": "node/9173401680",
+   "pos": [
+    55.929262,
+    12.301252
+   ],
+   "tags": {
+    "brand": "Normal",
+    "name": "Normal",
+    "opening_hours": "Mo-Fr 09:30-19:00; Sa 09:30-17:00; Su 10:00-16:00",
+    "shop": "chemist",
+    "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/9205423515",
+   "pos": [
+    55.930162,
+    12.304537
+   ],
+   "tags": {
+    "name": "Bisgaard Bageri - Hillerød",
+    "shop": "bakery"
+   }
+  },
+  {
    "osm": "node/9208235202",
    "pos": [
     55.931059,
@@ -2723,7 +3309,19 @@
    ],
    "tags": {
     "amenity": "gambling",
-    "name": "Adventure Spil"
+    "name": "Adventure Spil",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "osm": "node/9212191807",
+   "pos": [
+    55.931118,
+    12.306231
+   ],
+   "tags": {
+    "name": "Basilikum",
+    "shop": "greengrocer"
    }
   },
   {
@@ -2735,6 +3333,19 @@
    "tags": {
     "amenity": "restaurant",
     "name": "Restaurant Royal Style"
+   }
+  },
+  {
+   "osm": "node/9270832979",
+   "pos": [
+    55.930763,
+    12.299188
+   ],
+   "tags": {
+    "brand": "Farumhus",
+    "name": "Farumhus - Hillerød",
+    "opening_hours": "07:00-17:30; Sa-Su 07:00-16:00",
+    "shop": "bakery"
    }
   },
   {
@@ -2772,14 +3383,67 @@
    }
   },
   {
+   "osm": "node/9658642161",
+   "pos": [
+    55.928857,
+    12.298767
+   ],
+   "tags": {
+    "brand": "Normal",
+    "name": "Normal",
+    "opening_hours": "Mo-Fr 10:00-20:00; Sa-Su 10:00-18:00",
+    "operator": "Normal",
+    "shop": "chemist"
+   }
+  },
+  {
+   "osm": "node/9658642162",
+   "pos": [
+    55.929678,
+    12.299103
+   ],
+   "tags": {
+    "brand": "Imerco",
+    "name": "Imerco",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+    "shop": "houseware",
+    "wheelchair": "yes"
+   }
+  },
+  {
    "osm": "node/9658642164",
    "pos": [
     55.933405,
     12.313747
    ],
    "tags": {
+    "brand": "PureGym",
     "leisure": "fitness_centre",
     "name": "PureGym"
+   }
+  },
+  {
+   "osm": "node/9904081662",
+   "pos": [
+    55.930255,
+    12.299888
+   ],
+   "tags": {
+    "brand": "Profil Optik",
+    "name": "Profil Optik Hillerød",
+    "opening_hours": "Mo-Th 09:30-17:00; Fr 09:30-18:00; Sa 09:30-15:00; Su,PH off",
+    "shop": "optician"
+   }
+  },
+  {
+   "osm": "node/9979215117",
+   "pos": [
+    55.930309,
+    12.304403
+   ],
+   "tags": {
+    "name": "Humlebæk Mikro Mejeri",
+    "shop": "cheese"
    }
   },
   {
@@ -2834,6 +3498,7 @@
    ],
    "tags": {
     "amenity": "cafe",
+    "brand": "Joe & The Juice",
     "name": "Joe & The Juice",
     "operator": "JOE & THE JUICE"
    }
@@ -2848,6 +3513,18 @@
     "amenity": "restaurant",
     "name": "Gourmet Sushi Hillerød",
     "opening_hours": "14:00-21:00; Su 15:00-21:00"
+   }
+  },
+  {
+   "osm": "node/10777616327",
+   "pos": [
+    55.932465,
+    12.298575
+   ],
+   "tags": {
+    "name": "Mrsinghs indisk takeaway",
+    "opening_hours": "16:00-20:30; Tu off",
+    "shop": "craft"
    }
   },
   {
@@ -2948,6 +3625,29 @@
    "tags": {
     "access": "yes",
     "leisure": "pitch"
+   }
+  },
+  {
+   "osm": "node/11750101353",
+   "pos": [
+    55.929961,
+    12.299634
+   ],
+   "tags": {
+    "name": "Peter Beier Chokolade-Hillerød",
+    "opening_hours": "Mo-Fr 10:00-19:00; Sa,Su 10:00-17:00",
+    "shop": "chocolate"
+   }
+  },
+  {
+   "osm": "node/11838885580",
+   "pos": [
+    55.930634,
+    12.306114
+   ],
+   "tags": {
+    "name": "Northern Bazaar",
+    "shop": "greengrocer"
    }
   },
   {
@@ -3219,6 +3919,29 @@
    }
   },
   {
+   "osm": "node/12424823123",
+   "pos": [
+    55.929659,
+    12.300846
+   ],
+   "tags": {
+    "name": "Bagt Hillerød",
+    "shop": "bakery"
+   }
+  },
+  {
+   "osm": "node/12424823124",
+   "pos": [
+    55.929642,
+    12.300441
+   ],
+   "tags": {
+    "name": "Søstrene Grenes",
+    "opening_hours": "Mo-Th 10:00-18:00; Fr 10:00-19:00; Sa 10:00-16:00; Su 11:00-15:00",
+    "shop": "variety_store"
+   }
+  },
+  {
    "osm": "node/12649590442",
    "pos": [
     55.930088,
@@ -3357,6 +4080,7 @@
    ],
    "tags": {
     "amenity": "restaurant",
+    "brand": "Bones",
     "name": "Bones Hillerød",
     "opening_hours": "10:00-21:00"
    }
@@ -3371,6 +4095,30 @@
     "amenity": "restaurant",
     "name": "Rabarbergaarden på Slottet",
     "opening_hours": "Mo-Th 10:00-17:00; Fr-Sa 10:00-22:00"
+   }
+  },
+  {
+   "osm": "node/12805984351",
+   "pos": [
+    55.929327,
+    12.302224
+   ],
+   "tags": {
+    "name": "by Dorthe",
+    "opening_hours": "Mo-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-15:00",
+    "shop": "gift"
+   }
+  },
+  {
+   "osm": "node/12805984357",
+   "pos": [
+    55.929167,
+    12.301789
+   ],
+   "tags": {
+    "name": "Vinhuset Stoltz",
+    "opening_hours": "Mo 10:30-17:30; Tu-Th 10:00-17:30; Fr 10:00-18:00; Sa 10:00-14:00",
+    "shop": "alcohol"
    }
   },
   {
@@ -3403,8 +4151,34 @@
    ],
    "tags": {
     "amenity": "bar",
+    "brand": "Underground",
     "name": "Underground Hillerød",
     "wheelchair": "no"
+   }
+  },
+  {
+   "osm": "node/12836761646",
+   "pos": [
+    55.929195,
+    12.303465
+   ],
+   "tags": {
+    "name": "Torvets kiosk og pakker",
+    "opening_hours": "Mo-Th 10:00-22:00, Fr,Sa 10:00-24:00, Su 10:00-21:00",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "osm": "node/12836761647",
+   "pos": [
+    55.92942,
+    12.298911
+   ],
+   "tags": {
+    "brand": "Basic & More",
+    "name": "Basic & More Hillerød Slotsarkaderne",
+    "shop": "interior_decoration",
+    "wheelchair": "yes"
    }
   },
   {
@@ -3428,6 +4202,17 @@
    "tags": {
     "amenity": "bar",
     "name": "Café Rosen Hillerød"
+   }
+  },
+  {
+   "osm": "node/12836761650",
+   "pos": [
+    55.932764,
+    12.298269
+   ],
+   "tags": {
+    "name": "Happy Panda Mart",
+    "shop": "convenience"
    }
   },
   {
@@ -3522,6 +4307,33 @@
    }
   },
   {
+   "osm": "node/12984943165",
+   "pos": [
+    55.93141,
+    12.299182
+   ],
+   "tags": {
+    "brand": "Kirkens Korshær Genbrug",
+    "name": "Kirkens Korshær Genbrug",
+    "opening_hours": "Mo-Fr 10:00-17:30; Sa 10:00-14:00",
+    "operator": "Kirkens Korshær Genbrug",
+    "shop": "charity"
+   }
+  },
+  {
+   "osm": "node/12987328670",
+   "pos": [
+    55.929437,
+    12.299115
+   ],
+   "tags": {
+    "brand": "Flying Tiger Copenhagen",
+    "name": "Flying Tiger Copenhagen",
+    "shop": "variety_store",
+    "wheelchair": "yes"
+   }
+  },
+  {
    "osm": "node/12987328671",
    "pos": [
     55.93283,
@@ -3549,6 +4361,20 @@
    ],
    "tags": {
     "leisure": "picnic_table"
+   }
+  },
+  {
+   "osm": "node/13005272621",
+   "pos": [
+    55.930217,
+    12.305934
+   ],
+   "tags": {
+    "brand": "Netto",
+    "name": "Netto",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "operator": "Salling",
+    "shop": "supermarket"
    }
   },
   {
@@ -3648,8 +4474,20 @@
    ],
    "tags": {
     "amenity": "restaurant",
+    "brand": "Pincho Nation",
     "name": "Pincho Nation",
     "wheelchair": "yes"
+   }
+  },
+  {
+   "osm": "node/13098284290",
+   "pos": [
+    55.931792,
+    12.311441
+   ],
+   "tags": {
+    "name": "Andreas Køkken",
+    "shop": "craft"
    }
   },
   {
@@ -3719,6 +4557,18 @@
    }
   },
   {
+   "osm": "node/13169311853",
+   "pos": [
+    55.935932,
+    12.294345
+   ],
+   "tags": {
+    "name": "Spangsberg Chokolade",
+    "opening_hours": "Mo-Sa 10:00-17:00",
+    "shop": "chocolate"
+   }
+  },
+  {
    "osm": "node/13285861411",
    "pos": [
     55.928869,
@@ -3731,6 +4581,19 @@
    }
   },
   {
+   "osm": "node/13285872231",
+   "pos": [
+    55.932038,
+    12.298753
+   ],
+   "tags": {
+    "name": "Panduro",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 10:00-15:00",
+    "operator": "Lekolar A/S",
+    "shop": "hobby"
+   }
+  },
+  {
    "osm": "node/13285971145",
    "pos": [
     55.927417,
@@ -3740,6 +4603,20 @@
     "amenity": "recycling",
     "opening_hours": "24/7",
     "operator": "Hillerød kommune"
+   }
+  },
+  {
+   "osm": "node/13286673962",
+   "pos": [
+    55.929984,
+    12.300307
+   ],
+   "tags": {
+    "brand": "Imerco",
+    "name": "Imerco Home Hillerød",
+    "opening_hours": "Mo-Fr 10:00-18:00; Sa 10:00-16:00; Su 11:00-15:00",
+    "operator": "Imerco",
+    "shop": "houseware"
    }
   },
   {
@@ -3917,6 +4794,7 @@
    ],
    "tags": {
     "amenity": "restaurant",
+    "brand": "Wok Shop",
     "name": "Wokshop Hillerød",
     "opening_hours": "11:30-22:00;Fr-Sa 11:30-23:00"
    }
@@ -3930,6 +4808,17 @@
    "tags": {
     "amenity": "restaurant",
     "name": "Brutal"
+   }
+  },
+  {
+   "osm": "node/13506609599",
+   "pos": [
+    55.933845,
+    12.312661
+   ],
+   "tags": {
+    "name": "Ballieu Group",
+    "shop": "alcohol"
    }
   },
   {
@@ -4255,6 +5144,42 @@
    ],
    "tags": {
     "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/13603294695",
+   "pos": [
+    55.930716,
+    12.305216
+   ],
+   "tags": {
+    "brand": "Blå Kors",
+    "name": "Blå Kors Genbrug",
+    "operator": "Blå Kors Danmark",
+    "shop": "charity"
+   }
+  },
+  {
+   "osm": "node/13647222689",
+   "pos": [
+    55.93016,
+    12.304421
+   ],
+   "tags": {
+    "name": "RO Marked Hillerød aps",
+    "shop": "kiosk"
+   }
+  },
+  {
+   "osm": "node/13768434952",
+   "pos": [
+    55.929183,
+    12.300821
+   ],
+   "tags": {
+    "brand": "HiFi Klubben",
+    "name": "HiFi Klubben",
+    "shop": "hifi"
    }
   },
   {
@@ -4746,6 +5671,17 @@
    }
   },
   {
+   "osm": "node/14153042077",
+   "pos": [
+    55.926755,
+    12.312583
+   ],
+   "tags": {
+    "name": "Møbelbørsen",
+    "shop": "furniture"
+   }
+  },
+  {
    "osm": "node/14189459547",
    "pos": [
     55.928742,
@@ -4777,6 +5713,30 @@
    }
   },
   {
+   "osm": "node/14276705614",
+   "pos": [
+    55.933355,
+    12.311869
+   ],
+   "tags": {
+    "brand": "Circle K",
+    "name": "Circle K",
+    "operator": "Circle K",
+    "shop": "convenience"
+   }
+  },
+  {
+   "osm": "node/14281110231",
+   "pos": [
+    55.93281,
+    12.297918
+   ],
+   "tags": {
+    "name": "Øbro Cykler",
+    "shop": "bicycle"
+   }
+  },
+  {
    "osm": "node/14281196341",
    "pos": [
     55.932659,
@@ -4785,6 +5745,17 @@
    "tags": {
     "leisure": "craft_studio",
     "name": "Kreabasen"
+   }
+  },
+  {
+   "osm": "node/14282748149",
+   "pos": [
+    55.932731,
+    12.297837
+   ],
+   "tags": {
+    "name": "Byens Bedemand",
+    "shop": "funeral_directors"
    }
   },
   {
@@ -4816,6 +5787,157 @@
    ],
    "tags": {
     "man_made": "chimney"
+   }
+  },
+  {
+   "osm": "node/14456491170",
+   "pos": [
+    55.928939,
+    12.30454
+   ],
+   "tags": {
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "osm": "node/14456491173",
+   "pos": [
+    55.929016,
+    12.304531
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/14456491174",
+   "pos": [
+    55.929083,
+    12.304573
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/14456512028",
+   "pos": [
+    55.929213,
+    12.305151
+   ],
+   "tags": {
+    "access": "private",
+    "barrier": "gate"
+   }
+  },
+  {
+   "osm": "node/14456512035",
+   "pos": [
+    55.929412,
+    12.305687
+   ],
+   "tags": {
+    "man_made": "flagpole"
+   }
+  },
+  {
+   "osm": "node/14456512038",
+   "pos": [
+    55.929346,
+    12.305708
+   ],
+   "tags": {
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/14456512039",
+   "pos": [
+    55.929377,
+    12.305719
+   ],
+   "tags": {
+    "amenity": "bicycle_parking"
+   }
+  },
+  {
+   "osm": "node/14456512084",
+   "pos": [
+    55.928503,
+    12.305133
+   ],
+   "tags": {
+    "amenity": "vending_machine"
+   }
+  },
+  {
+   "osm": "node/14456512085",
+   "pos": [
+    55.928516,
+    12.305145
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/14456512104",
+   "pos": [
+    55.928684,
+    12.305412
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/14456512105",
+   "pos": [
+    55.928688,
+    12.305431
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/14456512151",
+   "pos": [
+    55.928556,
+    12.303892
+   ],
+   "tags": {
+    "man_made": "storage_tank"
+   }
+  },
+  {
+   "osm": "node/14456512170",
+   "pos": [
+    55.927977,
+    12.304671
+   ],
+   "tags": {
+    "amenity": "bench"
+   }
+  },
+  {
+   "osm": "node/14456512171",
+   "pos": [
+    55.927979,
+    12.304645
+   ],
+   "tags": {
+    "amenity": "waste_basket"
+   }
+  },
+  {
+   "osm": "node/14456512187",
+   "pos": [
+    55.929491,
+    12.30624
+   ],
+   "tags": {
+    "man_made": "flagpole"
    }
   },
   {
@@ -4974,8 +6096,8 @@
   {
    "osm": "way/44847562",
    "pos": [
-    55.924657,
-    12.296563
+    55.924629,
+    12.296641
    ],
    "tags": {
     "fee": "yes",
@@ -5139,8 +6261,8 @@
   {
    "osm": "way/149652642",
    "pos": [
-    55.929041,
-    12.30511
+    55.929047,
+    12.305132
    ],
    "tags": {
     "building": "yes",
@@ -5209,9 +6331,11 @@
     12.292833
    ],
    "tags": {
+    "brand": "Føtex",
     "building": "supermarket",
     "name": "Føtex",
-    "opening_hours": "Mo-Su 07:00-21:00"
+    "opening_hours": "Mo-Su 07:00-21:00",
+    "shop": "supermarket"
    }
   },
   {
@@ -5577,8 +6701,8 @@
   {
    "osm": "way/319383884",
    "pos": [
-    55.927662,
-    12.301334
+    55.92766,
+    12.301284
    ],
    "tags": {
     "access": "private",
@@ -5907,6 +7031,7 @@
    ],
    "tags": {
     "amenity": "car_rental",
+    "brand": "Europcar",
     "building": "detached",
     "name": "Europcar"
    }
@@ -6302,6 +7427,7 @@
     12.297471
    ],
    "tags": {
+    "brand": "Zleep Hotel",
     "building": "yes",
     "name": "Zleep Hotel Hillerød",
     "tourism": "hotel"
@@ -6488,7 +7614,8 @@
    ],
    "tags": {
     "building": "yes",
-    "name": "Gallerierne"
+    "name": "Gallerierne",
+    "shop": "mall"
    }
   },
   {
@@ -6942,6 +8069,225 @@
     "amenity": "parking",
     "capacity": "5",
     "surface": "paving_stones"
+   }
+  },
+  {
+   "osm": "way/1590297484",
+   "pos": [
+    55.928857,
+    12.304742
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590297486",
+   "pos": [
+    55.929186,
+    12.304467
+   ],
+   "tags": {
+    "amenity": "parking",
+    "capacity": "1",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1590297488",
+   "pos": [
+    55.929153,
+    12.305307
+   ],
+   "tags": {
+    "amenity": "parking",
+    "capacity": "1",
+    "surface": "asphalt"
+   }
+  },
+  {
+   "osm": "way/1590297497",
+   "pos": [
+    55.928192,
+    12.304148
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590297498",
+   "pos": [
+    55.928299,
+    12.303887
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking",
+    "capacity": "3"
+   }
+  },
+  {
+   "osm": "way/1590297500",
+   "pos": [
+    55.92833,
+    12.30435
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590297502",
+   "pos": [
+    55.928371,
+    12.305056
+   ],
+   "tags": {
+    "amenity": "parking",
+    "fee": "no"
+   }
+  },
+  {
+   "osm": "way/1590297506",
+   "pos": [
+    55.928511,
+    12.30476
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590297525",
+   "pos": [
+    55.929402,
+    12.304952
+   ],
+   "tags": {
+    "access": "private",
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299981",
+   "pos": [
+    55.927468,
+    12.301259
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299982",
+   "pos": [
+    55.92755,
+    12.301577
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299983",
+   "pos": [
+    55.927772,
+    12.299994
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299984",
+   "pos": [
+    55.927701,
+    12.302474
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299985",
+   "pos": [
+    55.927536,
+    12.302441
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299986",
+   "pos": [
+    55.926903,
+    12.302565
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299987",
+   "pos": [
+    55.927056,
+    12.3026
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299988",
+   "pos": [
+    55.927203,
+    12.302616
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299994",
+   "pos": [
+    55.92642,
+    12.302588
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299995",
+   "pos": [
+    55.928114,
+    12.300704
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299996",
+   "pos": [
+    55.92793,
+    12.301149
+   ],
+   "tags": {
+    "amenity": "parking"
+   }
+  },
+  {
+   "osm": "way/1590299997",
+   "pos": [
+    55.927868,
+    12.301488
+   ],
+   "tags": {
+    "amenity": "parking"
    }
   }
  ]
