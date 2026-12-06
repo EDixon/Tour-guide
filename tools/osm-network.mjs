@@ -12,6 +12,10 @@
 //   - turns each run between junctions into links, adding a waypoint wherever the path bends by more
 //     than 6 m, so the straight-line length the planner uses stays close to the walked length
 //   - copies OSM steps ({"steps": true}) on to the links
+//   - gives each building stop with no hand-drawn door link to the outdoors up to two entrance links to the nearest streets
+//   - bridges a gap of up to 40 m that cuts a stop off from the start (a missing link in OpenStreetMap); bigger gaps are
+//     reported, and need a "lines" entry
+//   - drops hand-drawn stop links of more than 70 m with no door (they stood in for street routes)
 //   - keeps links inside buildings and links through a door (door = building id) as they are
 // Names and scenic scores come from sites/<id>/network.json:
 //   {"corridors": [{"name": "Long Water, west bank", "line": [[lat, lon], ...], "within": 15, "scenic": 0.95}],
@@ -137,16 +141,30 @@ lines.forEach((l, i) => {
 
 // ---------- snap stops ----------
 const building = (s) => !!s.building;
+const stopById = new Map(tour.stops.map(s => [s.id, s]));
 const outdoor = tour.stops.filter(s => !building(s));
+// Hand-drawn links we keep: inside a building or through a door, between two stops that still exist.
+// A straight hand line of more than 70 m between stops (without a door) is dropped: it was a stand-in
+// for a street route, and the street network does that properly now.
+const keptAll = tour.paths.filter(([a, b, , , door]) => door || building(stopById.get(a) || {}) || building(stopById.get(b) || {}));
+const kept = keptAll.filter(([a, b, , , door]) => stopById.has(a) && stopById.has(b) && (door || d2(xy(stopById.get(a).pos), xy(stopById.get(b).pos)) <= 70));
+const droppedKept = keptAll.filter(l => !kept.includes(l));
 const far = [];
-for (const s of outdoor) {
+const stopNode = (s) => { let i = nodes.findIndex(n => n.stop === s.id); if (i < 0) { i = nodes.length; nodes.push({ p: xy(s.pos), stop: s.id }); } return i; };
+// Join a stop to the street network: split the nearest way (not within `avoid` metres of earlier joins) and add a link.
+function snapStop(s, label, avoid = [], maxD = Infinity) {
   const p = xy(s.pos);
   let best = null;
-  edges.forEach((e, ei) => { for (let k = 1; k < e.pts.length; k++) { const r = nearestOnSeg(p, e.pts[k - 1], e.pts[k]); if (!best || r.d < best.d) best = { ...r, ei, k }; } });
-  if (!best) continue;
-  if (best.d > 40) far.push(`${s.id} is ${best.d.toFixed(0)} m from the nearest path`);
+  edges.forEach((e, ei) => {
+    if (e.connector) return;
+    for (let k = 1; k < e.pts.length; k++) {
+      const r = nearestOnSeg(p, e.pts[k - 1], e.pts[k]);
+      if (avoid.some(q => d2(q, r.q) < 12)) continue;
+      if (!best || r.d < best.d) best = { ...r, ei, k };
+    }
+  });
+  if (!best || best.d > maxD) return null;
   const e = edges[best.ei];
-  // Split the edge at the snap point.
   let n;
   if (d2(best.q, e.pts[0]) < MERGE) n = e.a;
   else if (d2(best.q, e.pts.at(-1)) < MERGE) n = e.b;
@@ -155,8 +173,27 @@ for (const s of outdoor) {
     const A = [...e.pts.slice(0, best.k), best.q], B = [best.q, ...e.pts.slice(best.k)];
     edges.splice(best.ei, 1, { ...e, b: n, pts: A }, { ...e, a: n, pts: B });
   }
-  const sn = nodes.length; nodes.push({ p, stop: s.id });
-  edges.push({ a: sn, b: n, pts: [p, best.q], steps: false, road: false, name: '', connector: true, len: best.d });
+  edges.push({ a: stopNode(s), b: n, pts: [p, best.q], steps: false, road: false, name: label || '', connector: true, len: best.d });
+  return best;
+}
+for (const s of outdoor) {
+  const r = snapStop(s, '');
+  if (r && r.d > 40) far.push(`${s.id} is ${r.d.toFixed(0)} m from the nearest path`);
+}
+// A building stop with no hand-drawn door link to the outdoors gets entrances: up to two links to the nearest streets.
+const entrances = [];
+// A building stop is reached already if hand-drawn door links lead from it, room to room, to an outdoor stop.
+const viaDoor = new Set(outdoor.map(s => s.id));
+for (let grew = true; grew;) { grew = false; for (const [a, b] of kept) { if (viaDoor.has(a) !== viaDoor.has(b)) { viaDoor.add(a); viaDoor.add(b); grew = true; } } }
+for (const s of tour.stops.filter(building)) {
+  if (viaDoor.has(s.id)) continue;
+  const used = [];
+  for (let n = 0; n < 2; n++) {
+    const r = snapStop(s, `Entrance to ${s.name}`, used, 150);
+    if (!r) break;
+    used.push(r.q);
+  }
+  entrances.push(`${s.id} (${used.length} link${used.length === 1 ? '' : 's'})`);
 }
 
 // ---------- keep the part connected to the stops ----------
@@ -164,19 +201,35 @@ const adj = () => { const m = nodes.map(() => []); edges.forEach((e, i) => { m[e
 let A = adj();
 const startNode = nodes.findIndex(n => n.stop === tour.start);
 if (startNode < 0) { console.error(`start ${tour.start} is not an outdoor stop`); process.exit(1); }
-const seen = new Set([startNode]), q = [startNode];
-while (q.length) { const u = q.pop(); for (const ei of A[u]) { const e = edges[ei]; const v = e.a === u ? e.b : e.a; if (!seen.has(v)) { seen.add(v); q.push(v); } } }
-let keep = edges.map(e => seen.has(e.a));
-// For stops the network doesn't reach, say where the nearest gap is, so a bridging "lines" entry can be written.
-for (const s of outdoor) {
-  const sn = nodes.findIndex(n => n.stop === s.id);
-  if (seen.has(sn)) continue;
-  const comp = new Set([sn]), qq = [sn];
-  while (qq.length) { const u = qq.pop(); for (const ei of A[u]) { const e = edges[ei]; const v = e.a === u ? e.b : e.a; if (!comp.has(v)) { comp.add(v); qq.push(v); } } }
-  let best = null;
-  for (const u of comp) for (const v of seen) { const d = d2(nodes[u].p, nodes[v].p); if (!best || d < best.d) best = { d, u, v }; }
-  console.log(`GAP ${s.id}: its piece (${comp.size} nodes) is ${best?.d.toFixed(0)} m from the main network, between ${best && ll(nodes[best.u].p)} and ${best && ll(nodes[best.v].p)}`);
+const flood = () => {
+  const seen = new Set([startNode]), q = [startNode];
+  while (q.length) { const u = q.pop(); for (const ei of A[u]) { const e = edges[ei]; const v = e.a === u ? e.b : e.a; if (!seen.has(v)) { seen.add(v); q.push(v); } } }
+  return seen;
+};
+let seen = flood();
+// A stop's piece of the network that does not reach the start: if the gap is small (a missing link in
+// OpenStreetMap, say at a gate), bridge it and say so; a bigger gap needs a "lines" entry in network.json.
+const bridged = [];
+for (let round = 0; round < 6; round++) {
+  const lost = outdoor.filter(s => !seen.has(nodes.findIndex(n => n.stop === s.id)));
+  if (!lost.length) break;
+  let did = false;
+  for (const s of lost) {
+    const sn = nodes.findIndex(n => n.stop === s.id);
+    if (seen.has(sn)) continue;
+    const comp = new Set([sn]), qq = [sn];
+    while (qq.length) { const u = qq.pop(); for (const ei of A[u]) { const e = edges[ei]; const v = e.a === u ? e.b : e.a; if (!comp.has(v)) { comp.add(v); qq.push(v); } } }
+    let best = null;
+    for (const u of comp) for (const v of seen) { const d = d2(nodes[u].p, nodes[v].p); if (!best || d < best.d) best = { d, u, v }; }
+    if (best && best.d <= 40) {
+      edges.push({ a: best.u, b: best.v, pts: [nodes[best.u].p, nodes[best.v].p], steps: false, road: false, name: '' });
+      bridged.push(`${s.id}: ${best.d.toFixed(0)} m gap at ${ll(nodes[best.u].p)}`);
+      A = adj(); seen = flood(); did = true;
+    } else if (best) console.log(`GAP ${s.id}: its piece (${comp.size} nodes) is ${best.d.toFixed(0)} m from the main network, between ${ll(nodes[best.u].p)} and ${ll(nodes[best.v].p)}; add a "lines" bridge in sites/${id}/network.json`);
+  }
+  if (!did) break;
 }
+let keep = edges.map(e => seen.has(e.a));
 const unreached = outdoor.filter(s => !seen.has(nodes.findIndex(n => n.stop === s.id))).map(s => s.id);
 // Prune dead ends that lead to no stop.
 for (let changed = true; changed;) {
@@ -280,17 +333,18 @@ const paths = [];
 const pointNode = new Map();
 for (const c of chains) {
   const keepI = c.connector ? [0, c.pts.length - 1] : dp(c.pts, BEND);
-  const { name, scenic } = c.connector ? { name: '', scenic: 0.3 } : describe(c.pts, c.road, c.name);
-  let prev = wpFor(c.a, name);
+  const { name, scenic } = c.connector ? { name: c.name || '', scenic: 0.3 } : describe(c.pts, c.road, c.name);
+  const wname = c.connector ? '' : name; // a waypoint is not named after a stop's entrance
+  let prev = wpFor(c.a, wname);
   for (let k = 1; k < keepI.length; k++) {
     const last = k === keepI.length - 1;
     let id;
-    if (last) id = wpFor(c.b, name);
+    if (last) id = wpFor(c.b, wname);
     else {
       const p = c.pts[keepI[k]];
       const key = p.join();
       if (!pointNode.has(key)) { const v = nodes.length; nodes.push({ p }); pointNode.set(key, v); }
-      id = wpFor(pointNode.get(key), name);
+      id = wpFor(pointNode.get(key), wname);
     }
     if (prev !== id) paths.push([prev, id, scenic, name, null, ...(c.steps ? [{ steps: true }] : [])]);
     prev = id;
@@ -305,7 +359,6 @@ for (const pt of cfg.steps || []) {
   if (best) { const l = paths[best.i]; while (l.length < 5) l.push(null); l[5] = { steps: true }; }
 }
 // Name waypoints after the links they join, for "To <waypoint>" directions.
-const kept = tour.paths.filter(([a, b, , , door]) => door || building(tour.stops.find(s => s.id === a) || {}) || building(tour.stops.find(s => s.id === b) || {}));
 const extra = cfg.links || [];
 const newPaths = [...paths, ...extra, ...kept];
 const waypoints = [...wps.values()].map(w => ({ id: w.id, name: w.name.replace(/^Path past /, 'Path by '), pos: w.pos }));
@@ -315,6 +368,9 @@ const len = (l) => { const P = (id) => (tour.stops.find(s => s.id === id) || way
 const total = paths.reduce((s, l) => s + len(l), 0);
 console.log(`${waypoints.length} waypoints, ${paths.length} OSM links (${(total / 1000).toFixed(1)} km), ${extra.length} extra, ${kept.length} kept (indoor or door)`);
 console.log(`steps on ${paths.filter(l => l[5]?.steps).length} links`);
+if (entrances.length) console.log('Entrances added for building stops: ' + entrances.join(', '));
+if (droppedKept.length) console.log(`Dropped ${droppedKept.length} hand-drawn stop links (more than 70 m with no door, or to a stop that no longer exists): ${droppedKept.map(l => l[0] + '-' + l[1]).join(', ')}`);
+if (bridged.length) console.log('Bridged small gaps in OpenStreetMap: ' + bridged.join('; '));
 if (far.length) console.log('Far from a path:\n  ' + far.join('\n  '));
 if (unreached.length) console.log('Not connected to the start through OSM paths (add "links" in network.json): ' + unreached.join(', '));
 const unnamed = new Set(paths.filter(l => l[3].startsWith('Path past')).map(l => l[3]));

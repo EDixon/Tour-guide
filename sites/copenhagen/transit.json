@@ -1,0 +1,24 @@
+{
+  "note": "Input for tools/add-transit.mjs. Metro facts from m.dk (frequencies, 24 hours, lifts, prams) and Wikipedia (station order and positions); see sites/copenhagen/transit-research.md. Ride times are derived estimates, not timetable figures.",
+  "overhead": { "waitSeconds": 90, "liftSeconds": 150 },
+  "stations": [
+    { "id": "st-radhuspladsen", "name": "Rådhuspladsen metro", "pos": [55.6764, 12.5681] },
+    { "id": "st-gammelstrand", "name": "Gammel Strand metro", "pos": [55.6778, 12.5797] },
+    { "id": "st-kongensnytorv", "name": "Kongens Nytorv metro", "pos": [55.67933, 12.58517] },
+    { "id": "st-marmorkirken", "name": "Marmorkirken metro", "pos": [55.6853, 12.5887] },
+    { "id": "st-osterport", "name": "Østerport metro", "pos": [55.69222, 12.5875] },
+    { "id": "st-christianshavn", "name": "Christianshavn metro", "pos": [55.67222, 12.59122] },
+    { "id": "central", "stop": true, "short": "København H" },
+    { "id": "norreport", "stop": true, "short": "Nørreport" }
+  ],
+  "lines": [
+    { "name": "M3/M4", "label": "Metro M3 or M4", "mode": "metro",
+      "stations": ["central", "st-radhuspladsen", "st-gammelstrand", "st-kongensnytorv", "st-marmorkirken", "st-osterport"],
+      "perStopSeconds": 90 },
+    { "name": "M1/M2", "label": "Metro M1 or M2", "mode": "metro",
+      "stations": ["norreport", "st-kongensnytorv", "st-christianshavn"],
+      "hopSeconds": [120, 60] }
+  ],
+  "transfers": [ { "at": "st-kongensnytorv", "seconds": 180 } ],
+  "walkLinks": { "maxMetres": 500, "count": 2, "scenic": 0.2 }
+}
