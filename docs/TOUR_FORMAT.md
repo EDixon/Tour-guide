@@ -98,3 +98,19 @@ Rules:
 ## Crowds (`quietBefore`, `crowdPenalty`)
 Where visitor evidence (recorded in `sites/<id>/visitor-scores.md`) shows that a stop fills up with groups at a known time, give it `quietBefore: "HH:MM"` in local time. Arriving after that time multiplies the stop's value by `1 - crowdPenalty`. `crowdPenalty` is set at tour level and defaults to 0.3. The planner then puts such stops early when the family arrives in time, and otherwise just values them a little less.
 
+
+
+## Venue facts (`venue`, on cafés and other facility stops)
+Shown in the nearest-café sheet so a family can choose. Every field is optional and must come from a source recorded in `src`; ratings carry the date they were read.
+
+```json
+"venue": {
+  "hours": {"mon": "10:00-17:00", "tue": "10:00-17:00", "wed": "...", "thu": "...", "fri": "...", "sat": "...", "sun": "closed"},
+  "closedDates": ["2026-12-24"],
+  "hoursNote": "Shown as written.",
+  "rating": {"score": 4.4, "count": 812, "source": "Google Maps", "asOf": "2026-12-07"},
+  "pram": "yes | no | unknown", "pramNote": "...", "baby": "...",
+  "src": ["source-key"]
+}
+```
+Open or closed now is worked out from `hours` and the phone's clock. Ratings and pram notes come from a Gemini research request (`sites/<id>/gemini-venue-request.md`) or the operator's own pages.

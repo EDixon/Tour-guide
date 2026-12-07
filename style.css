@@ -250,3 +250,7 @@ a { color: var(--brand); }
 .daymap.big svg { height: 62vh; }
 .dm-ctl { position: absolute; top: 8px; right: 8px; display: flex; flex-direction: column; gap: 4px; z-index: 2; }
 .dm-ctl button { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--line, #bbb); background: rgba(255,255,255,0.92); font-size: 1.1rem; }
+
+.venue { line-height: 1.5; margin: 6px 0; }
+.v-open.yes { color: #2e7d32; font-weight: 600; }
+.v-open.no { color: #b23c17; font-weight: 600; }

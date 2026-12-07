@@ -43,3 +43,48 @@ export const llm = {
   cancel: (id) => native()?.cancel(id),
   saveText: (name, mime, text) => native()?.saveText?.(name, mime, text) ?? false,
 };
+
+// Optional online helper (Google Gemini, lightweight model). It is used only when the user has pasted an API key
+// into the app, which is kept in this phone's own storage and never leaves it except in requests to Google.
+// Any failure (offline, slow, error, daily cap reached) simply falls back to the model on the phone.
+const CK = { key: 'tg:gemini-key', model: 'tg:gemini-model', on: 'tg:gemini-on', day: 'tg:gemini-day' };
+export const DEFAULT_CLOUD_MODEL = 'gemini-3.5-flash-lite';
+const DAILY_CAP = 40;          // questions a day, to stay well inside any free allowance
+const CLOUD_TIMEOUT_MS = 12000;
+const ls = () => { try { return window.localStorage; } catch (e) { return null; } };
+const today = () => new Date().toISOString().slice(0, 10);
+const readDay = () => { try { const d = JSON.parse(ls()?.getItem(CK.day) || 'null'); return d && d.day === today() ? d : { day: today(), n: 0 }; } catch (e) { return { day: today(), n: 0 }; } };
+export const cloud = {
+  hasKey: () => !!ls()?.getItem(CK.key),
+  setKey(k) { const l = ls(); if (!l) return; if (k) l.setItem(CK.key, k.trim()); else l.removeItem(CK.key); },
+  model: () => ls()?.getItem(CK.model) || DEFAULT_CLOUD_MODEL,
+  setModel(m) { const l = ls(); if (l) m ? l.setItem(CK.model, m.trim()) : l.removeItem(CK.model); },
+  // On by default once a key exists; the user can switch it off.
+  enabled: () => cloud.hasKey() && ls()?.getItem(CK.on) !== '0',
+  setEnabled(v) { ls()?.setItem(CK.on, v ? '1' : '0'); },
+  usedToday: () => readDay().n,
+  cap: DAILY_CAP,
+  canUse: () => cloud.enabled() && (typeof navigator === 'undefined' || navigator.onLine !== false) && readDay().n < DAILY_CAP,
+  // Resolves { text, totalMs }. Rejects on any problem so the caller can fall back.
+  async ask(prompt, { maxTokens = 320 } = {}) {
+    const key = ls()?.getItem(CK.key);
+    if (!key) throw new Error('No key');
+    const ctl = new AbortController();
+    const timer = setTimeout(() => ctl.abort(), CLOUD_TIMEOUT_MS);
+    const t0 = performance.now();
+    try {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(cloud.model())}:generateContent`;
+      const r = await fetch(url, {
+        method: 'POST', signal: ctl.signal,
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { maxOutputTokens: maxTokens, temperature: 0.3 } }),
+      });
+      if (!r.ok) throw new Error(`Gemini said ${r.status}`);
+      const j = await r.json();
+      const text = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
+      if (!text) throw new Error('Empty answer');
+      const d = readDay(); d.n += 1; ls()?.setItem(CK.day, JSON.stringify(d));
+      return { text, totalMs: performance.now() - t0 };
+    } finally { clearTimeout(timer); }
+  },
+};

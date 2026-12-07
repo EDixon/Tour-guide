@@ -8811,9 +8811,26 @@
     "cafe"
    ],
    "look": "The old pantry house of 1575, now a coffee and takeaway counter with maps and family activities.",
-   "note": "Opened in June 2026. Winter opening hours not found yet.",
+   "note": "The coffee counter in the 1575 pantry house, open every day 10:00 to 17:00 according to the museum (read 7 December 2026). It does not need museum admission.",
    "kids": [],
-   "bullets": []
+   "bullets": [],
+   "venue": {
+    "hours": {
+     "mon": "10:00-17:00",
+     "tue": "10:00-17:00",
+     "wed": "10:00-17:00",
+     "thu": "10:00-17:00",
+     "fri": "10:00-17:00",
+     "sat": "10:00-17:00",
+     "sun": "10:00-17:00"
+    },
+    "hoursNote": "Every day, 10:00 to 17:00. The museum's page does not say whether Christmas changes this.",
+    "pram": "unknown",
+    "baby": "Coffee and food to take away, plus maps and activities for children and families.",
+    "src": [
+     "fb-eat"
+    ]
+   }
   },
   {
    "id": "rabarber",
@@ -8833,9 +8850,25 @@
     "cafe"
    ],
    "look": "The museum restaurant in the former carriage gateway and stables on the middle island.",
-   "note": "Organic lunch restaurant. December opening hours to be found.",
+   "note": "Organic lunch restaurant, open daily 11:30 to 17:00 with last seating at 15:30 (read 7 December 2026). It does not need museum admission.",
    "kids": [],
-   "bullets": []
+   "bullets": [],
+   "venue": {
+    "hours": {
+     "mon": "11:30-17:00",
+     "tue": "11:30-17:00",
+     "wed": "11:30-17:00",
+     "thu": "11:30-17:00",
+     "fri": "11:30-17:00",
+     "sat": "11:30-17:00",
+     "sun": "11:30-17:00"
+    },
+    "hoursNote": "Lunch daily 11:30 to 17:00, last seating 15:30. Dinner Friday and Saturday only. Does not need museum admission.",
+    "pram": "unknown",
+    "src": [
+     "fb-eat"
+    ]
+   }
   },
   {
    "id": "toilets",
@@ -11424,9 +11457,25 @@
     "toilet"
    ],
    "look": "The half-timbered, thatched garden house at the top of the Baroque Garden. Free public toilets beside it.",
-   "note": "The café may be closed in winter (summer hours found only). The toilets are open 24 hours and accessible (OpenStreetMap).",
+   "note": "Closed on Mondays, so not open on 7 December 2026; open 12:00 to 17:00 Tuesday to Sunday. The toilets are open 24 hours and accessible (OpenStreetMap).",
    "kids": [],
-   "bullets": []
+   "bullets": [],
+   "venue": {
+    "hours": {
+     "tue": "12:00-17:00",
+     "wed": "12:00-17:00",
+     "thu": "12:00-17:00",
+     "fri": "12:00-17:00",
+     "sat": "12:00-17:00",
+     "sun": "12:00-17:00",
+     "mon": "closed"
+    },
+    "hoursNote": "Closed on Mondays, open 12:00 to 17:00 Tuesday to Sunday (the museum's winter hours are not given separately). The public toilets beside it are open 24 hours.",
+    "pram": "unknown",
+    "src": [
+     "fb-eat"
+    ]
+   }
   },
   {
    "id": "bathhouse",
@@ -12253,6 +12302,14 @@
   "lex-vibeke-kruse": [
    "Den Store Danske: Vibeke Kruse",
    "https://lex.dk/Vibeke_Kruse"
+  ],
+  "fb-eat": [
+   "Frederiksborg: Eat and drink (opening times, read 7 December 2026)",
+   "https://frederiksborg.dk/en/eat"
+  ],
+  "fb-practical": [
+   "Frederiksborg: Practical information (opening times, read 7 December 2026)",
+   "https://frederiksborg.dk/en/practical-information"
   ]
  },
  "map": {

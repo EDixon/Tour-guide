@@ -1,6 +1,6 @@
 import * as P from './planner.js';
 import * as D from './directions.js';
-import { llm } from './assistant/llm.js';
+import { llm, cloud, DEFAULT_CLOUD_MODEL } from './assistant/llm.js';
 import { createSession } from './assistant/prompt.js';
 import { loadKnowledge, knowledgeFiles } from './assistant/knowledge.js';
 
@@ -1851,9 +1851,10 @@ async function sendAsk() {
   const input = $('#ask-q');
   const q = input?.value.trim();
   if (!q) return;
-  if (!llm.available()) return toast('The assistant needs the Android app.');
   const st = llm.status();
-  if (!st.model) return toast('Set up the assistant first: Settings → Offline assistant.');
+  const useCloud = cloud.canUse();
+  if (!useCloud && !llm.available()) return toast('The assistant needs the Android app.');
+  if (!useCloud && !st.model) return toast('Set up the assistant first: Settings → Offline assistant.');
   if (ask.busy) llm.cancel(ask.busy);
   input.value = '';
   const it = { key: ++ask.key, q, a: '', state: 'thinking', meta: '' };
@@ -1867,6 +1868,20 @@ async function sendAsk() {
   const r = session.prompt(q, { stopId: where });
   logEv('ask', { q, stop: where, about: r.about });
   const t0 = performance.now();
+  if (useCloud) {
+    // Online first, only because a key is saved. Wider questions are allowed to go past the notes, but must say so.
+    const extra = '\n\nONLINE MODE: Answer from the notes above first. If the question goes beyond them, you may add well-established background knowledge, but begin that part with "Beyond the guide\'s notes:". Keep it under 120 words.';
+    it.meta = 'Asking online…'; updateAskItem(it);
+    try {
+      const res = await cloud.ask(r.text + extra, { maxTokens: 300 });
+      it.a = res.text.replace(/\*\*/g, '').trim(); it.state = 'done';
+      it.meta = `Online (Gemini), ${(res.totalMs / 1000).toFixed(1)} s. ${cloud.usedToday()} of ${cloud.cap} today.`;
+      updateAskItem(it); save(); return;
+    } catch (e) {
+      if (!llm.available() || !st.model) { it.state = 'error'; it.meta = `Online answer failed (${e.message}) and there is no model on the phone.`; updateAskItem(it); return; }
+      it.meta = 'Online failed, using the phone…'; updateAskItem(it);
+    }
+  }
   const tick = setInterval(() => { if (it.state === 'thinking') { it.meta = `Thinking… ${Math.round((performance.now() - t0) / 1000)} s`; updateAskItem(it); } }, 1000);
   const h = llm.ask(r.text, { maxTokens: 256, onToken: (text) => { it.a = text.replace(/\*\*/g, ''); it.state = 'streaming'; updateAskItem(it); } });
   ask.busy = h.id;
@@ -1884,7 +1899,18 @@ async function sendAsk() {
     save();
   }
 }
+function cloudSettingsHtml() {
+  return `<h3 style="margin-top:16px">Online helper (optional)</h3>
+    <div class="small muted">Uses Google Gemini only if you paste an API key here, and only when there is a signal. The key stays on this phone. Without a key, nothing is ever sent. At most ${cloud.cap} questions a day, and any failure falls back to the phone.</div>
+    <div class="field" style="margin-top:8px"><label>Gemini API key</label><input type="password" id="gm-key" placeholder="${cloud.hasKey() ? 'Saved on this phone (paste a new one to replace)' : 'Paste key'}" autocomplete="off"></div>
+    <div class="field"><label>Model</label><input type="text" id="gm-model" value="${esc(cloud.model())}" placeholder="${esc(DEFAULT_CLOUD_MODEL)}"></div>
+    <div class="btn-row"><button class="btn secondary" data-do="gm-save">Save</button>${cloud.hasKey() ? '<button class="btn ghost" data-do="gm-clear">Remove key</button>' : ''}</div>
+    ${cloud.hasKey() ? `<div class="btn-row"><button class="btn ghost" data-do="gm-toggle">${cloud.enabled() ? 'Online helper is on. Turn off' : 'Online helper is off. Turn on'}</button></div><div class="small muted">Used ${cloud.usedToday()} of ${cloud.cap} today.</div>` : ''}`;
+}
 function assistantSettingsHtml() {
+  return assistantLocalHtml() + cloudSettingsHtml();
+}
+function assistantLocalHtml() {
   if (!llm.available()) return `<p class="small muted">The offline assistant runs on the phone in the Android app. <a href="${APP_URL}" target="_blank" rel="noopener">Get the app</a></p>`;
   const st = llm.status();
   const busy = st.state === 'downloading';
@@ -2012,17 +2038,54 @@ function exportGpx() {
   a.click();
 }
 
+
+// ---------------------------------------------------------------- venue facts (cafés and loos)
+// A stop may carry `venue`: { hours: {mon:"10:00-17:00", ..., sun:"closed"}, hoursNote, closedDates:["2026-12-24"],
+// rating: {score, count, source, asOf}, pram: "yes"|"no"|"unknown", pramNote, baby: "text", src: [keys] }.
+const DAY_KEYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+function venueOpenNow(v, t = now()) {
+  const d = new Date(t);
+  const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  if (!v?.hours && !v?.closedDates) return null;
+  if (v.closedDates?.includes(iso)) return { open: false, text: 'Closed today' };
+  const h = v.hours?.[DAY_KEYS[d.getDay()]];
+  if (!h) return null;
+  if (/^closed$/i.test(h)) return { open: false, text: 'Closed today' };
+  const m = /^(\d{1,2}):(\d{2})-(\d{1,2}):(\d{2})$/.exec(h);
+  if (!m) return null;
+  const mins = d.getHours() * 60 + d.getMinutes(), a = +m[1] * 60 + +m[2], b = +m[3] * 60 + +m[4];
+  const fmt = (x) => `${String(Math.floor(x / 60)).padStart(2, '0')}:${String(x % 60).padStart(2, '0')}`;
+  if (mins >= a && mins < b) return { open: true, text: b - mins <= 30 ? `Open, closing at ${fmt(b)}` : `Open until ${fmt(b)}` };
+  if (mins < a) return { open: false, text: `Opens at ${fmt(a)} today` };
+  return { open: false, text: `Closed now (closed at ${fmt(b)})` };
+}
+function venueHtml(s) {
+  const v = s.venue;
+  if (!v) return '<div class="small muted venue">No opening hours or ratings recorded for this one.</div>';
+  const o = venueOpenNow(v);
+  const rows = [];
+  rows.push(o ? `<span class="v-open ${o.open ? 'yes' : 'no'}">${o.open ? '●' : '○'} ${esc(o.text)}</span>` : `<span class="muted">Opening hours not recorded${v.hoursNote ? '' : ''}</span>`);
+  if (v.hoursNote) rows.push(`<span class="muted">${esc(v.hoursNote)}</span>`);
+  if (v.rating?.score != null) rows.push(`<span>★ ${esc(String(v.rating.score))}${v.rating.count ? ` from ${esc(String(v.rating.count))} ratings` : ''} <span class="muted">(${esc(v.rating.source || 'reviews')}${v.rating.asOf ? `, ${esc(v.rating.asOf)}` : ''})</span></span>`);
+  const pram = { yes: 'Room for a pram', no: 'Tight for a pram', unknown: '' }[v.pram] ?? '';
+  if (pram || v.pramNote) rows.push(`<span>🛒 ${esc([pram, v.pramNote].filter(Boolean).join(': '))}</span>`);
+  if (v.baby) rows.push(`<span>👶 ${esc(v.baby)}</span>`);
+  return `<div class="small venue">${rows.join('<br>')}</div>`;
+}
+
 // ---------------------------------------------------------------- sheets for live buttons
 function looSheet() {
   const L = P.legs(model, settings());
   const from = state.at || state.from;
   const opts = tour.stops.filter(s => (s.facilities || []).includes('toilet')).map(s => ({ s, t: L(from, s.id).fast.time })).sort((a, b) => a.t - b.t);
-  openSheet(`<h2>🚻 Nearest loos</h2>${opts.map(o => `<button class="btn secondary block" style="margin-top:10px" data-do="loo-go" data-id="${o.s.id}">${esc(o.s.name)} · ${Math.max(1, Math.round(o.t / 60))} min</button>`).join('')}
+  openSheet(`<h2>🚻 Nearest loos</h2>${opts.map(o => `<button class="btn secondary block" style="margin-top:10px" data-do="loo-go" data-id="${o.s.id}">${esc(o.s.name)} · ${Math.max(1, Math.round(o.t / 60))} min${(o.s.facilities || []).includes('babychange') ? ' · baby change' : ''}</button>`).join('')}
     <button class="btn ghost block" style="margin-top:10px" data-do="close">Cancel</button>`);
 }
 function coffeeSheet() {
   const from = state.at || state.from;
-  const cafes = P.nearestCafes(model, from, settings());
+  // Open places first; one that is closed right now goes to the end of the list.
+  const cafes = P.nearestCafes(model, from, settings()).map((c, i) => ({ c, i, closed: venueOpenNow(c.stop.venue)?.open === false }))
+    .sort((x, y) => (x.closed - y.closed) || (x.i - y.i)).map(x => x.c);
   if (!cafes.length) {
     openSheet(`<h2>☕ ${esc(breakCfg().label || 'Café')}</h2><p class="muted">No step-free cafés available right now.</p><button class="btn ghost block" data-do="close">Close</button>`);
     return;
@@ -2031,6 +2094,7 @@ function coffeeSheet() {
   const mins = Math.max(1, Math.round(best.time / 60));
   if (cafes.length === 1) {
     openSheet(`<h2>☕ ${esc(best.stop.name || breakCfg().label || 'Café')}</h2>
+      ${venueHtml(best.stop)}
       ${best.stop.note ? `<div class="note">ⓘ ${esc(best.stop.note)}</div>` : ''}
       <p>${mins} min walk, planned ${breakCfg().minutes} min break. The rest of the plan re-fits around it.</p>
       <button class="btn block" data-do="coffee-go" data-id="${esc(best.stop.id)}">Head there now</button>
@@ -2041,13 +2105,15 @@ function coffeeSheet() {
     const cm = Math.max(1, Math.round(c.time / 60));
     return `<li><button class="site-row" data-do="coffee-go" data-id="${esc(c.stop.id)}">
       <span class="site-name">${esc(c.stop.name)} · ${cm} min</span>
+      ${venueHtml(c.stop)}
       ${c.stop.note ? `<span class="small muted">${esc(c.stop.note)}</span>` : ''}</button></li>`;
   }).join('');
   openSheet(`<h2>☕ Nearest warm café</h2>
     <div class="cafe-pick">
       <div class="small muted">Closest child-friendly refuge (${mins} min walk)</div>
       <h3 style="margin:4px 0 6px;text-transform:none;letter-spacing:0;color:var(--ink)">${esc(best.stop.name)}</h3>
-      ${best.stop.note ? `<p class="small muted" style="margin:0 0 10px">${esc(best.stop.note)}</p>` : ''}
+      ${venueHtml(best.stop)}
+      ${best.stop.note ? `<p class="small muted" style="margin:6px 0 10px">${esc(best.stop.note)}</p>` : ''}
       <button class="btn block" data-do="coffee-go" data-id="${esc(best.stop.id)}">Head to nearest (${mins} min)</button>
     </div>
     ${others ? `<h3>Other nearby cafés</h3><ul class="cafe-list">${others}</ul>` : ''}
@@ -2116,6 +2182,9 @@ function handleDo(el) {
     case 'ask-send': return sendAsk();
     case 'ask-new': if (ask.session) ask.session.reset(); ask.items = []; return openAsk();
     case 'ask-setup': return openSettings();
+    case 'gm-save': { const k = $('#gm-key')?.value.trim(); if (k) cloud.setKey(k); cloud.setModel($('#gm-model')?.value.trim() === DEFAULT_CLOUD_MODEL ? '' : $('#gm-model')?.value.trim()); toast('Saved on this phone.'); const bl = $('#as-block'); if (bl) bl.innerHTML = assistantSettingsHtml(); return; }
+    case 'gm-clear': cloud.setKey(''); toast('Key removed.'); { const bl = $('#as-block'); if (bl) bl.innerHTML = assistantSettingsHtml(); } return;
+    case 'gm-toggle': cloud.setEnabled(!cloud.enabled()); { const bl = $('#as-block'); if (bl) bl.innerHTML = assistantSettingsHtml(); } return;
     case 'ask-download': llm.download(); toast('Download started (Wi-Fi only). It carries on in the background.'); return;
     case 'ask-import': return llm.importModel();
     case 'ask-load': llm.load(); return;
