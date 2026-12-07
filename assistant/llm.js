@@ -47,9 +47,9 @@ export const llm = {
 // Optional online helper (Google Gemini, lightweight model). It is used only when the user has pasted an API key
 // into the app, which is kept in this phone's own storage and never leaves it except in requests to Google.
 // Any failure (offline, slow, error, daily cap reached) simply falls back to the model on the phone.
-const CK = { key: 'tg:gemini-key', model: 'tg:gemini-model', on: 'tg:gemini-on', day: 'tg:gemini-day' };
+const CK = { key: 'tg:gemini-key', model: 'tg:gemini-model', on: 'tg:gemini-on', day: 'tg:gemini-day', wait: 'tg:gemini-wait' };
 export const DEFAULT_CLOUD_MODEL = 'gemini-3.5-flash-lite';
-const DAILY_CAP = 40;          // questions a day, to stay well inside any free allowance
+const DEFAULT_WAIT_S = 60;     // how long to leave Gemini alone after Google says we are over a limit
 const CLOUD_TIMEOUT_MS = 12000;
 const ls = () => { try { return window.localStorage; } catch (e) { return null; } };
 const today = () => new Date().toISOString().slice(0, 10);
@@ -63,8 +63,10 @@ export const cloud = {
   enabled: () => cloud.hasKey() && ls()?.getItem(CK.on) !== '0',
   setEnabled(v) { ls()?.setItem(CK.on, v ? '1' : '0'); },
   usedToday: () => readDay().n,
-  cap: DAILY_CAP,
-  canUse: () => cloud.enabled() && (typeof navigator === 'undefined' || navigator.onLine !== false) && readDay().n < DAILY_CAP,
+  // After a rate-limit reply we stop asking until this time. A daily limit lasts until the next day.
+  waitingUntil: () => Number(ls()?.getItem(CK.wait) || 0),
+  waitSeconds: () => Math.max(0, Math.ceil((cloud.waitingUntil() - Date.now()) / 1000)),
+  canUse: () => cloud.enabled() && (typeof navigator === 'undefined' || navigator.onLine !== false) && Date.now() >= cloud.waitingUntil(),
   // Resolves { text, totalMs }. Rejects on any problem so the caller can fall back.
   async ask(prompt, { maxTokens = 320 } = {}) {
     const key = ls()?.getItem(CK.key);
@@ -79,7 +81,24 @@ export const cloud = {
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
         body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { maxOutputTokens: maxTokens, temperature: 0.3 } }),
       });
-      if (!r.ok) throw new Error(`Gemini said ${r.status}`);
+      if (!r.ok) {
+        let info = null; try { info = await r.json(); } catch (e) { /* no body */ }
+        const status = info?.error?.status || '';
+        const limited = r.status === 429 || status === 'RESOURCE_EXHAUSTED';
+        if (limited) {
+          // Use Google's own retry hint when it gives one; a daily quota message means wait much longer.
+          const hdr = Number(r.headers?.get?.('retry-after')) || 0;
+          const delay = (info?.error?.details || []).map(d => d?.retryDelay).find(Boolean);
+          const secs = hdr || (delay ? parseFloat(delay) : 0) || DEFAULT_WAIT_S;
+          const daily = /per ?day|daily|PerDay/i.test(JSON.stringify(info || {}));
+          const wait = daily ? 6 * 3600 : Math.min(Math.max(secs, 10), 3600);
+          ls()?.setItem(CK.wait, String(Date.now() + wait * 1000));
+          const err = new Error(daily ? 'Gemini daily limit reached' : `Gemini limit reached, retry in ${Math.round(wait)} s`);
+          err.rateLimited = true; err.waitSeconds = wait; throw err;
+        }
+        if ([400, 401, 403].includes(r.status)) ls()?.setItem(CK.wait, String(Date.now() + 300000)); // a bad key or blocked call: do not retry every question
+        throw new Error(`Gemini said ${r.status}${info?.error?.message ? `: ${String(info.error.message).slice(0, 120)}` : ''}`);
+      }
       const j = await r.json();
       const text = (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('').trim();
       if (!text) throw new Error('Empty answer');

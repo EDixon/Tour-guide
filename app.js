@@ -1875,11 +1875,11 @@ async function sendAsk() {
     try {
       const res = await cloud.ask(r.text + extra, { maxTokens: 300 });
       it.a = res.text.replace(/\*\*/g, '').trim(); it.state = 'done';
-      it.meta = `Online (Gemini), ${(res.totalMs / 1000).toFixed(1)} s. ${cloud.usedToday()} of ${cloud.cap} today.`;
+      it.meta = `Online (Gemini), ${(res.totalMs / 1000).toFixed(1)} s. ${cloud.usedToday()} online today.`;
       updateAskItem(it); save(); return;
     } catch (e) {
       if (!llm.available() || !st.model) { it.state = 'error'; it.meta = `Online answer failed (${e.message}) and there is no model on the phone.`; updateAskItem(it); return; }
-      it.meta = 'Online failed, using the phone…'; updateAskItem(it);
+      it.meta = e.rateLimited ? `Gemini's limit reached (${e.message.includes('daily') ? 'daily' : 'try again in ' + Math.round(e.waitSeconds) + ' s'}), using the phone…` : 'Online failed, using the phone…'; updateAskItem(it);
     }
   }
   const tick = setInterval(() => { if (it.state === 'thinking') { it.meta = `Thinking… ${Math.round((performance.now() - t0) / 1000)} s`; updateAskItem(it); } }, 1000);
@@ -1901,11 +1901,11 @@ async function sendAsk() {
 }
 function cloudSettingsHtml() {
   return `<h3 style="margin-top:16px">Online helper (optional)</h3>
-    <div class="small muted">Uses Google Gemini only if you paste an API key here, and only when there is a signal. The key stays on this phone. Without a key, nothing is ever sent. At most ${cloud.cap} questions a day, and any failure falls back to the phone.</div>
+    <div class="small muted">Uses Google Gemini only if you paste an API key here, and only when there is a signal. The key stays on this phone. Without a key, nothing is ever sent. If Google says a limit has been reached, the app stops asking for a while and answers on the phone.</div>
     <div class="field" style="margin-top:8px"><label>Gemini API key</label><input type="password" id="gm-key" placeholder="${cloud.hasKey() ? 'Saved on this phone (paste a new one to replace)' : 'Paste key'}" autocomplete="off"></div>
     <div class="field"><label>Model</label><input type="text" id="gm-model" value="${esc(cloud.model())}" placeholder="${esc(DEFAULT_CLOUD_MODEL)}"></div>
     <div class="btn-row"><button class="btn secondary" data-do="gm-save">Save</button>${cloud.hasKey() ? '<button class="btn ghost" data-do="gm-clear">Remove key</button>' : ''}</div>
-    ${cloud.hasKey() ? `<div class="btn-row"><button class="btn ghost" data-do="gm-toggle">${cloud.enabled() ? 'Online helper is on. Turn off' : 'Online helper is off. Turn on'}</button></div><div class="small muted">Used ${cloud.usedToday()} of ${cloud.cap} today.</div>` : ''}`;
+    ${cloud.hasKey() ? `<div class="btn-row"><button class="btn ghost" data-do="gm-toggle">${cloud.enabled() ? 'Online helper is on. Turn off' : 'Online helper is off. Turn on'}</button></div><div class="small muted">${cloud.usedToday()} online answers today.${cloud.waitSeconds() ? ` Paused for ${Math.ceil(cloud.waitSeconds() / 60)} min after Google's limit.` : ''}</div>` : ''}`;
 }
 function assistantSettingsHtml() {
   return assistantLocalHtml() + cloudSettingsHtml();
