@@ -3699,7 +3699,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "This stone platform was the temple's harbour front. Boats carrying Amun's statue once tied up here, and the Nile flowed right up to the quay. Today the river is far away.",
+     "t": "This quay was the temple's harbour front, begun about 945 BC under Shoshenq I. Boats bearing Amun's statue tied up here, as the Nile flowed up to it; today the river is far away.",
      "imp": 5,
      "tags": {
       "physics": 0.5,
@@ -3838,7 +3838,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "Forty ram-headed sphinxes line this avenue to the First Pylon. The ram was Amun's sacred animal, so each statue is a ram's head on a lion's body, guarding the way to his temple.",
+     "t": "Forty ram-headed sphinxes, probably carved about 1400 to 1352 BC and inscribed for Ramesses II, line the way to Amun's temple. The ram was his sacred animal: a ram's head on a lion's body.",
      "imp": 5,
      "tags": {
       "gods": 0.6,
@@ -4111,7 +4111,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "That sloping heap of mud brick against the pylon is a builders' ramp, left when work stopped. It shows how Egyptians lifted heavy stone, and proves this gateway was never finished.",
+     "t": "That sloping heap of mud brick against the First Pylon is a builders' ramp from Nectanebo I's work of about 380 to 362 BC, left when work stopped. It shows how Egyptians lifted heavy stone.",
      "imp": 5,
      "tags": {
       "engineering": 1,
@@ -6204,7 +6204,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "This is the Cachette Court. From December 1903 Georges Legrain dug a deep pit here and found hundreds of buried statues. The work ran in four seasons, to July 1907.",
+     "t": "The Cachette Court, by Thutmose III's Seventh Pylon (about 1479 to 1425 BC), is where Georges Legrain found hundreds of buried statues in four seasons, December 1903 to July 1907.",
      "imp": 5,
      "tags": {
       "history": 0.7,
@@ -6714,7 +6714,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "South of the Seventh Pylon, Karnak's southern road runs through three more gateways, the Eighth, Ninth and Tenth Pylons, towards the Temple of Mut and on to Luxor.",
+     "t": "South of the Seventh Pylon the road to Mut and Luxor passes the Eighth Pylon, begun under Hatshepsut about 1473 BC, and the Ninth and Tenth, built or finished by Horemheb (1323 to 1295 BC).",
      "imp": 4,
      "tags": {
       "architecture": 0.5,
@@ -6824,7 +6824,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "This is the Temple of Khonsu, the moon god, son of Amun and Mut. It is a small but complete New Kingdom temple: pylon, open court, columned hall, bark chamber and sanctuary.",
+     "t": "The Temple of Khonsu, moon god and son of Amun and Mut, was begun by Ramesses III (1184 to 1153 BC): a small, complete New Kingdom temple with pylon, court, hall, bark chamber and sanctuary.",
      "imp": 5,
      "tags": {
       "gods": 0.8,

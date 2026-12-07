@@ -4175,7 +4175,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "Laid out about 1839 for Earl de Grey, on the west side of the house. Look through the conservatory and you see it as his family did.",
+     "t": "The Italian Garden, a formal geometric garden, was laid out about 1839 for Earl de Grey on the west side of the house. Look through the conservatory to see it as his family did.",
      "imp": 4,
      "tags": {
       "gardens": 1,
@@ -4271,6 +4271,20 @@
    "bullets": [
     {
      "id": 1,
+     "t": "The garden front of Wrest Park house, built 1834–1839 for Thomas Philip, 2nd Earl de Grey, in French Louis XV style. He designed it himself.",
+     "imp": 5,
+     "tags": {
+      "views": 1,
+      "gardens": 0.6,
+      "architecture": 0.5
+     },
+     "src": [
+      3,
+      4
+     ]
+    },
+    {
+     "id": 10,
      "t": "You're on the axis: the house door, the Long Water and the Archer Pavilion all line up, about 800 m due south.",
      "imp": 5,
      "tags": {
@@ -4409,7 +4423,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The glazed roof sits on ornate cast-iron trusses, built with the house in the 1830s: iron-and-glass building more than a decade before the Crystal Palace of 1851.",
+     "t": "A glass-roofed plant room at the west end of the house, built with it in 1834–1839 for Thomas Philip, Earl de Grey. Its roof sits on ornate cast-iron trusses.",
      "imp": 4,
      "tags": {
       "engineering": 1,
@@ -4420,6 +4434,19 @@
       "gk"
      ],
      "verify": true
+    },
+    {
+     "id": 7,
+     "t": "Iron-and-glass building like this came more than a decade before the Crystal Palace of 1851.",
+     "imp": 4,
+     "tags": {
+      "engineering": 1,
+      "history": 0.4
+     },
+     "src": [
+      3,
+      "gk"
+     ]
     },
     {
      "id": 2,
@@ -4515,7 +4542,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The west end of the state-room suite: the most delicate Rococo room in the house.",
+     "t": "The Countess's sitting room, in the house built 1834–1839 for Earl de Grey, is the west end of the state-room suite and the most delicate Rococo room in the house.",
      "imp": 3,
      "tags": {
       "interiors": 1,
@@ -4587,7 +4614,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The staircase hall rises the full height of the house to a glass lantern. The north–south axis runs from the front door, through here, to the Long Water.",
+     "t": "The staircase hall of Earl de Grey's house, built 1834–1839, rises the full height to a glass lantern. The north–south axis runs from the front door, through here, to the Long Water.",
      "imp": 4,
      "tags": {
       "architecture": 1,
@@ -4727,7 +4754,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The ante-library is where the house's two axes cross: north–south to the Pavilion, and east–west along the state rooms.",
+     "t": "These are the drawing room and library of Earl de Grey's house, built 1834–1839. The ante-library is where its two axes cross: north–south to the Pavilion, east–west along the state rooms.",
      "imp": 4,
      "tags": {
       "architecture": 1,
@@ -4823,7 +4850,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The east end of the suite, in a heavier Louis XIV style.",
+     "t": "The dining room, at the east end of the state-room suite in Earl de Grey's house of 1834–1839, is in a heavier Louis XIV style.",
      "imp": 2,
      "tags": {
       "architecture": 0.8,
@@ -4899,6 +4926,19 @@
    "bullets": [
     {
      "id": 1,
+     "t": "Exhibition rooms in Earl de Grey's house of 1834–1839 tell the story of the Greys, from the 1280s to today, and of the garden's restoration.",
+     "imp": 4,
+     "tags": {
+      "history": 1,
+      "people": 0.5
+     },
+     "src": [
+      1,
+      9
+     ]
+    },
+    {
+     "id": 6,
      "t": "Edmund Grey backed Edward IV in the Wars of the Roses. Edward made him Lord Treasurer in 1463 and Earl of Kent in 1465.",
      "imp": 4,
      "tags": {
@@ -6392,7 +6432,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The West Half House, built about 1726, is a half-round brick garden shelter with a white front, a blind red-brick back and a half-cone lead roof. A curved wooden seat is inside.",
+     "t": "The West Half House is a half-round brick garden shelter built about 1726 for Henry Grey, Duke of Kent: white front, blind red-brick back, half-cone lead roof and a curved wooden seat inside.",
      "imp": 3,
      "tags": {
       "architecture": 0.8,
@@ -6672,7 +6712,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "King William III in Roman armour, crowned with laurel, placed right on the main axis. Historic England thinks it came after 1737, probably by John Cheere; Bedfordshire Archives says Nost, 1727–1730.",
+     "t": "King William III in Roman armour, crowned with laurel, stands on the main axis of the Duke of Kent's garden. Historic England says after 1737, probably John Cheere; Bedfordshire Archives says Nost, 1727–1730.",
      "imp": 3,
      "tags": {
       "art": 0.8,
@@ -6734,7 +6774,19 @@
    "bullets": [
     {
      "id": 1,
-     "t": "Thomas Archer's Pavilion (1709–1711): a Baroque banqueting house closing the view down the Long Water. It cost £1,809, and Historic England calls it 'a miniature masterpiece'.",
+     "t": "Thomas Archer's Baroque banqueting house (1709–1711), built for Henry Grey, later Duke of Kent, closes the view down the Long Water.",
+     "imp": 5,
+     "tags": {
+      "architecture": 1,
+      "views": 0.5
+     },
+     "src": [
+      4
+     ]
+    },
+    {
+     "id": 11,
+     "t": "The Pavilion cost £1,809, and Historic England calls it 'a miniature masterpiece'.",
      "imp": 5,
      "tags": {
       "architecture": 1,
@@ -6886,7 +6938,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "The East Half House is the West's twin, built in 1726 as a garden shelter for the Duke. It has a square front, a rounded back and a half-cone lead roof.",
+     "t": "The East Half House, the West's twin, is a garden alcove seat built in 1726 for Henry Grey, Duke of Kent. It has a square front, a rounded back and a half-cone lead roof.",
      "imp": 2,
      "tags": {
       "architecture": 1

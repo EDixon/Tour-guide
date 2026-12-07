@@ -110210,7 +110210,19 @@
    "bullets": [
     {
      "id": 1,
-     "t": "Opened in 1999 by architects Schmidt Hammer Lassen, the Black Diamond is clad in 2,500 tonnes of polished Absolute Black granite cut in Zimbabwe.",
+     "t": "The Black Diamond, opened in 1999, is the harbourfront extension of Denmark's national library, the Royal Library, designed by architects Schmidt Hammer Lassen.",
+     "imp": 5,
+     "tags": {
+      "architecture": 1,
+      "engineering": 0.9
+     },
+     "src": [
+      "kb"
+     ]
+    },
+    {
+     "id": 5,
+     "t": "It is clad in 2,500 tonnes of polished Absolute Black granite cut in Zimbabwe.",
      "imp": 5,
      "tags": {
       "architecture": 1,
@@ -110417,7 +110429,7 @@
    "bullets": [
     {
      "id": 1,
-     "t": "Christiansborg is the only building in the world to house a nation's parliament, prime minister's office and supreme court together under one roof.",
+     "t": "Christiansborg, completed in 1928 on Slotsholmen, is a Neo-Baroque palace and the only building in the world to house a nation's parliament, prime minister's office and supreme court under one roof.",
      "imp": 5,
      "tags": {
       "royal": 0.9,
