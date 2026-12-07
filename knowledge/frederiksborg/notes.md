@@ -1142,3 +1142,26 @@ After the king died in 1863 she lived quietly at Jægerspris and Skodsborg, whic
 
 At Frederiksborg the Norwegian log cabin on Louise's Island is said to have been the couple's getaway.
 Sources: Dansk Biografisk Leksikon, Louise Danner and Frederik 7.; Den Store Danske, Frederik 7.; Trap Danmark (6th edition), Frederiksborg Slot (Slots- og Kulturstyrelsen, 2018); VisitDenmark, Louise's Island.
+
+## Objects and facts from the museum's exhibition pages
+Kind: site
+About: museum, knieper-portrait
+
+The museum's page for its 1500 to 1660 rooms lists a tellurium, an astronomical clock made by Nikolaus Siebenhaar in 1644 to 1651, in gilded copper on a carved wooden base. It was designed to show the time, the date, the phase of the Moon and the positions of the constellations, and it was made for Duke John of Gottorp, Prince-Bishop of Lübeck. It is among the design displays in rooms 25 to 31. The same page describes "Dorothea's genealogical panel", by an unknown artist, about 1570, originally displayed in the chapel at Sønderborg Castle and acquired by the museum in 1930. It also calls Honthorst's portrait of Leonora Christina "Frederiksborg's Mona Lisa" and places it in room 31. It gives Christian IV's dates as 1577 to 1648 and his reign as 1596 to 1648, counting from the coronation; this guide counts the reign from 1588.
+
+The museum's page for 1660 to 1800 says the original manuscript of Leonora Christina's Jammers Minde was written by hand during her 22 years of imprisonment in the Blue Tower at Copenhagen Castle, that one of only three surviving copies of the Royal Law of 1665 is in Room 40, and that Frederik Christian Lund painted "The Assault on Copenhagen" in 1887.
+Sources: Frederiksborg museum, permanent exhibition pages for 1500 to 1660 and 1660 to 1800.
+
+## Frederick III in 1658 and Christian IV's marriages
+Kind: site
+About: christian-iv-birth, museum
+
+Den Store Danske says that when Sweden renewed the war in August 1658 and marched on Copenhagen, Frederick III insisted that he would die in his nest (dø i sin rede). The Treaty of Roskilde had been signed on 26 February 1658, so the renewed war came about five months later. Christian IV married Anna Cathrine of Brandenburg in 1597. Kirsten Munk was his wife from 31 December 1615 and bore him twelve children, eight of whom survived; after 1651 the Council of the Realm refused to acknowledge the marriage. Vibeke Kruse was his mistress from 1629, and they had two children. Henrik Rantzau (11 March 1526 to 31 December 1598) was a governor in the duchies, studied at Wittenberg and spent his apprentice years at the court of Emperor Charles V.
+Sources: Den Store Danske, Frederik 3., Christian 4., Kirsten Munk, Vibeke Kruse and Henrik Rantzau.
+
+## Queen Elizabeth II's shield and the Danish arms
+Kind: site
+About: orders-chapel, elephant-order
+
+Kongehuset reported on 19 September 2022 that the arms of the Princess, later Queen, hang in the Chapel of the Royal Orders at Frederiksborg. She received the badges of the Order of the Elephant in November 1947, counted from 16 November 1947, and the lion and the unicorn that support her arms represent England and Scotland. The page does not say where in the chapel it hangs. Den Store Danske says the Danish arms show three lions among hearts, that the number of hearts was fixed at nine in the 1500s, and that the hearts were sometimes understood and drawn as water-lily leaves (søblade) and were perhaps originally lime leaves. No source says where the arms appear on the building.
+Sources: Kongehuset, news of 19 September 2022; Den Store Danske, Danmarks rigsvåben.

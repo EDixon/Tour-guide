@@ -8776,6 +8776,18 @@
       "beretning-1887",
       8
      ]
+    },
+    {
+     "id": 10,
+     "t": "If you spot the Danish arms anywhere, count the three lions and the nine hearts. Lex says the hearts were sometimes drawn as water-lily leaves, and perhaps began as lime leaves.",
+     "imp": 2,
+     "tags": {
+      "history": 0.4,
+      "art": 0.4
+     },
+     "src": [
+      "lex-rigsvaaben"
+     ]
     }
    ],
    "photo": "inner-courtyard",
@@ -9026,6 +9038,18 @@
       "kh-orders-chapel",
       "lex-elefant",
       "5"
+     ]
+    },
+    {
+     "id": 10,
+     "t": "Queen Elizabeth II's shield hangs among the knights' arms, painted with her arms as a princess because she received the elephant badge in 1947. A lion and a unicorn hold it up, for England and Scotland.",
+     "imp": 3,
+     "tags": {
+      "history": 0.5,
+      "art": 0.3
+     },
+     "src": [
+      "kh-escutcheon"
      ]
     }
    ],
@@ -9848,6 +9872,72 @@
       "museum-guide-1957",
       "european-traveler"
      ]
+    },
+    {
+     "id": 10,
+     "t": "Somewhere in these rooms, look for a gilded astronomical clock: a tellurium made by Nikolaus Siebenhaar in 1644 to 1651 for Duke John of Gottorp. It showed the time, the date, the Moon's phase and the constellations.",
+     "imp": 4,
+     "tags": {
+      "space": 0.9,
+      "physics": 0.6,
+      "art": 0.3
+     },
+     "src": [
+      "fb-1500"
+     ]
+    },
+    {
+     "id": 11,
+     "t": "In room 31, find what the museum calls Frederiksborg's own Mona Lisa: Honthorst's portrait of Leonora Christina, a daughter of Christian IV.",
+     "imp": 3,
+     "tags": {
+      "art": 0.6,
+      "people": 0.6,
+      "history": 0.4
+     },
+     "src": [
+      "fb-1500"
+     ]
+    },
+    {
+     "id": 12,
+     "t": "The museum shows 'Dorothea's genealogical panel', a painted family tree by an unknown artist, about 1570. It first hung in the chapel at Sønderborg Castle and came to Frederiksborg in 1930.",
+     "imp": 3,
+     "tags": {
+      "history": 0.6,
+      "art": 0.4,
+      "people": 0.4
+     },
+     "src": [
+      "fb-1500"
+     ]
+    },
+    {
+     "id": 13,
+     "t": "Christian IV married twice: Anna Cathrine of Brandenburg in 1597, then the noblewoman Kirsten Munk in 1615, who bore him twelve children. Vibeke Kruse was later his mistress.",
+     "imp": 3,
+     "tags": {
+      "people": 0.8,
+      "history": 0.6
+     },
+     "src": [
+      "lex-christian4",
+      "lex-kirsten-munk",
+      "lex-vibeke-kruse"
+     ]
+    },
+    {
+     "id": 14,
+     "t": "If you see a portrait of Henrik Rantzau (1526 to 1598), one of Frederick II's great nobles, he studied at Wittenberg and spent his apprentice years at the court of the Habsburg emperor Charles V.",
+     "imp": 2,
+     "tags": {
+      "habsburg": 0.9,
+      "history": 0.5,
+      "people": 0.5
+     },
+     "src": [
+      "lex-rantzau"
+     ]
     }
    ],
    "photo": "frederick-ii-knieper",
@@ -10270,6 +10360,43 @@
       "physics": 0.2
      },
      "src": [
+      "fb-1660"
+     ]
+    },
+    {
+     "id": 7,
+     "t": "In Room 40 lies one of only three surviving copies of the Royal Law of 1665, the document that made the Danish king an absolute monarch by law.",
+     "imp": 4,
+     "tags": {
+      "history": 0.8,
+      "people": 0.3
+     },
+     "src": [
+      "fb-1660"
+     ]
+    },
+    {
+     "id": 8,
+     "t": "The museum holds Leonora Christina's own handwritten Jammers Minde. Christian IV's daughter wrote it during 22 years of imprisonment in the Blue Tower at Copenhagen Castle.",
+     "imp": 3,
+     "tags": {
+      "history": 0.7,
+      "people": 0.7
+     },
+     "src": [
+      "fb-1660"
+     ]
+    },
+    {
+     "id": 9,
+     "t": "When Sweden renewed the war in August 1658 and marched on Copenhagen, Frederick III refused to flee, vowing to die in his nest. F. C. Lund's 1887 painting of the assault on Copenhagen is in these rooms.",
+     "imp": 3,
+     "tags": {
+      "history": 0.8,
+      "people": 0.5
+     },
+     "src": [
+      "lex-frederik3",
       "fb-1660"
      ]
     }
@@ -11641,7 +11768,7 @@
   ],
   "fb-1500": [
    "Frederiksborg: Permanent exhibition 1500 to 1660",
-   "https://frederiksborg.dk/en/permanentexhibition-1500-1660"
+   "https://frederiksborg.dk/en/permanent-exhibition-1500-1660"
   ],
   "fb-1660": [
    "Frederiksborg: Permanent exhibition 1660 to 1800",
@@ -12102,6 +12229,30 @@
   "lex-tycho": [
    "Den Store Danske: Tycho Brahe",
    "https://lex.dk/Tycho_Brahe"
+  ],
+  "kh-escutcheon": [
+   "Kongehuset: Queen Elizabeth II's Knight of the Order of the Elephant escutcheon",
+   "https://www.kongehuset.dk/en/news/queen-elizabeth-iis-knight-of-the-order-of-the-elephant-escutcheon"
+  ],
+  "lex-frederik3": [
+   "Den Store Danske: Frederik 3.",
+   "https://lex.dk/Frederik_3."
+  ],
+  "lex-rigsvaaben": [
+   "Den Store Danske: Danmarks rigsvåben",
+   "https://lex.dk/Danmarks_rigsv%C3%A5ben"
+  ],
+  "lex-rantzau": [
+   "Den Store Danske: Henrik Rantzau",
+   "https://lex.dk/Henrik_Rantzau"
+  ],
+  "lex-kirsten-munk": [
+   "Den Store Danske: Kirsten Munk",
+   "https://lex.dk/Kirsten_Munk"
+  ],
+  "lex-vibeke-kruse": [
+   "Den Store Danske: Vibeke Kruse",
+   "https://lex.dk/Vibeke_Kruse"
   ]
  },
  "map": {
@@ -12111,7 +12262,21 @@
  },
  "knowledge": {
   "site": "knowledge/frederiksborg",
-  "reference": ["rulers", "habsburgs", "garden-styles", "oldenburgs", "nordic-wars", "northern-renaissance", "early-astronomy", "denmark-history", "world-context"], "timeline": ["denmark-history", "world-context"]
+  "reference": [
+   "rulers",
+   "habsburgs",
+   "garden-styles",
+   "oldenburgs",
+   "nordic-wars",
+   "northern-renaissance",
+   "early-astronomy",
+   "denmark-history",
+   "world-context"
+  ],
+  "timeline": [
+   "denmark-history",
+   "world-context"
+  ]
  },
  "photos": "tours/frederiksborg.photos.json"
 }
